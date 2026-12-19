@@ -1,0 +1,77 @@
+{
+  "_id": "cbWRsi29sLIBlTma",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Galaxy Stop",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "W5pevhaNCo3NwwVB",
+        "actionType": "save",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.astrologian.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "dc": "10 + (floor(@classes.astrologian.level/2)) + @abilities.wis.mod",
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "enemies within 30 ft"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break causes the universe to move in a way beyond fate's predestined plans. All enemies within a 30-ft.-radius of the astrologian are stunned for 1 round + 1 round per four astrologian levels after 1st. A successful Will save (DC 10 + half of the astrologian's level + her Wisdom modifier) negates this effect. </p><p>Additionally, it either removes one negative status effect from an ally or one positive status effect from an enemy, plus an additional removal per four astrologian levels after 1st.</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!cbWRsi29sLIBlTma",
+  "flags": {}
+}

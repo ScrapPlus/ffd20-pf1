@@ -1,0 +1,81 @@
+{
+  "_id": "6piGcnnbptpw7VMH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/sundries/survival/bedroll-worn-blue.webp",
+  "name": "Antidote Bandage",
+  "system": {
+    "actions": [
+      {
+        "_id": "vFMAWMUoGd5GhWoW",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/sundries/survival/bedroll-worn-blue.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Cures Sap status."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "antidoteBandage",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 7,
+    "description": {
+      "unidentified": "<p>Coils of cloth for wrapping wounds.</p>",
+      "value": "<p>Cures Sap status.</p>\n<p>Usage: contact</p>\n<p>Aura: moderate healing</p>\n<p>CL: 7th</p>\n<p>Spell Needed: Esuna</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 600,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Bandages"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!6piGcnnbptpw7VMH",
+  "flags": {}
+}

@@ -1,0 +1,66 @@
+{
+  "_id": "qfv92vnXtKurFZSB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Fleshshiver",
+  "system": {
+    "actions": [
+      {
+        "_id": "st4wDH2wJEDUdtVd",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d6"
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude partial — see description",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one living creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Breaking a bone in the grip of your fist, you hear the sickening but satisfying crunch of your foe's bones breaking beneath his squeezing flesh. A creature with Hit Dice less than or equal to your caster level is automatically stunned for 1 round (no saving throw). A creature with Hit Dice greater than your caster level is allowed a saving throw to negate the stunning effect. In the following round, the target must make a Fortitude save or take 1d6 points of damage per caster level (maximum 15d6) and be nauseated by the pain for 1d4+2 rounds.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/fleshshiver/\">Fleshshiver</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 6
+      }
+    },
+    "level": 6,
+    "school": "nec",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!qfv92vnXtKurFZSB",
+  "flags": {}
+}

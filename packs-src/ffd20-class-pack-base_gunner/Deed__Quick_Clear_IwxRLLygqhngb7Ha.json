@@ -1,0 +1,53 @@
+{
+  "_id": "IwxRLLygqhngb7Ha",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Deed: Quick Clear",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "ZwI7oowDcupW857D",
+        "activation": {
+          "type": "special"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>At 1st level, as a standard action, the gunner can remove the broken condition from a single firearm he is currently wielding, as long as that condition was gained by a firearm misfire. The gunner must have at least 1 grit point to perform this deed. Alternatively, if the gunner spends 1 grit point to perform this deed, he can perform quick clear as a move-<wbr />equivalent action instead of a standard action.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Deed"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!IwxRLLygqhngb7Ha",
+  "flags": {}
+}

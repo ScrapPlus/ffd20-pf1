@@ -1,0 +1,57 @@
+{
+  "_id": "jBRTGtWvQvwJsIjl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/skills/red_29.jpg",
+  "name": "Maw of the Dragon - Bite",
+  "system": {
+    "actions": [
+      {
+        "_id": "iqTOLiE53Ex566Z1",
+        "ability": {
+          "damage": "str",
+          "damageMult": 1.5
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6",
+              "types": [
+                "piercing"
+              ]
+            }
+          ]
+        },
+        "img": "systems/pf1/icons/skills/red_29.jpg",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>At 2nd level, whenever the dragoner grows claws, he also gains a bite attack. This is a primary natural attack that deals 1d6 points of damage (1d4 if the dragoner is Small), plus 1-1/2 times the dragoner's Strength modifier. Upon reaching 6th level, this bite also deals 1d6 points of elemental damage. The type of damage dealt is determined by the dragoner's dragon type.</p> <p>This ability replaces uncanny dodge.</p>"
+    },
+    "proficient": true,
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "attack",
+  "effects": [],
+  "_key": "!items!jBRTGtWvQvwJsIjl",
+  "flags": {}
+}

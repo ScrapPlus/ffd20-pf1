@@ -1,0 +1,65 @@
+{
+  "_id": "zDzZv1F7Hm5sejo6",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "JeLaotehyYMV4xZS",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Light Infliction",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "7uS9hrW3wXEhtqPF",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "@abilities.wis.mod"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor([[@classes.whiteMage.level]]/2)+@abilities.wis.mod",
+          "description": "Will negates",
+          "type": "will"
+        },
+        "tag": "lightInfliction"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 3rd level, whenever a holy warden casts any white magic light spells that inflicts holy damage also inflicts <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules/#Light_Blindness_Ex\">light blindness</a> for a number of rounds equal to his Wisdom modifier unless they make a Will save (DC 10 + half of the white mage's level + his Wisdom modifier) to negate it.</p> <p>This ability replaces divine caress.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Spells"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!zDzZv1F7Hm5sejo6",
+  "flags": {}
+}

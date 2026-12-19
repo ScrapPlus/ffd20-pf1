@@ -1,0 +1,78 @@
+{
+  "_id": "7N1e0WMfjfpeLrcE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Explode",
+  "system": {
+    "actions": [
+      {
+        "_id": "1LoIdcj3nkWXhTHb",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "area": "15-ft.-radius burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(10,@cl))d6"
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1*@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Reflex half — see description"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Bomb, a living floating ball of fire who appears in the midst of your enemies and explodes. Enemies in the area of effect take 1d6 points of fire damage per level (maximum 10d6) and inflicts the Burning status effect, a successful Reflex save for half damage and negates the status effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/explode/\">Explode</a></p>"
+    },
+    "descriptors": [
+      "fire"
+    ],
+    "learnedAt": {
+      "class": {
+        "Summoner": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!7N1e0WMfjfpeLrcE",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "ele"
+      ]
+    }
+  }
+}

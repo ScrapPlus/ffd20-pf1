@@ -1,0 +1,69 @@
+{
+  "_id": "J2d2GoFi19g22Qz3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NUfIn4LDYA5Nya0d",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Winds of Vengeance",
+  "system": {
+    "actions": [
+      {
+        "_id": "Zbb2EixDnBuUBQtR",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You surround yourself with a buffeting shroud of supernatural, tornado-force winds. These winds grant you a fly speed of 60 feet with perfect maneuverability. Neither your armor nor your load affects this fly speed. The winds shield you from any other wind effects, and form a shell of breathable air around you, allowing you to fly and breathe underwater or in outer space.</p> <p>Ranged weapons (including giant-thrown boulders, siege weapon projectiles, and other massive ranged weapons) passing through the winds are deflected by the winds and automatically miss you. Gases and most gaseous breath weapons cannot pass though the winds.</p> <p>In addition, when a creature hits you with a melee attack, you can shape your winds so they lash out at that creature as an immediate action. The creature must make a Fortitude Saving Throw or take 5d8 points of wind damage and be knocked prone (if on the ground). On a failed save, Huge flying creatures are checked and Large-sized or smaller flying creatures are blown away instead of knocked prone. On a successful save, the damage is halved and the creature is not knocked prone (or checked or blown away).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/winds-of-vengeance/\">Winds of Vengeance</a></p>"
+    },
+    "descriptors": [
+      "Wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 9,
+        "Druid": 9,
+        "Geomancer": 9,
+        "White Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!J2d2GoFi19g22Qz3",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "ele"
+      ]
+    }
+  }
+}

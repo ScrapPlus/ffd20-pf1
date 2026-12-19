@@ -1,0 +1,35 @@
+{
+  "_id": "l82dtCjgXoOTJGCQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Talent: Trained Initiative (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "changes": [
+      {
+        "_id": "E15kqUTm",
+        "formula": "(floor(((@classes.warrior.level) +3)/4))",
+        "target": "init",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/warrior-talents/\">Warrior Talents on FFd20</a> This version updated on 09/23/2023</p><hr><h2>Trained Initiative (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h2><h3>—</h3><p>As long as the warrior is wielding a weapon from his chosen weapon group or is able to draw such his chosen weapon (even if he is not currently wielding it), he applies his chosen weapon bonus to Initiative checks. In addition, if he has the Quick Draw feat, he can draw that weapon as a free action as part of making an initiative check.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Warrior Talent"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!l82dtCjgXoOTJGCQ",
+  "flags": {}
+}

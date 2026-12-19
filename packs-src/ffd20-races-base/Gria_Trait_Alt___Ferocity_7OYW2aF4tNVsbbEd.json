@@ -1,0 +1,54 @@
+{
+  "_id": "7OYW2aF4tNVsbbEd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Gria Trait Alt - Ferocity",
+  "system": {
+    "actions": [
+      {
+        "_id": "8WxV5OcpWxl93tpr",
+        "activation": {
+          "type": "special"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0",
+          "self": {
+            "maxFormula": "1",
+            "per": "day"
+          }
+        }
+      }
+    ],
+    "description": {
+      "value": "<h2>Alternate Racial Traits</h2><p>The following alternate racial traits may be selected in place of one or more of the standard racial traits above. Consult your GM before selecting any of these new options.</p><h2>Ferocity:</h2><p>Some gria give themselves over completely to their race's aggressive tendencies, channeling their competitive spirit into a bloodlust. Once per day, when brought below 0 hit points but not killed, a gria can fight on for 1 more round as if disabled. At the end of her next turn, unless brought to above 0 hit points, she immediately falls unconscious and begins dying.</p><h5>This racial trait replaces weapon familiarity.</h5>"
+    },
+    "subType": "racial",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!7OYW2aF4tNVsbbEd",
+  "flags": {}
+}

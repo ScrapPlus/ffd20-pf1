@@ -1,0 +1,2003 @@
+{
+  "_id": "PVMrYgxoY6gH5HBO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/bestiary/Clockwork-mage.png",
+  "items": [
+    {
+      "_id": "Z5BDAvmjcagRhpuX",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/improved-initiative.jpg",
+      "name": "Improved Initiative",
+      "system": {
+        "changes": [
+          {
+            "_id": "ign7okhi",
+            "formula": "4",
+            "target": "init",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>Your quick reflexes allow you to react rapidly to danger.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +4 bonus on initiative checks.</p></p>"
+        },
+        "tags": [
+          "Combat"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.Z5BDAvmjcagRhpuX",
+      "flags": {}
+    },
+    {
+      "_id": "2DOtZ09Vn6fL7km5",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/lighting-reflexes.jpg",
+      "name": "Lightning Reflexes",
+      "system": {
+        "changes": [
+          {
+            "_id": "ni86uxwa",
+            "formula": "2",
+            "target": "ref",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>You have faster reflexes than normal.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +2 bonus on all Reflex saving throws.</p></p>"
+        },
+        "tags": [
+          "General",
+          "Saving Throw"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.2DOtZ09Vn6fL7km5",
+      "flags": {}
+    },
+    {
+      "_id": "0yL5fQtEiPo4Np81",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Winding",
+      "system": {
+        "description": {
+          "value": "<p>Can function for 1 day per HD each time it is wound up.</p>"
+        },
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.0yL5fQtEiPo4Np81",
+      "flags": {}
+    },
+    {
+      "_id": "AvbgVSmWf2p65RQc",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/mech_8.jpg",
+      "name": "Swift Reactions",
+      "system": {
+        "changes": [
+          {
+            "_id": "zevtcqrk",
+            "formula": "2",
+            "target": "ac",
+            "type": "dodge"
+          }
+        ],
+        "description": {
+          "value": "<p><a href=\"https://www.d20pfsrd.com/bestiary/monster-listings/templates/clockwork-construct-cr-0/421b171ae3e93f8d\">Clockwork</a> <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/creature-types#TOC-Construct\">constructs</a> generally react much more swiftly than other <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/creature-types#TOC-Construct\">constructs</a>. They gain <a href=\"https://www.d20pfsrd.com/feats/combat-feats/improved-initiative-combat\">Improved Initiative</a> and <a href=\"https://www.d20pfsrd.com/feats/general-feats/lightning-reflexes\">Lightning Reflexes</a> as bonus feats, and gain a +2 <a href=\"https://www.d20pfsrd.com/basics-ability-scores/glossary#TOC-Dodge-Bonus\">dodge bonus</a> to AC.</p>"
+        },
+        "subType": "misc",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.AvbgVSmWf2p65RQc",
+      "flags": {}
+    },
+    {
+      "_id": "ZBcM55XiBHAdjrnn",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/races/android.png",
+      "name": "Construct Traits (Ex)",
+      "system": {
+        "abilityType": "ex",
+        "changes": [
+          {
+            "_id": "nsos8r7e",
+            "formula": "20",
+            "target": "mhp",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "<p>Constructs are immune to death effects, disease, mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms), necromancy effects, <a draggable=\"false\" data-pack=\"pf1.conditions\" data-id=\"8zG4yDD2zGVSAJFH\">paralysis</a>, poison, sleep, <a draggable=\"false\" data-pack=\"pf1.conditions\" data-id=\"assqfdN6G1URo9MZ\">stun</a>, and any effect that requires a Fortitude save (unless the effect also works on objects or is harmless). Constructs are not subject to ability damage, ability drain, <a draggable=\"false\" data-pack=\"pf-content.pf-universal-monster-rules\" data-id=\"iRhl8Dcw1nH9RAZi\">energy drain</a>, <a draggable=\"false\" data-pack=\"pf1.conditions\" data-id=\"I1cKXhfBaFIrL9Ix\">exhaustion</a>, <a draggable=\"false\" data-pack=\"pf1.conditions\" data-id=\"nku8mgRBNt0iXqzB\">fatigue</a>, or nonlethal damage. Constructs are not at risk of death from taking massive damage.</p> <p> </p> <p><em>Format</em>: construct traits</p> <p><em>Location</em>: Immune.</p>"
+        },
+        "subType": "misc",
+        "tags": [
+          "Universal Monster Rules"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.ZBcM55XiBHAdjrnn",
+      "flags": {}
+    },
+    {
+      "_id": "GdLo7bGdXjKZE1h1",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/mech_7.jpg",
+      "name": "Construct",
+      "system": {
+        "bab": "high",
+        "description": {
+          "value": "<p>A construct is an animated object or artificially created creature.</p> <h2>Features</h2> <p>A construct has the following features.</p> <ul> <li>d10 Hit Die.</li> <li>Base attack bonus equal to total Hit Dice (fast progression).</li> <li>No good saving throws.</li> <li>Skill points equal to 2 + Int modifier (minimum 1) per Hit Die. However, most constructs are mindless and gain no skill points or feats. Constructs do not have any class skills, regardless of their <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores/#Intelligence_Int\">Intelligence</a> scores.</li> <li>Construct Size Bonus Hit Points Fine — Diminutive — Tiny — Small 10 Medium 20 Large 30 Huge 40 Gargantuan 60 Colossal 80</li> </ul> <h2>Traits</h2> <p>A construct possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li>No Constitution score. Any DCs or other statistics that rely on a Constitution score treat a construct as having a score of 10 (no bonus or penalty).</li> <li>Low-light vision.</li> <li>Darkvision 60 feet.</li> <li>Immunity to all mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms).</li> <li>Immunity to disease, death effects, necromancy effects, paralysis, poison, sleep effects, and stunning.</li> <li>Cannot heal damage on its own, but often can be repaired via exposure to a certain kind of effect (see the creature's description for details) or through the use of the <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/monster-feats#TOC-Craft-Construct-Item-Creation-\">Craft Construct</a> feat. Constructs can also be healed through spells such as <a href=\"https://www.d20pfsrd.com/magic/all-spells/m/make-whole\">make whole</a>. A construct with the fast healing special quality still benefits from that quality.</li> <li>Not subject to <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Ability-Damage-and-Drain-Ex-or-Su-\">ability damage</a>, <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Ability-Damage-and-Drain-Ex-or-Su-\">ability drain</a>, fatigue, exhaustion, energy drain, or nonlethal damage.</li> <li>Immunity to any effect that requires a <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> save (unless the effect also works on objects, or is harmless).</li> <li>Not at risk of death from massive damage. Immediately destroyed when reduced to 0 hit points or less.</li> <li>A construct cannot be raised or resurrected.</li> <li>A construct is hard to destroy, and gains bonus hit points based on size, as shown on the following table.</li> </ul> <ul> <li>Proficient with its natural weapons only, unless generally humanoid in form, in which case proficient with any weapon mentioned in its entry.</li> <li>Proficient with no armor.</li> <li>Constructs do not breathe, eat, or sleep.</li> </ul> <h2>Construct Size Bonus Hit Points</h2> <table> <tbody> <tr> <td>Fine</td> <td>10</td> </tr> <tr> <td>Diminutive</td> <td>10</td> </tr> <tr> <td>Tiny</td> <td>10</td> </tr> <tr> <td>Small</td> <td>10</td> </tr> <tr> <td>Medium</td> <td>20</td> </tr> <tr> <td>Large</td> <td>30</td> </tr> <tr> <td>Huge</td> <td>40</td> </tr> <tr> <td>Gargantuan</td> <td>60</td> </tr> <tr> <td>Colossal</td> <td>80</td> </tr> </tbody> </table>"
+        },
+        "hd": 10,
+        "hp": 10,
+        "level": 15,
+        "skillsPerLevel": 2,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.GdLo7bGdXjKZE1h1",
+      "flags": {
+        "ffd20-pf1": {
+          "mp": {
+            "auto": "no"
+          }
+        }
+      }
+    },
+    {
+      "_id": "SzZW5VhwmmmlbAB7",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/item-bag.svg",
+      "name": "Crystal Magic (Su)",
+      "system": {
+        "contextNotes": [
+          {
+            "target": "spellEffect",
+            "text": "A clockwork mage's crystal magic allows it to cast spells as if using a spell trigger magic item (CL 9th) without the use of MP. The crystal type determines a clockwork mage's spells. They cast 1st-level spells at will, 2nd-level spells 3 times per day, and 3rd level spells 1 time per day."
+          }
+        ],
+        "subType": "trait",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.SzZW5VhwmmmlbAB7",
+      "flags": {}
+    },
+    {
+      "_id": "moclTUivHISL7JIy",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/07_MNK/shoulder_tackle.png",
+      "name": "Slam",
+      "system": {
+        "actions": [
+          {
+            "_id": "r6sdWamvDTiG2t9U",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d4"
+                }
+              ]
+            },
+            "extraAttacks": {
+              "manual": [
+                {}
+              ],
+              "type": "custom"
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/07_MNK/shoulder_tackle.png",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "tag": "slam"
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.moclTUivHISL7JIy",
+      "flags": {}
+    },
+    {
+      "_id": "NZ9mVZ18QipPqPnY",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Entomb",
+      "system": {
+        "actions": [
+          {
+            "_id": "kC0HjQRjU6H4k3XT",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "swift",
+              "unchained": {
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "@ablMod + min(5, @cl)"
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] rounds (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude negates",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature afflicted with Weighted status effect"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>The target for this spell requires the Weighted status effect to be in effect. Once you cast this spell, the Weighted status effect is removed and the creature is pulled into the ground, taking earth damage equal to your caster level (maximum 5) plus your Intelligence modifier per round until freed. The target can break free by spending 1 round and making a DC 10 Strength check or a DC 15 Escape Artist check.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/entomb/\">Entomb</a></p>"
+        },
+        "descriptors": [
+          "earth"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.NZ9mVZ18QipPqPnY",
+      "flags": {}
+    },
+    {
+      "_id": "TN4ahP1Snz5bqKDC",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Protect",
+      "system": {
+        "actions": [
+          {
+            "_id": "IZExtb2XWZf3vCfy",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "3 rounds + [[1*@cl]] rounds (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Will negates",
+              "harmless": true,
+              "type": "will"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>The subject of this spell is protected by a shield that helps deflect physical attacks. The target gains a +2 deflection bonus to Armor Class for the duration of the spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/protect/\">Protect</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Astrologian": 1,
+            "Red Mage": 1,
+            "White Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.TN4ahP1Snz5bqKDC",
+      "flags": {}
+    },
+    {
+      "_id": "5ZYhclaW5VKAzGwM",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Stone",
+      "system": {
+        "actions": [
+          {
+            "_id": "nWcdGNGmQSUwBJYC",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6 + @ablMod + min(5, @cl)",
+                  "types": [
+                    "earth"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d4 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude partial (object) — see description",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You direct a boulder at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of earth damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +5) and inflicts the Weighted status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/stone/\">Stone</a></p>"
+        },
+        "descriptors": [
+          "earth"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1,
+            "Red Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.5ZYhclaW5VKAzGwM",
+      "flags": {}
+    },
+    {
+      "_id": "MUcVLPyb8dRAvNEo",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Stone Fist",
+      "system": {
+        "actions": [
+          {
+            "_id": "HNrWFYGCkoPxJONe",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] minutes (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "personal"
+            },
+            "target": {
+              "value": "self"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell transforms your hands into living stone. While this spell is in effect, your unarmed strikes do not provoke attacks of opportunity and deal 1d6 points of lethal bludgeoning damage (1d4 if you are Small). In addition, your unarmed strikes ignore the hardness of any object with a hardness less than 8.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/stone-fist/\">Stone Fist</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1,
+            "Geomancer": 1,
+            "Red Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "sr": false,
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.MUcVLPyb8dRAvNEo",
+      "flags": {
+        "ffd20-pf1": {
+          "multischool": [
+            "encele"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "TJ28i7QnY9s69sKc",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Entomb II",
+      "system": {
+        "actions": [
+          {
+            "_id": "mPDi3ZbCuioWWe92",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "swift",
+              "unchained": {
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "(3 * @ablMod) + min(10, @cl)",
+                  "types": [
+                    "earth"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] rounds (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude negates",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature afflicted with Weighted status effect"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/e/entomb/\">entomb</a>, but deals earth damage equal to your caster level (maximum 10) plus triple your Intelligence modifier per round and requires a DC 15 Strength check or a DC 20 Escape Artist check to break free.</p> <p> </p> <p>The target for this spell requires the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#weighted\">Weighted</a> status effect to be in effect. Once you cast this spell, the Weighted status effect is removed and the creature is pulled into the ground, taking earth damage equal to your caster level (maximum 5) plus your Intelligence modifier per round until freed. The target can break free by spending 1 round and making a DC 10 Strength check or a DC 15 Escape Artist check.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/entomb-ii/\">Entomb II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/entomb/\">Entomb</a></p>"
+        },
+        "descriptors": [
+          "earth"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.TJ28i7QnY9s69sKc",
+      "flags": {}
+    },
+    {
+      "_id": "dJBEkOp1jeoSjjqt",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Entomb III",
+      "system": {
+        "actions": [
+          {
+            "_id": "a2x1EdESmLB6hNF3",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "swift",
+              "unchained": {
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "min(15, @cl) + (5 * @ablMod)",
+                  "types": [
+                    "earth"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] rounds (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude negates",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature afflicted with Weighted status effect"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/e/entomb/\">entomb</a>, but deals earth damage equal to your caster level (maximum 15) plus five times your Intelligence modifier per round and requires a DC 20 Strength check or a DC 25 Escape Artist check to break free.</p> <p> </p> <p>The target for this spell requires the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#weighted\">Weighted</a> status effect to be in effect. Once you cast this spell, the Weighted status effect is removed and the creature is pulled into the ground, taking earth damage equal to your caster level (maximum 5) plus your Intelligence modifier per round until freed. The target can break free by spending 1 round and making a DC 10 Strength check or a DC 15 Escape Artist check.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/entomb-iii/\">Entomb III</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/entomb/\">Entomb</a></p>"
+        },
+        "descriptors": [
+          "earth"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.dJBEkOp1jeoSjjqt",
+      "flags": {}
+    },
+    {
+      "_id": "KmsKpBnZ6aw4H7hH",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Immobilize",
+      "system": {
+        "actions": [
+          {
+            "_id": "UMZF9QiOdtGuZ5fU",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] rounds (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Will negates",
+              "type": "will"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>The target of this spell receives the Immobilize status effect. The victim is unable to move for the duration of the spell or until cured.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/i/immobilize/\">Immobilize</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 3,
+            "White Mage": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.KmsKpBnZ6aw4H7hH",
+      "flags": {}
+    },
+    {
+      "_id": "Ft4RPGyD6GB7CJJL",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Might",
+      "system": {
+        "actions": [
+          {
+            "_id": "SwbPsz7QPKXMvAj5",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] hours (D) or until discharged"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "personal"
+            },
+            "target": {
+              "value": "you"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell creates an aura of magical energy that grants you a +4 enhancement bonus to Strength. As an immediate action, you can discharge Might to gain a +10 enhancement bonus to Strength for 1 round.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/might/\">Might</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Red Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "sr": false,
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.Ft4RPGyD6GB7CJJL",
+      "flags": {}
+    },
+    {
+      "_id": "4rtrUFw3iFzikuoS",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Shield",
+      "system": {
+        "actions": [
+          {
+            "_id": "Zm9M6soFMNcHd5sM",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] minutes (D) or until discharged"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "personal"
+            },
+            "target": {
+              "value": "self"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Shield creates an invisible shield of force that hovers in front of you. It negates up to 5 points of ruin damage plus an additional 5 points per two caster levels directed at you. Once shield spell absorbs the maximum amount it can, the spell ends. The disk also provides a +4 shield bonus to AC. This bonus applies against incorporeal touch attacks, since it is a force effect. The shield has no armor check penalty or arcane spell failure chance. This spell only affects against the Ruin spell, not any other higher versions of it.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/shield/\">Shield</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Astrologian": 1,
+            "Black Mage": 1,
+            "Red Mage": 1,
+            "Time Mage": 1,
+            "White Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.4rtrUFw3iFzikuoS",
+      "flags": {}
+    },
+    {
+      "_id": "dNtQcfS16BTSdqzX",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Stone II",
+      "system": {
+        "actions": [
+          {
+            "_id": "rVqcDqdT79mFAe5n",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "3d6 + @ablMod + min(10, @cl)",
+                  "types": [
+                    "earth"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d4 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude partial (object) — see description",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like Stone, except it deals 3d6 points of earth damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +10) and inflicts the Weighted status effect for 1d6 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p>You direct a boulder at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of earth damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +5) and inflicts the Weighted status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/stone-ii/\">Stone II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/stone/\">Stone</a></p>"
+        },
+        "descriptors": [
+          "earth"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Red Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.dNtQcfS16BTSdqzX",
+      "flags": {}
+    },
+    {
+      "_id": "fDdGICzAOjto5Zsl",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Stone III",
+      "system": {
+        "actions": [
+          {
+            "_id": "B6cjGruYoUyDWPas",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "5d6 + @ablMod + min(15, @cl)",
+                  "types": [
+                    "earth"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d8 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude partial (object) — see description",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like Stone, except it deals 5d6 points of earth damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +15) and inflicts the Weighted status effect for 1d8 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p>You direct a boulder at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of earth damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +5) and inflicts the Weighted status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/stone-iii/\">Stone III</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/stone/\">Stone</a></p>"
+        },
+        "descriptors": [
+          "earth"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 3,
+            "Red Mage": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.fDdGICzAOjto5Zsl",
+      "flags": {}
+    },
+    {
+      "_id": "kjFCvir9SxOljNs9",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Stone Call",
+      "system": {
+        "actions": [
+          {
+            "_id": "tfl62cByaLH5Kzw6",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "area": "cylinder (40-ft. radius, 20 ft. high)",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "2d6",
+                  "types": [
+                    "earth"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "measureTemplate": {
+              "size": "40",
+              "type": "circle"
+            },
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "medium"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>A rain of dirt, gravel, and small pebbles fills the area, dealing 2d6 points of earth damage to every creature in the area. This damage only occurs once, when the spell is cast. For the remaining duration of the spell, this debris covers the ground, making the entire area difficult terrain. At the end of the duration, the rocks disappear, leaving no aftereffects (other than the damage dealt).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/stone-call/\">Stone Call</a></p>"
+        },
+        "descriptors": [
+          "earth"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Geomancer": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.kjFCvir9SxOljNs9",
+      "flags": {}
+    },
+    {
+      "_id": "zT0axH3wdRIeZICG",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Wall Climb",
+      "system": {
+        "actions": [
+          {
+            "_id": "IoHY7tA1PXKZZR2B",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "Will negates (harmless)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "touch"
+            },
+            "target": {
+              "value": "creature touched"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>The subject can climb and travel on vertical surfaces or even traverse ceilings. The affected creature must have its hands free to climb in this manner. The subject gains a climb speed of 20 feet and a +8 racial bonus on Climb skill checks; furthermore, it need not make Climb checks to traverse a vertical or horizontal surface (even upside down). A wall climbing creature retains its Dexterity bonus to Armor Class (if any) while climbing, and opponents get no special bonus to their attacks against it. It cannot, however, use the run action while climbing.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/wall-climb/\">Wall Climb</a></p>"
+        },
+        "descriptors": [
+          "earth"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Geomancer": 2,
+            "Red Mage": 2,
+            "White Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.zT0axH3wdRIeZICG",
+      "flags": {
+        "ffd20-pf1": {
+          "multischool": [
+            "encele"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "QKA6HrXeoqN5Fyyb",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Protect II",
+      "system": {
+        "actions": [
+          {
+            "_id": "xg1mOHFgwX28pi70",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "3 rounds + [[1*@cl]] rounds (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Will negates",
+              "harmless": true,
+              "type": "will"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>The subject of this spell is protected by a shield that helps deflect physical attacks. The target gains a +4 deflection bonus to Armor Class for the duration of the spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/protect-ii/\">Protect II</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Astrologian": 3,
+            "Red Mage": 3,
+            "White Mage": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.QKA6HrXeoqN5Fyyb",
+      "flags": {}
+    },
+    {
+      "_id": "DydjHSfFUBkDMbLF",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Protectra",
+      "system": {
+        "actions": [
+          {
+            "_id": "GEMeGJretXRZV9oD",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "area": "20-ft.-radius burst",
+            "duration": {
+              "units": "spec",
+              "value": "3 rounds + [[1*@cl]] rounds (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "measureTemplate": {
+              "size": "20",
+              "type": "circle"
+            },
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "medium"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Will negates",
+              "harmless": true,
+              "type": "will"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Allies within the area of effect are protected by a shield that helps deflect physical attacks. The targets gain a +2 deflection bonus to Armor Class for the duration of the spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/protectra/\">Protectra</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Astrologian": 3,
+            "White Mage": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.DydjHSfFUBkDMbLF",
+      "flags": {}
+    },
+    {
+      "_id": "Ke7c8vVT0i5uSrRO",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Slow",
+      "system": {
+        "actions": [
+          {
+            "_id": "fiD8gaa9YHpnB8IK",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] rounds (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude negates",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>The target of this spell receives the Slow status effect. A slowed creature can take only a single move action or standard action each turn, but not both (nor may it take full-round actions). Additionally, it takes a -1 penalty on attack rolls, AC, and Reflex saves. A slowed creature moves at half its normal speed (round down to the next 5-foot increment), which affects the creature's jumping distance as normal for decreased speed. Multiple slow effects don't stack. Slow counters and dispels <a href=\"https://www.finalfantasyd20.com/magic/spells/h/haste\">haste</a>.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/slow/\">Slow</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Astrologian": 3,
+            "Black Mage": 3,
+            "Red Mage": 3,
+            "Time Mage": 3,
+            "White Mage": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.Ke7c8vVT0i5uSrRO",
+      "flags": {
+        "ffd20-pf1": {
+          "multischool": [
+            "crnenf"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "UMD81WiNU4sVKizD",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Stonera",
+      "system": {
+        "actions": [
+          {
+            "_id": "77kMuRX0LpXKopH3",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "area": "20-ft.-radius spread",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "(min(10, @cl))d6",
+                  "types": [
+                    "earth"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "measureTemplate": {
+              "size": "20",
+              "type": "circle"
+            },
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "long"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex half",
+              "type": "ref"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>A stonera spell is the area of effect version of the stone spell. A blast of rocks and boulders explodes dealing 1d6 points of earth damage per caster level (maximum 10d6) to every creature within the area.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/stonera/\">Stonera</a></p>"
+        },
+        "descriptors": [
+          "earth"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 3,
+            "Red Mage": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!PVMrYgxoY6gH5HBO.UMD81WiNU4sVKizD",
+      "flags": {}
+    }
+  ],
+  "name": "Clockwork Mage (Earth)",
+  "prototypeToken": {
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/bestiary/Clockwork-mage.png"
+    }
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 1
+      },
+      "dex": {
+        "value": 21
+      },
+      "str": {
+        "value": 16
+      },
+      "wis": {
+        "value": 14
+      }
+    },
+    "attributes": {
+      "naturalAC": 8,
+      "quadruped": false,
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "formula": "9",
+              "total": 0,
+              "value": 0
+            },
+            "inUse": true,
+            "kind": "arcane",
+            "name": "Primary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "secondary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared"
+          },
+          "tertiary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          }
+        }
+      },
+      "sr": {
+        "formula": "20"
+      }
+    },
+    "details": {
+      "cr": {
+        "base": 9
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "dr": {
+        "custom": "5/adamantine"
+      },
+      "dv": [
+        "lightning"
+      ],
+      "senses": {
+        "custom": "Darkvision 60 ft., low-light vision, see invisibility"
+      }
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!PVMrYgxoY6gH5HBO",
+  "flags": {}
+}

@@ -1,0 +1,53 @@
+{
+  "_id": "Yu3XOyOAT7iQaRcL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/nocturnal_sect.png",
+  "name": "Neutral Sect (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "3aeKV8wknc8mhosY",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/nocturnal_sect.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 15th level, the astrologian can enter the neutral sect stance. For a number of rounds equal to her Wisdom modifier, the astrologian gains the effects of both of her Heavenly Paths. The astrologian can use this ability a number of times per day equal to her Wisdom modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Stance"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Yu3XOyOAT7iQaRcL",
+  "flags": {}
+}

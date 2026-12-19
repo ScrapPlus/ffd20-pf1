@@ -1,0 +1,97 @@
+{
+  "_id": "5s8dYM6h7FHXYzhD",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/misc/ClassPrototype.png",
+  "name": "Lil' Witch",
+  "system": {
+    "casting": {
+      "cantrips": true,
+      "type": "spontaneous"
+    },
+    "classSkills": {
+      "crf": true,
+      "han": true,
+      "hea": true,
+      "kar": true,
+      "kdu": true,
+      "ken": true,
+      "kge": true,
+      "khi": true,
+      "klo": true,
+      "kna": true,
+      "kno": true,
+      "kpl": true,
+      "kre": true,
+      "pro": true,
+      "spl": true,
+      "sur": true,
+      "knowledge.technology": true
+    },
+    "description": {
+      "value": "<div class=\"page-content\"><p>While normal folk aren’t always wealthy or lucky enough to gain teaching for magics or even afford the books to do so, there are a few that pick it up from observation or studying a single tome from the local library enough to get the basics. <em>A male of this class is called Lil’ Wizard. Gender-neutral would be Lil' Caster.</em></p><p><strong>Alignment:</strong> Any.</p><p><strong>Hit Die:</strong> d6.</p><p><strong>Class Skills<br /></strong>The lil' witch’s class skills (and the key ability for each skill) are Craft (Int), Handle Animal (Cha), Heal (Wis), Knowledge (all skills taken individually) (Int), Profession (Wis), Spellcraft (Int), and Survival (Wis).</p><p><strong>Skill Ranks per Level:</strong> 2 + Int modifier.</p><p><strong>Lil’ Witch Main Ability Scores:<br /></strong>The Lil’ Witch mainly focuses on DEX for combat and INT/WIS for their spells.</p><h2 id=\"table-lil-witch\" class=\"tablepress-table-name tablepress-table-name-id-860\">Table: Lil' Witch</h2><table><thead><tr class=\"row-1\"><th class=\"column-1\">Level</th><th class=\"column-2\">Base Attack Bonus</th><th class=\"column-3\">Fort Save</th><th class=\"column-4\">Ref Save</th><th class=\"column-5\">Will Save</th><th class=\"column-6\">Special</th><th class=\"column-7\">MP</th><th class=\"column-8\">Spell Level</th></tr></thead><tbody><tr class=\"row-2\"><td class=\"column-1\">Type</td><td class=\"column-2\">1/2</td><td class=\"column-3\">Bad</td><td class=\"column-4\">Bad</td><td class=\"column-5\">Good</td><td class=\"column-6\">—</td><td class=\"column-7\">—</td><td class=\"column-8\">—</td></tr><tr class=\"row-3\"><td class=\"column-1\">1st</td><td class=\"column-2\">+0</td><td class=\"column-3\">+0</td><td class=\"column-4\">+0</td><td class=\"column-5\">+2</td><td class=\"column-6\"><a href=\"https://www.finalfantasyd20.com/classes/npc-classes/lil-witch/#cantrips\">Cantrips</a></td><td class=\"column-7\">1</td><td class=\"column-8\">1st</td></tr><tr class=\"row-4\"><td class=\"column-1\">2nd</td><td class=\"column-2\">+1</td><td class=\"column-3\">+0</td><td class=\"column-4\">+0</td><td class=\"column-5\">+3</td><td class=\"column-6\"><a href=\"https://www.finalfantasyd20.com/classes/npc-classes/lil-witch/#familiar\">Summon Familiar</a></td><td class=\"column-7\">2</td><td class=\"column-8\">1st</td></tr><tr class=\"row-5\"><td class=\"column-1\">3rd</td><td class=\"column-2\">+1</td><td class=\"column-3\">+1</td><td class=\"column-4\">+1</td><td class=\"column-5\">+3</td><td class=\"column-6\">—</td><td class=\"column-7\">3</td><td class=\"column-8\">1st</td></tr><tr class=\"row-6\"><td class=\"column-1\">4th</td><td class=\"column-2\">+2</td><td class=\"column-3\">+1</td><td class=\"column-4\">+1</td><td class=\"column-5\">+4</td><td class=\"column-6\">—</td><td class=\"column-7\">4</td><td class=\"column-8\">2nd</td></tr><tr class=\"row-7\"><td class=\"column-1\">5th</td><td class=\"column-2\">+2</td><td class=\"column-3\">+1</td><td class=\"column-4\">+1</td><td class=\"column-5\">+4</td><td class=\"column-6\">—</td><td class=\"column-7\">5</td><td class=\"column-8\">2nd</td></tr><tr class=\"row-8\"><td class=\"column-1\">6th</td><td class=\"column-2\">+3</td><td class=\"column-3\">+2</td><td class=\"column-4\">+2</td><td class=\"column-5\">+5</td><td class=\"column-6\">—</td><td class=\"column-7\">6</td><td class=\"column-8\">2nd</td></tr><tr class=\"row-9\"><td class=\"column-1\">7th</td><td class=\"column-2\">+3</td><td class=\"column-3\">+2</td><td class=\"column-4\">+2</td><td class=\"column-5\">+5</td><td class=\"column-6\">—</td><td class=\"column-7\">7</td><td class=\"column-8\">2nd</td></tr><tr class=\"row-10\"><td class=\"column-1\">8th</td><td class=\"column-2\">+4</td><td class=\"column-3\">+2</td><td class=\"column-4\">+2</td><td class=\"column-5\">+6</td><td class=\"column-6\">—</td><td class=\"column-7\">8</td><td class=\"column-8\">3rd</td></tr><tr class=\"row-11\"><td class=\"column-1\">9th</td><td class=\"column-2\">+4</td><td class=\"column-3\">+3</td><td class=\"column-4\">+3</td><td class=\"column-5\">+6</td><td class=\"column-6\">—</td><td class=\"column-7\">9</td><td class=\"column-8\">3rd</td></tr><tr class=\"row-12\"><td class=\"column-1\">10th</td><td class=\"column-2\">+5</td><td class=\"column-3\">+3</td><td class=\"column-4\">+3</td><td class=\"column-5\">+7</td><td class=\"column-6\">—</td><td class=\"column-7\">10</td><td class=\"column-8\">3rd</td></tr><tr class=\"row-13\"><td class=\"column-1\">11th</td><td class=\"column-2\">+5</td><td class=\"column-3\">+3</td><td class=\"column-4\">+3</td><td class=\"column-5\">+7</td><td class=\"column-6\">—</td><td class=\"column-7\">11</td><td class=\"column-8\">3rd</td></tr><tr class=\"row-14\"><td class=\"column-1\">12th</td><td class=\"column-2\">+6/+1</td><td class=\"column-3\">+4</td><td class=\"column-4\">+4</td><td class=\"column-5\">+8</td><td class=\"column-6\">—</td><td class=\"column-7\">12</td><td class=\"column-8\">4th</td></tr><tr class=\"row-15\"><td class=\"column-1\">13th</td><td class=\"column-2\">+6/+1</td><td class=\"column-3\">+4</td><td class=\"column-4\">+4</td><td class=\"column-5\">+8</td><td class=\"column-6\">—</td><td class=\"column-7\">13</td><td class=\"column-8\">4th</td></tr><tr class=\"row-16\"><td class=\"column-1\">14th</td><td class=\"column-2\">+7/+2</td><td class=\"column-3\">+4</td><td class=\"column-4\">+4</td><td class=\"column-5\">+9</td><td class=\"column-6\">—</td><td class=\"column-7\">14</td><td class=\"column-8\">4th</td></tr><tr class=\"row-17\"><td class=\"column-1\">15th</td><td class=\"column-2\">+7/+2</td><td class=\"column-3\">+5</td><td class=\"column-4\">+5</td><td class=\"column-5\">+9</td><td class=\"column-6\">—</td><td class=\"column-7\">15</td><td class=\"column-8\">4th</td></tr><tr class=\"row-18\"><td class=\"column-1\">16th</td><td class=\"column-2\">+8/+3</td><td class=\"column-3\">+5</td><td class=\"column-4\">+5</td><td class=\"column-5\">+10</td><td class=\"column-6\">—</td><td class=\"column-7\">16</td><td class=\"column-8\">5th</td></tr><tr class=\"row-19\"><td class=\"column-1\">17th</td><td class=\"column-2\">+8/+3</td><td class=\"column-3\">+5</td><td class=\"column-4\">+5</td><td class=\"column-5\">+10</td><td class=\"column-6\">—</td><td class=\"column-7\">17</td><td class=\"column-8\">5th</td></tr><tr class=\"row-20\"><td class=\"column-1\">18th</td><td class=\"column-2\">+9/+4</td><td class=\"column-3\">+6</td><td class=\"column-4\">+6</td><td class=\"column-5\">+11</td><td class=\"column-6\">—</td><td class=\"column-7\">18</td><td class=\"column-8\">5th</td></tr><tr class=\"row-21\"><td class=\"column-1\">19th</td><td class=\"column-2\">+9/+4</td><td class=\"column-3\">+6</td><td class=\"column-4\">+6</td><td class=\"column-5\">+11</td><td class=\"column-6\">—</td><td class=\"column-7\">19</td><td class=\"column-8\">5th</td></tr><tr class=\"row-22\"><td class=\"column-1\">20th</td><td class=\"column-2\">+10/+5</td><td class=\"column-3\">+6</td><td class=\"column-4\">+6</td><td class=\"column-5\">+12</td><td class=\"column-6\">—</td><td class=\"column-7\">20</td><td class=\"column-8\">5th</td></tr></tbody></table><h2 id=\"class-features\"><strong>Class Features</strong></h2><p>All of the following are class features of the Lil’ witch NPC class.</p><h3 id=\"weapon-and-armor-proficiency\"><strong>Weapon and Armor Proficiency</strong></h3><p>Lil’ witches are skilled with the dagger, power rod, and quarterstaff. Lil’ witches are not proficient with any type of armor or shield. Heavier armor interferes with a lil’ witch’s movements, which can cause her spells with somatic components to fail.</p><h3 id=\"spells\"><strong>Spells</strong></h3><p>A lil’ witch casts either black mage spells or white mage spells, which are drawn from the <a href=\"https://www.finalfantasyd20.com/magic/spells-by-class/black-mage/\">black mage</a> or <a href=\"https://www.finalfantasyd20.com/magic/spells-by-class/white-mage/\">white mage</a> spell list. On creation, the lil’ witch decides what spell list she will learn. A lil’ witch begins play with 1 1st level spell of her choice. The lil’ witch also selects a number of additional 1st-level spells equal to her Intelligence modifier to add to her list of spells. Each time a character attains a new lil' witch level, she gains one spell of her choice to add to her list of spells. The free spell must be of spell levels she can cast. Like most mages, a lil' witch can find or purchase scrolls with spells to add to her repertoire.</p><p>To learn or cast a spell, the lil' witch must have an Intelligence score equal to at least 10 + the spell level (Int 11 for 1st-level spells, Int 12 for 2nd-level spells, and so forth). The Difficulty Class for a saving throw against a lil' witch’s spell is 10 + the spell level + the Lil' witch’s Intelligence modifier. In addition, a lil' witch gains additional MP for having a high attribute (Intelligence—see Table: Bonus MP per Day (by Spell Level) on the <a href=\"https://www.finalfantasyd20.com/system-rules/mp-system/\">MP System page</a>).</p><p>If the lil’ witch selects white mage spells, she uses her Wisdom score instead of Intelligence.</p><h3 id=\"cantrips\"><strong>Cantrips</strong></h3><p>Lil’ witches learn a number of cantrips, or 0-level spells. These spells are cast like any other spell, but they do not consume MP and may be used again. Lil’ witches begin with 2 0-level spells and gain an additional 0-level spell every three levels after 1st level.</p><h3 id=\"summon-familiar\"><strong>Summon Familiar</strong></h3><p>At 2nd level, a lil' witch gains the <a href=\"https://www.finalfantasyd20.com/feats/general-feats/familiar/\">Familiar</a> feat as a bonus feat.</p><h2 id=\"archetypes\">Archetypes</h2><ul><li>A complete list of lil' witch archetypes can be found here: <a href=\"http://finalfantasyd20.com/classes/npc-classes/lil-witch/archetypes/\">Lil' Witch Archetypes</a></li></ul></div>"
+    },
+    "hd": 6,
+    "hp": 6,
+    "links": {
+      "classAssociations": [
+        {
+          "level": 1,
+          "name": "Limit Break: Second Wind",
+          "uuid": "Compendium.ffd20-pf1.ffd20-traits.Item.6DZK1PHIk1xja2c1"
+        },
+        {
+          "level": 1,
+          "name": "Cantrips",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_npc.Item.A6mvA1VXzFwqlDSH"
+        },
+        {
+          "level": 1,
+          "name": "Spells",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_npc.Item.smMK6T8ggSmgdi5a"
+        },
+        {
+          "level": 2,
+          "name": "Summon Familiar",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_npc.Item.caYmpvjvWbWuZEa1"
+        }
+      ]
+    },
+    "savingThrows": {
+      "will": {
+        "value": "high"
+      }
+    },
+    "skillsPerLevel": 2,
+    "sources": [
+      {
+        "date": "2026-03-19",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/npc-classes/lil-witch/"
+      }
+    ],
+    "subType": "npc",
+    "weaponProf": [
+      "Dagger",
+      "Power Rod",
+      "Quarterstaff"
+    ]
+  },
+  "type": "class",
+  "effects": [],
+  "_key": "!items!5s8dYM6h7FHXYzhD",
+  "flags": {
+    "ffd20-pf1": {
+      "mp": {
+        "progression": "halfCaster",
+        "auto": "no",
+        "castingStat": "int",
+        "manual": 1
+      },
+      "parentClass": "Lil' Witch"
+    }
+  }
+}

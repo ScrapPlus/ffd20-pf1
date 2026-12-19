@@ -1,0 +1,98 @@
+{
+  "_id": "V9I1JbNyuMd0HUkp",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "aAmxIbd3RaXQcwEO",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/all_fours.png",
+  "name": "Shadow Surge (Su)",
+  "system": {
+    "actions": [
+      {
+        "_id": "BCHIxXgzwtEw9FmN",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Charge 1 Shadow Surge",
+        "uses": {
+          "autoDeductChargesCost": "-1"
+        }
+      },
+      {
+        "_id": "cqBMOou6Zy1r4Ed1",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "description": "<p><span style=\"font-family: Signika, sans-serif\">8th level or higher</span></p>",
+        "name": "Charge 2 Shadow Surge",
+        "uses": {
+          "autoDeductChargesCost": "-2"
+        }
+      },
+      {
+        "_id": "BHePSjGygfrOGeUP",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "description": "<p>14th level or higher</p>",
+        "name": "Charge 3 Shadow Surge",
+        "uses": {
+          "autoDeductChargesCost": "-3"
+        }
+      },
+      {
+        "_id": "fClu4D45iWSxhpK3",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Stealth check"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja - Archetype"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "allSavingThrows",
+        "text": "He always takes minimum damage from heat, cold, hunger/thirst, or fatigue environmental effects and does not suffer the Fatigued status effect when damage is taken from these sources."
+      }
+    ],
+    "description": {
+      "instructions": "<p>This is still useable even if the number is 0, as you need to create the reserve first</p><p>Link Nightshade Arts as charges under this one.</p>",
+      "value": "<h3 id=\"shadow-surge\">Shadow Surge (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 2nd level, the nightshade gains the ability to create a condensed reserve of energy from the Plane of Shadow which she can expend to great effect, but creating the reserve takes effort. The nightshade can spend a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a> that provokes attacks of opportunity to gain a single shadow surge. When she does this, her shadow becomes darker and more distinct as it is infused with the planar energy. The shadow surge is an expendable resource that the nightshade can use to fuel her various abilities. She cannot have more than one surge at a time, but there is otherwise no limitation on how many times a day the nightshade can create or use shadow surges. The nightshade has these surges indefinitely until she expends them, though she loses her surges if she is ever unconscious, asleep, or killed. The nightshade can expend a shadow surge as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a> when making a Stealth check to enshroud herself in darkness, letting her roll twice and take the better result. The nightshade can gain new ways to use shadow surges as she grows in skill, typically through gaining a nightshade art (see below).</p><p>This ability replaces ki pool.</p><h3 id=\"twin-surge\">Twin Surge (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>A nightshade of 8th level or higher can store up to two shadow surges at once. She can gain both surges with a single <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#full-round\">full-round action</a> that provokes attacks of opportunity or gain one surge as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a> as normal.</p><p>This ability replaces a ninja trick gained at 8th level.</p><h3 id=\"triple-surge\">Triple Surge (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>A nightshade of 14th level or higher can store up to three shadow surges at once. She can gain all three surges with a single <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#full-round\">full-round action</a> or can gain a single surge as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>.</p><p>This ability replaces a master trick gained at 14th level.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-17",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/archetypes/nightshade/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "min(3,floor((@classes.ninja.level+4)/6))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!V9I1JbNyuMd0HUkp",
+  "flags": {}
+}

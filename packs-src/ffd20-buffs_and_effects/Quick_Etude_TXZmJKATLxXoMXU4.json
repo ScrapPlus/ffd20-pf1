@@ -1,0 +1,31 @@
+{
+  "_id": "TXZmJKATLxXoMXU4",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Bard-Song-Buff.png",
+  "name": "Quick Etude",
+  "system": {
+    "changes": [
+      {
+        "_id": "7bc2sqqz",
+        "formula": "min(6,max(2,(2 * [[@item.level]])))",
+        "target": "ac",
+        "type": "dodge"
+      }
+    ],
+    "description": {
+      "value": "<p>You play the song of fast reflexes, enhancing nearby allies Armor Class to dodge ranged attacks better. Each round this song is in effect, the targets gain a +2/4/6 dodge bonus to Armor Class against ranged attacks.</p><p>Set the level of this buff to the version of the spell used.</p><p></p><p>@UUID[Compendium.ffd20-pf1.ffd20-spells.K92Zq0QthKN8r04B]{Quick Etude}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-spells.HYtEyG0a7l3N2ndf]{Quick Etude II}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-spells.aFFVOubR49wWEruG]{Quick Etude III}</p>"
+    },
+    "level": null,
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!TXZmJKATLxXoMXU4",
+  "flags": {}
+}

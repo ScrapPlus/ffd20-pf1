@@ -1,0 +1,60 @@
+{
+  "_id": "6RmZbyLLBJp4ir25",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent, Adv: Deathless Mastery",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "9OFH9HB9SxsIdnWE",
+        "activation": {
+          "type": "passive",
+          "unchained": {
+            "type": "passive"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "fort",
+        "text": "immune to all death effects as well as automatically succeeds on any Fortitude save"
+      }
+    ],
+    "description": {
+      "value": "<p><strong>Prerequisites</strong>: Augmented health and undead toughness necromancy talents</p> <hr /> <p>A necromancer's body becomes so akin with the undead that he becomes immune to all death effects as well as automatically succeeds on any Fortitude save.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!6RmZbyLLBJp4ir25",
+  "flags": {}
+}

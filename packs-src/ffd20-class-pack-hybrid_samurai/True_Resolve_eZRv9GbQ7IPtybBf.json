@@ -1,0 +1,51 @@
+{
+  "_id": "eZRv9GbQ7IPtybBf",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "True Resolve",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "YkCj7YXqHabZlYlT",
+        "activation": {
+          "type": "immediate"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "max(@resources.kenkiPool.value,2)"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Samurai"
+      ]
+    },
+    "description": {
+      "value": "<h3>At 17th level, a samurai can spend kenki to avoid death. If he has at least 2 points of kenki remaining, he can spend all points of kenki that he has available to them as an <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#immediate\">immediate action</a> to avoid death. Regardless of the source of the attack that would have killed him, he is left alive, at -1 hit points (or lower if he were already below -1), unconscious, and stable.</h3> <p> </p> <p>Link to Kenki Pool</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "max(@resources.kenkiPool.value,2)",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!eZRv9GbQ7IPtybBf",
+  "flags": {}
+}

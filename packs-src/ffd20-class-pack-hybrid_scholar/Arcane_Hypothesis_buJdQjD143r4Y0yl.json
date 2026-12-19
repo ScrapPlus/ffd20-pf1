@@ -1,0 +1,53 @@
+{
+  "_id": "buJdQjD143r4Y0yl",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ESpqdWEkW4HH9cSb",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/chain_stratagem.png",
+  "name": "Arcane Hypothesis",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "tQ0EIc42WNJjAazg",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "description": "<p>Roll Result: [[1d100]]</p><p>If 7th level: [[1d100]]</p><p>Roll Adjust: [[ceil((@classes.scholar.level - 2)/2)*3]]</p>",
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Scholar"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"arcane-hypothesis\">Arcane Hypothesis (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p class=\"western\">Not just knowledgeable with spells, a scholar experiments constantly in order to better herself at wielding magic, and see what she can create. At 1st level, by increasing a spell's casting time (swift/immediate to <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a> or less to <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#full-round\">full-round action</a>, <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#full-round\">full-round action</a> to 1 round, 1 round to 2 rounds, or double any longer casting time), the scholar can roll on the table below and add the resulting metamagic feat to the spell without increasing the MP cost of the spell.</p><p>Use of this ability must be declared before the spell to be affected is cast. First, the scholar selects the spell to be modified. Then she rolls on the Arcane Hypothesis table. If the resulting metamagic cannot be applied to the selected spell, she must roll again until it can (she only rerolls if the resulting dice cannot be adjusted). Lastly, the scholar casts the resulting spell as normal, choosing targets, making attack rolls, etc. This ability can be used a number of times per day equal to her highest mental ability score modifier.</p><h2 id=\"table-arcane-hypothesis\" class=\"tablepress-table-name tablepress-table-name-id-769\">Table: Arcane Hypothesis</h2><table id=\"tablepress-769\" class=\"tablepress tablepress-id-769\" aria-labelledby=\"tablepress-769-name\"><thead><tr class=\"row-1\"><th class=\"column-1\">d%</th><th class=\"column-2\">Meta Effect</th></tr></thead><tbody><tr class=\"row-2\"><td class=\"column-1\">01-35</td><td class=\"column-2\"><a href=\"https://www.finalfantasyd20.com/feats/metamagic-feats/apocalyptic-spell/\">Apocalyptic Spell</a></td></tr><tr class=\"row-3\"><td class=\"column-1\">36-55</td><td class=\"column-2\"><a href=\"https://www.finalfantasyd20.com/feats/metamagic-feats/extend-spell/\">Extend Spell</a></td></tr><tr class=\"row-4\"><td class=\"column-1\">56-75</td><td class=\"column-2\"><a href=\"https://www.finalfantasyd20.com/feats/metamagic-feats/empower-spell/\">Empower Spell</a></td></tr><tr class=\"row-5\"><td class=\"column-1\">76-90</td><td class=\"column-2\"><a href=\"https://www.finalfantasyd20.com/feats/metamagic-feats/maximize-spell/\">Maximize Spell</a></td></tr><tr class=\"row-6\"><td class=\"column-1\">91-95</td><td class=\"column-2\"><a href=\"https://www.finalfantasyd20.com/feats/metamagic-feats/widen-spell/\">Widen Spell</a></td></tr><tr class=\"row-7\"><td class=\"column-1\">96-100</td><td class=\"column-2\"><a href=\"https://www.finalfantasyd20.com/feats/metamagic-feats/chain-spell/\">Chain Spell</a></td></tr></tbody></table><p class=\"western\">At 3rd level, the scholar can adjust her roll result on the table above. She may increase, or decrease, the roll result by 3 points per two scholar levels after 1st in order to adjust the meta effect to a more desirable result.</p><p class=\"western\">At 7th level, the scholar can roll twice on the table above, and select one of the two metamagic effects to apply to that spell. She can still adjust the result of each roll to get a more desired result.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "max(@abilities.wis.mod,@abilities.int.mod)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!buJdQjD143r4Y0yl",
+  "flags": {}
+}

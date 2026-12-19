@@ -1,0 +1,58 @@
+{
+  "_id": "f7eJVsyUkDsJOi8I",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Deadly Juggernaut",
+  "system": {
+    "actions": [
+      {
+        "_id": "ULaPoL8EEt2H8jUQ",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>With every enemy life you take, you become increasingly dangerous and difficult to stop. During the duration of the spell, you gain a cumulative +1 luck bonus on melee attack rolls, melee weapon damage rolls, Strength checks, and Strength-based skill checks as well as DR 2/— each time you reduce a qualifying opponent to 0 or few hit points (maximum +5 bonus and DR 10/—) with a melee attack. A qualifying opponent has a number of Hit Dice equal to or greater than your Hit Dice -4.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/deadly-juggernaut/\">Deadly Juggernaut</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 3,
+        "Paladin": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!f7eJVsyUkDsJOi8I",
+  "flags": {}
+}

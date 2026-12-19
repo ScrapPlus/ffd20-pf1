@@ -1,0 +1,78 @@
+{
+  "_id": "M4Q0DlDy1A60PcYk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Blizzara",
+  "system": {
+    "actions": [
+      {
+        "_id": "CyUcZrssYrhnvqNJ",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(10, @cl))d6",
+              "types": [
+                "ice"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A blizzara spell is the area of effect version of the blizzard spell. A blast of freezing ice explodes dealing 1d6 points of ice damage per caster level (maximum 10d6) to every creature within the area.</p> <p> </p> <p>You direct a blast of ice at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of ice damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +5) and inflicts the Frozen status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzara/\">Blizzara</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard/\">Blizzard</a></p>"
+    },
+    "descriptors": [
+      "Ice"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 3,
+        "Red Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!M4Q0DlDy1A60PcYk",
+  "flags": {}
+}

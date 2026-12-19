@@ -1,0 +1,30 @@
+{
+  "_id": "MOKajdfRpWFxKllX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Impelling Disarm",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 4</p> <p> </p> <p>By spending one round of rage, the berserker can make a disarm attempt against a target in place of a melee attack. This attempt does not provoke attacks of opportunity. If successful, the berserker sends the target's weapon flying&mdash;either straight at the target, or spinning away to strike another foe up to 20 feet away. This ranged attack counts as throwing a weapon that isn't designed to be thrown, even if the weapon disarmed is a thrown weapon. The berserker makes a ranged attack, which doesn't provoke attacks of opportunity, at either the target of his disarm maneuver or another creature within 20 feet. If the berserker is aiming for the disarmed creature, the foe doesn't count as being in melee for determining any penalty on the ranged attack from throwing a ranged weapon into melee. If the ranged attack hits, the disarmed weapon deals damage as if the berserker had thrown it. The berserker can choose to aim the disarmed weapon at a square rather than at a foe.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!MOKajdfRpWFxKllX",
+  "flags": {}
+}

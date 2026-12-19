@@ -1,0 +1,40 @@
+{
+  "_id": "qBJALhu9QR2cujJp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Varg Trait Alt - Light Build",
+  "system": {
+    "changes": [
+      {
+        "_id": "Xr4ZzDPs",
+        "formula": "-2",
+        "target": "str",
+        "type": "racial"
+      },
+      {
+        "_id": "eUY5EI6t",
+        "formula": "2",
+        "target": "dex",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<h2>Alternate Racial Traits</h2><p>The following alternate racial traits may be selected in place of one or more of the standard racial traits above. Consult your GM before selecting any of these new options.</p><h2>Light Build</h2><p>Some vargs are light and proportionately weaker but more agile. These vargs start with a +2 bonus to Dexterity.</p><h5>This racial trait replaces the +2 Strength bonus.</h5><hr><p>This stat change is programmed in by subtracting the -2, so if you have 2 entries on your str this is why.</p>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Varg"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!qBJALhu9QR2cujJp",
+  "flags": {}
+}

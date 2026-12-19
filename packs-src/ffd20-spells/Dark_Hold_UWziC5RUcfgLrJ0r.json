@@ -1,0 +1,67 @@
+{
+  "_id": "UWziC5RUcfgLrJ0r",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Dark Hold",
+  "system": {
+    "actions": [
+      {
+        "_id": "ixno9ws8fzZWZSnl",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[(max((floor((@cl / 2))),1))]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Hands reach out from the target's shadow or dark areas in the target's square, attempting to entangle the target, preventing it from moving farther than 5 feet from its original position. The target may attempt to break free from the grasps as a full-round action. Creatures with flying may only hover in place or fall to the ground while under this effect. This spell automatically fails if there is no surrounding shadows or darkness. </p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dark-hold/\">Dark Hold</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!UWziC5RUcfgLrJ0r",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

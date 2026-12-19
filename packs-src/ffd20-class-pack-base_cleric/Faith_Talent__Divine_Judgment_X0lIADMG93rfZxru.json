@@ -1,0 +1,32 @@
+{
+  "_id": "X0lIADMG93rfZxru",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/ice-aura.svg",
+  "name": "Faith Talent: Divine Judgment",
+  "system": {
+    "changes": [
+      {
+        "_id": "oXIiYvlS",
+        "formula": "2",
+        "target": "str",
+        "type": "enh"
+      }
+    ],
+    "description": {
+      "value": "<p>When a cleric's melee attack reduces a creature to -1 or fewer hit points, he may sacrifice a 2 faith points to invoke the <a href=\"https://www.finalfantasyd20.com/magic/spells/d/death-knell/\">Death Knell</a> spell upon the target as an immediate action (using the cleric's caster level). As the cleric metes out divine judgment, this is not an evil act. The save DC increases by +2 if his weapon has a ×3 critical multiplier, or by +4 if it is ×4.</p><p>Set Level to the number of HD the judged creature had</p>"
+    },
+    "duration": {
+      "units": "minute",
+      "value": "@item.level*10"
+    },
+    "level": 1
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!X0lIADMG93rfZxru",
+  "flags": {}
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "IA10aBVbhpEvSXh3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Elemental Eruption",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 16, Elemental Absorption rage power</p> <p> </p> <p>While raging, the berserker can absorb the energy from a single attack and unleash it upon his enemies once per rage. He does not make a saving throw against the effect but takes no damage from it. At any point during the remainder of his rage he can unleash the stored energy as a breath weapon in either a 60-foot line or 30-foot cone. The breath weapon inflicts damage equal to the damage from the attack absorbed by the berserker, but creatures within the area may make a Reflex save (DC 10 + half of the berserker's level + his Constitution modifier) for half damage even if the original effect did not allow a save.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!IA10aBVbhpEvSXh3",
+  "flags": {}
+}

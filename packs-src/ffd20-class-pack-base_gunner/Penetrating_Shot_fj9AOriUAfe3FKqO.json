@@ -1,0 +1,33 @@
+{
+  "_id": "fj9AOriUAfe3FKqO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Penetrating Shot",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 17th level, when a gunner confirms a critical hit with a firearm, the bullet pierces the target and can strike another creature in line behind it. The gunner must be able to trace a line starting at his space and passing through both targets to make this additional attack. The secondary attack is made at a -4 penalty, in addition to any modifiers for added range. If this attack is also a critical hit, the bullet can continue to hit another target, but the penalties stack.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Damage"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!fj9AOriUAfe3FKqO",
+  "flags": {}
+}

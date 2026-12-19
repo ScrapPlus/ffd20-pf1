@@ -1,0 +1,90 @@
+{
+  "_id": "Vc4APK6rOgcs6KlW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/treasure/doll-voodoo.webp",
+  "name": "Animated Doll",
+  "system": {
+    "actions": [
+      {
+        "_id": "SIjeYwS2X7Q598JQ",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 4, @size)",
+              "types": [
+                "choose me"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/commodities/treasure/doll-voodoo.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        },
+        "tag": "animatedDoll"
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 1,
+    "description": {
+      "unidentified": "<p>Small stuffed dolls</p>",
+      "value": "<p>Small stuffed dolls enhanced through the use of magical rituals to take on homunculi characteristics. They can understand (but not speak) common, plus 1 language imbued into them by their creator. Their element (Earth, Fire, Holy, Ice, Lightning, Shadow, Water, or Wind) is also determined when first crafted. Often seen as training tools for magi, these dolls help spellcasters to work their magic while still maintaining a presence in combat.</p> <p>Animated Dolls are held in 1 hand and can be activated with a standard action, upon which they can move a number of feet per turn equal to 5 times the user's casting modifier (minimum 20ft), this movement does not provoke attacks of opportunity. Once within the same square as an enemy, they make a melee touch attack as commanded, with a bonus to attack equal to the user's highest caster level and casting modifier of the user, dealing 1d4 + casting modifier in elemental damage. The extra damage from the casting modifier is capped by the wielder's caster level (ex: CL of 3 with a casting modifier of +5 would equal +3 elemental damage).</p> <p>When activated, dolls remain active for a number of rounds equal to &frac12; the casting modifier of the user (minimum 2), before becoming inert. Once held, they regain their ability to be activated. The user must give up a move action to continue having the doll act each round they are active. Dolls cannot be used in conjunction with other dolls or power weapons. They only ever get 1 attack per round and do not benefit from power weapon feats.</p> <p> </p> <p>Dolls otherwise act like power weapons. They are crafted via the Craft Magic Arms and Armor item creation feat and the <a href=\"https://www.finalfantasyd20.com/magic/spells/d/dark-orb\">dark orb</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/e/elemental-orb\">elemental orb</a>, or <a href=\"https://www.finalfantasyd20.com/magic/spells/h/holy-orb\">holy orb</a> cantrip. They have 5 Hardness, 10 HP, AC 12.</p>"
+    },
+    "hardness": 5,
+    "hp": {
+      "base": 10
+    },
+    "price": 125,
+    "proficient": true,
+    "showInQuickbar": false,
+    "subType": "power",
+    "unidentified": {
+      "name": "A small Doll"
+    },
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "1h",
+    "weight": {
+      "value": 4
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!Vc4APK6rOgcs6KlW",
+  "flags": {}
+}

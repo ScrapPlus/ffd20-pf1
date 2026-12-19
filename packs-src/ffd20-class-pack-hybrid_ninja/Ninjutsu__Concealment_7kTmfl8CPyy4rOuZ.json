@@ -1,0 +1,31 @@
+{
+  "_id": "7kTmfl8CPyy4rOuZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "TgKcLQ7Kdsr8SejQ",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Ninjutsu: Concealment",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "description": {
+      "value": "<p>A ninja can harness his ki to cause an attack against him to miss when it might otherwise hit. When a ninja can spend 1 ki point to activate this ability, his outline shifts and wavers, granting him concealment (20% miss chance), against all attacks for 1 round per ninja level.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!7kTmfl8CPyy4rOuZ",
+  "flags": {}
+}

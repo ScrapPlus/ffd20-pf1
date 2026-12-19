@@ -1,0 +1,76 @@
+{
+  "_id": "ClXhRqPTFghUkvu5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fhzn37nr08JeKq1c",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Icy Blast",
+  "system": {
+    "actions": [
+      {
+        "_id": "lqYyRAjlIinuBcqz",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30-ft. line",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d6",
+              "types": [
+                "ice"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "ray"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Reflex half — see description",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You create a shredding flurry of ice slivers, which blast from your hand in a line. The line deals 1d6 points of ice damage per caster level (maximum 15d6) and inflicting the Frozen status effect. A successful Reflex save reduces the damage by half and negates the status effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/i/icy-blast/\">Icy Blast</a></p>"
+    },
+    "descriptors": [
+      "Ice"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 6,
+        "Geomancer": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ClXhRqPTFghUkvu5",
+  "flags": {}
+}

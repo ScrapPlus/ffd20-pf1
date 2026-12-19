@@ -1,0 +1,76 @@
+{
+  "_id": "G51rWID9GjmG3S9n",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NUfIn4LDYA5Nya0d",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Whispering Wind",
+  "system": {
+    "actions": [
+      {
+        "_id": "aPaBW24oBKH4yxLA",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "10-ft radius spread",
+        "duration": {
+          "units": "spec",
+          "value": "no more than [[1*@cl]] hours or until discharged (destination is reached)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "10",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "mi",
+          "value": "([[@cl]])"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You send a message or sound on the wind to a designated spot. The whispering wind travels to a specific location within range that is familiar to you, provided that it can find a way to the location. A whispering wind is as gentle and unnoticed as a zephyr until it reaches the location. It then delivers its whisper-quiet message or other sound. Note that the message is delivered regardless of whether anyone is present to hear it. The wind then dissipates.</p> <p>You can prepare the spell to bear a message of no more than 25 words, cause the spell to deliver other sounds for 1 round, or merely have the whispering wind seem to be a faint stirring of the air. You can likewise cause the whispering wind to move as slowly as 1 mile per hour or as quickly as 1 mile per 10 minutes.</p> <p>When the spell reaches its objective, it swirls and remains in place until the message is delivered. Whispering wind cannot speak verbal components, use command words, or activate magical effects.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/whispering-wind/\">Whispering Wind</a></p>"
+    },
+    "descriptors": [
+      "Wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 2,
+        "Geomancer": 2,
+        "Red Mage": 2,
+        "White Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!G51rWID9GjmG3S9n",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "ele"
+      ]
+    }
+  }
+}

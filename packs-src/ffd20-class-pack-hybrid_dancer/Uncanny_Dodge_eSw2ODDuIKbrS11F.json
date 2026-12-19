@@ -1,0 +1,33 @@
+{
+  "_id": "eSw2ODDuIKbrS11F",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Uncanny Dodge",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 3rd level, a dancer cannot be caught flat-footed, even if the attacker is invisible. She still loses her Dexterity bonus to AC if immobilized. A dancer with this ability can still lose her Dexterity bonus to AC if an opponent successfully uses the feint action against her. If a dancer already has uncanny dodge from a different class, she automatically gains improved uncanny dodge (see below) instead.</p> <p><strong>This ability upgrades at Level 8!</strong></p> <p>At 8th level and higher, dancer can no longer be flanked. This defense denies a thief the ability to sneak attack the dancer by flanking her, unless the attacker has at least four more thief levels than the target has dancer levels. If a character already has uncanny dodge from another class, the levels from the classes that grant uncanny dodge stack to determine the minimum thief level required to flank the character.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Defense"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!eSw2ODDuIKbrS11F",
+  "flags": {}
+}

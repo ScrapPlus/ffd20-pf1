@@ -1,0 +1,77 @@
+{
+  "_id": "Do8kcyvx6iW7KGph",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "icons/svg/blind.svg",
+  "name": "Blind Needles",
+  "system": {
+    "actions": [
+      {
+        "_id": "efGXtgOXE7GsHJ7I",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Blind Needles",
+        "damage": {
+          "parts": [
+            {
+              "formula": "6d4",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1d6 rounds"
+        },
+        "effect": "The caster emulates shooting out a white needles from their fingertip like a Killer Bee towards the opponent.",
+        "img": "icons/svg/blind.svg",
+        "name": "Use",
+        "save": {
+          "description": "Full Damage but No Blind",
+          "type": "fort"
+        },
+        "target": {
+          "value": "1 creature within range"
+        },
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates shooting out a white needles from their fingertip like a Killer Bee towards the opponent. The caster must make a range touch attack, and if it hits, the target takes 6d4 points of non-elemental damage and must make a Fortitude save or be inflicted with the Blind status effect.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "learnedAt": null,
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Do8kcyvx6iW7KGph",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "nel"
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "_id": "dW66f7fegHeCVF08",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Mithra Trait - Cat's Luck",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "1pI8vvbtJPqiQE9c",
+        "description": "<p>Once per day, when a mithra makes a Reflex saving throw, she gains the lucky status effect for this one roll. She must decide to use this ability before the saving throw is attempted.</p><p>In the base dice field put 2d20kh to reflect this ability.</p>",
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "description": {
+      "value": "<h3>Defense Racial Traits</h3><p>Cat's Luck (Ex): </p><p>Once per day, when a mithra makes a Reflex saving throw, she gains the lucky status effect for this one roll. She must decide to use this ability before the saving throw is attempted.</p>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Mithra"
+    ],
+    "uses": {
+      "maxFormula": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!dW66f7fegHeCVF08",
+  "flags": {}
+}

@@ -1,0 +1,42 @@
+{
+  "_id": "tsKxfqXSepVJlyUP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Gunnery Talent: Versatile Precision (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "6GxWGrsf",
+        "formula": "4",
+        "target": "critConfirm",
+        "type": "circumstance"
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gunner/gunnery-talents/\">Link to Ability on FFd20 </a>This version updated on 02/11/2024</p><hr><p>Versatile Precision (Ex)</p><p>Gunner 10</p><p>The gunner gains Critical Focus as a bonus feat, even if she does not meet the prerequisites.</p><hr><p>Note</p><p>Bonus is already included, you do not need to take the feat</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Gunnery Talent",
+      "Critical"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!tsKxfqXSepVJlyUP",
+  "flags": {}
+}

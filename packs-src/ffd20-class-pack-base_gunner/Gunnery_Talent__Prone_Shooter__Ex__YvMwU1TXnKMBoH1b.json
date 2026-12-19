@@ -1,0 +1,42 @@
+{
+  "_id": "YvMwU1TXnKMBoH1b",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Gunnery Talent: Prone Shooter (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "FONpetWw",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "trait"
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gunner/gunnery-talents/\">Link to Ability on FFd20</a> This version updated on 02/11/2024</p><hr><p>Prone Shooter (Ex)</p><p>—</p><p>The gunner gains prone shooter as a bonus feat.</p><hr><p>Programming note</p><p>Ensure the the correct feat is taken, as this just grants a extra feat slot.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Gunnery Talent",
+      "Feat"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!YvMwU1TXnKMBoH1b",
+  "flags": {}
+}

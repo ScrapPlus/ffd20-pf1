@@ -1,0 +1,51 @@
+{
+  "_id": "BsZreTMnmKs5hiNH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Belly Shot",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "YW2ymuPNGY4EGM8c",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 9th level, the gunner can move himself in such a way that leaves the opponent wide open for a shot to the gut, though is dependent on the enemy's movement. As a swift action, the gunner can make a dirty trick combat maneuver against the opponent's CMD that doesn't provoke an attack of opportunity. This check can only be done once per turn and must me made before any attacks. If successful, until the start of the gunner's next turn, any ranged firearm attacks from the gunner that hit the target while adjacent deals +1d6 points of damage. This damage increases to +2d6 at 13th level and to +3d6 at 17th level. Creatures immune to precision damage, critical hits, or sneak attacks do not take this additional damage.</p> <p> </p> <p>Bonus Damage: [[floor((@classes.gunner.level - 5) / 4)]]d6</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Damage"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!BsZreTMnmKs5hiNH",
+  "flags": {}
+}

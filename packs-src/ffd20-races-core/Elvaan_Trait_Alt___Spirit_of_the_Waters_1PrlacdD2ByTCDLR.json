@@ -1,0 +1,45 @@
+{
+  "_id": "1PrlacdD2ByTCDLR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Elvaan Trait Alt - Spirit of the Waters",
+  "system": {
+    "changes": [
+      {
+        "_id": "mukovAv2",
+        "formula": "4",
+        "target": "skill.swm",
+        "type": "racial"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skill.swm",
+        "text": "can always take 10 while swimming"
+      }
+    ],
+    "description": {
+      "value": "<h2>Alternate Racial Traits</h2><p>The following alternate racial traits may be selected in place of one or more of the standard racial traits above. Consult your GM before selecting any of these new options.</p><h2>Spirit of the Waters: </h2><p>Some elvaans have adapted to life in tune with the sea or along the reedy depths of wild rivers and lakes. They gain a +4 racial bonus on Swim checks, can always take 10 while swimming, and may choose Aquan as a bonus language. They are proficient with longspear, trident, and net.</p><h5>This racial trait replaces noble upbringing and weapon familiarity.</h5>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Elvaan"
+    ],
+    "uses": {
+      "value": 0
+    },
+    "weaponProf": [
+      "Longspear",
+      "Trident",
+      "Net"
+    ]
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!1PrlacdD2ByTCDLR",
+  "flags": {}
+}

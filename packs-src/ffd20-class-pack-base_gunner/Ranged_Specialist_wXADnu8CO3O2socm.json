@@ -1,0 +1,39 @@
+{
+  "_id": "wXADnu8CO3O2socm",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Ranged Specialist",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "rangedWeapon",
+        "text": "Ranged Increment penalties are reduced by half.  \nIf the Gunner has Far Shot, the Ranged Increment penalties are negated."
+      }
+    ],
+    "description": {
+      "value": "<p>At 19th level, a gunner's ranged attacks has his penalties for range increments halved. If the gunner has the Far Shot feat, he instead suffers no penalties for range increments.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Passive"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wXADnu8CO3O2socm",
+  "flags": {}
+}

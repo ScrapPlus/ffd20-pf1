@@ -1,0 +1,93 @@
+{
+  "_id": "Kz1ouxFF22F2DClV",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/hammers/shorthammer-simple-stone.webp",
+  "name": "Earth Mallet",
+  "system": {
+    "actions": [
+      {
+        "_id": "My6cLKCwULYjZEDQ",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack",
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6+10",
+              "types": [
+                "earth"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/weapons/hammers/shorthammer-simple-stone.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "17",
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 10,
+    "description": {
+      "unidentified": "<p>A small stone headed hammer</p>",
+      "value": "<p>Inflicts Stone III (5d6+10 earth damage; DC 17 Fortitude partial save).</p> <p>Aura: moderate elemental (earth)</p> <p>CL: 10th</p> <p>Spell Needed: Stone III</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1500,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Small stone hammer"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!Kz1ouxFF22F2DClV",
+  "flags": {}
+}

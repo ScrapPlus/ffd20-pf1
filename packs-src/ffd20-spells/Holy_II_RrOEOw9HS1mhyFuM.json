@@ -1,0 +1,72 @@
+{
+  "_id": "RrOEOw9HS1mhyFuM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Holy II",
+  "system": {
+    "actions": [
+      {
+        "_id": "pVDl7JP5rFs7PMLN",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d6",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; 1d8 rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "60",
+          "type": "ray"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "save": {
+          "description": "Reflex half — see description",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/h/holy/\">Holy</a>, except it deals 1d6 points of holy damage per caster level (maximum 15d6) and inflicts the Dazzled status effect for 1d8 rounds. A successful Reflex save reduces this damage by half and prevents the status effect from taking effect.</p> <p> </p> <p>A beam of holy energy blasts your opponents. Creatures within the area of effect take 1d4 points of holy damage per caster level (maximum 10d4) and are inflicted with the Dazzled status effect for 1d6 rounds. A successful Reflex save reduces this damage by half and prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/holy-ii/\">Holy II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/holy/\">Holy</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "lit",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!RrOEOw9HS1mhyFuM",
+  "flags": {}
+}

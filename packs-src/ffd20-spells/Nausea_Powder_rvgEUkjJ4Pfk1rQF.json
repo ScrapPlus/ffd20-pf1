@@ -1,0 +1,71 @@
+{
+  "_id": "rvgEUkjJ4Pfk1rQF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "AZbG8xzdXweuBESU",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+  "name": "Nausea Powder",
+  "system": {
+    "actions": [
+      {
+        "_id": "6j8pHtqm77uMZSsD",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "creatures within a 15-ft.-radius burst centered on you",
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+        "measureTemplate": {
+          "size": "15",
+          "type": "circle"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Fortitude half — see description, Failed Poison status for [[1d4]] rounds",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates releasing a nauseous gas from itself like a mycotoxin. Creatures within the area of effect take 3d6 points of non-elemental damage and are inflicted with Poison status for 1d4 rounds. A successful Fortitude save halves the damage and negates the status effects.</p><hr /><p><strong>Learned From</strong> Funguar Family</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/n/nausea-powder/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 3
+      }
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!rvgEUkjJ4Pfk1rQF",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "nel"
+      ]
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "_id": "CVvnTE6oKo65fDlS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Sleet Storm",
+  "system": {
+    "actions": [
+      {
+        "_id": "IqahXaRYkilTeROW",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "cylinder (40-ft. radius, 20 ft. high)",
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "long"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Driving sleet blocks all sight (even darkvision) within it and causes the ground in the area to be icy. A creature can walk within or through the area of sleet at half normal speed with a DC 10 Acrobatics check. Failure means it can't move in that round, while failure by 5 or more means it falls (see the Acrobatics skill for details). The sleet extinguishes torches and small fires.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/sleet-storm/\">Sleet Storm</a></p>"
+    },
+    "descriptors": [
+      "Ice"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 3,
+        "Geomancer": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!CVvnTE6oKo65fDlS",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

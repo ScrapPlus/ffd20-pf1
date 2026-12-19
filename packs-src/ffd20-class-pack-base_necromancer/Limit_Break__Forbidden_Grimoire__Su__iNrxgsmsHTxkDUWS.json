@@ -1,0 +1,63 @@
+{
+  "_id": "iNrxgsmsHTxkDUWS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Forbidden Grimoire (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "ZZR1TNM4MuO3Mxf6",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1+floor((@classes.necromancer.level-1) / 4)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "target": {
+          "value": "a friendly Construct within 30 feet"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p><em>Forbidden Grimoire (Su): </em>The dollmaker targets a friendly Construct within 30 feet under his control and suffuse it with truly heinous dark magicks to “Perfect” his creation. The construct gains 1d8 temporary + 1d8 per four necromancer levels after 1st, as well as a +4 circumstance bonus to its primary and secondary scores for 1 round + 1 round per four necromancer levels after 1st. This limit break replaces requires only a swift action.</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.6WISaEpcJ76MLMhz]{Limit Break: Forbidden Grimoire (Su)}</p><p>This limit break requires only a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action </a>.</p><p>This ability replaces the Limit Break (Grasp of The Dead).</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/archetypes/dollmaker/\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!iNrxgsmsHTxkDUWS",
+  "flags": {}
+}

@@ -1,0 +1,87 @@
+{
+  "_id": "VFPoM3u0Z0jM391f",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/guns/gun-pistol-wood.webp",
+  "name": "Pistol",
+  "system": {
+    "actions": [
+      {
+        "_id": "gsuiamhmn4tcj08d",
+        "ability": {
+          "attack": "dex",
+          "critMult": 4
+        },
+        "actionType": "rwak",
+        "activation": {
+          "type": "attack"
+        },
+        "ammo": {
+          "type": "gunBullet"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 8, @size)",
+              "types": [
+                "bludgeoning",
+                "piercing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "type": "standard"
+        },
+        "img": "icons/weapons/guns/gun-pistol-wood.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 10,
+          "units": "ft",
+          "value": "20"
+        }
+      }
+    ],
+    "ammo": {
+      "type": "gunBullet"
+    },
+    "description": {
+      "value": "<p><strong>Source</strong> <em>Ultimate Equipment pg. 43</em>, <em>Ultimate Combat pg. 138</em></p> <h3><img title=\"No character may purchase a firearm unless she possesses the Gunsmithing feat and firearms are never considered Always Available\" src=\"https://www.aonprd.com/images/PathfinderSocietySymbolN.gif\" />Statistics</h3> <p><strong>Cost</strong> 1,000 gp <strong>Weight</strong> 4 lbs.</p> <p><strong>Damage</strong> 1d6 (small), 1d8 (medium); <strong>Critical</strong> x4; <strong>Range</strong> 20 ft.; <strong>Type</strong> B and P; <strong>Special</strong> -</p> <p><strong>Misfire</strong> 1 (5 ft.); <strong>Capacity</strong> 1</p> <p><strong>Category</strong> One-Handed; <strong>Proficiency</strong> Exotic</p> <h3>Description</h3> <p>The basic single-shot pistol is one of the most common firearms, although in most campaigns it is still rare enough to be an object of envy or curiosity to most. As such, it can take a variety of different forms, from wildly ornate masterpieces in the shape of fire-breathing dragons to the more common woodhandled pistols, or nothing more than a simple metal tube with a triggering device.</p> <p> </p> <p>A pistol uses either a bullet and 1 dose of black powder or a single alchemical cartridge as ammunition.</p> <p><strong>This is an early firearm.</strong></p>"
+    },
+    "hardness": 10,
+    "hp": {
+      "base": 10
+    },
+    "price": 1000,
+    "proficient": true,
+    "subType": "exotic",
+    "uses": {
+      "value": 0
+    },
+    "weaponGroups": [
+      "firearms"
+    ],
+    "weaponSubtype": "ranged",
+    "weight": {
+      "value": 4
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!VFPoM3u0Z0jM391f",
+  "flags": {}
+}

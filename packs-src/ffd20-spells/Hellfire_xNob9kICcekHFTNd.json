@@ -1,0 +1,86 @@
+{
+  "_id": "xNob9kICcekHFTNd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Hellfire",
+  "system": {
+    "actions": [
+      {
+        "_id": "GtRiQR86oc10Deeo",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "area": "20-ft.-radius burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(15,@cl))d6",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1*@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Reflex half — see description"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Ifrit, a powerful djinn with control over scorching flames hot enough to turn the whole world to ashes. Ifrit rains down fire upon your enemies. Creatures within the area of effect take 1d6 points of fire damage per level (maximum 15d6) and are inflicted with the Burning status effect, a Reflex save for half damage and negates the status effect.</p> <p><a title=\"Hellfire\" href=\"https://www.finalfantasyd20.com/magic/spells/h/hellfire/\" target=\"_blank\">Hellfire</a></p>"
+    },
+    "descriptors": [
+      "fire"
+    ],
+    "learnedAt": {
+      "class": {
+        "Summoner": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!xNob9kICcekHFTNd",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "ele",
+        "enf",
+        "sum"
+      ]
+    }
+  }
+}

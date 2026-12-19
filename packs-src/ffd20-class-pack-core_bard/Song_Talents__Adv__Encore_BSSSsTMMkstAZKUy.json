@@ -1,0 +1,54 @@
+{
+  "_id": "BSSSsTMMkstAZKUy",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Song Talents, Adv: Encore",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "ToV24olRYiuqM1Lz",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "encore"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>A good performer caters to his audience. The bard can maintain a bardic performance from the previous round without using up another round of his daily allotment of bardic performances. A bard can use encore a number of times per day equal to his Charisma modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Song Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!BSSSsTMMkstAZKUy",
+  "flags": {}
+}

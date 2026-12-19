@@ -1,0 +1,60 @@
+{
+  "_id": "aqSnBzACwG8PjrUW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Holdga",
+  "system": {
+    "actions": [
+      {
+        "_id": "NJzyOjE2rxEWKTx2",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D); see text"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates; see text",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature/two levels (maximum of 5)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/h/hold/\">Hold</a>, except it affects one creature/two levels (maximum of 5) within 30 feet of each other.</p> <p> </p> <p>The target becomes paralyzed and freezes in place. It is aware and breathes normally but cannot take any actions, even speech. Each round on its turn, the target may attempt a new saving throw to end the effect. This is a full-round action that does not provoke attacks of opportunity. A winged creature who is paralyzed cannot flap its wings and falls. A swimmer cannot swim and may drown.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/holdga/\">Holdga</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/hold/\">Hold</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!aqSnBzACwG8PjrUW",
+  "flags": {}
+}

@@ -1,0 +1,25 @@
+{
+  "_id": "OVGVkvsE3WioZHxJ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Share Spells",
+  "system": {
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>The necromancer may cast a spell with a target of \"You\" on his bone commander (as a touch range spell) instead of on himself. A necromancer may cast spells on his bone commander even if the spells normally do not affect creatures of the companion's type (undead). This ability does not allow the bone commander to share abilities that are not spells, even if they function like spells.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!OVGVkvsE3WioZHxJ",
+  "flags": {}
+}

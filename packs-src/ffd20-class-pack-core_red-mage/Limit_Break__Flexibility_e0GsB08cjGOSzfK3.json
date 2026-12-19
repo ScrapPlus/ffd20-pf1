@@ -1,0 +1,62 @@
+{
+  "_id": "e0GsB08cjGOSzfK3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Flexibility",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "nVkg2Rwk5HM2ztMT",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.redMage.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Red Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the red mage to change his current HP total and current MP total on the fly. Once per round as a free action, for a duration of 1 round + 1 round per four red mage levels after 1st, the red mage can swap any number of points from HP to MP or from MP to HP on a 3 to 1 basis (3 HP to 1 MP). The red mage cannot swap below 1 hit point. </p><p>This limit break requires only a swift action.</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!e0GsB08cjGOSzfK3",
+  "flags": {}
+}

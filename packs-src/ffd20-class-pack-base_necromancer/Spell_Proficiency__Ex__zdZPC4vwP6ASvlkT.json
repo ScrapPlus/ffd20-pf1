@@ -1,0 +1,39 @@
+{
+  "_id": "zdZPC4vwP6ASvlkT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Spell Proficiency (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "rangedSpell",
+        "text": "You can cast spells at an opponent engaged in melee without taking the standard -4 penalty on your attack roll."
+      }
+    ],
+    "description": {
+      "value": "<h3>Spell Proficiency (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Necromancers are considered to have the <a href=\"https://www.d20pfsrd.com/feats/combat-feats/precise-shot-combat/\">Precise Shot </a>feat while casting spells, using class features that require ranged touch or using any magical items that require ranged touch.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/#spell-proficiency\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Feat"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!zdZPC4vwP6ASvlkT",
+  "flags": {}
+}

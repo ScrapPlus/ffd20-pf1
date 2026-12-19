@@ -1,0 +1,59 @@
+{
+  "_id": "RGmXQP5OvY5Bvplo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Dancing Weapon",
+  "system": {
+    "actions": [
+      {
+        "_id": "i7vrGmMmaUP4YeUj",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "weapon touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell animates a melee weapon currently in your possession, causing it to fight your foes as you direct it. Once each round as a free action, you can direct the blade to attack an adjacent foe (a weapon with reach can attack a foe 10 feet away). The weapon's bonus on attack rolls is equal to your caster level + your Charisma modifier, plus any enhancement bonus the weapon might have. It deals damage equal to the normal damage of the weapon, plus your Charisma modifier and any enhancement bonus or other bonus on damage inherent in the weapon. The weapon attacks once per round. While your weapon is dancing, it cannot make attacks of opportunity, and you are not considered armed with the weapon. It remains in your space and accompanies you everywhere, whether you move by physical or magical means. The weapon cannot be disarmed.</p> <p><a title=\"Dancing Weapon\" href=\"https://www.finalfantasyd20.com/magic/spells/d/dancing-weapon/\" target=\"_blank\">Dancing Weapon</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Red Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!RGmXQP5OvY5Bvplo",
+  "flags": {}
+}

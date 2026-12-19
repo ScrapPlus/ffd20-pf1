@@ -1,0 +1,73 @@
+{
+  "_id": "QOhl5gpvgxUpDgoP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Malboro's Breath",
+  "system": {
+    "actions": [
+      {
+        "_id": "MsbsTt8joAKG6ddo",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "area": "cone-shaped burst",
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (each)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "cone"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "See text"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Malboro, a grotesque, strange, plant-life beast with countless tentacles and gaping maws who breathes out a foul breath upon your enemies. All creatures caught within the cone are affected by the following status effects: Berserk (Will save), Blind (Fortitude save), Confuse (Will save), Silence (Fortitude save), Poison (Fortitude save), Slow (Fortitude save).</p> <p><a title=\"Malboro's Breath\" href=\"https://www.finalfantasyd20.com/magic/spells/m/malboros-breath/\" target=\"_blank\">Malboro's Breath</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!QOhl5gpvgxUpDgoP",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "enf"
+      ]
+    }
+  }
+}

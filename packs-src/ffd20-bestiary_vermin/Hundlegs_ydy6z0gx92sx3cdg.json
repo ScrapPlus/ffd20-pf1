@@ -1,0 +1,761 @@
+{
+  "_id": "ydy6z0gx92sx3cdg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/biological/legs-insect-brown.webp",
+  "items": [
+    {
+      "_id": "lVHcWmOaCpnP0p65",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/green_05.jpg",
+      "name": "Vermin",
+      "system": {
+        "bab": "med",
+        "description": {
+          "value": "<p>This type includes insects, arachnids, other arthropods, worms, and similar invertebrates.</p> <h2>Features</h2> <p>Vermin have the following features.</p> <ul> <li>d8 Hit Die.</li> <li>Base attack bonus equal to 3/4 total Hit Dice (medium progression).</li> <li>Good <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> saves.</li> <li>Skill points equal to 2 + Int modifier (minimum 1) per Hit Die. Most vermin, however, are mindless and gain no skill points or feats. Vermin have no class skills.</li> </ul> <h2>Traits</h2> <p>Vermin possess the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li>Mindless: No <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> score, and immunity to all mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms). A vermin-like creature with an <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> score is usually either an animal or a magical beast, depending on its other abilities.</li> <li><a href=\"https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Darkvision\">Darkvision</a> 60 feet.</li> <li>Proficient with its natural weapons only.</li> <li>Proficient with no armor.</li> <li>Vermin breathe, eat, and sleep.</li> </ul>"
+        },
+        "hp": 0,
+        "level": 3,
+        "savingThrows": {
+          "fort": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 2,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!ydy6z0gx92sx3cdg.lVHcWmOaCpnP0p65",
+      "flags": {
+        "ffd20-pf1": {
+          "mp": {
+            "auto": "no"
+          }
+        }
+      }
+    },
+    {
+      "_id": "p52vJUMlMWd5DQ9y",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/commodities/biological/shell-tan.webp",
+      "name": "Hundleg Body",
+      "system": {
+        "hp": {
+          "base": 10
+        },
+        "price": 100,
+        "subType": "tradeGoods",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "loot",
+      "effects": [],
+      "_key": "!actors.items!ydy6z0gx92sx3cdg.p52vJUMlMWd5DQ9y",
+      "flags": {}
+    },
+    {
+      "_id": "1uT7yXHd2vfVmPQ5",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Critical Attack",
+      "system": {
+        "actions": [
+          {
+            "_id": "8BwD5tYA8NfhBbiM",
+            "activation": {
+              "type": "standard"
+            },
+            "duration": {
+              "units": "round",
+              "value": "1d4"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Once every 1d4 rounds as a standard action, the hundlegs can inflict more pain than normal. If they succeed at hitting with their bite attack, the damage is 1d6+1 x 1.5 for total damage.</p>"
+        },
+        "subType": "trait",
+        "tags": [
+          "Special Ability"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!ydy6z0gx92sx3cdg.1uT7yXHd2vfVmPQ5",
+      "flags": {}
+    },
+    {
+      "_id": "e5aMgOFgeWyLbDO3",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Poison",
+      "system": {
+        "description": {
+          "value": "<p>Bite or sting &mdash; injury; save Fort DC 15; frequency 1/round for 6 rounds; effect 1d4 non-elemental damage; cure 1 save. The save DC is Constitution-based and includes a +2 racial bonus.</p>"
+        },
+        "subType": "trait",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!ydy6z0gx92sx3cdg.e5aMgOFgeWyLbDO3",
+      "flags": {}
+    },
+    {
+      "_id": "JrX8HQBnjXCBz7hE",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/commodities/biological/stinger-insect-grey.webp",
+      "name": "Sting",
+      "system": {
+        "actions": [
+          {
+            "_id": "3mPA2Gq92uWoDds1",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "img": "icons/commodities/biological/stinger-insect-grey.webp",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "effect": [
+                "1d4 non-elemental damage for 6 rounds until saved against."
+              ],
+              "footer": [
+                "Save if hit"
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "save": {
+              "dc": "15",
+              "type": "fort"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!ydy6z0gx92sx3cdg.JrX8HQBnjXCBz7hE",
+      "flags": {}
+    },
+    {
+      "_id": "PDEgOlvKsYG6IDUp",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/blood_07.jpg",
+      "name": "Bite",
+      "system": {
+        "actions": [
+          {
+            "_id": "JfB5qnMZhtTDsGh2",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "img": "systems/pf1/icons/skills/blood_07.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "effect": [
+                "1d4 non-elemental damage for 6 rounds until saved against."
+              ],
+              "footer": [
+                "Save if hit"
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "save": {
+              "dc": "15",
+              "description": "Cure on one save",
+              "type": "fort"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!ydy6z0gx92sx3cdg.PDEgOlvKsYG6IDUp",
+      "flags": {}
+    },
+    {
+      "_id": "vtp5uqDpSVfcPDIH",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/toughness.jpg",
+      "name": "Toughness",
+      "system": {
+        "changes": [
+          {
+            "_id": "bl5pemy2",
+            "formula": "max(3, @attributes.hd.total)",
+            "target": "mhp",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>You have enhanced physical stamina.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain +3 hit points. For every Hit Die you possess beyond 3, you gain an additional +1 hit point. If you have more than 3 Hit Dice, you gain +1 hit points whenever you gain a Hit Die (such as when you gain a level).</p></p>"
+        },
+        "tags": [
+          "General",
+          "Defensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!ydy6z0gx92sx3cdg.vtp5uqDpSVfcPDIH",
+      "flags": {}
+    },
+    {
+      "_id": "dHxBRajCMf7IMr2c",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/weapon-finesse.jpg",
+      "name": "Weapon Finesse",
+      "system": {
+        "description": {
+          "value": "                <i>You are trained in using your agility in melee combat, as opposed to brute strength.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> With a light weapon, rapier, whip, or spiked chain made for a creature of your size category, you may use your Dexterity modifier instead of your Strength modifier on attack rolls. If you carry a shield, its armor check penalty applies to your attack rolls.</p></p>\n            <br />\n                <p><b>Special</b></p>\n                <p><p> Natural weapons are considered light weapons.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Weapon"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!ydy6z0gx92sx3cdg.dHxBRajCMf7IMr2c",
+      "flags": {}
+    },
+    {
+      "_id": "C9FTUo8O530NrxMH",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/blood_07.jpg",
+      "name": "Bite - Critical Attack",
+      "system": {
+        "actions": [
+          {
+            "_id": "UMsYht8Vp4EDWNdd",
+            "ability": {
+              "attack": "str"
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "floor((1d6+1)*1.5)",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "round",
+              "value": "1d4"
+            },
+            "img": "systems/pf1/icons/skills/blood_07.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "effect": [
+                "1d4 non-elemental damage for 6 rounds until saved against."
+              ],
+              "footer": [
+                "Save if hit"
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "save": {
+              "dc": "15",
+              "description": "Cure on one save",
+              "type": "fort"
+            },
+            "tag": "bite"
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!ydy6z0gx92sx3cdg.C9FTUo8O530NrxMH",
+      "flags": {}
+    },
+    {
+      "_id": "3bqTwgsD6wfLUL5S",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "New Racial Trait",
+      "system": {
+        "changes": [
+          {
+            "_id": "nqhxv8y2",
+            "formula": "1",
+            "target": "will",
+            "type": "untyped"
+          }
+        ],
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!ydy6z0gx92sx3cdg.3bqTwgsD6wfLUL5S",
+      "flags": {}
+    }
+  ],
+  "name": "Hundlegs",
+  "prototypeToken": {
+    "sight": {
+      "enabled": true
+    },
+    "texture": {
+      "src": "icons/commodities/biological/legs-insect-brown.webp"
+    }
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 2
+      },
+      "con": {
+        "value": 14
+      },
+      "dex": {
+        "value": 16
+      },
+      "int": {
+        "value": 0
+      },
+      "str": {
+        "value": 12
+      }
+    },
+    "attributes": {
+      "acNotes": "can't be tripped",
+      "naturalAC": 4,
+      "quadruped": true,
+      "speed": {
+        "climb": {
+          "base": 40
+        },
+        "land": {
+          "base": 40
+        }
+      },
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Primary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "secondary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared"
+          },
+          "tertiary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          }
+        }
+      }
+    },
+    "details": {
+      "cr": {
+        "base": 2
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "mod": 0,
+        "rank": 5,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "mod": 0,
+        "rank": 6,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "mod": 0,
+        "rank": 10,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "cres": "Mind-Affecting",
+      "dv": [
+        "ice"
+      ],
+      "eres": {
+        "custom": "Earth 5"
+      },
+      "senses": {
+        "custom": "Darkvision 60 ft"
+      }
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!ydy6z0gx92sx3cdg",
+  "flags": {}
+}

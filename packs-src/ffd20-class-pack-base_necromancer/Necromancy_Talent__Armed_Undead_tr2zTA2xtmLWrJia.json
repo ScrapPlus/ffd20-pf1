@@ -1,0 +1,54 @@
+{
+  "_id": "tr2zTA2xtmLWrJia",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent: Armed Undead",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "gE2NCBSypsxt9xNY",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "special"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p>When the necromancer summons an undead creature with summon undead spell or his bone commander, he may add an extra 75 lbs of metal equipment, plus an additional 5 lbs per two necromancer levels of a worth of equal to or less than 10 gil per necromancer level, to arm the undead with. Equipment treated as worn (-1 to attack or -1 AC). The items immediately shatter when the undead is destroyed or if the undead is not wielding/wearing them. At 10th level, equipment loses the worn trait. At 15th level, the items gain the masterwork trait. At 20th level, the items gain a +1 enhancement bonus.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!tr2zTA2xtmLWrJia",
+  "flags": {}
+}

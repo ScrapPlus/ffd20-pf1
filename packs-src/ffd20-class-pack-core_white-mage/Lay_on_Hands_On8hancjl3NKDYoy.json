@@ -1,0 +1,81 @@
+{
+  "_id": "On8hancjl3NKDYoy",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "v98zhxJunCbPnEPi",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Lay on Hands",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "0CxOAz8WjRmceHdg",
+        "ability": {
+          "attack": "str"
+        },
+        "actionType": "msak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackName": "Lay on Hands vs Touch",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(floor(([[@classes.whiteMage.level]])/2))d6",
+              "types": [
+                "Healing/Holy"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "touch"
+        },
+        "tag": "layOnHands"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 2nd level, a white mage can heal wounds (her own or those of others) by touch. Each day she can use this ability a number of times equal to half her white mage level plus her Wisdom modifier. With one use of this ability, a white mage can heal 1d6 hit points of damage plus an additional 1d6 for every two white mage levels after 2nd. Using this ability is a standard action, unless the white mage targets herself, in which case it is a swift action. Despite the name of this ability, a white mage only needs one free hand to use this ability. Alternatively, a white mage can use this healing power to deal damage to undead creatures, dealing 1d6 points of holy damage for every two levels the white mage possesses. Using lay on hands in this way requires a successful melee touch attack and doesn't provoke an attack of opportunity. Undead do not receive a saving throw against this damage.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Healing"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor(([[@classes.whiteMage.level]])/2)+@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!On8hancjl3NKDYoy",
+  "flags": {}
+}

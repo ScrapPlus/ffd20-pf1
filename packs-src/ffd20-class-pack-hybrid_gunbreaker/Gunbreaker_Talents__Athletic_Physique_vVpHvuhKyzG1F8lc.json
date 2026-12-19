@@ -1,0 +1,33 @@
+{
+  "_id": "vVpHvuhKyzG1F8lc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gunbreaker Talents: Athletic Physique",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>A gunbreaker may treat his Strength score as his Dexterity for the purposes of feat requirements.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunbreaker Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!vVpHvuhKyzG1F8lc",
+  "flags": {}
+}

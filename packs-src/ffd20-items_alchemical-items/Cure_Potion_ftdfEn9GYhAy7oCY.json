@@ -1,0 +1,86 @@
+{
+  "_id": "ftdfEn9GYhAy7oCY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/potions/minor-green.jpg",
+  "name": "Cure Potion",
+  "system": {
+    "actions": [
+      {
+        "_id": "sulQ75udx94A8Ryt",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6+1",
+              "types": [
+                "healing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/items/potions/minor-green.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "curePotion",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 1,
+    "description": {
+      "unidentified": "<p>A vial of green-colored energy drink</p>",
+      "value": "<p>Price 50 gil; Slot -; CL 1st; Weight 0.1 lb; Aura faint enhancing</p> <h5>DESCRIPTION</h5> <p>A vial of green-colored energy drink infused with magical powers, able to close wounds and heal minor injuries.</p> <h5>EFFECTS</h5> <p>Once imbibed, the user restores 1d6+1 hit points.</p> <h5>CONSTRUCTION REQUIREMENTS</h5> <p>Cost 25 gil; Feats <a href=\"https://www.finalfantasyd20.com/feats/item-creation-feats/craft-alchemical-item/\">Craft Alchemical Item</a>; Spells <a href=\"https://www.finalfantasyd20.com/magic/spells/c/cure/\">Cure</a></p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 50,
+    "subType": "alchIngested",
+    "unidentified": {
+      "name": "Unknown Potion"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!ftdfEn9GYhAy7oCY",
+  "flags": {}
+}

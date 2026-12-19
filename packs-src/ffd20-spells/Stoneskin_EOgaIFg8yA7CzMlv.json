@@ -1,0 +1,90 @@
+{
+  "_id": "EOgaIFg8yA7CzMlv",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Stoneskin",
+  "system": {
+    "actions": [
+      {
+        "_id": "cv0ei3jCT8pTk2fr",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "min((@cl * 10), 150)",
+              "types": [
+                "absorption"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[10*@cl]] minutes or until discharged"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You beckon the earth to absorb into the subject's skin reducing the damage from physical attacks. For the duration of the spell, the target receives Damage Reduction 10/adamantine. It ignores the first 10 points of damage each time it takes damage from physical attacks, though an adamantine weapon bypasses the reduction. Once the spell has prevented a total of 10 points of damage per caster level (maximum 150 points), it is discharged.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/stoneskin/\">Stoneskin</a></p>"
+    },
+    "descriptors": [
+      "earth"
+    ],
+    "learnedAt": {
+      "class": {
+        "Astrologian": 4,
+        "Black Mage": 4,
+        "Druid": 5,
+        "Geomancer": 5,
+        "Red Mage": 4,
+        "White Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!EOgaIFg8yA7CzMlv",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "ele"
+      ]
+    }
+  }
+}

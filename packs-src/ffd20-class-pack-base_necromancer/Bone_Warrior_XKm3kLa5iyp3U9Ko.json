@@ -1,0 +1,88 @@
+{
+  "_id": "XKm3kLa5iyp3U9Ko",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/races/dna.png",
+  "name": "Bone Warrior",
+  "system": {
+    "armorProf": [
+      "lgt",
+      "med",
+      "hvy",
+      "shl"
+    ],
+    "changes": [
+      {
+        "_id": "4j9kkiv7",
+        "formula": "6",
+        "target": "str",
+        "type": "racial"
+      },
+      {
+        "_id": "pc63xhoy",
+        "formula": "4",
+        "target": "dex",
+        "type": "racial"
+      },
+      {
+        "_id": "mjlf6bnt",
+        "formula": "-2",
+        "target": "wis",
+        "type": "racial"
+      },
+      {
+        "_id": "iyqt2u6q",
+        "formula": "2",
+        "target": "cha",
+        "type": "racial"
+      },
+      {
+        "_id": "ze3a99ux",
+        "formula": "30",
+        "target": "landSpeed",
+        "type": "racial"
+      },
+      {
+        "_id": "1qpqk8ks",
+        "formula": "1",
+        "target": "nac",
+        "type": "racial"
+      },
+      {
+        "_id": "3a4rq7ix",
+        "formula": "floor((@classes.boneCommanderAbilities.level+3)/5)+floor(@classes.boneCommanderAbilities.level/5)",
+        "target": "str",
+        "type": "base"
+      },
+      {
+        "_id": "e8cp1r65",
+        "formula": "floor((@classes.boneCommanderAbilities.level+3)/5)+floor(@classes.boneCommanderAbilities.level/5)",
+        "target": "dex",
+        "type": "base"
+      },
+      {
+        "_id": "zb3i3dpd",
+        "formula": "floor(@classes.boneCommanderAbilities.level/5)",
+        "target": "cha",
+        "type": "base"
+      }
+    ],
+    "creatureTypes": [
+      "undead"
+    ],
+    "description": {
+      "value": "<p>Bone Warrior</p> <h5>STARTING STATISTICS</h5> <p>Size: Medium; Speed: 30 ft.; AC: +1 natural armor; Attack: 2 claws (1d4); Ability Scores: Str 16, Dex 14, Con -, Int 10, Wis 8, Cha 12; Primary Ability Scores: Strength, Dexterity; Secondary Ability Score: Charisma; Special Qualities: darkvision (60'), DR 5/bludgeoning, gains <a href=\"https://www.finalfantasyd20.com/classes/core-classes/fighter/#chosen-weapon\">Chosen Weapon</a> as a fighter of the same level as its hit dice - 3 (minimum of 1), and gains weapon and armor proficiencies of a fighter.</p>"
+    },
+    "weaponProf": [
+      "simple",
+      "martial"
+    ]
+  },
+  "type": "race",
+  "effects": [],
+  "_key": "!items!XKm3kLa5iyp3U9Ko",
+  "flags": {}
+}

@@ -1,0 +1,77 @@
+{
+  "_id": "1For2Ca0ZLs9w6Pc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "KPnWALo5RSlIEiL7",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Quench",
+  "system": {
+    "actions": [
+      {
+        "_id": "8mCNnRAbq9IVCoWF",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 10))d6",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "notes": {
+          "effect": [
+            "Spell Resistance: no or yes (object)"
+          ]
+        },
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "none or Will negates (object) or [[1d4]] hours suppression",
+          "type": "will"
+        },
+        "target": {
+          "value": "[[@cl]] 20-ft. cube(s)(one 20-ft. cube/level) or one fire-based magic item"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Quench is often used to put out forest fires and other conflagrations. It extinguishes all non-magical fires in its area. The spell also dispels any fire spells in its area, though you must succeed on a dispel check (1d20 +1 per caster level, maximum +15) against each spell to dispel it. The DC to dispel such spells is 11 + the caster level of the fire spell.</p><p>Each creature with the fire subtype within the area of a quench spell takes 1d6 points of damage per caster level (maximum 10d6, no save allowed).</p><p>Alternatively, you can target the spell on a single magic item that creates or controls flame. The item loses all its fire-based magical abilities for 1d4 hours unless it succeeds on a Will save. Artifacts are immune to this effect.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/q/quench/\">Link to Spell on FFd20</a> This version updated on 03/28/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Druid": 3,
+        "Geomancer": 3
+      }
+    },
+    "level": 3,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "water"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!1For2Ca0ZLs9w6Pc",
+  "flags": {}
+}

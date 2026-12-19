@@ -1,0 +1,79 @@
+{
+  "_id": "QznqtSiZ0Y4jGKXH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Tornado",
+  "system": {
+    "actions": [
+      {
+        "_id": "EdfmnU5xC9nVyGVG",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d6",
+              "types": [
+                "wind"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Reflex half — see description",
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Gushing jets of wind streak towards the targeted creature, bursting into a torrential vortex dealing 1d6 points of wind damage per caster level (maximum 15d6) and inflicting the Squalled status effect for 1d6 rounds. A successful Reflex save reduces the damage by half and negates the status effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/tornado/\">Tornado</a></p>"
+    },
+    "descriptors": [
+      "Wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!QznqtSiZ0Y4jGKXH",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

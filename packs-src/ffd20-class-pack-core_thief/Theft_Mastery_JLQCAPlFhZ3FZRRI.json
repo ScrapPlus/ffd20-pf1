@@ -1,0 +1,35 @@
+{
+  "_id": "JLQCAPlFhZ3FZRRI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/enhanced_mug.png",
+  "name": "Theft Mastery",
+  "system": {
+    "associations": {
+      "classes": [
+        "Thief"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "skill.slt",
+        "text": "can take 10 on Sleight of Hand skill checks even if stress and distractions would normally prevent her from doing so."
+      }
+    ],
+    "description": {
+      "value": "<p>At 15th level, the thief can take 10 on Sleight of Hand skill checks even if stress and distractions would normally prevent her from doing so.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!JLQCAPlFhZ3FZRRI",
+  "flags": {}
+}

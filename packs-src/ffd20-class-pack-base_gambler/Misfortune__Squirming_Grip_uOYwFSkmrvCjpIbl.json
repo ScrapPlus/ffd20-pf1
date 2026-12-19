@@ -1,0 +1,50 @@
+{
+  "_id": "uOYwFSkmrvCjpIbl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Misfortune: Squirming Grip",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "n1XkjZaKIUWhWEOt",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "Misfortune"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending 2 luck points, the lady luck chooses an object held by a target. They are subjected to a disarm combat maneuver by the lady luck. Use the lady luck's level in place of her BAB and Charisma bonus instead of Strength bonus.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/archetypes/lady-luck/\">Lady Luck features</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Misfortune",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!uOYwFSkmrvCjpIbl",
+  "flags": {}
+}

@@ -1,0 +1,222 @@
+{
+  "_id": "W5HM5nKsx1UaBalb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/classes/Blue_Mage.png",
+  "name": "Blue Mage",
+  "system": {
+    "armorProf": [
+      "lgt",
+      "shl"
+    ],
+    "bab": "med",
+    "classSkills": {
+      "acr": true,
+      "apr": true,
+      "crf": true,
+      "fly": true,
+      "kar": true,
+      "kdu": true,
+      "ken": true,
+      "kge": true,
+      "khi": true,
+      "klo": true,
+      "kna": true,
+      "kno": true,
+      "kpl": true,
+      "kre": true,
+      "lin": true,
+      "pro": true,
+      "spl": true,
+      "sur": true,
+      "knowledge.technology": true
+    },
+    "description": {
+      "value": "<p><em>The blue mages, warrior-mages who master the techniques of monsters, comprise an organization called the Azure Academy. Their motto is “fight fire with fire.” When not performing undercover missions, or adventuring in an area where doing so would endanger them unnecessarily, they prefer to wear blue—they claim that this is the color of monsters' souls. Blue mages are invariably those who have had close calls with monsters and learned from them, intuitively figuring out how to predict, evade, and finally replicate monsters' attacks. The Azure Academy observes particularly observant adventurers and attempts to recruit the cream of the crop. After training for at least a month at the Academy's headquarters, a new recruit is ready to go out and begin amassing her own arsenal of monster techniques.</em></p><p><strong>Role:</strong> Blue mages has a unique set of skills and spells to provide tactical support over the battleground. Often trying to learn new spells from unique creatures, they aren't afraid to get their hands dirty to acquire new knowledge.</p><p><strong>Alignment:</strong> Any</p><p><strong>Hit Die:</strong> d8</p><p><strong>Starting Wealth:</strong> 4d6 × 10 gil (average 140 gil.) In addition, each character begins play with an outfit worth 10 gil or less.</p><p><strong>Class Skills</strong><br>The blue mage's class skills (and the key ability for each skill) are Acrobatics (Dex), Appraise (Int), Craft (Int), Fly (Dex), Knowledge (all) (Int), Linguistics (Int), Perception (Wis), Profession (Wis), Sense Motive (Wis), Spellcraft (Int), and Survival (Wis).</p><p><strong>Skill Points Per Level:</strong> 6 + Int modifier</p><p><em><strong>Class Main Ability Scores:<br></strong></em>The blue mage mainly focuses on STR/DEX for martial combat, STR and INT for class features, and INT for their spellcasting.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/\">Link to Class on FFd20</a> This version updated on 04/09/2023</p><hr><h2>Table: Blue Mage</h2><table><thead><tr><th>Level</th><th>Base Attack Bonus</th><th>Fort Save</th><th>Ref Save</th><th>Will Save</th><th>Special</th><th>MP</th><th>Spell Level</th></tr></thead><tbody><tr><td>Type</td><td>3/4</td><td>Bad</td><td>Bad</td><td>Good</td><td>—</td><td>—</td><td>—</td></tr><tr><td>1st</td><td>+0</td><td>+0</td><td>+0</td><td>+2</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#blue-magery\">Blue Magery</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#spell-proficiency\">Spell Proficiency</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#cantrips\">Cantrips</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#limit-breaks\">Limit Breaks</a></td><td>3</td><td>1st</td></tr><tr><td>2nd</td><td>+1</td><td>+0</td><td>+0</td><td>+3</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#scan\">Scan</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#scan\">Azure Talent</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#favored\">Favored Enemy</a></td><td>4</td><td>1st</td></tr><tr><td>3rd</td><td>+2</td><td>+1</td><td>+1</td><td>+3</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#armored-mage\">Armored Mage</a> (Light), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#analysis\">Analysis</a> (Lucubrate)</td><td>5</td><td>2nd</td></tr><tr><td>4th</td><td>+3</td><td>+1</td><td>+1</td><td>+4</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#azure-physical-training\">Azure Physical Training</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#scan\">Azure Talent</a></td><td>6</td><td>2nd</td></tr><tr><td>5th</td><td>+3</td><td>+1</td><td>+1</td><td>+4</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#clear-mind\">Clear Mind</a> I, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#blue-magery\">Blue Magery</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#azure-learning\">Azure Learning</a></td><td>8</td><td>3rd</td></tr><tr><td>6th</td><td>+4</td><td>+2</td><td>+2</td><td>+5</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#invoke\">Invoke</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#scan\">Azure Talent</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#refined-knowledge\">Refined Knowledge</a></td><td>11</td><td>3rd</td></tr><tr><td>7th</td><td>+5</td><td>+2</td><td>+2</td><td>+5</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#i-know-that-trick\">I Know That Trick</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#analysis\">Analysis</a> (Mettle), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#favored\">Favored Enemy</a></td><td>15</td><td>4th</td></tr><tr><td>8th</td><td>+6/+1</td><td>+2</td><td>+2</td><td>+6</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#azure-physical-training\">Azure Physical Training</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#scan\">Azure Talent</a></td><td>20</td><td>4th</td></tr><tr><td>9th</td><td>+6/+1</td><td>+3</td><td>+3</td><td>+6</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#blue-magery\">Blue Magery</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#azure-counter\">Azure Counter</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#advantageous-opportunity\">Advantageous Opportunity</a></td><td>26</td><td>5th</td></tr><tr><td>10th</td><td>+7/+2</td><td>+3</td><td>+3</td><td>+7</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#clear-mind\">Clear Mind</a> II, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#libra\">Libra</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#scan\">Azure Talent</a></td><td>32</td><td>5th</td></tr><tr><td>11th</td><td>+8/+3</td><td>+3</td><td>+3</td><td>+7</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#simulation\">Simulation</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#analysis\">Analysis</a> (Foreknowledge)</td><td>39</td><td>6th</td></tr><tr><td>12th</td><td>+9/+4</td><td>+4</td><td>+4</td><td>+8</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#improved-invoke\">Improved Invoke</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#azure-physical-training\">Azure Physical Training</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#scan\">Advanced Azure Talent</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#favored\">Favored Enemy</a></td><td>47</td><td>6th</td></tr><tr><td>13th</td><td>+9/+4</td><td>+4</td><td>+4</td><td>+8</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#blue-magery\">Blue Magery</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#easy-learning\">Easy Learning</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#improved-advantageous-opportunity\">Improved Advantageous Opportunity</a></td><td>56</td><td>7th</td></tr><tr><td>14th</td><td>+10/+5</td><td>+4</td><td>+4</td><td>+9</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#scan\">Advanced Azure Talent</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#seen\">Seen It Before</a></td><td>65</td><td>7th</td></tr><tr><td>15th</td><td>+11/+6/+1</td><td>+5</td><td>+5</td><td>+9</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#clear-mind\">Clear Mind</a> III, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#doublecast\">Doublecast</a> (1/day), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#analysis\">Analysis</a> (Flummox)</td><td>75</td><td>8th</td></tr><tr><td>16th</td><td>+12/+7/+2</td><td>+5</td><td>+5</td><td>+10</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#azure-physical-training\">Azure Physical Training</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#scan\">Advanced Azure Talent</a></td><td>86</td><td>8th</td></tr><tr><td>17th</td><td>+12/+7/+2</td><td>+5</td><td>+5</td><td>+10</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#azure-lore\">Azure Lore</a> (3/day), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#blue-magery\">Blue Magery</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#favored\">Favored Enemy</a></td><td>98</td><td>9th</td></tr><tr><td>18th</td><td>+13/+8/+3</td><td>+6</td><td>+6</td><td>+11</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#1-mp-spell\">1 MP Spell</a> (3/day), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#scan\">Advanced Azure Talent</a></td><td>110</td><td>9th</td></tr><tr><td>19th</td><td>+14/+9/+4</td><td>+6</td><td>+6</td><td>+11</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#cerulean-focus\">Cerulean Focus</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#analysis\">Analysis</a> (Puissance)</td><td>122</td><td>9th</td></tr><tr><td>20th</td><td>+15/+10/+5</td><td>+6</td><td>+6</td><td>+12</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#clear-mind\">Clear Mind</a> IV, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#assimilation\">Assimilation</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#azure-physical-training\">Azure Physical Training</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#scan\">Advanced Azure Talent</a></td><td>135</td><td>9th</td></tr></tbody></table><h2>Class Features</h2><p>All of the following are class features of the blue mage.</p><h3>Weapon and Armor Proficiency</h3><p>Blue mages are proficient with all simple weapons including longswords, power rod, power staff, power flail, power pole,  sword canes, and scimitars. Blue mages are proficient with light armor and light shields but can cause their spells with somatic components to fail.</p><h3>Limit Breaks (Su)</h3><p>At 1st level, the blue mage receives the Limit Breaks (Dual Azure Mastery and Scan Master).</p><p><em>Dual Azure Mastery (Su):</em> This Limit Break allows the blue mage for a duration of 1 round + 1 round per four blue mage levels after 1st to cast two blue magic spells a round as a standard action. MP must be paid for both spells. This limit break requires only a swift action.</p><p><em>Scan Master (Su):</em> This Limit Break coats the eyes of the blue mage with displays and integral information about all beasts she looks upon. For a duration of 1 round + 1 round per four blue mage levels after 1st, the blue mage can identify the elemental weaknesses, elemental resistances, elemental absorption, and elemental immunities of her foes, she also reduces their effectiveness by 1 stage (Absorb &gt; Immunity &gt; Resistance 20 &gt; No Resistance &gt; Weakness) for the duration with her attacks and blue mage spells. This limit break requires only a swift action.</p><h3>Creature Magic</h3><p>A blue mage has the power to gain new spells from creatures that have supernatural abilities by learning from them. The blue mage must witness the creature (not a blue mage) use its abilities for the blue mage to learn by making an appropriate Knowledge (see below) skill check or learn by being struck by the ability (she learns the spell automatically if she is struck by the spell of a creature and not a blue mage, even if she makes a save), she cannot learn by observing blue mage spells via the use of wondrous items or being cast by another blue mage. The initial skill check is DC 15 + 2 per spell level of the ability.</p><p>A blue mage begins play with 2 1st level blue mage spells of her choice. Each time a character attains a new blue mage level, she gains one spell of her choice to add to her list of spells (the free spell must be of a spell level she can cast). In addition, if a blue mage is created beyond the 1st level, she gains an additional spell of her highest spell level she has access to for each blue mage level after the 1st. Unlike the other mages, a blue mage cannot purchase or find scrolls to add spells to her spells known list, but she can learn new blue mage spells from another blue mage if <a href=\"https://www.finalfantasyd20.com/magic/#learning-new-spells\">taught</a>.</p><ul><li>Arcana (dragons, magical beasts)</li><li>Dungeoneering (aberrations, oozes)</li><li>Engineering or Technology (constructs)</li><li>Local (humanoids, monstrous humanoids)</li><li>Nature (animals, fey, plants, vermin)</li><li>Planes (outsiders)</li><li>Religion (undead)</li></ul><p>Once learned, the ability becomes a spell in the <a href=\"https://www.finalfantasyd20.com/magic/spells-by-class/blue-mage/\">blue mage's known spells list</a>. See the monster's description to find out the spell level of a creature's supernatural abilities. The blue mage can learn spells above her spell level, but cannot cast those spells until she has attain the level to be able to cast them. The only limitation to this is the blue mage cannot learn Limit Breaks through the use of this ability. Any supernatural abilities learned through this ability that doesn't have a duration will have a duration of 1 round per blue mage level. When a blue mage casts a spell that is always centered on herself, and is either a burst, spread, or has a radius, she may exclude herself from its effects.</p><p>To learn or cast a spell, the blue mage must have an Intelligence score equal to at least 10 + the spell level (Int 11 for 1st-level spells, Int 12 for 2nd-level spells, and so forth). The Difficulty Class for a saving throw against a blue mage's spell is 10 + the spell level + the blue mage's Intelligence modifier. In addition, a blue mage gains additional MP for having a high attribute (Intelligence—see <strong>Table: Bonus MP per Day (by Spell Level)</strong> on the <a href=\"https://www.finalfantasyd20.com/system-rules/mp-system/\">MP System page</a>).</p><h3>Blue Magery (Ex)</h3><p>At 1st level and every four blue mage levels thereafter, a blue mage increases her power with her spells of 1st level or higher. This ability applies only to spells that she casts as a blue mage, not to those she might have by virtue of levels in another class. At each such opportunity, she can choose from the list of the following (with a maximum of 2 per):</p><ul><li><em>Analysis Mastery:</em> This grants a +2 bonus to Knowledge checks for Analysis abilities. The first time the blue mage chooses this ability, Analysis requires only a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a> to use. The second time the blue mage chooses this ability, Analysis requires only a swift action to use. (Cannot be obtained until 5th level.)</li><li><em>Creature Knowledge Mastery:</em> This provides a +2 insight bonus on all saving throws from creatures that have been <em>Scanned.</em> In addition, the blue mage may reroll any failed Knowledge check once per round.</li><li><em>Natural Prowess:</em> This increases the blue mage's ability to hit with his natural weapons granted by Azure Physical Training by +2. In addition, the blue mage's damage with his Azure Physical Training natural weapons improves by one step. (Cannot be obtained until 5th level.)</li><li><em>Obscure Spell Mastery:</em> This increases the DC for all of the blue mage's spells by 1 as well as increases the difficulty in identifying her spells via Spellcraft skill by 2.</li></ul><h3>Spell Proficiency (Ex)</h3><p>Blue mages are considered to have the <a href=\"https://www.d20pfsrd.com/feats/combat-feats/precise-shot-combat/\">Precise Shot</a> feat while casting spells, using class features that require ranged touch or using any magical items that require ranged touch.</p><h3>Cantrips</h3><p>Blue mages learn a number of cantrips, or 0-level spells. These spells are cast like any other spell, but they do not consume MP and may be used again. Blue mages begin with 4 0-level spells and gain an additional 0-level spell every three levels after 1st level.</p><h3>Scan (Su)</h3><p>At 2nd level, as a swift action, the blue mage can scan a creature within 60 feet to find out if it has a supernatural ability she can learn from. The blue mage must make a DC 20 Knowledge (of the appropriate type) skill check to know what abilities can be learned.</p><h3>Favored Enemy (Ex)</h3><p>At 2nd level, a blue mage selects a creature type from the blue mage favored enemies table. She gains a +2 bonus on Knowledge, Perception, Sense Motive, and Survival checks against creatures of her selected type. Likewise, she gets a +2 bonus on weapon attack and damage rolls against them.</p><p>At 7th level and every five blue mage levels thereafter (12th and 17th level), the blue mage may select an additional favored enemy. In addition, at each such interval, the bonus against any one favored enemy (including the one just selected, if so desired) increases by +2.</p><p>If the blue mage chooses humanoids or outsiders as a favored enemy, she must also choose an associated subtype. If a specific creature falls into more than one category of favored enemy, the blue mage's bonuses do not stack; she simply uses whichever bonus is higher.</p><h2>Table: Favored Enemies</h2><table><thead><tr><th>Type (Subtype)</th></tr></thead><tbody><tr><td>Aberration</td></tr><tr><td>Animal</td></tr><tr><td>Construct</td></tr><tr><td>Dragon</td></tr><tr><td>Fey</td></tr><tr><td>Humanoid (subtype)</td></tr><tr><td>Magical beast</td></tr><tr><td>Monstrous humanoid</td></tr><tr><td>Ooze</td></tr><tr><td>Outsider (subtype)</td></tr><tr><td>Plant</td></tr><tr><td>Undead</td></tr><tr><td>Vermin</td></tr></tbody></table><h3>Azure Talents</h3><p>As a blue mage gains experience, she learns a number of talents that assist her in manipulating spells and other forms of magic. At 2nd level and every two levels thereafter, a blue mage gains one azure talent. A blue mage cannot select an individual talent more than once. Talents marked with an asterisk add effects to a blue mage's spellcasting ability. Only one of these talents can be applied to an individual spell and the decision must be made before the spell is cast.</p><ul><li>A complete list of azure talents can be found here: <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/azure-talents/\">Azure Talents</a></li></ul><h3>Armored Mage (Ex)</h3><p>At 3rd level, normally, armor of any kind interferes with a spell-caster's gestures, which can cause spells to fail if those spells have a somatic component. A blue mage's limited focus and specialized training, however, allows her to avoid spell failure so long as she sticks to light armor and light shields. This training does not extend to medium armor or heavy shields. This ability does not apply to spells gained from a different spell-casting class.</p><h3>Analysis (Ex or Su)</h3><p>Also at 3rd level, usable per day equal to 3 + the blue mage's Intelligence modifier, a blue mage can draw upon her intuitive ability to read a creature's essence, granting her and her allies benefits against the creatures they face. Using <em>analysis</em> abilities require a standard action which doesn't provoke attacks of opportunity. A blue mage unlocks new <em>analysis</em> abilities as her level increases. The blue mage's analysis can affect a single creature or all creatures of the same race, depending on the effect used. A target creature must be within 60 feet, and the blue mage must be aware of the creature's presence, although she need not have a line of sight to it. The effects of analysis last for 1 round per blue mage level, unless stated otherwise. To affect her allies, they must be within 30 feet of the blue mage. Using <em>analysis</em> requires an appropriate Knowledge skill check DC 10 + the CR of the creature. <em>Analysis</em> can only be used once against any given creature per encounter.</p><p><em>Lucubrate (Ex):</em> The blue mage learns the general combat behaviors of creatures of that race, granting her allies a +1 competence bonus on attack rolls made against them. If the blue mage succeeds on her Knowledge check by 5 or more, then this bonus increases to +2. If the blue mage succeeds on her Knowledge check by 10 or more, then this bonus increases to +3. If the blue mage succeeds on her Knowledge check by 20 or more, then this bonus increases to +4.</p><p><em>Mettle (Ex):</em> Starting at 7th level, the blue mage can use her analysis to help her allies fight off the dangerous abilities of other creatures. Allies within 30 feet of the blue mage gain a +1 competence bonus on saving throws against the affected creature's abilities. If the blue mage succeeds on her Knowledge check by 5 or more, then this bonus increases to +2. If the blue mage succeeds on her Knowledge check by 10 or more, then this bonus increases to +3. If the blue mage succeeds on her Knowledge check by 20 or more, then this bonus increases to +4.</p><p><em>Foreknowledge (Su):</em> Starting at 11th level, a blue mage can teach her allies how to avoid attacks from the target creature. Unlike other analysis abilities, this ability can be used only against a single creature. On a successful Knowledge check, she grants them a +1 dodge bonus to AC against that creature. If the blue mage succeeds on her Knowledge check by 5 or more, then this bonus increases to +2 AC. If the blue mage succeeds on her Knowledge check by 10 or more, then this bonus increases to +3 AC. If the blue mage succeeds on her Knowledge check by 20 or more, then this bonus increases to +4 AC.</p><p><em>Flummox (Su):</em> By raking the essence of the target creature, a blue mage of 15th level or higher can dazzle a target creature for 1 round. Like the <em>Foreknowledge</em> ability, flummox can be used only against a single creature. On a successful Knowledge check, the creature must make a Will save (DC 10 + half of the blue mage's level + her Intelligence modifier) or be dazed for 1 round. If the blue mage succeeds on her Knowledge check by 5 or more, the creature must make a Will save (DC 10 + half of the blue mage's level + her Intelligence modifier) or be affected by the Immobilize status for 1 round. If the blue mage succeeds on her Knowledge check by 10 or more, the creature must make a Will save (DC 10 + half of the blue mage's level + her Intelligence modifier) or be affected by the Disable status for 1 round. If the blue mage succeeds on her Knowledge check by 20 or more, the creature must make a Will save (DC 10 + half of the blue mage's level + her Intelligence modifier) or be stunned for 1 round.</p><p><em>Puissance (Ex):</em> Starting at 19th level, a blue mage can direct her allies to attack vital spots of her enemies. On a successful Knowledge check, she grants them a bonus to damage rolls made against the target creatures equal to 1d6 points of damage. If the blue mage succeeds on her Knowledge check by 5 or more, then this bonus increases to 2d6. If the blue mage succeeds on her Knowledge check by 10 or more, then this bonus increases to 3d6. If the blue mage succeeds on her Knowledge check by 20 or more, then this bonus increases to 4d6. Creatures that are immune to critical hits, are also immune to this ability.</p><h3>Azure Physical Training (Ex)</h3><p>At 4th level and every four levels thereafter, a blue mage gains abilities that emulate physical attacks of creatures. The blue mage can use these abilities at will.</p><p><em>Slam (Ex):</em> The blue mage emulates a slam of a construct. The slam deals 1d4 (1d3 for small size, 1d6 for large size) points of damage + Strength modifier.</p><p><em>Bite (Ex):</em> At 8th level, the blue mage emulates the bite of a wolf. The bite deals 1d6 (1d4 for small size, 1d8 for large size) points of damage + Strength modifier. If the blue mage hits with the bite attack, she can attempt to trip combat maneuver as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a> without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the blue mage.</p><p><em>Grab (Ex):</em> At 12th level, the blue mage emulates the grab of a bear. If the blue mage hits with a slam or bite attack, she can attempt to start a grapple combat maneuver as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a> without provoking an attack of opportunity. This grab ability works only opponents that are at least her size category or smaller. The blue mage can then crush an opponent, dealing 1d6 (1d4 for small size, 1d8 for large size) points of damage + Strength modifier, after making a successful grapple combat maneuver per round.</p><p><em>Powerful Charge (Ex):</em> At 16th level, the blue mage emulates the charge of a rhinoceros. The blue mage deals 1d8 (1d6 for small size, 1d10 for large size) points of damage + Strength modifier when she makes a charge.</p><p><em>Pounce (Ex):</em> At 20th level, the blue mage emulates the pounce of a lion. When the blue mage makes a charge, it can follow up with a full attack.</p><h3>Clear Mind (Ex)</h3><p>At 5th level, a blue mage can regain her MP quicker. The blue mage must be relaxed and must be free from overt distractions, such as combat raging nearby or other loud noises. For example, she could be riding in the back of a carriage and benefit from this ability. The blue mage does not gain this recovery if she is asleep or unconscious. The blue mage regains 1 MP per hour. This increases by 1 for every five blue mage levels after 5th.</p><h3>Azure Learning (Ex)</h3><p>At 5th level, the blue mage receives a +1 bonus on all Knowledge checks. This bonus increases by +1 every five levels thereafter, to a maximum of a +4 bonus at 20th level.</p><h3>Invoke (Su)</h3><p>At 6th level, the blue mage can invoke a creature to use its spell-like or supernatural ability. The blue mage must know what the creature possesses for abilities by using the <em>scan</em> ability. If a creature has more than one ability, the blue mage can decide which one she wants the creature to use. The creature gets a Will save (DC 10 + half of the blue mage's level + her Intelligence modifier) to negate this ability, if it fails, on its next turn, it will use its ability. This ability has a range of 60 feet and requires a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a> which doesn't provoke attacks of opportunity. This is a <a href=\"https://www.finalfantasyd20.com/magic/#mind-affecting\">mind-affecting</a> effect.</p><p>At 12th level, the blue mage's ability to invoke a creature to use its abilities improves. The blue mage can use this ability as a swift action.</p><h3>Refined Knowledge (Ex)</h3><p>At 6th level, the blue mage can tap into her expanded knowledge about her enemies. Whenever the blue mage rolls a Knowledge skill check to identify a creature, she gains the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#lucky\">lucky</a> status effect for this roll. If the blue mage has Knowledge skill unlock at 20 ranks, she, instead, rolls thrice and takes the better result.</p><h3>I Know That Trick (Ex)</h3><p>At 7th level, the blue mage gains a +1 bonus to her saving throws against any ability that she has learned as a blue magic spell. This bonus increases by +1 for every three additional blue mage levels beyond 7th level (+2 at 10th level, +3 at 13th, +4 at 16th, and +5 at 19th).</p><h3>Azure Counter (Su)</h3><p>Starting at 9th level, a blue mage can attempt to counter a monster's special attack. If the blue mage knows the blue magic spell and has a readied action, she may make a caster level check against a DC of 11 + the monster's CR. If she succeeds, the monster loses its action.</p><h3>Advantageous Opportunity (Su)</h3><p>At 9th level, when a blue mage casts a blue magic spell and any number of targets fail any of their saving throws against it, she can expend an attack of opportunity to use her analysis ability as a swift action. This ability can be used a number of times per day equal to 3 + her Intelligence modifier.</p><h3>Libra (Su)</h3><p>At 10th level, the blue mage can analyze a creature to find how much (current) hit points, (current) magic points, damage reduction, any resistances, and any weaknesses it possesses. A creature can resist the effects by making a Will save (DC 10 + half of the blue mage's level + her Intelligence modifier). This ability has a range of 60 feet and requires a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a> which doesn't provoke attacks of opportunity. This ability can be used a number of times per day equal to 3 + her Intelligence modifier.</p><h3>Simulation (Su)</h3><p>At 11th level, the blue mage can copy any special qualities from creatures she has used the <em>Libra </em>ability on. As a standard action, usable per day equal to the blue mage's Intelligence modifier, the blue mage may copy only one special quality from a creature at a time. The only special quality ability that cannot be copied is the creature type. Copying a creature's special qualities overrides her own. For example, if a blue mage copies the damage reduction, it replaces her own damage reduction if she had any. This ability lasts for a number of rounds equal to 3 + the blue mage's Intelligence modifier.</p><h3>Advanced Azure Talents</h3><p>At 12th, and every two levels thereafter, a blue mage learns further talents to assist her in manipulating spells and other forms of magic. She may choose one of the following advanced azure talents in place of an azure talent. Talents marked with an asterisk add effects to a blue mage's spellcasting ability. Only one of these talents can be applied to an individual spell and the decision must be made before the spell is cast.</p><ul><li>A complete list of advanced azure talents can be found here: <a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/azure-talents/#advanced-azure-talents\">Advanced Azure Talents</a></li></ul><h3>Easy Learning (Ex)</h3><p>At 13th level, the blue mage can take 10 on all Knowledge checks.</p><h3>Improved Advantageous Opportunity (Su)</h3><p>At 13th level, when a blue mage uses Advantageous Opportunity, she may use two different Analysis abilities as a swift action.</p><h3>Seen It Before (Ex)</h3><p>At 14th level, the blue mage is wise to all the tricks of her prey. The blue mage's bonus from their I Know That Trick class feature now applies against any spells, spell-like abilities, and effects used by his favored enemies (this does not stack with I Know That Trick's bonus if it would also be a spell she could learn)</p><h3>Doublecast (Su)</h3><p>At 15th level, a blue mage can cast two spells using one standard action. Both of the spells must have the same standard action casting time. The blue mage can make any decisions concerning the spells independently of each other. A blue mage receives a +4 bonus on caster level checks made to overcome spell resistance with these two spells. The blue mage may use this ability once per day at 15th level and one additional time per day at 20th level.</p><h3>Azure Lore (Su)</h3><p>At 17th level, three times per day, as a swift action, a blue mage may apply any single metamagic feat that she knows to a 6th-level blue magic spell or lower that she is about to cast. This does not alter the level of the spell or the MP cost.</p><h3>1 MP Spell (Su)</h3><p>At 18th level, three times per day, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a>, a blue mage can reduce the cost of her next spell to 1 MP. This MP reduction is applied after any metamagic cost increases. Additional metamagic cannot be applied after this cost reduction.</p><h3>Cerulean Focus (Su)</h3><p>At 19th level, the blue mage increases the DC for every blue magic spell she casts by 1. She also adds this bonus to caster level checks made using her azure counter ability.</p><h3>Assimilation (Su)</h3><p>At 20th level, the blue mage absorb any special qualities from creatures she has used the <em>Libra </em>ability on. As a standard action, usable per day equal to the blue mage's Intelligence modifier, the blue mage may absorb only one special quality from a creature at a time. A creature affected by this ability must make a Fortitude save (DC 10 + half of the blue mage's level + her Intelligence modifier) or temporary loses its special quality ability. The only special quality ability that cannot be absorbed is the creature type. Absorbing a creature's special qualities overrides her own. This ability lasts for a number of rounds equal to 3 + the blue mage's Intelligence modifier. In addition, the blue mage learns the special quality ability and may be reused at any given time with a successful appropriate Knowledge skill check of DC 15 + the CR of the creature that uses up an assimilation ability usage.</p><h2>Favored Class Bonuses</h2><p>Instead of receiving an additional skill rank or hit point whenever they gain a level in a favored class, some races have the option of choosing from a number of other bonuses, depending upon their favored classes. The following options are available to the listed race who have blue mage as their favored class, and unless otherwise stated, the bonus applies each time you select the listed favored class reward.</p><ul><li><a href=\"https://www.finalfantasyd20.com/races/core-races/dwarf/\"><strong>Dwarf</strong></a><strong>:</strong> Add +1/4 bonus to damage to the blue mage's natural attacks.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/elvaan/\"><strong>Elvaan</strong></a><strong>:</strong> Add +1/6 bonus to Knowledge (all) skill checks.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/galka/\"><strong>Galka</strong></a><strong>:</strong> Add +1/4 bonus to damage to the blue mage's natural attacks.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/genome/\"><strong>Genome</strong></a><strong>:</strong> Add +1/6 bonus to all Knowledge skill checks.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/half-breed/\"><strong>Half-Breed</strong></a><strong>:</strong> Add one spell known from the blue mage spell list. This spell must be at least one level below the highest spell level the blue mage can cast.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/hume/\"><strong>Hume</strong></a><strong>:</strong> Add one spell known from the blue mage spell list. This spell must be at least one level below the highest spell level the blue mage can cast.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/immortal/\"><strong>Immortal</strong></a><strong>:</strong> Add +1/6 bonus to Knowledge (all) skill checks.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/kindred/\"><strong>Kindred</strong></a><strong>:</strong> Add +1/4 bonus to damage to the blue mage's natural attacks.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/kojin/\"><strong>Kojin</strong></a><strong>:</strong> Add +1/2 to the blue mage's caster level when determining the range of any spells with the water descriptor.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/lambkin/\"><strong>Lambkin</strong></a><strong>:</strong> Add +1/6 bonus to all Knowledge skill checks.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/matanga/\"><strong>Matanga</strong></a>: Add +1/6 bonus to Knowledge (all) skill checks.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/mithra/\"><strong>Mithra</strong></a><strong>:</strong> Add +1/6 bonus to Knowledge (all) skill checks.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/moogle/\"><strong>Moogle</strong></a><strong>:</strong> Add +1/4 bonus to damage to the blue mage's natural attacks.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/nu-mou/\"><strong>Nu Mou</strong></a><strong>:</strong> Add +1/6 bonus to all Knowledge skill checks.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/qu/\"><strong>Qu</strong></a><strong>:</strong> Add +1/6 bonus to Knowledge (all) skill checks.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/ronso/\"><strong>Ronso</strong></a><strong>:</strong> Add a +1/2 bonus on concentration checks made to cast defensively.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/tarutaru/\"><strong>Tarutaru</strong></a><strong>:</strong> Add +1/6 bonus to Knowledge (all) skill checks.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/viera/\"><strong>Viera</strong></a><strong>:</strong> Add one spell known from the blue mage's spell list. This spell must be at least one level below the highest-level spell the blue mage can cast.</li></ul>"
+    },
+    "links": {
+      "classAssociations": [
+        {
+          "level": 1,
+          "name": "Blue Magery",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.8ZtqplIKkXioHARy"
+        },
+        {
+          "level": 1,
+          "name": "Spell Proficiency",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.U73jRV2WHuMXQjyE"
+        },
+        {
+          "level": 1,
+          "name": "Cantrips",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.7gDYQnedOa5FnoJ8"
+        },
+        {
+          "level": 1,
+          "name": "Creature Magic",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.JF6HF8JU0NNPoExf"
+        },
+        {
+          "level": 1,
+          "name": "Limit Break: Second Wind",
+          "uuid": "Compendium.ffd20-pf1.ffd20-traits.Item.6DZK1PHIk1xja2c1"
+        },
+        {
+          "level": 1,
+          "name": "Limit Break: Dual Azure Mastery",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.EViZY3081iObRXKN"
+        },
+        {
+          "level": 1,
+          "name": "Limit Break: Scan Master",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.QoN20fO2TJrhr6UL"
+        },
+        {
+          "level": 2,
+          "name": "Azure Talents",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.MUK2HW3Gv14u9gAk"
+        },
+        {
+          "level": 2,
+          "name": "Scan",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.gmO0oI4lKpQkdsal"
+        },
+        {
+          "level": 3,
+          "name": "Armored Mage",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.azejEnAcb9hmQmga"
+        },
+        {
+          "level": 3,
+          "name": "Analysis",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.HgloGI5jcLdxwtSB"
+        },
+        {
+          "level": 4,
+          "name": "Azure Physical Training",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.Gw8siYVSxRvq97nY"
+        },
+        {
+          "level": 5,
+          "name": "Blue Magery lvl 05",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.YJrwfpJCDsqnVaQu"
+        },
+        {
+          "level": 5,
+          "name": "Clear Mind",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.vz26Kd8NlG5YiWCd"
+        },
+        {
+          "level": 5,
+          "name": "Azure Learning",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.cUhzrxzxJ9DFhoSI"
+        },
+        {
+          "level": 6,
+          "name": "Invoke",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.pSog28sIXJlpys2G"
+        },
+        {
+          "level": 6,
+          "name": "Refined Knowledge",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.lOfhHNxJmgY1LNB2"
+        },
+        {
+          "level": 7,
+          "name": "I Know That Trick",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.wnY8DTBQMO0L5Lyf"
+        },
+        {
+          "level": 9,
+          "name": "Blue Magery lvl 09",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.UjLLirRzZM6uopUQ"
+        },
+        {
+          "level": 9,
+          "name": "Azure Counter",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.26VjrhbimvPaBn4M"
+        },
+        {
+          "level": 10,
+          "name": "Libra",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.FSJYoDxnsGAmi0kn"
+        },
+        {
+          "level": 11,
+          "name": "Simulation",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.bRxdIDYnZYyQFald"
+        },
+        {
+          "level": 13,
+          "name": "Blue Magery lvl 13",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.9uh7x6jIRCtdoa1n"
+        },
+        {
+          "level": 13,
+          "name": "Easy Learning",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.4l1RmPzGDqhXUGiU"
+        },
+        {
+          "level": 15,
+          "name": "Doublecast",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.XsyKImboawECcUKz"
+        },
+        {
+          "level": 17,
+          "name": "Blue Magery lvl 17",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.iGQiYhp3Dk5ySYnE"
+        },
+        {
+          "level": 17,
+          "name": "Azure Lore",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.sues6hiLyOIRwMaB"
+        },
+        {
+          "level": 18,
+          "name": "1 MP Spell",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.dn06PA9r15sAEixe"
+        },
+        {
+          "level": 19,
+          "name": "Cerulean Focus",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.5E1cDg6bAaMMsXRd"
+        },
+        {
+          "level": 20,
+          "name": "Assimilation",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.lOx6syDcCboWRdv5"
+        }
+      ]
+    },
+    "savingThrows": {
+      "will": {
+        "value": "high"
+      }
+    },
+    "skillsPerLevel": 6,
+    "weaponProf": [
+      "simple",
+      "pow",
+      "Longswords",
+      "Sword Canes",
+      "Scimitars"
+    ]
+  },
+  "type": "class",
+  "effects": [],
+  "_key": "!items!W5HM5nKsx1UaBalb",
+  "flags": {
+    "ffd20-pf1": {
+      "mp": {
+        "progression": "fullCaster",
+        "castingStat": "int",
+        "manual": 3
+      },
+      "classType": "base",
+      "parentClass": "Blue Mage"
+    }
+  }
+}

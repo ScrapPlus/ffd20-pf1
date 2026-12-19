@@ -1,0 +1,97 @@
+{
+  "_id": "h6cHDJJMn0sqMD9z",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/claws/talon-blue.webp",
+  "name": "Blue Fang",
+  "system": {
+    "actions": [
+      {
+        "_id": "gds9f5W5XcUJ4uWS",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackName": "Ranged Touch attack",
+        "damage": {
+          "parts": [
+            {
+              "formula": "15d8",
+              "types": [
+                "ice"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/claws/talon-blue.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "18",
+          "description": "Reflex partial",
+          "type": "ref"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 15,
+    "description": {
+      "unidentified": "<p>A cold blue tooth</p>",
+      "value": "<p>Inflicts Blizzaga (15d8 ice damage; DC 18 Reflex save).</p>\n<p>Aura: strong elemental (ice)</p>\n<p>CL: 15th</p>\n<p>Spell Needed: Blizzaga</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 3750,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Cold Tooth"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!h6cHDJJMn0sqMD9z",
+  "flags": {}
+}

@@ -1,0 +1,56 @@
+{
+  "_id": "KUtD1YpSd5Q624ez",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Lunar Bay",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "X6RUnqzvQWenCrPm",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1+floor(([[@classes.berserker.level]]-1) / 4)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/02_General/limit_break.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "limitBreakLunarBay"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Berserker",
+        "Werewolf"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the werewolf to howl fiendishly, causing allies to feel encouraged and enemies to feel frightened. Allies within 30 feet receive a +[[floor([@classes.berserker.level]+3/4)*2]] morale bonus to Attack rolls, Saving Throws, and Skill checks, while enemies within 30 feet must make a Will save (DC [[10+floor([@classes.berserker.level]/2)+@abilities.cha.mod]]) or receive a -[[floor([@classes.berserker.level]+3/4)*2]] penalty to Attack rolls, Saving Throws, and Skill checks for a duration of 1 round + 1 round per four berserker levels after 1st.  This limit break only requires a swift action.</p> <p> </p> <p>These bonuses and penalties increase by 2 per four berserker levels after 1st. They have been accounted for above.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!KUtD1YpSd5Q624ez",
+  "flags": {}
+}

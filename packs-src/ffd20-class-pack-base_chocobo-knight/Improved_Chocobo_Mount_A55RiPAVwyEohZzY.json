@@ -1,0 +1,33 @@
+{
+  "_id": "A55RiPAVwyEohZzY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Improved Chocobo Mount",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 7th level, a chocobo knight's chocobo mount is trained extensively, enhancing its supernatural abilities and allowing it to use them more often. All of the chocobo mount's supernatural abilities have twice as many daily uses and gain one extra die added to all variable numerical effects.</p> <p>Also at 15th level, a chocobo knight's chocobo mount is even better trained than before, further enhancing and increasing how often it can use its supernatural abilities. All of the chocobo mount's supernatural abilities have three times as many daily uses rather than double, and gain an additional die on all variable numerical effects.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Mount"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!A55RiPAVwyEohZzY",
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "dZcc3ZSdiolEpQP8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Salvage",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 3rd level, the engineer can salvage electrical and mechanical parts from destroyed vehicles, constructs, and airships. Salvaging a destroyed vehicle, construct, or airship takes time as noted in the table below. At the end of this time, the engineer makes a Perception check. If the check succeeds, he gains gil equal to the amount indicated on the table below. A particular vehicle, construct, or airship can be successfully salvaged only once. Any further attempts to salvage the wreckage fail automatically.</p> <h2>Table: Salvage (Vehicle, Construct, and Airship)</h2> <table> <thead> <tr> <td>Size</td> <td>Time Required</td> <td> <p>Perception <br />Check DC</p> </td> <td>Gil</td> </tr> </thead> <tbody> <tr> <td>Tiny to Small</td> <td>10 minutes</td> <td>10</td> <td>500</td> </tr> <tr> <td>Medium</td> <td>30 minutes</td> <td>15</td> <td>1,000</td> </tr> <tr> <td>Large</td> <td>1 hour</td> <td>20</td> <td>2,000</td> </tr> <tr> <td>Huge</td> <td>3 hours</td> <td>25</td> <td>4,000</td> </tr> <tr> <td>Gargantuan</td> <td>6 hours</td> <td>30</td> <td>8,000</td> </tr> <tr> <td>Colossal</td> <td>12 hours</td> <td>35</td> <td>16,000</td> </tr> </tbody> </table> <p>At 10th level, the engineer has gotten so good at keeping an eye out for spare parts that he can always decrease the cost of repairs or construction by 25%. In addition, when using the Salvage ability, the engineer gains a competence bonus on his Perception checks equal to half of his engineer level.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!dZcc3ZSdiolEpQP8",
+  "flags": {}
+}

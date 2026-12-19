@@ -1,0 +1,33 @@
+{
+  "_id": "0M3km1ErFBepMHnu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Reactive System",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 5th level, a time mage gains a +2 bonus on saving throws against area of effect spells and effects plus an additional +2 every five time mage levels thereafter. At 10th level, whenever he attempts a Reflex save, the time mage can roll twice and take the better result.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Defencive"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!0M3km1ErFBepMHnu",
+  "flags": {}
+}

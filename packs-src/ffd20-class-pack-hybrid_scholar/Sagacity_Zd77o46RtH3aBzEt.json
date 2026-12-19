@@ -1,0 +1,66 @@
+{
+  "_id": "Zd77o46RtH3aBzEt",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ESpqdWEkW4HH9cSb",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/excogitation.png",
+  "name": "Sagacity",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Scholar"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "NE9AbZMV",
+        "formula": "2",
+        "target": "int",
+        "type": "untyped"
+      },
+      {
+        "_id": "QMmV0VYq",
+        "formula": "2",
+        "target": "wis",
+        "type": "untyped"
+      },
+      {
+        "_id": "je6CJDSf",
+        "formula": "2",
+        "target": "cha",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "will",
+        "text": "She becomes immune to fear and confusion."
+      }
+    ],
+    "description": {
+      "instructions": "<p>Make sure to add fear and confusion to condition immunities.</p>",
+      "value": "<h3 id=\"sagacity\">Sagacity (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 20th level, the scholar's powerful mind leads her to enlightenment. Her Intelligence, Wisdom, and Charisma all increase by 2 points. She becomes immune to fear and confusion.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "1",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Zd77o46RtH3aBzEt",
+  "flags": {}
+}

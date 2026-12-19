@@ -1,0 +1,86 @@
+{
+  "_id": "jrLj6bmmkn7IuuOK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/races/dna.png",
+  "name": "Bone Sniper",
+  "system": {
+    "armorProf": [
+      "lgt"
+    ],
+    "changes": [
+      {
+        "_id": "4j9kkiv7",
+        "formula": "2",
+        "target": "str",
+        "type": "racial"
+      },
+      {
+        "_id": "pc63xhoy",
+        "formula": "6",
+        "target": "dex",
+        "type": "racial"
+      },
+      {
+        "_id": "mjlf6bnt",
+        "formula": "4",
+        "target": "wis",
+        "type": "racial"
+      },
+      {
+        "_id": "iyqt2u6q",
+        "formula": "-2",
+        "target": "cha",
+        "type": "racial"
+      },
+      {
+        "_id": "ze3a99ux",
+        "formula": "30",
+        "target": "landSpeed",
+        "type": "racial"
+      },
+      {
+        "_id": "1qpqk8ks",
+        "formula": "1",
+        "target": "nac",
+        "type": "racial"
+      },
+      {
+        "_id": "3vz16di6",
+        "formula": "floor((@classes.boneCommanderAbilities.level+3)/5)+floor(@classes.boneCommanderAbilities.level/5)",
+        "target": "dex",
+        "type": "base"
+      },
+      {
+        "_id": "5mx73ezo",
+        "formula": "floor((@classes.boneCommanderAbilities.level+3)/5)+floor(@classes.boneCommanderAbilities.level/5)",
+        "target": "wis",
+        "type": "base"
+      },
+      {
+        "_id": "rjj17x3p",
+        "formula": "floor(@classes.boneCommanderAbilities.level/5)",
+        "target": "str",
+        "type": "base"
+      }
+    ],
+    "creatureTypes": [
+      "undead"
+    ],
+    "description": {
+      "value": "<p>Bone Sniper</p> <h5>STARTING STATISTICS</h5> <p>Size: Medium; Speed: 30 ft.; AC: +1 natural armor; Attack: 2 claws (1d4); Ability Scores: Str 12, Dex 16, Con -, Int 10, Wis 14, Cha 8; Primary Ability Scores: Dexterity, Wisdom; Secondary Ability Score: Strength; Special Qualities: darkvision (60'), DR 5/bludgeoning, gains <a href=\"https://www.finalfantasyd20.com/classes/core-classes/archer/#aim\">Aim</a> as an archer of the same level as its hit dice - 3 (minimum of 1) and gains weapon and armor proficiencies of an archer.</p>"
+    },
+    "weaponProf": [
+      "simple",
+      "all non-exotic bows",
+      "all non-exotic crossbows"
+    ]
+  },
+  "type": "race",
+  "effects": [],
+  "_key": "!items!jrLj6bmmkn7IuuOK",
+  "flags": {}
+}

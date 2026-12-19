@@ -1,0 +1,49 @@
+{
+  "_id": "17Ghzs8LJwNRWSAq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/dark_passenger.png",
+  "name": "Shared Offense Buff",
+  "system": {
+    "changes": [
+      {
+        "_id": "daU9RzUn",
+        "formula": "1+floor((@classes.darkKnight.level-2)/7)",
+        "target": "attack",
+        "type": "untyped"
+      },
+      {
+        "_id": "tTHSdjt6",
+        "formula": "1+floor((@classes.darkKnight.level-2)/7)",
+        "target": "damage",
+        "type": "untyped"
+      },
+      {
+        "_id": "5To7bHab",
+        "formula": "floor((@classes.darkKnight.level)/12)d6",
+        "target": "damage",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "Allies that are reduced to fewer than 0 hit points within this area become disabled instead of dying as in Diehard feat."
+      }
+    ],
+    "description": {
+      "value": "<p>At 2nd level, a dark knight can spend one use of his harm touch ability as a standard action to grant all adjacent allies (including other dark knights) a bonus. At 2nd level, adjacent allies receive a +1 profane bonus to their Attack and Damage rolls. These bonuses last for a number of rounds equal to the dark knight's Charisma modifier. At 9th level and 16th level, this bonus increases by +1.</p><p>At 7th level, these bonuses are granted to all allies within 10 feet, and allies that are reduced to fewer than 0 hit points within this area become disabled instead of dying as in Diehard feat.</p><p>At 12th level, these bonuses are granted to all allies within 15 feet, and allies within this area deal an extra 1d6 points of damage.</p><p>At 17th level, these bonuses are granted to all allies within 20 feet. These bonuses are cumulative with each other. Allies only benefit from these bonuses while in the listed area.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "duration": {
+      "units": "round"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!17Ghzs8LJwNRWSAq",
+  "flags": {}
+}

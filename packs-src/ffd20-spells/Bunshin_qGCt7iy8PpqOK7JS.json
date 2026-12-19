@@ -1,0 +1,66 @@
+{
+  "_id": "qGCt7iy8PpqOK7JS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Bunshin",
+  "system": {
+    "actions": [
+      {
+        "_id": "cU9I0LNDvVcEhoN8",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 round (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will half (see text)",
+          "type": "will"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You summon a copied image of yourself that fights alongside you, mimicking your every move and sound. Every time you attack your copied image also attacks striking with you, increasing any physical damage you deal by 50%. This extra damage can be halved with a successful Will save for each time it applies. The image only copies basic attacks such as with weapons or ranged attacks. It does not copy ninjutsus. This extra damage does not multiply on a critical hit.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/bunshin\">Bunshin</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Ninja": 6
+      }
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!qGCt7iy8PpqOK7JS",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "ill",
+        "enh"
+      ]
+    }
+  }
+}

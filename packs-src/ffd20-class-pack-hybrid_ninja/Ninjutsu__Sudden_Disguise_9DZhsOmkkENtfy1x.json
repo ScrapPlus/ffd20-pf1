@@ -1,0 +1,50 @@
+{
+  "_id": "9DZhsOmkkENtfy1x",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "TgKcLQ7Kdsr8SejQ",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Ninjutsu: Sudden Disguise",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "LxpnfPdLFBqeQy5z",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "ninjutsuSuddenDisguise"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "description": {
+      "value": "<p>As a swift action, a ninja can change her appearance for 1 minute per level. This ability functions as <a href=\"https://www.finalfantasyd20.com/magic/spells/d/disguise-self\">Disguise Self</a>. Each use of this ability uses up 1 ki point.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!9DZhsOmkkENtfy1x",
+  "flags": {}
+}

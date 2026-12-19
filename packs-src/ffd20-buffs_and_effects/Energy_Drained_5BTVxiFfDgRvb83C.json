@@ -1,0 +1,58 @@
+{
+  "_id": "5BTVxiFfDgRvb83C",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/conditions/energydrained.png",
+  "name": "Energy Drained",
+  "system": {
+    "changes": [
+      {
+        "_id": "TG28B1nT",
+        "formula": "-@item.level",
+        "target": "attack",
+        "type": "untyped"
+      },
+      {
+        "_id": "G2VVzv1X",
+        "formula": "-@item.level",
+        "target": "allChecks",
+        "type": "untyped"
+      },
+      {
+        "_id": "LvbfLxHU",
+        "formula": "-@item.level",
+        "target": "allSavingThrows",
+        "type": "untyped"
+      },
+      {
+        "_id": "QzAneV2P",
+        "formula": "-@item.level",
+        "target": "skills",
+        "type": "untyped"
+      },
+      {
+        "_id": "2HzBlbRu",
+        "formula": "-@item.level",
+        "target": "cmd",
+        "type": "untyped"
+      },
+      {
+        "_id": "txSN86zQ",
+        "formula": "-@item.level*5",
+        "target": "mhp",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>The character gains one or more negative levels, which might become permanent. If the subject has at least as many negative levels as Hit Dice, he dies. See Energy Drain and Negative Levels for more information.</p><p>For each negative level a creature has, it takes a cumulative -1 penalty on all ability checks, attack rolls, combat maneuver checks, Combat Maneuver Defense, saving throws, and skill checks. In addition, the creature reduces its current and total hit points by 5 for each negative level it possesses. The creature is also treated as one level lower for the purpose of level-dependent variables (such as spellcasting) for each negative level possessed. Spellcasters do not lose any prepared spells or slots as a result of negative levels. If a creature's negative levels equal or exceed its total Hit Dice, it dies.</p><p>A creature with temporary negative levels receives a new saving throw to remove the negative level each day. The DC of this save is the same as the effect that caused the negative levels.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!5BTVxiFfDgRvb83C",
+  "flags": {}
+}

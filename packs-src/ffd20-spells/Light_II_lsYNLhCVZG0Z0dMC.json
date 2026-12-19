@@ -1,0 +1,77 @@
+{
+  "_id": "lsYNLhCVZG0Z0dMC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "wyj6osq73CzmDKro",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Light II",
+  "system": {
+    "actions": [
+      {
+        "_id": "0rWw4jQ4gCVEpWwQ",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6 + @ablMod + min(10, @cl)",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; 1d6 rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude partial (object) — see below",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You direct a blast of holy energy at your opponent. Requires a ranged touch attack roll to hit that deals 3d6 points of holy damage + your Wisdom modifier + 1 point per caster level (maximum +10) and inflicts the Dazzled status effect for 1d6 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/l/light-ii/\">Light II</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "lit",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!lsYNLhCVZG0Z0dMC",
+  "flags": {}
+}

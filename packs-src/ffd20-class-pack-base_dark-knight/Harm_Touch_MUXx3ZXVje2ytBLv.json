@@ -1,0 +1,119 @@
+{
+  "_id": "MUXx3ZXVje2ytBLv",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/unmend.png",
+  "name": "Harm Touch",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "ERozGyqsdxH80hCM",
+        "ability": {
+          "attack": "str"
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Touch attack",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(floor(([[@classes.darkKnight.level]] +1) / 2))d6",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/unmend.png",
+        "name": "Use(normal)",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "One creature touched"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      },
+      {
+        "_id": "EYKeHGuubnl4TI8p",
+        "ability": {
+          "attack": "str"
+        },
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Touch attack",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(floor(([[@classes.darkKnight.level]] +1) / 2))d6",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/unmend.png",
+        "name": "Use(Heal Undead)",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "One undead touched"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, a dark knight surrounds his hand with a dark power, causing terrible wounds to open on those he touches. Each day he can use this ability a number of times equal to half his dark knight level (minimum 1) + his Charisma modifier. As a touch attack, a dark knight can cause 1d6 points of shadow damage. This amount increases by 1d6 for every two dark knight levels beyond the 1st. Using this ability is a standard action that does not provoke attacks of opportunity. Alternatively, a dark knight can use this power to heal undead creatures, restoring 1d6 hit points for every two levels the dark knight possesses.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "floor([[@classes.darkKnight.level]] /2) + @abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!MUXx3ZXVje2ytBLv",
+  "flags": {}
+}

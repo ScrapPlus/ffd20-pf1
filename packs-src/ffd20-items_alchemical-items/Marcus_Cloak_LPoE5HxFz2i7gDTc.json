@@ -1,0 +1,81 @@
+{
+  "_id": "LPoE5HxFz2i7gDTc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/equipment/cloak-plain.jpg",
+  "name": "Marcus Cloak",
+  "system": {
+    "actions": [
+      {
+        "_id": "KW3L0uZPyPlNAcc4",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/items/equipment/cloak-plain.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Cures Squalled status."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "marcusCloak",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 7,
+    "description": {
+      "unidentified": "<p>A strangely small cloak.</p>",
+      "value": "<p>Cures Squalled status.</p>\n<p>Usage:contact</p>\n<p>Aura: moderate healing</p>\n<p>CL: 7th</p>\n<p>Spell Needed: Esuna</p>\n<p> </p>\n<p>'a small cloak that protects you from windburn.'</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 300,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "A small cloak"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!LPoE5HxFz2i7gDTc",
+  "flags": {}
+}

@@ -1,0 +1,38 @@
+{
+  "_id": "HDIaaDBt71Dln6ZN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith Talent, Adv: Augment Spell (Ex)*",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "spellEffect",
+        "text": "Any spell the cleric knows that has a variable that increases by caster level which has a maximum, that maximum is increased by the equivalent of one additional caster level. The player may or may not have programmed the changes."
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p><hr><p>Augment Spell (Ex)*</p><p>—</p><p>Any spell the cleric knows that has a variable that increases by caster level which has a maximum, that maximum is increased by the equivalent of one additional caster level. Thus, a cleric with this talent deals a maximum of 1d6+6 fire damage with fire, and deals a maximum of 11d6 fire damage with fira.</p><hr><p>Adjust all spells manually, a note will be added but there is no nice way to program this</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!HDIaaDBt71Dln6ZN",
+  "flags": {}
+}

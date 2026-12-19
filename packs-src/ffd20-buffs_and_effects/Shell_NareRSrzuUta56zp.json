@@ -1,0 +1,30 @@
+{
+  "_id": "NareRSrzuUta56zp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Shell.png",
+  "name": "Shell",
+  "system": {
+    "changes": [
+      {
+        "_id": "7bc2sqqz",
+        "formula": "min(10,max(2,(2 * [[@item.level]])))",
+        "target": "allSavingThrows",
+        "type": "resist"
+      }
+    ],
+    "description": {
+      "value": "<p>Set level to level of the spell used (1-5)</p> <p>+2/4/6/8/10 resistance bonus to saving throws versus spells, spell-like abilities, and supernatural abilities.</p>"
+    },
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!NareRSrzuUta56zp",
+  "flags": {}
+}

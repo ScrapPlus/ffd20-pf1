@@ -1,0 +1,66 @@
+{
+  "_id": "ccOkmESyIVWYSNkz",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Bwi8Z5hE1k3UOalu",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-summon.svg",
+  "name": "Ultimate End",
+  "system": {
+    "actions": [
+      {
+        "_id": "zXCdZd2uIk9l5lX9",
+        "activation": {
+          "type": "full"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "13d10+@ablMod"
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-summon.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth the Knights of the Round, a legendary set of thirteen knights who attack your enemy. The knights charge down a single foe dealing a total of 13d10 + Charisma modifier non-elemental damage.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/u/ultimate-end/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 8
+      }
+    },
+    "level": 8,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ccOkmESyIVWYSNkz",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sumnel"
+      ]
+    }
+  }
+}

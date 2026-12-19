@@ -1,0 +1,69 @@
+{
+  "_id": "TccPf4mj1mVHEsoU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Aevum: Temporal Stasis",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "NEfkQGhGDphNGxBx",
+        "ability": {
+          "attack": "str"
+        },
+        "actionType": "msak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "6"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "touch",
+          "units": "touch"
+        },
+        "tag": "aevumTemporalStasis"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Once per day, the time mage can spend an aevum to attempt to inflict <a href=\"https://www.finalfantasyd20.com/magic/spells/t/temporal-stasis/\">temporal stasis</a> (as the spell of the same name) on one touched creature. The time mage uses his class level as his caster level for this ability. If the time mage's initial touch attack fails, he can attempt this again as a standard action until he succeeds or six rounds pass. Once she successfully touches a target he loses the ability to try again, even if the target makes its Fortitude save. Prerequisite: A time mage must be at least 17th level to select this aevum ability.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Attack"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!TccPf4mj1mVHEsoU",
+  "flags": {}
+}

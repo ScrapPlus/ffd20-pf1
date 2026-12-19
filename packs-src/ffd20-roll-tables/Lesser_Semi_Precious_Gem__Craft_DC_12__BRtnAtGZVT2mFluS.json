@@ -1,0 +1,186 @@
+{
+  "_id": "BRtnAtGZVT2mFluS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "description": "if the roll to determine the type of gem is an odd roll, the gem is unworked, which means its value is equal to half the total value of a normal gem of that type, but it can made into a worked gem with a successful Craft (jewelry) check of the appropriate DC based on the gem's grade",
+  "displayRoll": true,
+  "formula": "1d100",
+  "img": "modules/ffd20-pf1/assets/gems/gem_12.PNG",
+  "name": "Lesser Semi-Precious Gem (Craft DC 12)",
+  "replacement": true,
+  "results": [
+    {
+      "_id": "8FfzO9YsW0LH41PC",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        6
+      ],
+      "text": "Bloodstone @price[25+2d4*5]",
+      "type": "text",
+      "weight": 6,
+      "_key": "!tables.results!BRtnAtGZVT2mFluS.8FfzO9YsW0LH41PC"
+    },
+    {
+      "_id": "XAyJOQGv2JZK641L",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        7,
+        12
+      ],
+      "text": "Carnelian @price[25+2d4*5]",
+      "type": "text",
+      "weight": 6,
+      "_key": "!tables.results!BRtnAtGZVT2mFluS.XAyJOQGv2JZK641L"
+    },
+    {
+      "_id": "AY3Csd9eHReJ5fTd",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        13,
+        18
+      ],
+      "text": "Chrysoprase  @price[25+2d4*5]",
+      "type": "text",
+      "weight": 6,
+      "_key": "!tables.results!BRtnAtGZVT2mFluS.AY3Csd9eHReJ5fTd"
+    },
+    {
+      "_id": "XHweVI14tT05UWlD",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        19,
+        24
+      ],
+      "text": "Citrine @price[25+2d4*5]",
+      "type": "text",
+      "weight": 6,
+      "_key": "!tables.results!BRtnAtGZVT2mFluS.XHweVI14tT05UWlD"
+    },
+    {
+      "_id": "gc2U65Wzabu2JCIP",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        25,
+        32
+      ],
+      "text": "Ivory @price[25+2d4*5]",
+      "type": "text",
+      "weight": 8,
+      "_key": "!tables.results!BRtnAtGZVT2mFluS.gc2U65Wzabu2JCIP"
+    },
+    {
+      "_id": "cMQyQUapiQtEQrqA",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        33,
+        38
+      ],
+      "text": "Jasper @price[25+2d4*5]",
+      "type": "text",
+      "weight": 6,
+      "_key": "!tables.results!BRtnAtGZVT2mFluS.cMQyQUapiQtEQrqA"
+    },
+    {
+      "_id": "eURJFRN9wtq3goEW",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        39,
+        44
+      ],
+      "text": "Moonstone @price[25+2d4*5]",
+      "type": "text",
+      "weight": 6,
+      "_key": "!tables.results!BRtnAtGZVT2mFluS.eURJFRN9wtq3goEW"
+    },
+    {
+      "_id": "hnGaZPhryFlY0AGq",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        45,
+        50
+      ],
+      "text": "Onyx @price[25+2d4*5]",
+      "type": "text",
+      "weight": 6,
+      "_key": "!tables.results!BRtnAtGZVT2mFluS.hnGaZPhryFlY0AGq"
+    },
+    {
+      "_id": "CD9t3wl1xZ0rLpVL",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        51,
+        56
+      ],
+      "text": "Peridot @price[25+2d4*5]",
+      "type": "text",
+      "weight": 6,
+      "_key": "!tables.results!BRtnAtGZVT2mFluS.CD9t3wl1xZ0rLpVL"
+    },
+    {
+      "_id": "D1CMvKgjXGP9LZbu",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        57,
+        74
+      ],
+      "text": "Quartz, milky, rose, or smoky @price[25+2d4*5]",
+      "type": "text",
+      "weight": 18,
+      "_key": "!tables.results!BRtnAtGZVT2mFluS.D1CMvKgjXGP9LZbu"
+    },
+    {
+      "_id": "0niGHiXvH5907xej",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        75,
+        80
+      ],
+      "text": "Sard @price[25+2d4*5]",
+      "type": "text",
+      "weight": 6,
+      "_key": "!tables.results!BRtnAtGZVT2mFluS.0niGHiXvH5907xej"
+    },
+    {
+      "_id": "Kbn8QvZYLcLSN6is",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        81,
+        86
+      ],
+      "text": "Sardonyx @price[25+2d4*5]",
+      "type": "text",
+      "weight": 6,
+      "_key": "!tables.results!BRtnAtGZVT2mFluS.Kbn8QvZYLcLSN6is"
+    },
+    {
+      "_id": "nOAms4UGJeQYZrfj",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        87,
+        93
+      ],
+      "text": "Spinel, red or green @price[25+2d4*5]",
+      "type": "text",
+      "weight": 7,
+      "_key": "!tables.results!BRtnAtGZVT2mFluS.nOAms4UGJeQYZrfj"
+    },
+    {
+      "_id": "J6LBYPiX143BXfse",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        94,
+        100
+      ],
+      "text": "Zircon @price[25+2d4*5]",
+      "type": "text",
+      "weight": 7,
+      "_key": "!tables.results!BRtnAtGZVT2mFluS.J6LBYPiX143BXfse"
+    }
+  ],
+  "sort": 0,
+  "_key": "!tables!BRtnAtGZVT2mFluS"
+}

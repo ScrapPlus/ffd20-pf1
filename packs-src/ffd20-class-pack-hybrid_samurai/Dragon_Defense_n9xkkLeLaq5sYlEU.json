@@ -1,0 +1,58 @@
+{
+  "_id": "n9xkkLeLaq5sYlEU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Dragon Defense",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "RLnDiz4yh1UjSh6n",
+        "activation": {
+          "type": "free"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Samurai"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "ref",
+        "text": "If in Dragon Defense apply -10 to reflex checks"
+      },
+      {
+        "target": "ac",
+        "text": "If in Dragon Defense apply all attacks vs touch"
+      }
+    ],
+    "description": {
+      "value": "<p>Also at 5th level, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a>, a samurai can choose to take on a dangerous stance which enhances his spiritual prowess. Whenever he does, he suffer the following effects until the next time he receives damage or the beginning of his next turn, whichever comes first:</p> <ul> <li>The next attack made against the samurai targets his touch AC.</li> <li>The samurai takes a -10 penalty to Reflex saves.</li> </ul> <p>The next time the samurai take damage while using this ability, if that damage would activate his warrior's guard ability, rather than gaining 1 kenki, he instead gains 2 kenki. In addition, as an <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#immediate\">immediate action</a>, the samurai can make an Intimidate check against the creature that dealt damage to them to demoralize or antagonize that creature as long as he is aware of that source of the damage, ignoring any immunity to fear it possesses.</p> <h3></h3>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!n9xkkLeLaq5sYlEU",
+  "flags": {}
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "la3UUu2RJVjMgHFK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Ghostbane Dirge",
+  "system": {
+    "actions": [
+      {
+        "_id": "oufoUVVJrT3H3Ooq",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one incorporeal creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target coalesces into a semi-physical form for a short period of time. While subject to the song, the incorporeal creature takes half damage (50%) from nonmagical attack forms, and full damage from magic weapons, spells, spell-like effects, and supernatural effects.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/ghostbane-dirge/\">Ghostbane Dirge</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!la3UUu2RJVjMgHFK",
+  "flags": {}
+}

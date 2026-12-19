@@ -1,0 +1,34 @@
+{
+  "_id": "i6KehADsb0ynnfbO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "1 MP Spell",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Black Mage",
+        "Magus"
+      ]
+    },
+    "description": {
+      "value": "<p>At 18th level, three times per day, as a free action, a black mage can reduce the cost of his next spell to 1 MP. The use of this ability cannot be used with metamagic feats.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!i6KehADsb0ynnfbO",
+  "flags": {}
+}

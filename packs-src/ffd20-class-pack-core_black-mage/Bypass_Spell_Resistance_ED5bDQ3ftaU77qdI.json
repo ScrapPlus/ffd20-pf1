@@ -1,0 +1,34 @@
+{
+  "_id": "ED5bDQ3ftaU77qdI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Bypass Spell Resistance",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Black Mage",
+        "Magus"
+      ]
+    },
+    "description": {
+      "value": "<p>At 17th level, the black mage's command of magic is such that he may unravel a creature's natural resistance to magic. A black mage may reduce a target's spell resistance by his black mage level, once per day per target. In addition, a black mage ignores energy resistance equal to half his caster level.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ED5bDQ3ftaU77qdI",
+  "flags": {}
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "JUcBKvnOUcyeDlpp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Bloody Fist",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 12</p> <p> </p> <p>While raging, the berserker may attempt to punch through an opponent's flesh and rip out one of its vital organs. In order to do so, the berserker must confirm a critical hit against an opponent with a natural attack or unarmed strike. The berserker deals damage as normal for a critical hit and the opponent must succeed at a Fortitude save (DC 10 + half of the berserker's level + his Strength modifier) or take 1d4 points of Constitution damage as one of its vital organs is ripped free from its body. This power can only be used once per rage.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!JUcBKvnOUcyeDlpp",
+  "flags": {}
+}

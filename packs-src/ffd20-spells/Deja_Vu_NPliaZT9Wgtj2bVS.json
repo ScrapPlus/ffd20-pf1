@@ -1,0 +1,60 @@
+{
+  "_id": "NPliaZT9Wgtj2bVS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Deja Vu",
+  "system": {
+    "actions": [
+      {
+        "_id": "KK16Z0Ve8YQ6hzRW",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "2 rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You reach into the target's mind and put its thought processes into a temporary loop. Whatever full-round, standard, or move actions the creature takes on its first turn after you cast this spell, it must repeat on the turn after that. The creature must take the same type of actions in the same order (for example, making a full attack, casting a specific spell, withdrawing, attempting a bull rush combat maneuver, or activating a magic item) and must act against the same target or targets, but doesn't have to make exactly the same choices (such as using Power Attack when attacking, moving exactly 15 feet, or choosing “drop” for the command spell). If the circumstances would prevent the target from repeating an action, such as if the target of its attack is dead or the target cannot cast the same spell again, the target instead becomes confused until the spell ends. A creature currently affected by deja vu can't be targeted with another deja vu spell. A creature affected by deja vu can't delay, and if it readies an action on its first turn, it must ready the same action on its second turn.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/deja-vu/\">Deja Vu</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!NPliaZT9Wgtj2bVS",
+  "flags": {}
+}

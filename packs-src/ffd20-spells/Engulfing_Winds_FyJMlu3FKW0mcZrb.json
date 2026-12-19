@@ -1,0 +1,86 @@
+{
+  "_id": "FyJMlu3FKW0mcZrb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Engulfing Winds",
+  "system": {
+    "actions": [
+      {
+        "_id": "oOSpQhU4LybFVzjC",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "4d4",
+              "types": [
+                "wind"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous/[[1d4]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Fortitude half (object)",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the enveloping winds of a hobgoblin. The target of this spell takes 4d4 points of wind damage and is inflicted with the Squalled status for 1d4 rounds. A successful Fortitude save reduces this damage by half and prevents the status effect from taking effect.</p> <hr /> <p>Learned From Air Elemental, Minor Air Elemental, Hatchling Green Dragon, Wyrmling Green Dragon, and Goblin Family</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/engulfing-winds/\">Engulfing Winds</a></p>"
+    },
+    "descriptors": [
+      "wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 1
+      }
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!FyJMlu3FKW0mcZrb",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

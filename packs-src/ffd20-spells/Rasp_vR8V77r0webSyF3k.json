@@ -1,0 +1,77 @@
+{
+  "_id": "vR8V77r0webSyF3k",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Rasp",
+  "system": {
+    "actions": [
+      {
+        "_id": "g7Z494Vb2WgjqnK6",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(8,(floor(@cl/2))))d6",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You draw MP from your victim and release it outward. The target must make a Fortitude save or lose 1d6 points of MP per two caster levels (maximum of 8d6).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/rasp/\">Rasp</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 6,
+        "Necromancer": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!vR8V77r0webSyF3k",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

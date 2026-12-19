@@ -1,0 +1,41 @@
+{
+  "_id": "eRARyNXtGliwalDH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/hand/gauntlet-armored-leather-steel-blue.webp",
+  "name": "Flood Gloves",
+  "system": {
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 4,
+    "description": {
+      "unidentified": "<p>Teal gloves that are damp to the touch.</p>",
+      "value": "<p>These gloves grant your melee/ranged attacks a chance to inflict Drenched status (Fortitude DC 12) for 1d4 rounds. Firearms, gunblades, bows, crossbows, and slings bestow the enfeebling energy upon their ammunition.</p> <p>Aura: faint enfeebling/elemental (water)</p> <p>CL: 4th</p> <p>Spell Needed Water</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 4000,
+    "proficient": true,
+    "slot": "hands",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Teal Gloves"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!eRARyNXtGliwalDH",
+  "flags": {}
+}

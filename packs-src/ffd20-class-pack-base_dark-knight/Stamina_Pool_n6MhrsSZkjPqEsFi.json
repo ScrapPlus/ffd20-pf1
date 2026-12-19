@@ -1,0 +1,31 @@
+{
+  "_id": "n6MhrsSZkjPqEsFi",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/TankRollAction/convalescence.png",
+  "name": "Stamina Pool",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 2nd level, the reaver gains a reservoir of stamina that he can draw upon to fuel his talents that he gains below. This stamina pool has a number of points equal to half his dark knight + his Constitution modifier (minimum 1). The pool refreshes once per day when the reaver rests for a full 8 hours. Sustained modes take up a static amount of stamina points from the reaver's current and maximum stamina pool and most sustained modes stack.</p><p>Some talents are activated as a sustained mode. When activated, these talents both consume stamina and reduce the user's maximum stamina by the listed amount. While active, they provide their listed bonuses until the user deactivates them as a free action, falls unconscious, or dies, at which point the reduction to the user's maximum stamina is removed. Multiple sustained mode talents may be used at the same time as long as the user has enough stamina, though some talents may specify others that they cannot be used with.</p><p>By spending 1 stamina point as a swift action, the reaver can do one of the following:</p><ul><li>Increase his speed by 10 feet for 1 round, or</li><li>Delay and suppress his fatigue or exhaustion for 1 round, or</li><li>Increase one saving throw by +1 for 1 round.</li></ul><p>This ability replaces shared offense.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/archetypes/reaver/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "floor(@classes.darkKnight.level /2) + @abilities.con.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!n6MhrsSZkjPqEsFi",
+  "flags": {}
+}

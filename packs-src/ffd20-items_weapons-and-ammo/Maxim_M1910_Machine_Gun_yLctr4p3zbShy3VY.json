@@ -1,0 +1,82 @@
+{
+  "_id": "yLctr4p3zbShy3VY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/guns/rifle-brown.webp",
+  "name": "Maxim M1910 Machine Gun",
+  "system": {
+    "actions": [
+      {
+        "_id": "0xyv722kkwjp0r3o",
+        "ability": {
+          "attack": "dex",
+          "critMult": 4
+        },
+        "actionType": "rwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(2, 8, @size)",
+              "types": [
+                "bludgeoning",
+                "piercing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "type": "standard"
+        },
+        "img": "icons/weapons/guns/rifle-brown.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 10,
+          "units": "ft",
+          "value": "120"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p><strong>Source</strong> <em>Pathfinder #71: Rasputin Must Die! pg. 64</em></p> <h3>Statistics</h3> <p><strong>Cost</strong> 1,500 gp <strong>Weight</strong> 140 lbs.</p> <p><strong>Damage</strong> 2d8 (medium); <strong>Critical</strong> x4; <strong>Range</strong> 120 ft.; <strong>Type</strong> B and P; <strong>Special</strong> automatic</p> <p><strong>Misfire</strong> 1-2; <strong>Capacity</strong> 250</p> <p><strong>Category</strong> Two-Handed; <strong>Proficiency</strong> Exotic</p> <h3>Description</h3> <p>This heavy machine gun uses 7.62 54mmR ammunition in 250-round belts. Although a single person can fire a Maxim, it typically has a two-person crew: the gunner, and a loader who assists with feeding the ammunition belt into the weapon.</p> <p>As a full-round action, the loader can use a special aid another action to grant the gunner a +2 bonus on his next attack roll. Because of its size and heavy weight, a Maxim is often either mounted on a wheeled chassis with a gun shield for trench defensive use, or on the back of a horse-drawn wagon called a tachanka (see page 67).</p> <p>Assuming a user can even lift the weapon, firing a Maxim M1910 machine gun that is not mounted imparts a -4 penalty on attack rolls and the recoil knocks the wielder prone. The Maxim M1910 is automatic-fire only.</p> <p>The armored shield provides cover when firing the weapon from the prone position.</p>"
+    },
+    "hardness": 10,
+    "held": "2h",
+    "hp": {
+      "base": 10
+    },
+    "price": 1500,
+    "proficient": true,
+    "subType": "exotic",
+    "uses": {
+      "value": 0
+    },
+    "weaponGroups": [
+      "firearms"
+    ],
+    "weaponSubtype": "ranged",
+    "weight": {
+      "value": 140
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!yLctr4p3zbShy3VY",
+  "flags": {}
+}

@@ -1,0 +1,47 @@
+{
+  "_id": "dq4h5nKLWWzbNxZC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Deadly Lancer (Ex) - Long Jump",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "72XTCplKZFyr5AYq",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Long Jump",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "description": {
+      "value": "<h3>Deadly Lancer (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 1st level, a dragoon has learned the technique of utilizing the impact of his jump attacks to devastate his enemies. This can manifest as either a long jump, a high jump, or a dive attack.</p><p><em>Long Jump: </em>After traveling at least 10 feet utilizing a long jump (whether as part of a charge attack, or move action), the dragoon deals an extra 1d6 points of damage on his attack, increasing by an additional 1d6 for every 2 dragoon levels after 1st. This additional damage is not multiplied on a critical hit or any class feature that multiplies damage.</p><p>Damage increase: [[floor((@classes.dragoon.level+1)/2)]]</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#deadly-lancer\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!dq4h5nKLWWzbNxZC",
+  "flags": {}
+}

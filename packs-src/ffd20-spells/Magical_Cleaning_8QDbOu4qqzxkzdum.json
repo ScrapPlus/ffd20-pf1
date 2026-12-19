@@ -1,0 +1,65 @@
+{
+  "_id": "8QDbOu4qqzxkzdum",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Magical Cleaning",
+  "system": {
+    "actions": [
+      {
+        "_id": "1OS7nDPWvBNGc9da",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "one object of up to 1 cubic foot per level"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You surround an object with swirling waters with cleaning agents otherwise harmful to the skin, removing dirt, mud, contaminated substances, disease particles and so on. This spell can remove hard-to-remove stains and even crusted-on-dust of antique items.</p><p>If the caster wishes to spend 1 MP they can increase the effects of this cantrip to almost becoming a true spell, cleaning a 2 cubic feet per level area of objects, flooring, ceiling, and walls. At high enough levels this can clean an entire room in seconds.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 0,
+        "Black Mage": 0,
+        "Druid": 0,
+        "Geomancer": 0,
+        "Red Mage": 0,
+        "Summoner": 0,
+        "White Mage": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2025-03-18",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/m/magical-cleaning/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!8QDbOu4qqzxkzdum",
+  "flags": {}
+}

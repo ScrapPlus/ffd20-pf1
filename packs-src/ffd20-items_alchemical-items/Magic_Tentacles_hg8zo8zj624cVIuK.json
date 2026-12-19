@@ -1,0 +1,88 @@
+{
+  "_id": "hg8zo8zj624cVIuK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/biological/tentacle-yellow.webp",
+  "name": "Magic Tentacles",
+  "system": {
+    "actions": [
+      {
+        "_id": "19JKsPxN8DOWxYKA",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/biological/tentacle-yellow.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Inflicts Sap status for [[1d6]] rounds"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "16",
+          "description": "Reflex partial",
+          "type": "ref"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 5,
+    "description": {
+      "unidentified": "<p>A mass of cords</p>",
+      "value": "<p>Inflicts Sap status for 1d6 rounds (DC 14 Will save).</p>\n<p>Aura: moderate enfeebling</p>\n<p>CL: 5th</p>\n<p>Spell Needed: Bio</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 750,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Mass of cords"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!hg8zo8zj624cVIuK",
+  "flags": {}
+}

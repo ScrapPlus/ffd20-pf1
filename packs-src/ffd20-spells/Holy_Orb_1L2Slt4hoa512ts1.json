@@ -1,0 +1,72 @@
+{
+  "_id": "1L2Slt4hoa512ts1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Holy Orb",
+  "system": {
+    "actions": [
+      {
+        "_id": "5lcQWVtq51WhEa9y",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackName": "ranged touch attack",
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d3",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "effect": "one missile of holy",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You fire a small orb of holy energy at the target. You must succeed on a ranged touch attack to hit your target. The orb deals 1d3 points of holy damage.</p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/holy-orb/\">Holy Orb</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "lit",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!1L2Slt4hoa512ts1",
+  "flags": {}
+}

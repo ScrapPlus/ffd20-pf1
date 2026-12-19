@@ -1,0 +1,88 @@
+{
+  "_id": "QzGITb2c6jW2GVs7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/polearms/spear-flared-purple.webp",
+  "name": "Gunlance",
+  "system": {
+    "actions": [
+      {
+        "_id": "02PkpDPQvSxscirt",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 8, @size)",
+              "types": [
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/polearms/spear-flared-purple.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "reach"
+        },
+        "tag": "gunbladeStandard"
+      }
+    ],
+    "description": {
+      "unidentified": "<p>A strange chunk of metal with engravings.</p>",
+      "value": "<p>This gun arm is a long, well-built staff with a large, steel tip on the end. The barrel resides in the tip section, with the trigger mechanism located in the middle of the shaft. When used to fire at range, the shaft is braced onto the wielder's shoulder much like a rifle and the spear is used to help aim at targets. A gunlance deals double damage when used from the back of a charging mount. While mounted, you can wield a gunlance with one hand. This weapon is a combination of spear and rifle, requiring a swift action to reload.</p>"
+    },
+    "hardness": 8,
+    "hp": {
+      "base": 10
+    },
+    "price": 850,
+    "proficient": true,
+    "properties": {
+      "rch": true
+    },
+    "showInQuickbar": false,
+    "unidentified": {
+      "name": "Technological device"
+    },
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "",
+    "weight": {
+      "value": 10
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!QzGITb2c6jW2GVs7",
+  "flags": {}
+}

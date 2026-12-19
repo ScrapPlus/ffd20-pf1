@@ -1,0 +1,60 @@
+{
+  "_id": "c7V90hTehae0DtKe",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Auto-Raise",
+  "system": {
+    "actions": [
+      {
+        "_id": "gyI3bHVHW1TT8NK9",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The creature touched with this spell is imbued with the Reraise status. When the creature with Reraise status dies, a Raise spell goes off immediately. It only lasts for one use.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 7,
+        "Necromancer": 7,
+        "White Mage": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/auto-raise/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!c7V90hTehae0DtKe",
+  "flags": {}
+}

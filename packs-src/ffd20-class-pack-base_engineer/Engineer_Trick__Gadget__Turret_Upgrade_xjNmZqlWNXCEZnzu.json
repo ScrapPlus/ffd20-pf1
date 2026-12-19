@@ -1,0 +1,33 @@
+{
+  "_id": "xjNmZqlWNXCEZnzu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Gadget: Turret Upgrade",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite(s): Engineer 10, Crossbow Turret, Improved Crossbow Turret, Greater Crossbow Turret engineer tricks</p> <p>This upgrades the engineer's crossbow turrets into either a flamethrower turret, a minigun turret, mortar turret, or rocket launcher turret. The engineer chooses which type of turret and may convert any or all of his crossbow turrets into it. Each time this engineer trick is chosen, the engineer can pick a different turret type.</p> <p> </p> <p>Flamethrower Turret: This turret projects a 60-foot-long line of fire, attempting a separate attack roll against each creature within the line. Each attack roll takes a -2 penalty. Effects that grant concealment, such as fog or smoke, or the blur, invisibility, or mirror image spells, do not foil this line attack. If any of the rolls threatens a critical hit, the turret confirms the critical for that roll alone. All affected creatures take 4d6 points of fire damage, and any creature hit by the flaming stream must also succeed at succeed at a DC 20 Reflex save or catch fire, taking an additional 2d6 points of fire damage each round until the flames are extinguished. A burning creature can attempt a new save as a full-round action, and dropping and rolling on the ground grants a +2 bonus on this save. A flamethrower turret with full tanks is capable of unleashing up to 6 charges of ignited oil, to devastating effect. To refill, the engineer will need to purchase a full tank (costing 50 gil). The tanks have hardness 10 and 5 hit points, and if the tank is ruptured in the presence of any adjacent flame (including the device's own gas igniter), a mighty conflagration erupts, the turret takes 6d6 points of fire damage, and all creatures within a 20-foot radius take 3d6 points of fire damage (Reflex DC 20 for half). Any creatures who take damage must succeed at a DC 20 Reflex save or catch on fire. A flamethrower turret has hardness 10 and 35 hit points. Building a flamethrower turret costs 500 gil.</p> <p>Minigun Turret: This turret fires a burst of bullets, attacking all creatures in a line. This line starts from any corner of the turret's space and extends to the limit of the weapon's range or until it strikes a barrier it cannot penetrate. The turret has a range increment of 100 ft. and deals 2d6 points of piercing damage with a critical threat range of 20 / x4. When the minigun turret attacks all creatures in a line, it makes a separate attack roll against each creature in the line. Each creature in the line can only be attacked with one bullet from each burst. Each attack roll takes a -2 penalty to account for recoil. Effects that grant concealment, such as fog or smoke, or the blur, invisibility, or mirror image spells, do not foil the minigun turret's line attack. If any of the attack rolls threaten a critical hit, confirm the critical for that attack roll alone. A single attack from the minigun turret fires 10 bullets and has a capacity of 40. An ammo cartridge costs 40 gil to replace. Reloading a minigun turret takes a full-round action. The minigun turret cannot fire single bullets that target one creature. A minigun turret has hardness 10 and 35 hit points. Building a minigun launcher turret costs 500 gil.</p> <p>Mortar Turret: This turret is an indirect-fire advanced siege firearm, consisting of a heavy steel barrel, a loading mechanism, and a folding bipod stand, and is used to launch explosives to penetrate enemy defensive lines. It has a range of 250 ft. with a minimum range of 50 ft. A mortar turret has a capacity of 6 and reloading the mortar is a full-round action. The engineer loads a grenade-like projectile into the breach of the weapon's steel barrel, along with a blank rifle round that propels the bomb when triggered. The weapon uses indirect fire to lob bombs in slow-moving, high arcs, and the engineer targets a specific square. Mortar turrets can also be fired as direct-fire siege engines. When used for direct fire, it takes a -4 penalty on attack rolls and their range increment is halved, but they do not have a minimum range. After the point of impact is determined, the shell explodes and deals 6d6 points of bludgeoning, piercing, and slashing damage to all creatures in a 30-foot radius (Reflex DC 20 for half). A mortar turret has hardness 10 and 35 hit points; it fires special, finned fragmentation bombs that cost 10 gil each and weigh 4 pounds each. Building a mortar launcher turret costs 500 gil.</p> <p>Rocket Launcher Turret: This turret contains its entire load of rockets and energy charges. The rocket launcher turret has a range increment of 120 ft. Rockets fired from a rocket launcher turret can target a single target or a grid intersection. A creature that takes a direct hit from a rocket cannot attempt a saving throw to reduce the damage taken. When a rocket strikes its target, it explodes in a 30-foot-radius burst that deals 12d6 points of fire and bludgeoning damage to all creatures within that area of effect&mdash;a successful DC 20 Reflex save halves the damage for all but the target. A rocket launcher turret has hardness 10 and 35 hit points; it fires rockets that cost 100 gil each and weigh 8 pounds each. A rocket launcher turret has a capacity of 10 and reloading a rocket launcher turret takes a full-round action. Building a rocket launcher turret costs 1,000 gil.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!xjNmZqlWNXCEZnzu",
+  "flags": {}
+}

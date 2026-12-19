@@ -1,0 +1,331 @@
+{
+  "_id": "ChciAesg1jJXtrbk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith Talent: Cleansing Flames (Su)",
+  "system": {
+    "actions": [
+      {
+        "_id": "tAWi7Ze2ZCLB6SpX",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "special"
+        },
+        "area": "Contiguous area equal to one 10-foot cube per level of the healing spell cast (at least one side of the cube must be adjacent to the cleric's space).",
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d4",
+              "types": [
+                "fire",
+                "Raw Divine"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Level 1 spell",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "description": "Reflex half vs spell DC",
+          "type": "ref"
+        }
+      },
+      {
+        "_id": "jqULYIiNSdn65gPA",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "special"
+        },
+        "area": "Contiguous area equal to one 10-foot cube per level of the healing spell cast (at least one side of the cube must be adjacent to the cleric's space).",
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d4",
+              "types": [
+                "fire",
+                "Raw Divine"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Level 2 spell",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "description": "Reflex half vs spell DC",
+          "type": "ref"
+        }
+      },
+      {
+        "_id": "qZMrJOqgdZT2TIwX",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "special"
+        },
+        "area": "Contiguous area equal to one 10-foot cube per level of the healing spell cast (at least one side of the cube must be adjacent to the cleric's space).",
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d4",
+              "types": [
+                "fire",
+                "Raw Divine"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Level 3 spell",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "description": "Reflex half vs spell DC",
+          "type": "ref"
+        }
+      },
+      {
+        "_id": "uF1OBlw3FmkWX7V1",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "special"
+        },
+        "area": "Contiguous area equal to one 10-foot cube per level of the healing spell cast (at least one side of the cube must be adjacent to the cleric's space).",
+        "damage": {
+          "parts": [
+            {
+              "formula": "4d4",
+              "types": [
+                "fire",
+                "Raw Divine"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Level 4 spell",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "description": "Reflex half vs spell DC",
+          "type": "ref"
+        }
+      },
+      {
+        "_id": "BUc8GHyaict0Nc6K",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "special"
+        },
+        "area": "Contiguous area equal to one 10-foot cube per level of the healing spell cast (at least one side of the cube must be adjacent to the cleric's space).",
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d4",
+              "types": [
+                "fire",
+                "Raw Divine"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Level 5 spell",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "description": "Reflex half vs spell DC",
+          "type": "ref"
+        }
+      },
+      {
+        "_id": "ci5jj04WvWRVQiUX",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "special"
+        },
+        "area": "Contiguous area equal to one 10-foot cube per level of the healing spell cast (at least one side of the cube must be adjacent to the cleric's space).",
+        "damage": {
+          "parts": [
+            {
+              "formula": "6d4",
+              "types": [
+                "fire",
+                "Raw Divine"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Level 6 spell",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "description": "Reflex half vs spell DC",
+          "type": "ref"
+        }
+      },
+      {
+        "_id": "AbiA0xmsN1KZZY8h",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "special"
+        },
+        "area": "Contiguous area equal to one 10-foot cube per level of the healing spell cast (at least one side of the cube must be adjacent to the cleric's space).",
+        "damage": {
+          "parts": [
+            {
+              "formula": "7d4",
+              "types": [
+                "fire",
+                "Raw Divine"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Level 7 spell",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "description": "Reflex half vs spell DC",
+          "type": "ref"
+        }
+      },
+      {
+        "_id": "L4OsHLu3IfbPQGVY",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "special"
+        },
+        "area": "Contiguous area equal to one 10-foot cube per level of the healing spell cast (at least one side of the cube must be adjacent to the cleric's space).",
+        "damage": {
+          "parts": [
+            {
+              "formula": "8d4",
+              "types": [
+                "fire",
+                "Raw Divine"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Level 8 spell",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "description": "Reflex half vs spell DC",
+          "type": "ref"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p><hr><p>Cleansing Flames (Su)</p><p>Cleric 10, Channel Energy class feature, Must worship Phoenix or have Fire or Sun domains</p><p>The cleric becomes a direct conduit for the righteous power of his deity. Whenever the cleric casts a spell that belongs to the healing school that is a lower spell level than the highest spell he can cast, he can unleash a blast of flames as a swift action by expending one use of his channel energy ability. The flames last for 1 round and fill a contiguous area equal to one 10-foot cube per level of the healing spell cast (at least one side of the cube must be adjacent to the cleric's space). The flames deal 1d4 points of damage per spell level. Half of the damage is fire damage, and half is raw divine power not subject to fire resistance or immunity. Any creature in the area can halve the damage with a successful Reflex saving throw against the spell's DC. The cleric can use this ability a number of times per day equal to his Charisma modifier.</p><hr><p>Deduct a channel energy use manually</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "maxFormula": "@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ChciAesg1jJXtrbk",
+  "flags": {}
+}

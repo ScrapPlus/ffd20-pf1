@@ -1,0 +1,79 @@
+{
+  "_id": "1zi6YtxKz3tNE3Wq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/wrist/bracer-simple-wide-leather.webp",
+  "name": "Ruined Bracers",
+  "system": {
+    "actions": [
+      {
+        "_id": "0XfHoVNUzIPNBNOa",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d4+1",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "img": "icons/equipment/wrist/bracer-simple-wide-leather.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Check SR"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "aura": {
+      "school": "nel"
+    },
+    "cl": 1,
+    "description": {
+      "unidentified": "<p>A set of bracers with a set of three holes in the top portion and bottom potions forming a Y that faces to the fist of the wielder.</p>",
+      "value": "<p>Price 1,200 gil; Slot Wrist; CL 1st; Weight 2 lbs; Aura faint non-elemental</p> <h5>DESCRIPTION</h5> <p>A set of magical bracers with a set of three holes in the top portion and bottom potions forming a Y that faces to the fist of the wielder.</p> <h5>EFFECTS</h5> <p>3 times per day, these bracers allow the wearer to cast <a href=\"https://www.finalfantasyd20.com/magic/spells/r/ruin/\">Ruin</a> of CL1 by thrusting their fist forward, no command word required, attacking a single target within 110ft for 1d4+1 points of non-elemental damage. As a full-round action, the user may fire all missiles that are left in the bracers, choosing targets just like the spell.</p> <h5>CONSTRUCTION REQUIREMENTS</h5> <p>Cost 600 gil; Feats <a href=\"https://www.d20pfsrd.com/feats/item-creation-feats/craft-wondrous-item-item-creation/\">Craft Wondrous Item</a>; Spells <a href=\"https://www.finalfantasyd20.com/magic/spells/r/ruin/\">Ruin</a></p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1200,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Leather bracers"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 3
+    },
+    "weight": {
+      "value": 2
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!1zi6YtxKz3tNE3Wq",
+  "flags": {}
+}

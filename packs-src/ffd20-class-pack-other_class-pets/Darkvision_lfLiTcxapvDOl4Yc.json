@@ -1,0 +1,30 @@
+{
+  "_id": "lfLiTcxapvDOl4Yc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Darkvision",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Avatar"
+      ]
+    },
+    "description": {
+      "value": "<p>The avatar has darkvision out to a range of 60 feet.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!lfLiTcxapvDOl4Yc",
+  "flags": {}
+}

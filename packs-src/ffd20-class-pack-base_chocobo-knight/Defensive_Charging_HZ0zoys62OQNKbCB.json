@@ -1,0 +1,33 @@
+{
+  "_id": "HZ0zoys62OQNKbCB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Defensive Charging",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 14th level, whenever a mounted chocobo knight charges a foe, his movement does not provoke attacks of opportunity, for either him or his mount.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Mount"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!HZ0zoys62OQNKbCB",
+  "flags": {}
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "Ve5DTSPVA2IM152E",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Feast of Blood",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 14, Bloody Fist rage power</p> <p> </p> <p>After successfully ripping out a creature's vital organ, the berserker may eat the organ within 1 minute of extracting it as a full-round action that provokes attacks of opportunity. Once the organ is consumed, the berserker recovers a number of hit points equal to the Hit Dice of the organ's owner. In addition, the berserker gains any elemental immunities or resistances the victim had, though the effectiveness of these resistances is halved. This elemental resistance lasts for a number of rounds equal to half the Hit Dice of the creature whose organ was consumed.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Ve5DTSPVA2IM152E",
+  "flags": {}
+}

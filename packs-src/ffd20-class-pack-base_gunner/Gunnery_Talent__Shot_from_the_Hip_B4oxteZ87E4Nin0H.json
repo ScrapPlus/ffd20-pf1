@@ -1,0 +1,34 @@
+{
+  "_id": "B4oxteZ87E4Nin0H",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gunnery Talent: Shot from the Hip",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>A gunner may now make a ranged disarm combat maneuver against her opponent as long as she is within the first range increment of the gunner's firearm. The gunner does provoke an attack of opportunity unless the gunner has acquired the Improved Disarm feat.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Gunnery Talent",
+      "Disarm"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!B4oxteZ87E4Nin0H",
+  "flags": {}
+}

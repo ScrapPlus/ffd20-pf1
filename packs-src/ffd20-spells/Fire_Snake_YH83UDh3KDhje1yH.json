@@ -1,0 +1,72 @@
+{
+  "_id": "YH83UDh3KDhje1yH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Fire Snake",
+  "system": {
+    "actions": [
+      {
+        "_id": "wOJiHB8JSc6F2hya",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "see text",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d6",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You create a sinuous line of flames that you may shape as desired. The fire snake affects one 5-foot square per caster level, and each square must be adjacent to the previous square, starting with you. The fire snake may not extend beyond its maximum range. Creatures in the path of the fire snake take 1d6 points of fire damage per caster level (maximum 15d6).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/fire-snake/\">Fire Snake</a></p>"
+    },
+    "descriptors": [
+      "fire"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 5,
+        "Geomancer": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!YH83UDh3KDhje1yH",
+  "flags": {}
+}

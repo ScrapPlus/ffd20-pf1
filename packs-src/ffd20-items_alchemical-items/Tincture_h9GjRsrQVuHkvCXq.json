@@ -1,0 +1,81 @@
+{
+  "_id": "h9GjRsrQVuHkvCXq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Potions/Alchemy_25_stamina_potion.png",
+  "name": "Tincture",
+  "system": {
+    "actions": [
+      {
+        "_id": "H3xM63P7H3R4abpo",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/Potions/Alchemy_25_stamina_potion.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Cures 1 magical negative status effect of 6th level or lower."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "personal",
+          "value": "10"
+        },
+        "tag": "antidote",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 13,
+    "description": {
+      "unidentified": "<p>A small vial filled with purple fluid, it seems to cling to the sides with a thickness like honey.</p>",
+      "value": "<p>Cures 1 magical negative status effect of 6th level or lower.</p>\n<p>Aura: strong healing</p>\n<p>CL: 13th</p>\n<p>Spell Needed: Esuna, Greater</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 4550,
+    "subType": "alchIngested",
+    "unidentified": {
+      "name": "Unknown Potion"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!h9GjRsrQVuHkvCXq",
+  "flags": {}
+}

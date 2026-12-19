@@ -1,0 +1,44 @@
+{
+  "_id": "TqV7cBAqR4NsaSvD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Danger Sense",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Thief"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "ref",
+        "text": "+[[floor([@classes.thief.level]/3)]] bonus on Reflex saves to avoid traps"
+      },
+      {
+        "target": "ac",
+        "text": "+[[floor([@classes.thief.level]/3)]] dodge bonus to AC against attacks made by traps"
+      },
+      {
+        "target": "skill.per",
+        "text": "+[[floor([@classes.thief.level]/3)]] bonus on Perception checks to avoid being surprised by a foe"
+      }
+    ],
+    "description": {
+      "value": "<p>At 3rd level, a thief gains a +1 bonus on Reflex saves to avoid traps and a +1 dodge bonus to AC against attacks made by traps. In addition, she gains a +1 bonus on Perception checks to avoid being surprised by a foe. These bonuses increase by 1 every three thief levels thereafter (to a maximum of +6 at 18th level). This ability counts as trap sense for the purpose of any feat or class prerequisite. The bonuses gained from this ability stack with those gained from trap sense (from another class).</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!TqV7cBAqR4NsaSvD",
+  "flags": {}
+}

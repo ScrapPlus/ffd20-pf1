@@ -1,0 +1,66 @@
+{
+  "_id": "xQL9i1vzIjExS7BA",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Photosynthesis",
+  "system": {
+    "actions": [
+      {
+        "_id": "XcJ2Q1VuRNPYDXEE",
+        "actionType": "heal",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes (D)"
+        },
+        "effect": "Fast Healing 1",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "15"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Mandragora, a small plant-like humanoid that bestows Fast Healing 1 upon your allies.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/photosynthesis-2/\">Photosynthesis</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!xQL9i1vzIjExS7BA",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "heal",
+        "enc"
+      ]
+    }
+  }
+}

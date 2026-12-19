@@ -1,0 +1,56 @@
+{
+  "_id": "8K38DPI7OSfYsOCw",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent, Adv: Transfer Spell*",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "dsiVHMrKB5pz5Es2",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "special"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p>The necromancer can cast some spells with a range of \"personal\" and a target of \"you\" as if they had a range of \"touch\" and a target of \"1 willing creature.\" Only spells that do not increase the target's attack bonus or armor class and have a duration longer than 1 round may be cast in this way. The necromancer can only use this talent on spells with a spell level no greater than half of the highest level spell the necromancer knows. The necromancer may use this ability a total number of times per day equal to 3 + his Charisma modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!8K38DPI7OSfYsOCw",
+  "flags": {}
+}

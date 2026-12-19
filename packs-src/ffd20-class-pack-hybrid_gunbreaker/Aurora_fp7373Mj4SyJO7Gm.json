@@ -1,0 +1,74 @@
+{
+  "_id": "fp7373Mj4SyJO7Gm",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Aurora",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "In5BWFkZcRs9hvgt",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "@abilities.wis.mod"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "+1 AC, Fast Healing 1 for a number of rounds."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "seeText",
+          "value": "15"
+        },
+        "tag": "aurora",
+        "target": {
+          "value": "Self"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>Also at 1st level, as a swift action, the gunbreaker can expose his magical energy around him to heal and protect him. He gains fast healing 1 and a +1 deflection bonus to AC. These bonuses increase by 1/+1 at 4th level and every three gunbreaker levels thereafter. This ability lasts for a number of rounds equal to his Wisdom modifier and can be used a number of times per day equal to his 3 + his Wisdom modifier.</p> <p>At 7th level, the gunbreaker's aurora ability can be used on an ally he can see within 15 feet. Only one instance of this ability can be up at any given time. If another aurora is cast on another target, the first instance ends. In addition, he can spend two uses of the ability to instead heal himself or an ally within 15 feet equal to four times the gunbreaker's Wisdom modifier.</p> <p>At 13th level, the gunbreaker can spend three uses of Aurora to make it become an aura around himself or an ally. When used on himself or an ally within 30 feet this way, it explodes in a 15-ft.-aura around the target, granting allies within the aura half of the fast healing and AC bonus (rounded down). Only one instance of this aura can be active at any given time. The first instance ends upon using this ability again ends any other ongoing aurora effect and vice versa.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Recovery"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!fp7373Mj4SyJO7Gm",
+  "flags": {}
+}

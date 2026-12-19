@@ -1,0 +1,88 @@
+{
+  "_id": "sDbcoMYgpbNKE8sl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/sundries/gaming/playing-cards-grey.webp",
+  "name": "Throwing Cards",
+  "system": {
+    "actions": [
+      {
+        "_id": "HRlw53VjCaeMURIY",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 4, @size)",
+              "types": [
+                "piercing",
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/sundries/gaming/playing-cards-grey.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee",
+          "value": "20"
+        }
+      }
+    ],
+    "description": {
+      "unidentified": "<p>A deck of cards that are resistant to tearing.</p>",
+      "value": "<p>A deck of steel durable playing cards that do not break due to normal use and can be used as weapons.</p> <p> </p> <p>Weapon details found on the <a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/\">Gambler</a> page</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 5,
+    "proficient": true,
+    "properties": {
+      "thr": true
+    },
+    "showInQuickbar": false,
+    "subType": "exotic",
+    "unidentified": {
+      "name": "A deck of cards"
+    },
+    "uses": {
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!sDbcoMYgpbNKE8sl",
+  "flags": {}
+}

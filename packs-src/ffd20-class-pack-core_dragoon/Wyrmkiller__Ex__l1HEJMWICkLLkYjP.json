@@ -1,0 +1,39 @@
+{
+  "_id": "l1HEJMWICkLLkYjP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Wyrmkiller (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "skill.kar",
+        "text": "+[[@classes.dragoon.level]] to all Arcana checks verse dragons or anything with the dragon subtype"
+      },
+      {
+        "target": "meleeWeapon",
+        "text": "the dragoon maximizes all Deadly Lancer damage dice versus dragons or creatures with the dragon subtype"
+      }
+    ],
+    "description": {
+      "value": "<h3>Wyrmkiller (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 6th level a dragoon becomes an expert in dragon lore and fighting dragons. He may attempt Knowledge: Arcana skill checks untrained when dealing with dragons or creatures of the dragon subtype. The dragoon also receives a bonus to Knowledge: Arcana skill checks equal to his dragoon level when dealing with dragons or creatures with the dragon subtype.</p><p>Additionally, the dragoon maximizes all Deadly Lancer damage dice versus dragons or creatures with the dragon subtype.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!l1HEJMWICkLLkYjP",
+  "flags": {}
+}

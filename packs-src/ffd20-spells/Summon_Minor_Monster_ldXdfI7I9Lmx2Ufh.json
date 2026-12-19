@@ -1,0 +1,44 @@
+{
+  "_id": "ldXdfI7I9Lmx2Ufh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Summon Minor Monster",
+  "system": {
+    "actions": [
+      {
+        "_id": "nyqe6l4xoRoN6VL0",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use"
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions as summon monster I, except you can summon 1d3 Tiny or smaller animals, such as bats, lizards, monkeys, rats, ravens, toads, or weasels. The summoned animals must all be the same type of creature. As with animals summoned with summon monster I, you may apply one alignment-appropriate template to these animals.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-minor-monster/\">Summon Minor Monster</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ldXdfI7I9Lmx2Ufh",
+  "flags": {}
+}

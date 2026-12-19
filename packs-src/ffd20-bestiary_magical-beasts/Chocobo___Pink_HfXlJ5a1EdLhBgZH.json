@@ -1,0 +1,696 @@
+{
+  "_id": "HfXlJ5a1EdLhBgZH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/chocobo/Company_Chocobo_Mount_Pink.png",
+  "items": [
+    {
+      "_id": "7HdAXiAeUaw7ANsx",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/chocobo/Company_Chocobo_Mount_Pink.png",
+      "name": "Mount - Race - Pink Chocobo",
+      "system": {
+        "changes": [
+          {
+            "_id": "di7titwh",
+            "formula": "8",
+            "target": "str",
+            "type": "racial"
+          },
+          {
+            "_id": "eddmmljh",
+            "formula": "4",
+            "target": "dex",
+            "type": "racial"
+          },
+          {
+            "_id": "pyouzuvo",
+            "formula": "5",
+            "target": "con",
+            "type": "racial"
+          },
+          {
+            "_id": "th1th0z0",
+            "formula": "-8",
+            "target": "int",
+            "type": "racial"
+          },
+          {
+            "_id": "9pzkxyod",
+            "formula": "4",
+            "target": "wis",
+            "type": "racial"
+          },
+          {
+            "_id": "gd04rx0v",
+            "formula": "-4",
+            "target": "cha",
+            "type": "racial"
+          },
+          {
+            "_id": "4ec2vqci",
+            "formula": "2",
+            "target": "nac",
+            "type": "racial"
+          },
+          {
+            "_id": "kfb5pcgy",
+            "formula": "30",
+            "target": "landSpeed",
+            "type": "racial"
+          },
+          {
+            "_id": "bzks4c2a",
+            "formula": "3",
+            "target": "skill.acr",
+            "type": "racial"
+          },
+          {
+            "_id": "oylvczdc",
+            "formula": "3",
+            "target": "skill.per",
+            "type": "racial"
+          }
+        ],
+        "creatureSubtypes": [
+          "avian"
+        ],
+        "creatureTypes": [
+          "magicalBeast"
+        ],
+        "description": {
+          "value": "<p>The pink-plumed chocobo that can mend wounds. The pink chocobo is very common in the plains or through breeding.</p> <h5>STARTING STATISTICS</h5> <p>Size: Large; Speed: 60 ft.; AC: +2 natural armor; Attack: bite (1d8), claw (1d6); Ability Scores: Str 18, Dex 14, Con 15, Int 2, Wis 14, Cha 6; Special Qualities: darkvision 60 ft, scent, Low-light vision</p> <h5>SPECIAL ABILITIES</h5> <h3>Choco Cure (Su)</h3> <p>1/day, a pink chocobo can bestow healing on itself or an ally within 30 feet for 3d6+4 points of damage. Blue mages may learn this ability as a 2nd level spell (Knowledge: Arcana DC 19).</p>"
+        },
+        "flags": {
+          "dictionary": {
+            "Size": "Large"
+          }
+        }
+      },
+      "type": "race",
+      "effects": [],
+      "_key": "!actors.items!HfXlJ5a1EdLhBgZH.7HdAXiAeUaw7ANsx",
+      "flags": {}
+    },
+    {
+      "_id": "JArbX3PUwdsyNIDk",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/green_13.jpg",
+      "name": "Magical Beast",
+      "system": {
+        "bab": "high",
+        "classSkills": {
+          "acr": true,
+          "clm": true,
+          "fly": true,
+          "per": true,
+          "ste": true,
+          "swm": true
+        },
+        "description": {
+          "value": "<p>Magical beasts are similar to animals but can have <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> scores higher than 2 (in which case the magical beast knows at least one language, but can't necessarily speak). Magical beasts usually have supernatural or extraordinary abilities, but are sometimes merely bizarre in appearance or habits.</p> <h2>Features</h2> <p>A magical beast has the following features.</p> <ul> <li>d10 Hit Die.</li> <li>Base attack bonus equal to total Hit Dice (fast progression).</li> <li>Good <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> and <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Reflex\">Reflex</a> saves.</li> <li>Skill points equal to 2 + Int modifier (minimum 1) per Hit Die. The following are class skills for magical beasts: <a href=\"https://www.d20pfsrd.com/skills/acrobatics\">Acrobatics</a>, <a href=\"https://www.d20pfsrd.com/skills/climb\">Climb</a>, <a href=\"https://www.d20pfsrd.com/skills/fly\">Fly</a>, <a href=\"https://www.d20pfsrd.com/skills/perception\">Perception</a>, <a href=\"https://www.d20pfsrd.com/skills/stealth\">Stealth</a>, <a href=\"https://www.d20pfsrd.com/skills/swim\">Swim</a>.</li> </ul> <h2>Traits</h2> <p>A magical beast possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li><a href=\"https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Darkvision\">Darkvision</a> 60 feet.</li> <li><a href=\"https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Low-Light-Vision\">Low-light vision</a>.</li> <li>Proficient with its natural weapons only.</li> <li>Proficient with no armor.</li> <li>Magical beasts breathe, eat, and sleep.</li> </ul>"
+        },
+        "hd": 10,
+        "hp": 0,
+        "level": 3,
+        "savingThrows": {
+          "fort": {
+            "value": "high"
+          },
+          "ref": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 2,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!HfXlJ5a1EdLhBgZH.JArbX3PUwdsyNIDk",
+      "flags": {
+        "ffd20-pf1": {
+          "mp": {
+            "auto": "no"
+          }
+        }
+      }
+    },
+    {
+      "_id": "z77GcyvFLxXOWCMa",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/01_Orders/01/healer_stance.png",
+      "name": "Choco Cure",
+      "system": {
+        "abilityType": "su",
+        "actions": [
+          {
+            "_id": "T6FFwPwoyJpnsWnl",
+            "actionType": "heal",
+            "activation": {
+              "type": "standard"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "3d6+4",
+                  "types": [
+                    "Healing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/01_Orders/01/healer_stance.png",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "personal",
+              "units": "ft",
+              "value": "30"
+            },
+            "tag": "chocoCure",
+            "target": {
+              "value": "itself or an ally"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Bestows healing on itself or an ally within 30 feet for 3d6+4 points of damage. Blue mages may learn this ability as a 2nd level spell (Knowledge: Arcana DC 19).</p>"
+        },
+        "showInQuickbar": true,
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "per": "day",
+          "value": 1
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!HfXlJ5a1EdLhBgZH.z77GcyvFLxXOWCMa",
+      "flags": {}
+    },
+    {
+      "_id": "SKTapneByYum30sx",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/01_Orders/01/free_stance.png",
+      "name": "Chocobo Bite",
+      "system": {
+        "actions": [
+          {
+            "_id": "w3E0dr9bmRpjpOl3",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d8",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/01_Orders/01/free_stance.png",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "tag": "chocoboBite"
+          }
+        ],
+        "description": {
+          "value": "<p>The peck of a chocobo</p>"
+        },
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!HfXlJ5a1EdLhBgZH.SKTapneByYum30sx",
+      "flags": {}
+    },
+    {
+      "_id": "bD6t41rvdBSJXNn4",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/01_Orders/01/free_stance.png",
+      "name": "Chocobo Talons",
+      "system": {
+        "actions": [
+          {
+            "_id": "etRJZp77L9e2vPDx",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 0.5
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "attackName": "Left Talon",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6",
+                  "types": [
+                    "slashing"
+                  ]
+                }
+              ]
+            },
+            "extraAttacks": {
+              "manual": [
+                {
+                  "name": "Right Talon"
+                }
+              ],
+              "type": "custom"
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/01_Orders/01/free_stance.png",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "tag": "chocoboClaw"
+          }
+        ],
+        "description": {
+          "value": "<p>The claw of a chocobo</p>"
+        },
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!HfXlJ5a1EdLhBgZH.bD6t41rvdBSJXNn4",
+      "flags": {}
+    },
+    {
+      "_id": "ao4cc6DVzTmPhdH5",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/endurance.png",
+      "name": "Endurance",
+      "system": {
+        "description": {
+          "value": "<em>Harsh conditions or long exertions do not easily tire you.</em><br/><br/><b>Benefits</b><br/>You gain a +4 bonus on the following checks and saves: Swim checks made to resist nonlethal damage from exhaustion; Constitution checks made to continue running; Constitution checks made to avoid nonlethal damage from a forced march; Constitution checks made to hold your breath; Constitution checks made to avoid nonlethal damage from starvation or thirst; Fortitude saves made to avoid nonlethal damage from hot or cold environments; and Fortitude saves made to resist damage from suffocation.<br/><br/>You may sleep in light or medium armor without becoming fatigued.<br/><br/><b>Normal</b><br/>A character without this feat who sleeps in medium or heavier armor is fatigued the next day."
+        },
+        "tags": [
+          "PFS",
+          "General"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!HfXlJ5a1EdLhBgZH.ao4cc6DVzTmPhdH5",
+      "flags": {}
+    },
+    {
+      "_id": "WzwMRWqQTBWn7Fpr",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/run.jpg",
+      "name": "Run",
+      "system": {
+        "description": {
+          "value": "                <i>You are swift of foot.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> When running, you move five times your normal speed (if wearing medium, light, or no armor and carrying no more than a medium load) or four times your speed (if wearing heavy armor or carrying a heavy load). If you make a jump after a running start (see the Acrobatics skill description), you gain a +4 bonus on your Acrobatics check. While running, you retain your Dexterity bonus to your Armor Class.</p></p>\n            <br />\n                <p><b>Normal</b></p>\n                <p><p> You move four times your speed while running (if wearing medium, light, or no armor and carrying no more than a medium load) or three times your speed (if wearing heavy armor or carrying a heavy load), and you lose your Dexterity bonus to AC.</p></p>"
+        },
+        "tags": [
+          "General",
+          "Movement"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!HfXlJ5a1EdLhBgZH.WzwMRWqQTBWn7Fpr",
+      "flags": {}
+    }
+  ],
+  "name": "Chocobo - Pink",
+  "prototypeToken": {
+    "disposition": 0,
+    "height": 2,
+    "sight": {
+      "enabled": true
+    },
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/chocobo/Company_Chocobo_Mount_Pink.png"
+    },
+    "width": 2
+  },
+  "system": {
+    "attributes": {
+      "quadruped": false,
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Primary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "secondary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared"
+          },
+          "tertiary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          }
+        }
+      }
+    },
+    "details": {
+      "biography": {
+        "value": "<p>A bird-like creature with a pleasant temperament. Its choco cure can mend the wounds of its allies. The yellow chocobo can be found almost anywhere and are the most common bred type.</p>"
+      },
+      "cr": {
+        "base": 2
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "mod": 0,
+        "rank": 3,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "senses": {
+        "custom": "Darkvision 60 ft., low-light vision scent",
+        "ll": {
+          "enabled": true
+        }
+      },
+      "size": "lg"
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!HfXlJ5a1EdLhBgZH",
+  "flags": {}
+}

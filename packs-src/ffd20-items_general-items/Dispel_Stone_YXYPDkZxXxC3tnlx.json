@@ -1,0 +1,40 @@
+{
+  "_id": "YXYPDkZxXxC3tnlx",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/treasure/token-runed-mem-red.webp",
+  "name": "Dispel Stone",
+  "system": {
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 10,
+    "description": {
+      "unidentified": "<p>A small stone, around 2 inches in diameter. There is a single magical rune on its surface, with a very faintly pulsing glow. </p> <p> </p>",
+      "value": "<p>Price 1,500 gil; Slot -; CL 10th; Weight 2 lbs; Aura moderate enfeebling</p> <p> </p> <p>DESCRIPTION</p> <p>A small stone, around 2 inches in diameter, that has a pulsing energy to it. There is a single magical rune on its surface, glowing very faintly. There is a protective spell surrounding the rock, making sure it does not activate prematurely and dispel the users' items.</p> <p> </p> <p>EFFECTS</p> <p>As a standard action, this stone can be activated with a command word and thrown as a ranged touch attack. If successful, the creature or object struck by the stone is subject to the targeted version of dispel (1d20+10) against a random magical effect on the target. If the target has several magical effects, this dispel will continue to cycle through until it dispels 1 effect. If it dispels an effect, fails to do so, or misses the target, it will become inert.</p> <p> </p> <p>CONSTRUCTION REQUIREMENTS</p> <p>Cost 750 gil; Feats Craft Wondrous Item; Spells Dispel; Components 3 MP;</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1500,
+    "proficient": true,
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Odd stone"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 2
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!YXYPDkZxXxC3tnlx",
+  "flags": {}
+}

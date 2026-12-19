@@ -1,0 +1,30 @@
+{
+  "_id": "hxfhArZ57pJqZuCG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Clear Mind",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>At 5th level, a bard can regain his MP quicker. The bard must be relaxed and must be free from overt distractions, such as combat raging nearby or other loud noises. For example, he could be riding in the back of a carriage and benefit from this ability. The bard does not gain this recovery if he is asleep or unconscious. The bard regains 1 MP per hour. This increases by 1 for every five bard levels after 5th.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!hxfhArZ57pJqZuCG",
+  "flags": {}
+}

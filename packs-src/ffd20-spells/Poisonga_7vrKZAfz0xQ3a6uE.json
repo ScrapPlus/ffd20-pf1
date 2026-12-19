@@ -1,0 +1,75 @@
+{
+  "_id": "7vrKZAfz0xQ3a6uE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Poisonga",
+  "system": {
+    "actions": [
+      {
+        "_id": "ymYTfqThTchv9UzI",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6 + @ablMod",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature/two levels (maximum of 5)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like Poison, except it affects one creature per two levels (maximum of 5) within 30 feet of each other.</p> <p> </p> <p>The target of this spell receives the Poison status effect. The target takes 1d6 points of non-elemental damage + your casting modifier (Intelligence or Charisma) per round.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/river-of-wind/\">Poisonga</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/poison/\">Poison</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 4,
+        "Necromancer": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!7vrKZAfz0xQ3a6uE",
+  "flags": {}
+}

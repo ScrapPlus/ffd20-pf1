@@ -1,0 +1,67 @@
+{
+  "_id": "ZI0N4sEsphp5aewV",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Temporal Jolt",
+  "system": {
+    "actions": [
+      {
+        "_id": "uSrjwadC1ndwWrrN",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(10, floor(@cl / 2)))d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "effect": "ray",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "100 + (10 * @cl)",
+          "type": "ray"
+        },
+        "name": "Use"
+      }
+    ],
+    "description": {
+      "value": "<p>A colorless beam streaks toward your target, violently throwing the target back and forth in time, aging natural materials and damaging the brittle remains. The ray requires a ranged touch attack to hit and deals 1d6 points of non-elemental damage per 2 caster levels (maximum 10d6). In addition, the beam speeds the decay or corrosion of nonmagical items, aging them hundreds of years in a single moment. Nonmagical armor worn by an affected target permanently loses 1d6 points of Armor Class (to the maximum amount of protection the armor offered) and nonmagical weapons and items being held are instantly destroyed (items in backpacks, pouches, and other containers are unaffected). Armor that has its armor bonus reduced to 0 is destroyed. Magic items are unaffected by this spell.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/temporal-jolt/\">Temporal Jolt</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ZI0N4sEsphp5aewV",
+  "flags": {}
+}

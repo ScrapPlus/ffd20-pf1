@@ -1,0 +1,58 @@
+{
+  "_id": "YfKqmQsFikzYYZHM",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ESpqdWEkW4HH9cSb",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/maim_and_mend.png",
+  "name": "Light Arts/Dark Arts",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "3VnBQaRJLHkxC0pZ",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "lightArtsdarkArts"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Scholar"
+      ]
+    },
+    "description": {
+      "instructions": "<p>This raw ability does NOT play nice with this system. Much of this will need to be programmed or shifted manually.</p><p>The buffs provided are to remind you what is shifted, and do not change anything on their own.</p>",
+      "value": "<h3 id=\"light-arts-dark-arts\">Light Arts/Dark Arts (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>Starting at 1st level, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, a scholar can activate or deactivate the Light Arts or Dark Arts. She may only use Light Arts or Dark Arts abilities while in the Light/Dark Arts. While in either Light/Dark Arts, she gains the bonuses as dictated in the \"Bonuses\" column of the following table, but she also has penalties when casting spells associated with the opposite art. The bonus/penalty from this ability applies only to spells that she casts as a scholar, not to those she might have by virtue of levels in another class. This is indicated in the \"Penalties\" column of the following table:</p><h2 id=\"table-light-arts-dark-arts-bonuses\" class=\"tablepress-table-name tablepress-table-name-id-258\">Table: Light Arts/Dark Arts Bonuses</h2><table id=\"tablepress-258\" class=\"tablepress tablepress-id-258 normal\" aria-labelledby=\"tablepress-258-name\"><thead><tr class=\"row-1\"><th class=\"column-1\">Current Form</th><th class=\"column-2\">Bonuses</th><th class=\"column-3\">Penalties</th></tr></thead><tbody><tr class=\"row-2\"><td class=\"column-1\">Light Arts</td><td class=\"column-2\"><p>All white magic spells are increased by 1 extra die of the appropriate type.<br /><br />All white magic spells with variable durations are increased by 1 + 1 per four scholar levels after 1st.<br /><br />All white magic spells' caster level are increased by 1 + 1 per four scholar levels after 1st.<br /><br />The save DC for all white magic spells is increased by 1 + 1 per four scholar levels after 1st.<br /><br />The caster level checks made to overcome a creature's spell resistance is increased by 1 + 1 per four scholar levels after 1st for white magic spells.</p></td><td class=\"column-3\"><p>All black magic spells are decreased by 1 die of the appropriate type to a minimum of 1. If there is only 1 die, then it is subject to a -1 penalty - 1 per four scholar levels after 1st on damage.<br /><br />All black magic spells with variable durations are decreased by 1 + 1 per four scholar levels after 1st to a minimum of 1.<br /><br />All black magic spells' caster level are decreased by 1 + 1 per four scholar levels after 1st.<br /><br />The save DC for all black magic spells is decreased by 1 + 1 per four scholar levels after 1st.<br /><br />The caster level checks made to overcome a creature's spell resistance is decreased by 1 + 1 per four scholar levels after 1st for black magic spells.</p></td></tr><tr class=\"row-3\"><td class=\"column-1\">Dark Arts</td><td class=\"column-2\"><p>All black magic spells are increased by 1 extra die of the appropriate type.<br /><br />All black magic spells with variable durations are increased by 1 + 1 per four scholar levels after 1st.<br /><br />All black magic spells' caster level are increased by 1 + 1 per four scholar levels after 1st.<br /><br />The save DC for all black magic spells is increased by 1 + 1 per four scholar levels after 1st.<br /><br />The caster level checks made to overcome a creature's spell resistance is increased by 1 + 1 per four scholar levels after 1st for black magic spells.</p></td><td class=\"column-3\"><p>All white magic spells are decreased by 1 die of the appropriate type to a minimum of 1. If there is only 1 die, then it is subject to a -1 penalty - 1 per four scholar levels after 1st on healing.<br /><br />All white magic spells with variable durations are decreased by 1 + 1 per four scholar levels after 1st to a minimum of 1.<br /><br />All white magic spells' caster level are decreased by 1 + 1 per four scholar levels after 1st.<br /><br />The save DC for all white magic spells is decreased by 1 + 1 per four scholar levels after 1st.<br /><br />The caster level checks made to overcome a creature's spell resistance is decreased by 1 + 1 per four scholar levels after 1st for white magic spells.</p></td></tr></tbody></table><p>At 7th level, a scholar can switch between Light Arts and Dark Arts as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a> instead of a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>. At 13th level, a scholar can switch between Light Arts and Dark Arts as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>.</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.33ZwJZTSe5AQxt2r]{Light Arts}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.YpcA1zA2OrCpn2hf]{Dark Arts}</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!YfKqmQsFikzYYZHM",
+  "flags": {}
+}

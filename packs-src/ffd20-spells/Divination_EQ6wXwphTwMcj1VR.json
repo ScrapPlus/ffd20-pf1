@@ -1,0 +1,56 @@
+{
+  "_id": "EQ6wXwphTwMcj1VR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Divination",
+  "system": {
+    "actions": [
+      {
+        "_id": "4FyHA5gkap9w4dw5",
+        "activation": {
+          "cost": 10,
+          "type": "minute"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Similar to augury but more powerful, a divination spell can provide you with a useful piece of advice in reply to a question concerning a specific goal, event, or activity that is to occur within 1 week. The advice granted by the spell can be as simple as a short phrase, or it might take the form of a cryptic rhyme or omen. If your party doesn't act on the information, the conditions may change so that the information is no longer useful. The base chance for a correct divination is 70% + 1% per caster level, to a maximum of 90%. If the die roll fails, you know the spell failed, unless specific magic yielding false information is at work. As with augury, multiple divinations about the same topic by the same caster use the same dice result as the first divination spell and yield the same answer each time.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/divination/\">Divination</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!EQ6wXwphTwMcj1VR",
+  "flags": {}
+}

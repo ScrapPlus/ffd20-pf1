@@ -1,0 +1,49 @@
+{
+  "_id": "FQoVfbqM5mCwVJnp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/treasure/broach-jewel-gold-blue.webp",
+  "name": "Gold Hairpin",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "1gm5n7sw",
+        "formula": "50",
+        "target": "mmp",
+        "type": "untyped"
+      }
+    ],
+    "cl": 18,
+    "description": {
+      "unidentified": "<p>A golden hairpin that has inlays of gems and other metals.</p>",
+      "value": "<p>This hairpin grants a +50 MP to the wearer's maximum MP pool.</p>\n<p>Aura: strong enhancing</p>\n<p>CL 18th</p>\n<p>Spell Needed: Restora</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 250000,
+    "proficient": true,
+    "slot": "head",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Hairpin"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!FQoVfbqM5mCwVJnp",
+  "flags": {}
+}

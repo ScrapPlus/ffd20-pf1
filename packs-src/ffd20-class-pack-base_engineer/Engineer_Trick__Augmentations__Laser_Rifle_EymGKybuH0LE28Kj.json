@@ -1,0 +1,33 @@
+{
+  "_id": "EymGKybuH0LE28Kj",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Augmentations: Laser Rifle",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite(s): Engineer 4</p> <p>The automaton's eye gains an integrated laser rifle with a range increment of 250 feet. It deals 2d10 points of fire damage as a ranged touch attack with a critical range of 20 / x2. The automaton treats this weapon as a natural attack and not a manufactured weapon attack, and cannot make an iterative attack with this weapons. The Laser Rifle can still be targeted by effects that target manufactured weapons (such as magic weapon spells or sunder attempts), but as a general rule cannot be harvested for use outside of the automaton's body once the automaton is destroyed. The automaton is proficient with its Laser Rifle and does not provoke attacks of opportunity when fired in melee combat.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!EymGKybuH0LE28Kj",
+  "flags": {}
+}

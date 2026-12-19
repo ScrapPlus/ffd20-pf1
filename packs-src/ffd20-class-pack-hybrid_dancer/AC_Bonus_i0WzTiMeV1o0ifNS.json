@@ -1,0 +1,53 @@
+{
+  "_id": "i0WzTiMeV1o0ifNS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "AC Bonus",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "3tsigyzf",
+        "formula": "@abilities.cha.mod",
+        "target": "ac",
+        "type": "untyped"
+      },
+      {
+        "_id": "2rkwvv6c",
+        "formula": "@abilities.cha.mod",
+        "target": "cmd",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "The character also gains +[[floor(@classes.dancer.level/5)]] AC while not Encumbered, not armored (dancing scarves are exempt from this) or using shields, not under loads greater than light, not immobilized, nor helpless."
+      }
+    ],
+    "description": {
+      "value": "<p>When unarmored and unencumbered, the dancer adds her Charisma bonus (if any) to her AC and her CMD. She uses the captivating and confusing movements of the battle dance to evade her foes' attacks. If the dancer gains an attribute bonus to her AC or CMD from some other source, it does not stack. In addition, a dancer gains a +1 bonus to AC and CMD at 5th level. This bonus increases by 1 for every five dancer levels thereafter (+2 at 10th, +3 at 15th, and +4 at 20th level). This bonus reflects the dancer's intense training in unarmed and unarmored combat. These bonuses to AC apply even against touch attacks or when the dancer is flat-footed. She loses these bonuses when she is immobilized or helpless, when she wears armor (<a href=\"https://www.d20pfsrd.com/equipment/armor/dancing-scarves/\">dancing scarves</a> are exempt from this), when she carries a shield, or when she carries a medium or heavy load.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Passive"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!i0WzTiMeV1o0ifNS",
+  "flags": {}
+}

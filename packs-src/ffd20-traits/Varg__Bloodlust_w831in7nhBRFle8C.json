@@ -1,0 +1,52 @@
+{
+  "_id": "w831in7nhBRFle8C",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Varg: Bloodlust",
+  "system": {
+    "actions": [
+      {
+        "_id": "cHFDMunpppdA0Fkm",
+        "activation": {
+          "type": "immediate"
+        },
+        "description": "<p>Once per day, when you deal damage to a foe with a natural attack, you may gain 1d6 temporary hit points as an immediate action. These temporary hit points last for 1 minute.</p>",
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You thrill at any excuse for violence. Although you might have learned to focus or suppress this urge, it still gives you energy in a fight.</p><h1>BENEFIT</h1><p>Once per day, when you deal damage to a foe with a natural attack, you may gain 1d6 temporary hit points as an immediate action. These temporary hit points last for 1 minute.</p><hr><p><a href=\"https://www.finalfantasyd20.com/traits/race-traits/bloodlust-varg/\">Link to Trait on FFd20</a>This version updated on 09/12/2023</p>"
+    },
+    "subType": "trait",
+    "tags": [
+      "Varg"
+    ],
+    "traitType": "race",
+    "uses": {
+      "maxFormula": "1",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!w831in7nhBRFle8C",
+  "flags": {}
+}

@@ -1,0 +1,73 @@
+{
+  "_id": "Zstk1E0vgaQtw6bc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/minor_arcana.png",
+  "name": "Star Globe",
+  "system": {
+    "actions": [
+      {
+        "_id": "f6FcgTzlS2MyfC79",
+        "ability": {
+          "attack": "dex",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "rwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 4, @size) + @abilities.wis.mod"
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/06_AST/minor_arcana.png",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "25"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Beginning of 1st level, as a free action, the astrologian is able to summon a star globe. A star globe is a glowing orb in which a deck of tarot cards flows around it. It is the central foci for the astrologian's Draw abilities. Functioning only in the hands of an astrologian, the star globe deals 1d4 + Wisdom modifier points of damage. The astrologian must make a ranged touch attack that has a range of 25 feet + 5 feet per two astrologian levels after 1st. The star globe disappears if the astrologian is unconscious, dead, or if it leaves the astrologian's hands for any length of time.</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "proficient": true,
+    "showInQuickbar": false,
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "ranged"
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!Zstk1E0vgaQtw6bc",
+  "flags": {}
+}

@@ -1,0 +1,40 @@
+{
+  "_id": "5E1cDg6bAaMMsXRd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Cerulean Focus",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "spellEffect",
+        "text": "the blue mage increases the DC for every blue magic spell she casts by 1"
+      },
+      {
+        "target": "cl",
+        "text": "the blue mage increases the caster level checks made using her azure counter ability by 1"
+      }
+    ],
+    "description": {
+      "value": "<p>At 19th level, the blue mage increases the DC for every blue magic spell she casts by 1. She also adds this bonus to caster level checks made using her azure counter ability.</p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#armored-mage\">Link to Armored Mage on FFd20</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!5E1cDg6bAaMMsXRd",
+  "flags": {}
+}

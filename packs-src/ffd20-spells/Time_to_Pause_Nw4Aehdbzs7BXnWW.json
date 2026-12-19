@@ -1,0 +1,55 @@
+{
+  "_id": "Nw4Aehdbzs7BXnWW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Time to Pause",
+  "system": {
+    "actions": [
+      {
+        "_id": "xixexWdwRb9Z8bmK",
+        "activation": {
+          "type": "round"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/t/time-to-act/\">Time to Act</a> except it gives the caster sufficient time to take 10 on his check. He can still only make one skill check and the caster must still abide by all the restrictions of the lesser spell.</p> <p> </p> <p>Time to act gives you the time to perform a single skill check. The skill check must be an actual action, you must have at least one rank in the skill; all necessary equipment must be on your person and ready to use. Skill checks that require extensive time (over 1 minute) or bulk materials cannot be used with this spell. The skill check cannot be a reaction to outside actions or the actions of others. During the action, you cannot move from your current position but you can perform any other physical aspects of the skill use. You cannot make use of any spell, supernatural or even extraordinary ability-related skill check. To others you seem to blur and then the action is complete.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/time-to-pause/\">Time to Pause</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/time-to-act/\">Time to Act</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Nw4Aehdbzs7BXnWW",
+  "flags": {}
+}

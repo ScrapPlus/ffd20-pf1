@@ -1,0 +1,33 @@
+{
+  "_id": "DyLoDLk2RiUxSK3k",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rapid Rebuild",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 15th level, the engineer becomes faster at making things he is familiar with. As long as he has built something once in the past, he may rebuild it in half the time it would take to build normally.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Craft"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!DyLoDLk2RiUxSK3k",
+  "flags": {}
+}

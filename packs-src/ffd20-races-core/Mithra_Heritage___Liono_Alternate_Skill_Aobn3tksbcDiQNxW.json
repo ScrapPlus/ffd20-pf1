@@ -1,0 +1,46 @@
+{
+  "_id": "Aobn3tksbcDiQNxW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Mithra Heritage - Liono Alternate Skill",
+  "system": {
+    "changes": [
+      {
+        "_id": "DnKn2CI6",
+        "formula": "2",
+        "target": "skill.dip",
+        "type": "racial"
+      },
+      {
+        "_id": "KIPqYTae",
+        "formula": "2",
+        "target": "skill.int",
+        "type": "racial"
+      },
+      {
+        "_id": "7qEWxqR5",
+        "formula": "2",
+        "target": "skill.kno",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<p>Replacing the Natural Hunter trait from the base heritage, please remember that any trait that replace Natural Hunter would replace this, or is unable to be swapped.</p><h2>Liono Alternate Skill Modifiers:</h2><p>+2 racial bonus on Diplomacy, Intimidate, Knowledge (Nobility)</p>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Mithra"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Aobn3tksbcDiQNxW",
+  "flags": {}
+}

@@ -1,0 +1,73 @@
+{
+  "_id": "bDVKuioyEYTN4oX9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Photosynthesis",
+  "system": {
+    "actions": [
+      {
+        "_id": "fR8BboqcBIVRjAdZ",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6+3",
+              "types": [
+                "hit poiints"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1d6]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the sunlight healing ability of a mandragora. The caster heals for 1d6+3 damage and gains Fast Healing 1 for 1d6 rounds.</p> <hr /> <p>Learned From Mandragora Family and (Micro) Ochu Family</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/photosynthesis/\">Photosynthesis</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 1
+      }
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!bDVKuioyEYTN4oX9",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "heal",
+        "enh"
+      ]
+    }
+  }
+}

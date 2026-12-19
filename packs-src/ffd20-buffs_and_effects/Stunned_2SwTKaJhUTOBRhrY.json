@@ -1,0 +1,37 @@
+{
+  "_id": "2SwTKaJhUTOBRhrY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Stun_marker.webp",
+  "name": "Stunned",
+  "system": {
+    "changeFlags": {
+      "loseDexToAC": true
+    },
+    "changes": [
+      {
+        "_id": "ZVDHppDQ",
+        "formula": "-2",
+        "target": "ac",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "cmd",
+        "text": "Attackers receive a +4 bonus on attack rolls to perform combat maneuvers against a stunned opponent."
+      }
+    ],
+    "description": {
+      "value": "<p>A stunned creature drops everything held, can't take actions, takes a -2 penalty to AC, and loses its Dexterity bonus to AC (if any). Attackers receive a +4 bonus on attack rolls to perform combat maneuvers against a stunned opponent.</p><p></p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!2SwTKaJhUTOBRhrY",
+  "flags": {}
+}

@@ -1,0 +1,60 @@
+{
+  "_id": "b8VI7ww9f4QJvZaM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Passwall",
+  "system": {
+    "actions": [
+      {
+        "_id": "0JCtftS0ZMlpXHCU",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] hours"
+        },
+        "effect": "5-ft.-by-8-ft. opening, 10 ft. deep plus 5 ft. deep per three additional levels",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You create a passage through plaster or stone walls, but not through metal or other harder materials. The passage is 10 feet deep plus an additional 5 feet deep per three caster levels above 9th (15 feet at 12th, 20 feet at 15th, and a maximum of 25 feet deep at 18th level). If the wall's thickness is more than the depth of the passage created, then a single passwall simply makes a niche or short tunnel. Several passwall spells can then form a continuing passage to breach very thick walls. When passwall ends, creatures within the passage are ejected out the nearest exit. If someone dispels the passwall or you dismiss it, creatures in the passage are ejected out the far exit, if there is one, or out the sole exit if there is only one.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/passwall\">Passwall</a></p>"
+    },
+    "descriptors": [
+      "earth"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 5,
+        "Druid": 5,
+        "Geomancer": 5,
+        "White Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!b8VI7ww9f4QJvZaM",
+  "flags": {}
+}

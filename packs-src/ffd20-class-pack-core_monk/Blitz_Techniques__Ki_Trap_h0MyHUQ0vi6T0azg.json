@@ -1,0 +1,139 @@
+{
+  "_id": "h0MyHUQ0vi6T0azg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "nTZKzMx5Hj6rlezA",
+  "img": "icons/svg/book.svg",
+  "name": "Blitz Techniques: Ki Trap",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "8jr9ccMw7U00TtOI",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "area": "5 foot ball of energy in an adjacent space",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(floor(@classes.monk.level/3))*6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "round",
+          "value": "@abilities.con.mod"
+        },
+        "name": "Set Trap and Inital Damage",
+        "range": {
+          "units": "melee"
+        },
+        "target": {
+          "value": "Square where the ball is placed"
+        }
+      },
+      {
+        "_id": "YrbDSKgZjQVbLkfd",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "area": "5 foot ball of energy in an adjacent space",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(floor(@classes.monk.level/3))*6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "name": "Followup Main Damage",
+        "range": {
+          "units": "seeText"
+        },
+        "target": {
+          "value": "Square where the ball is placed"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      },
+      {
+        "_id": "JhFReNgzgEP6QgsZ",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(floor(@classes.monk.level/3))d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "name": "Adjacent damage",
+        "range": {
+          "units": "seeText"
+        },
+        "target": {
+          "value": "Targets adjacent"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "description": {
+      "instructions": "<p>All Blitz techniques need to be linked under Ki pool as <strong>Links&gt;Charges</strong></p><p>Use set trap to spend the ki needed and get the first damage for the shared space damage, use adjacent damage for each round for any adjacent foes</p>",
+      "value": "<h3>Blitz Techniques (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a> or <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 3rd level and every third level thereafter, the monk can select one blitz technique. These powerful techniques employ the monk’s ki, expending 1 ki point on usage, to accomplish amazing feats of mystical power and strength. Once a blitz technique is selected, it cannot be changed later. Unless otherwise noted, a monk cannot select an individual blitz technique more than once.</p><hr /><p>Ki Trap (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</p><p>—</p><p>Conjure a pulsating ball of energy that harms nearby enemies. You summon a 5 foot ball of energy in an adjacent space that deals 1d6 per three monk levels in non-elemental damage to adjacent enemies, dealing maximized damage instead to those who share its space. The damage is dealt once the Ki Trap is created and every time a creature ends their turn in the area of effect. This effect lasts for a number of rounds equal to the monk's Constitution modifier.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/blitz-techniques/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Blitz Techniques"
+    ],
+    "uses": {
+      "per": "charges"
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!h0MyHUQ0vi6T0azg",
+  "flags": {}
+}

@@ -1,0 +1,71 @@
+{
+  "_id": "9M3p5XnWnCA9qAlV",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Cone of Cold",
+  "system": {
+    "actions": [
+      {
+        "_id": "5G0rplvcqp57X6c7",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "cone-shaped burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d6",
+              "types": [
+                "ice"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "60",
+          "type": "cone"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "60"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell creates an area of extreme cold, originating at your hand and extending outward in a cone. It drains heat, dealing 1d6 points of ice damage per caster level (maximum 15d6).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/cone-of-cold/\">Cone of Cold</a></p>"
+    },
+    "descriptors": [
+      "Ice"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!9M3p5XnWnCA9qAlV",
+  "flags": {}
+}

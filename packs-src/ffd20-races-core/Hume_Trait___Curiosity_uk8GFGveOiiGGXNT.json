@@ -1,0 +1,50 @@
+{
+  "_id": "uk8GFGveOiiGGXNT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Hume Trait - Curiosity",
+  "system": {
+    "changes": [
+      {
+        "_id": "4goexLRI",
+        "formula": "0",
+        "target": "skill.khi",
+        "type": "racial"
+      },
+      {
+        "_id": "I7ay5vLP",
+        "formula": "0",
+        "target": "skill.klo",
+        "type": "racial"
+      }
+    ],
+    "classSkills": {
+      "khi": true,
+      "klo": true
+    },
+    "contextNotes": [
+      {
+        "target": "skill.dip",
+        "text": "+[[4]] bonus on Diplomacy checks to gather information"
+      }
+    ],
+    "description": {
+      "value": "<p>Humes are naturally inquisitive about the world around them. They gain a +4 bonus on Diplomacy checks to gather information, and Knowledge (history) and Knowledge (local) become class skills for them. If they choose a class that has either of these Knowledge skills as class skills, they gain a +2 racial bonus on those skills instead.</p><hr><p>Programming note, change the 0 for each skill relevant to 2 to reflect the bonus for having a class with those as class skills.</p>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Hume"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!uk8GFGveOiiGGXNT",
+  "flags": {}
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "10CvqbUNEEdcE7Er",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/04_WHM/PvPTraits/increased_resistance_duration.png",
+  "name": "Choco Barrier",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "y4woqkg5phkDmzhp",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1d6"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/04_WHM/PvPTraits/increased_resistance_duration.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Grants Protect, Shell, and Regen status for [1d6] rounds"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "chocoCure",
+        "target": {
+          "value": "Self"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Creates a magical barrier to itself granting Protect, Shell, and Regen status for 1d6 rounds. Blue mages may learn this ability as a 3rd level spell (Knowledge: Arcana DC 21).</p>"
+    },
+    "showInQuickbar": true,
+    "subType": "racial",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!10CvqbUNEEdcE7Er",
+  "flags": {}
+}

@@ -1,0 +1,41 @@
+{
+  "_id": "wfUWw6TTnw4NW5G0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/hand/glove-simple-cloth-white.webp",
+  "name": "Freeze Gloves",
+  "system": {
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 4,
+    "description": {
+      "unidentified": "<p>White gloves that are cold to the touch</p>",
+      "value": "<p>These gloves grant your melee/ranged attacks a chance to inflict Frozen status (Fortitude DC 12) for 1d4 rounds. Firearms, gunblades, bows, crossbows, and slings bestow the enfeebling energy upon their ammunition.</p> <p>Aura: faint enfeebling/elemental (ice)</p> <p>CL: 4th</p> <p>Spell Needed Blizzard</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 4000,
+    "proficient": true,
+    "slot": "hands",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "White Gloves"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!wfUWw6TTnw4NW5G0",
+  "flags": {}
+}

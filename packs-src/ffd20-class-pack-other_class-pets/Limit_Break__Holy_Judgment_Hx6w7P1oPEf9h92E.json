@@ -1,0 +1,79 @@
+{
+  "_id": "Hx6w7P1oPEf9h92E",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Holy Judgment",
+  "system": {
+    "actions": [
+      {
+        "_id": "XE84PkumXfoB2ZrP",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(@classes.avatarAbilities.level)d6",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "ft",
+          "value": "100"
+        },
+        "save": {
+          "dc": "10 + (@classes.avatarAbilities.level/2) + @abilities.con.mod",
+          "description": "Reflex Half",
+          "type": "ref"
+        },
+        "tag": "Limit Break"
+      }
+    ],
+    "description": {
+      "value": "<p>Alexander charges up beams that bombard a 30-ft.-radius area within 100 feet. Enemies within the area of effect take 1d6 points of holy damage per summoner level, with a Reflex save (DC 10 + half of the summoner's level + Alexander's Constitution modifier) for half damage.</p>"
+    },
+    "proficient": true,
+    "subType": "ability",
+    "tag": "Limit Break",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "attack",
+  "effects": [],
+  "_key": "!items!Hx6w7P1oPEf9h92E",
+  "flags": {}
+}

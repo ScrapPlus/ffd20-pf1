@@ -1,0 +1,59 @@
+{
+  "_id": "TNekCmDQZb9wqiDz",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Bestial Defense",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "nVkg2Rwk5HM2ztMT",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.beastmaster.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "target": {
+          "value": "beastmaster and his animal companions"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Beastmaster"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break throws the beastmaster and his animal companions to go into a bestial defense. For the duration of 1 round + 1 round per four beastmaster levels after 1st, the beastmaster and his animal companion are granted a +2 dodge bonus to AC and damage reduction of 2/- plus an additional 2 per four beastmaster levels after 1st. This limit break requires only a swift action.</p><hr><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-core_beastmaster.kQk70GPy73gY8jvm]{Limit Break: Bestial Defense}</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!TNekCmDQZb9wqiDz",
+  "flags": {}
+}

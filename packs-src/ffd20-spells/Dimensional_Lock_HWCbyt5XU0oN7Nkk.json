@@ -1,0 +1,57 @@
+{
+  "_id": "HWCbyt5XU0oN7Nkk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Dimensional Lock",
+  "system": {
+    "actions": [
+      {
+        "_id": "6C58wgpD9ilHShPt",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "20-ft.-radius emanation centered on a point in space",
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] days"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You create a shimmering emerald barrier that completely blocks extradimensional travel. Forms of movement barred include bend space and time, blink, dimension door, shadow walk, and similar spell-like abilities. Once dimensional lock is in place, extradimensional travel into or out of the area is not possible.</p> <p>A dimensional lock does not interfere with the movement of creatures already in ethereal or astral form when the spell is cast, nor does it block extradimensional perception or attack forms. Also, the spell does not prevent summoned creatures from disappearing at the end of a summoning spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dimensional-lock/\">Dimensional Lock</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!HWCbyt5XU0oN7Nkk",
+  "flags": {}
+}

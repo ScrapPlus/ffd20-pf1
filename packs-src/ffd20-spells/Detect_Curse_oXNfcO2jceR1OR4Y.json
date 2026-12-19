@@ -1,0 +1,61 @@
+{
+  "_id": "oXNfcO2jceR1OR4Y",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Detect Curse",
+  "system": {
+    "actions": [
+      {
+        "_id": "uj2LZyJ9TuHa81qM",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "cone-shaped emanation",
+        "duration": {
+          "units": "spec",
+          "value": "concentration, up to [[1 * @cl]] minutes (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "(25 + (5 * (floor(@cl / 2))))",
+          "type": "cone"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Fortitude negates (object)",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You can determine whether a creature, object (including magical items), or area is affected by a curse. You can determine the exact type of curse and its effects with a DC 20 Knowledge (arcana) check.</p> <p>This spell does not function when used on an artifact. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it. If the item touched has a curse invoked by touching it, you immediately know about the curse while possibly being affected by it.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/detect-curse/\">Detect Curse</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!oXNfcO2jceR1OR4Y",
+  "flags": {}
+}

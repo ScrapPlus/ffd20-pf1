@@ -1,0 +1,47 @@
+{
+  "_id": "QQzpsJ8PBDC0MUGc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Sea Wolf's Bane (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "wyL6ffQ885rBmr6S",
+        "activation": {
+          "type": "move"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "description": {
+      "value": "<h3>Sea Wolf's Bane (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 1st level, the sea wolf can, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a>, indicate an enemy in combat and rally his allies to focus on that target.</p><p>The sea wolf and his allies gain a +1 bonus on weapon attack and damage rolls against the target. This ability applies only to allies who can see or hear the sea wolf and who are within 30 feet of the sea wolf at the time he activates this ability.</p><p>At 5th level and every 4 levels thereafter (9th, 13th, and 17th level), the bonus increases by 1. The sea wolf's bane lasts until the target dies or the sea wolf selects a new target. Abilities and warrior talents that use Chosen Weapon, function normally with this replaced ability as long as its activated.</p><p>Bonus to attack and damage: +[[floor(((@classes.warrior.level)+3)/4)]]</p><p>This ability replaces chosen weapon and weapon guard.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/archetypes/sea-wolf/#sea-wolfs-bane\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p><hr><p>Programming note</p><p>No good way to program this in.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!QQzpsJ8PBDC0MUGc",
+  "flags": {}
+}

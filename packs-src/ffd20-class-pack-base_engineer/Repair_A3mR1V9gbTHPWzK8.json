@@ -1,0 +1,79 @@
+{
+  "_id": "A3mR1V9gbTHPWzK8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Repair",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "8XxavG4EL2lWS9Zy",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "((1+floor([[@classes.engineer.level]]-1/2)))d6",
+              "types": [
+                "Repair"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "touch",
+          "units": "touch"
+        },
+        "tag": "repair",
+        "target": {
+          "value": "item"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>An engineer can fix broken items with a mere touch. Starting at 1st level, as a standard action that provokes attacks of opportunity, the engineer repairs 1d6 points of damage plus 1d6 points of damage for every other engineer level beyond first (2d6 at 3rd, 3d6 at 5th, and so on). In addition, one use of Repair restores an item affected by the broken condition. The engineer can repair a number of times per day equal to 3 + his Intelligence modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Recovery"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.int.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!A3mR1V9gbTHPWzK8",
+  "flags": {}
+}

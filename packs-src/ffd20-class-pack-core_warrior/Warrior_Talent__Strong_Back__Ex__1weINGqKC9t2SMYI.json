@@ -1,0 +1,38 @@
+{
+  "_id": "1weINGqKC9t2SMYI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Talent: Strong Back (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "changeFlags": {
+      "mediumArmorFullSpeed": true
+    },
+    "changes": [
+      {
+        "_id": "kh5f5GIg",
+        "formula": "4",
+        "target": "carryStr",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/warrior-talents/\">Warrior Talents on FFd20</a> This version updated on 09/23/2023</p><hr><h2>Strong Back (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h2><h3>—</h3><p>A warrior that selects this talent adds +4 to his Strength score to determine his carrying capacity. In addition, the warrior can wear medium armor without the reduced speed. At 11th level, a warrior can wear heavy armor without the reduced speed.</p><hr><p>Programming note</p><p>At 11th level go to changes and check the change for heavy armor</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Warrior Talent"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!1weINGqKC9t2SMYI",
+  "flags": {}
+}

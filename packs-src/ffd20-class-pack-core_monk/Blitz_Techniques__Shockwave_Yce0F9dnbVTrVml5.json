@@ -1,0 +1,81 @@
+{
+  "_id": "Yce0F9dnbVTrVml5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "nTZKzMx5Hj6rlezA",
+  "img": "icons/svg/book.svg",
+  "name": "Blitz Techniques: Shockwave",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "hTF36dTj7Ekyu24Q",
+        "actionType": "save",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(@classes.monk.level)d8",
+              "types": [
+                "earth"
+              ]
+            }
+          ]
+        },
+        "measureTemplate": {
+          "size": "15",
+          "type": "ray"
+        },
+        "name": "Use",
+        "notes": {
+          "footer": [
+            "suffer the Immobilized status effect for 1 round"
+          ]
+        },
+        "save": {
+          "dc": "10+floor(@classes.monk.level/2)+@abilities.con.mod",
+          "description": "Fortitude half and negates status effect",
+          "type": "fort"
+        },
+        "target": {
+          "value": "Grounded creatures within a 15 foot line"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "description": {
+      "instructions": "<p>All Blitz techniques need to be linked under Ki pool as <strong>Links&gt;Charges</strong></p>",
+      "value": "<h3>Blitz Techniques (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a> or <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 3rd level and every third level thereafter, the monk can select one blitz technique. These powerful techniques employ the monk’s ki, expending 1 ki point on usage, to accomplish amazing feats of mystical power and strength. Once a blitz technique is selected, it cannot be changed later. Unless otherwise noted, a monk cannot select an individual blitz technique more than once.</p><hr /><p>Shockwave (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</p><p>—</p><p>Sunder the earth beneath your feet with your ki, harming creatures caught in its path. Grounded creatures within a 15 foot line take an amount of earth damage equal to 1d8 per monk level and suffer the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#immobilized\">Immobilized</a> status effect for 1 round. A successful Fortitude save (DC 10 + half of your monk level + your Constitution modifier) halves this damage and negates the status effect.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/blitz-techniques/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Blitz Techniques"
+    ],
+    "uses": {
+      "per": "charges"
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Yce0F9dnbVTrVml5",
+  "flags": {}
+}

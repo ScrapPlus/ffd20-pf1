@@ -1,0 +1,49 @@
+{
+  "_id": "kP5JFg4kF7sjJmSO",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "zIWonj1m6jgjcs35",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Body of Stone Buff",
+  "system": {
+    "changes": [
+      {
+        "_id": "ByYDq6pC",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "DR total: [[floor((@classes.monk.level+1)/2)+3]]"
+      }
+    ],
+    "description": {
+      "value": "<p>This Limit Break allows the monk to harden his body, greatly mitigating oncoming physical damage for a short period of time. For a duration of 1 round + 1 round per four monk levels attained after 1st, the monk gains DR 4/–. He gains an additional point of this type of DR every two monk levels he attains after 1st.</p><p>This limit break requires only a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>.</p><hr /><p>DR total: [[floor((@classes.monk.level+1)/2)+3]]</p>"
+    },
+    "duration": {
+      "end": "turnEnd",
+      "units": "round",
+      "value": "(floor(((@classes.monk.level) +3)/4))"
+    },
+    "level": null,
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/#limit-breaks"
+      }
+    ],
+    "subType": "feat",
+    "tags": [
+      "Limit Break"
+    ]
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!kP5JFg4kF7sjJmSO",
+  "flags": {}
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "gXkdGjwNQLV5RLt7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "WORyR1H3LhXUM6Qn",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Vivacious Etude II",
+  "system": {
+    "actions": [
+      {
+        "_id": "cFHic3GeDEu1WSvd",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one ally"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This song functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/v/vivacious-etude/\">Vivacious Etude</a>, except it provides a +4 morale bonus to Constitution.</p> <p> </p> <p>You play a song of fortitude, enhancing one ally's Constitution to great effect. Each round this song is in effect, the target gains a +2 morale bonus to Constitution.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/v/vivacious-etude-ii/\">Vivacious Etude II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/v/vivacious-etude/\">Vivacious Etude</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!gXkdGjwNQLV5RLt7",
+  "flags": {}
+}

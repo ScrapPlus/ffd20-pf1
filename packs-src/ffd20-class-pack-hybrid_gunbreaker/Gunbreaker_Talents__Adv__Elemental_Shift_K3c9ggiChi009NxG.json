@@ -1,0 +1,33 @@
+{
+  "_id": "K3c9ggiChi009NxG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gunbreaker Talents, Adv: Elemental Shift",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites: Elemental Infuse gunbreaker talent</p> <p>When the gunbreaker uses a gun arm technique, he can change the elements of the attacks as part of the attack. He can change one or all elements to any other element he desires. This ability can be use a number of times per day equal to the gunbreaker's Wisdom modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunbreaker Talents, Advanced"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!K3c9ggiChi009NxG",
+  "flags": {}
+}

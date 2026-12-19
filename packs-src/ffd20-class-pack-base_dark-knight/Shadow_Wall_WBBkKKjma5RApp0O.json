@@ -1,0 +1,56 @@
+{
+  "_id": "WBBkKKjma5RApp0O",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/shadow_wall.png",
+  "name": "Shadow Wall",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "mT3bRhFdb82NlwEm",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "@abilities.cha.mod"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/TankRollAction/rampart.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 15th level, as a swift action, if under the Grit Stance, the dark knight can double the damage reduction and damage penalties up to 3 times per day.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "3",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!WBBkKKjma5RApp0O",
+  "flags": {}
+}

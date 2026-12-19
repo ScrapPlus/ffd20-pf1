@@ -1,0 +1,33 @@
+{
+  "_id": "znY73rqkw7pbAmdy",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Major Aura: Resist the Elements",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>A major aura lets allies add +1 morale bonus to certain rolls. This bonus improves by +1 at 8th, 12th, 16th, and 20th level.</p> <p> </p> <p><em>Resist the Elements:</em> The bard's allies gain elemental resistance equal to double the bonus the aura provides.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Major Aura"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!znY73rqkw7pbAmdy",
+  "flags": {}
+}

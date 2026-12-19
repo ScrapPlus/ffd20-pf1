@@ -1,0 +1,41 @@
+{
+  "_id": "lpvV63DbkfOVB1nX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/neck/necklace-eye-orange.webp",
+  "name": "Cat's Eye Necklace",
+  "system": {
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 4,
+    "description": {
+      "unidentified": "<p>A simple necklace with a cat's eye stone set in it.</p>",
+      "value": "<p>This necklace grants the wearer Fast Healing 1 up to 50% health.</p>\n<p>Aura: Faint healing</p>\n<p>CL 4th</p>\n<p>Spell Needed Regen</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 5000,
+    "proficient": true,
+    "slot": "neck",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Tigereye necklace"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!lpvV63DbkfOVB1nX",
+  "flags": {}
+}

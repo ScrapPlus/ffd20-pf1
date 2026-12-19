@@ -1,0 +1,30 @@
+{
+  "_id": "QIRTly2BmX012Bo8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Reflexive Dodge",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 6, Guarded Stance rage power</p> <p> </p> <p>While in the guarded stance, the berserker can apply his dodge bonus to AC as a bonus on Reflex saving throws.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!QIRTly2BmX012Bo8",
+  "flags": {}
+}

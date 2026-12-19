@@ -1,0 +1,33 @@
+{
+  "_id": "X9dZ6wj1plAxq0Dh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gunbreaker Talents: Ready to Tear",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites: Ready to Rip gunbreaker talent, Gunbreaker 8</p> <p>The gunbreaker's critical hits can now inflict 1d4 points of bleed damage on the target for 1 minute. He can only apply the status effect once per critical hit. Multiple critical hits do not increase the duration.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunbreaker Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!X9dZ6wj1plAxq0Dh",
+  "flags": {}
+}

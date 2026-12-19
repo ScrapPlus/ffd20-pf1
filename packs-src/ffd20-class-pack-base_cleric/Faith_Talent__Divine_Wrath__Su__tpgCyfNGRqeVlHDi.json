@@ -1,0 +1,66 @@
+{
+  "_id": "tpgCyfNGRqeVlHDi",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith Talent: Divine Wrath (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "sVUqJK9GH2JdFSPv",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "special"
+        },
+        "description": "<p>This spell fills a single subject with a feeling of horrible dread that causes it to become shaken.</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "The save DC increases by +2 if his weapon has a ×3 critical multiplier, or by +4 if it is ×4."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "11+@abilities.cha.mod",
+          "description": "Will Negates",
+          "type": "will"
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p><hr><p>Divine Wrath (Su)</p><p>Faith class feature</p><p>When a cleric confirms a critical hit, he may sacrifice a faith point to invoke the Dread spell upon the target as an immediate action (using the cleric's caster level). The save DC is increased by +2 if his weapon has a ×3 damage multiplier, or by +4 if it is ×4. The cleric can also use this ability in response to being critically hit, even if the attack incapacitates or kills the cleric.</p><hr><p>Link to Faith under Links&gt;Charges</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "per": "charges",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!tpgCyfNGRqeVlHDi",
+  "flags": {}
+}

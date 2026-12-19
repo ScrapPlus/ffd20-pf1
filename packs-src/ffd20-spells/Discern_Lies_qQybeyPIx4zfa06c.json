@@ -1,0 +1,60 @@
+{
+  "_id": "qQybeyPIx4zfa06c",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Discern Lies",
+  "system": {
+    "actions": [
+      {
+        "_id": "Gdle9kNpaRX7j4lm",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "concentration, up to [[1 * @cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature/level, no two of which can be more than 30 ft. apart"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Each round, you concentrate on one target, who must be within range. You know if the target deliberately and knowingly speaks a lie by discerning disturbances in its aura caused by lying. The spell does not reveal the truth, uncover unintentional inaccuracies, or necessarily reveal evasions. Each round, you may concentrate on a different target.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/discern-lies/\">Discern Lies</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!qQybeyPIx4zfa06c",
+  "flags": {}
+}

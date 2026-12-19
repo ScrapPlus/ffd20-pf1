@@ -1,0 +1,86 @@
+{
+  "_id": "XdK4GpFtHV41Xiiq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/sundries/survival/rope-coiled-tan.webp",
+  "name": "Emergency Exit",
+  "system": {
+    "actions": [
+      {
+        "_id": "Sj3jxkwHJtVslL5W",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackName": "Ranged Touch attack",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/sundries/survival/rope-coiled-tan.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Transports user outside of an interior or to the exterior of a city up to a 1,000 miles."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "crn"
+    },
+    "cl": 10,
+    "description": {
+      "unidentified": "<p>Coil of rope</p>",
+      "value": "<p>Transports user outside of an interior or to the exterior of a city up to a 1,000 miles.</p> <p>Aura: moderate chronomancy</p> <p>CL: 10th</p> <p>Spell Needed: Bend Space and Time</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 2500,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Coil of Rope"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!XdK4GpFtHV41Xiiq",
+  "flags": {}
+}

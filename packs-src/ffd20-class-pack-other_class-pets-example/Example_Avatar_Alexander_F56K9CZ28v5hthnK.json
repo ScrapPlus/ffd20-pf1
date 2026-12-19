@@ -1,0 +1,807 @@
+{
+  "_id": "F56K9CZ28v5hthnK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Mount-Minion/02_Minion/toy_alexander.png",
+  "items": [
+    {
+      "_id": "Wp8uhGDO34wqDTMj",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/races/dna.png",
+      "name": "Avatar - Race - Alexander - Starting",
+      "system": {
+        "changes": [
+          {
+            "_id": "di7titwh",
+            "formula": "4",
+            "target": "str",
+            "type": "racial"
+          },
+          {
+            "_id": "eddmmljh",
+            "formula": "2",
+            "target": "dex",
+            "type": "racial"
+          },
+          {
+            "_id": "pyouzuvo",
+            "formula": "6",
+            "target": "con",
+            "type": "racial"
+          },
+          {
+            "_id": "th1th0z0",
+            "formula": "0",
+            "target": "int",
+            "type": "racial"
+          },
+          {
+            "_id": "9pzkxyod",
+            "formula": "-2",
+            "target": "wis",
+            "type": "racial"
+          },
+          {
+            "_id": "gd04rx0v",
+            "formula": "6",
+            "target": "cha",
+            "type": "racial"
+          },
+          {
+            "_id": "4ec2vqci",
+            "formula": "2",
+            "target": "nac",
+            "type": "racial"
+          },
+          {
+            "_id": "lwpu6mk3",
+            "formula": "-10",
+            "target": "landSpeed",
+            "type": "racial"
+          }
+        ],
+        "creatureTypes": [
+          "magicalBeast"
+        ],
+        "description": {
+          "value": "<p align=\"center\">An ancient weapon imbued with a sacred power. Alexander resembles a giant machine or construct with 2 large limb-like structures in the front it uses to tilt itself or slam into its opponents.</p> <p align=\"center\">Alexander doesn't have fingers and thus cannot perform delicate tasks with the hands, such as crafting or opening doors.</p> <p align=\"center\">Slots available: Armor, belt, chest, eyes, feet, head, headband, neck, shoulders, wrist</p>"
+        },
+        "flags": {
+          "dictionary": {
+            "Size": "Medium"
+          }
+        }
+      },
+      "type": "race",
+      "effects": [],
+      "_key": "!actors.items!F56K9CZ28v5hthnK.Wp8uhGDO34wqDTMj",
+      "flags": {}
+    },
+    {
+      "_id": "RNPKdyfrD1wjaKUy",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/misc/ClassPrototype.png",
+      "name": "Avatar - Class HD",
+      "system": {
+        "bab": "high",
+        "classSkills": {
+          "blf": true,
+          "crf": true,
+          "kpl": true,
+          "per": true,
+          "sen": true,
+          "ste": true
+        },
+        "description": {
+          "value": "<p>This should be 3/4th the level of the summoner</p> <p>The avatar and the summoner must remain within 100 feet of one another for the avatar to remain at full strength. If the avatar is beyond 100 feet but closer than 1,000 feet, its current and maximum hit point totals are reduced by 50%. If the avatar is more than 1,000 feet away but closer than 10,000 feet, its current and maximum hit point totals are reduced by 75%. If the avatar is more than 10,000 feet away, it is immediately returned to its home plane. Current hit points lost in this way are not restored when the avatar gets closer to its summoner, but its maximum hit point total does return to normal.</p> <p>See <a href=\"https://www.finalfantasyd20.com/classes/base-classes/summoner/avatars/\">Avatars</a> for more information on the individual avatars.</p> <h2>Table: Avatar Base Statistics</h2> <table> <thead> <tr> <th>Class Level</th> <th>HD</th> <th>BAB</th> <th>Fort</th> <th>Ref</th> <th>Will</th> <th>Skills</th> </tr> </thead> <tbody> <tr> <td>1st</td> <td>1</td> <td>+1</td> <td>+0</td> <td>+2</td> <td>+2</td> <td>4</td> </tr> <tr> <td>2nd</td> <td>2</td> <td>+2</td> <td>+0</td> <td>+3</td> <td>+3</td> <td>8</td> </tr> <tr> <td>3rd</td> <td>3</td> <td>+3</td> <td>+1</td> <td>+3</td> <td>+3</td> <td>12</td> </tr> <tr> <td>4th</td> <td>3</td> <td>+3</td> <td>+1</td> <td>+3</td> <td>+3</td> <td>12</td> </tr> <tr> <td>5th</td> <td>4</td> <td>+4</td> <td>+1</td> <td>+4</td> <td>+4</td> <td>16</td> </tr> <tr> <td>6th</td> <td>5</td> <td>+5</td> <td>+1</td> <td>+4</td> <td>+4</td> <td>20</td> </tr> <tr> <td>7th</td> <td>6</td> <td>+6</td> <td>+2</td> <td>+5</td> <td>+5</td> <td>24</td> </tr> <tr> <td>8th</td> <td>6</td> <td>+6</td> <td>+2</td> <td>+5</td> <td>+5</td> <td>24</td> </tr> <tr> <td>9th</td> <td>7</td> <td>+7</td> <td>+2</td> <td>+5</td> <td>+5</td> <td>28</td> </tr> <tr> <td>10th</td> <td>8</td> <td>+8</td> <td>+2</td> <td>+6</td> <td>+6</td> <td>32</td> </tr> <tr> <td>11th</td> <td>9</td> <td>+9</td> <td>+3</td> <td>+6</td> <td>+6</td> <td>36</td> </tr> <tr> <td>12th</td> <td>9</td> <td>+9</td> <td>+3</td> <td>+6</td> <td>+6</td> <td>36</td> </tr> <tr> <td>13th</td> <td>10</td> <td>+10</td> <td>+3</td> <td>+7</td> <td>+7</td> <td>40</td> </tr> <tr> <td>14th</td> <td>11</td> <td>+11</td> <td>+3</td> <td>+7</td> <td>+7</td> <td>44</td> </tr> <tr> <td>15th</td> <td>12</td> <td>+12</td> <td>+4</td> <td>+8</td> <td>+8</td> <td>48</td> </tr> <tr> <td>16th</td> <td>12</td> <td>+12</td> <td>+4</td> <td>+8</td> <td>+8</td> <td>48</td> </tr> <tr> <td>17th</td> <td>13</td> <td>+13</td> <td>+4</td> <td>+8</td> <td>+8</td> <td>52</td> </tr> <tr> <td>18th</td> <td>14</td> <td>+14</td> <td>+4</td> <td>+9</td> <td>+9</td> <td>56</td> </tr> <tr> <td>19th</td> <td>15</td> <td>+15</td> <td>+5</td> <td>+9</td> <td>+9</td> <td>60</td> </tr> <tr> <td>20th</td> <td>15</td> <td>+15</td> <td>+5</td> <td>+9</td> <td>+9</td> <td>60</td> </tr> </tbody> </table> <p>Class Level: This is the character's summoner level.</p> <p> </p> <p>HD: This is the total number of 10-<wbr />sided (d10) Hit Dice the avatar possesses, each of which gains a Constitution modifier, as normal.</p> <p>BAB: This is the avatar's base attack bonus. An avatar's base attack bonus is equal to its Hit Dice. Avatars do not gain additional attacks using their natural weapons for a high base attack bonus.</p> <p>Fort/Ref/Will: These are the avatar's base saving throw bonuses. An avatar has good Reflex and Will saves.</p> <p>Skills: This lists the avatar's total skill ranks. An avatar can assign skill ranks to any skill. Avatars with Intelligence scores above the base value modify these totals as normal. An avatar cannot have more ranks in a skill than it has Hit Dice. Avatar skill ranks are set once chosen.</p> <p>The following skills are class skills for avatars: Bluff (Cha), Craft (Int), Knowledge (planes) (Int), Perception (Wis), Sense Motive (Wis), and Stealth (Dex). In addition, at 1st level, the summoner can choose 4 additional skills to be class skills for his avatar. Note that avatars with a fly speed receive Fly (Dex) as a free class skill.</p>"
+        },
+        "hd": 10,
+        "hp": 10,
+        "savingThrows": {
+          "ref": {
+            "value": "high"
+          },
+          "will": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 4,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!F56K9CZ28v5hthnK.RNPKdyfrD1wjaKUy",
+      "flags": {
+        "ffd20-pf1": {
+          "mp": {
+            "auto": "no"
+          },
+          "parentClass": "Summoner"
+        }
+      }
+    },
+    {
+      "_id": "hefudZOiNeCAxeIT",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "flags": {
+        "ffd20-pf1": {
+          "legacy": {
+            "links": {
+              "classAssociations": {
+                "EWtSz7vPy9GbuMmK": 1,
+                "IekOzy4u0EpIvJpJ": 1
+              }
+            }
+          },
+          "mp": {
+            "auto": "no"
+          },
+          "parentClass": "Avatar"
+        }
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/misc/ClassPrototype.png",
+      "name": "Avatar - Class Abilities",
+      "system": {
+        "bab": "",
+        "description": {
+          "value": "<p>This should be the level of the summoner</p> <p>The avatar and the summoner must remain within 100 feet of one another for the avatar to remain at full strength. If the avatar is beyond 100 feet but closer than 1,000 feet, its current and maximum hit point totals are reduced by 50%. If the avatar is more than 1,000 feet away but closer than 10,000 feet, its current and maximum hit point totals are reduced by 75%. If the avatar is more than 10,000 feet away, it is immediately returned to its home plane. Current hit points lost in this way are not restored when the avatar gets closer to its summoner, but its maximum hit point total does return to normal.</p> <p>See <a href=\"https://www.finalfantasyd20.com/classes/base-classes/summoner/avatars/\">Avatars</a> for more information on the individual avatars.</p> <h2>Table: Avatar Base Statistics</h2> <table> <thead> <tr> <th>Class Level</th> <th>Feats</th> <th>Armor Bonus</th> <th>Special</th> </tr> </thead> <tbody> <tr> <td>1st</td> <td>1</td> <td>+0</td> <td>Darkvision, link</td> </tr> <tr> <td>2nd</td> <td>1</td> <td>+2</td> <td>Evasion</td> </tr> <tr> <td>3rd</td> <td>2</td> <td>+2</td> <td>&mdash;</td> </tr> <tr> <td>4th</td> <td>2</td> <td>+2</td> <td>&mdash;</td> </tr> <tr> <td>5th</td> <td>2</td> <td>+4</td> <td>Ability score increase</td> </tr> <tr> <td>6th</td> <td>3</td> <td>+4</td> <td>Devotion</td> </tr> <tr> <td>7th</td> <td>3</td> <td>+6</td> <td>&mdash;</td> </tr> <tr> <td>8th</td> <td>3</td> <td>+6</td> <td>&mdash;</td> </tr> <tr> <td>9th</td> <td>4</td> <td>+6</td> <td>&mdash;</td> </tr> <tr> <td>10th</td> <td>4</td> <td>+8</td> <td>Ability score increase</td> </tr> <tr> <td>11th</td> <td>5</td> <td>+8</td> <td>&mdash;</td> </tr> <tr> <td>12th</td> <td>5</td> <td>+8</td> <td>&mdash;</td> </tr> <tr> <td>13th</td> <td>5</td> <td>+10</td> <td>&mdash;</td> </tr> <tr> <td>14th</td> <td>6</td> <td>+10</td> <td>Improved Evasion</td> </tr> <tr> <td>15th</td> <td>6</td> <td>+12</td> <td>Ability score increase</td> </tr> <tr> <td>16th</td> <td>6</td> <td>+12</td> <td>&mdash;</td> </tr> <tr> <td>17th</td> <td>7</td> <td>+14</td> <td>&mdash;</td> </tr> <tr> <td>18th</td> <td>7</td> <td>+14</td> <td>&mdash;</td> </tr> <tr> <td>19th</td> <td>8</td> <td>+14</td> <td>&mdash;</td> </tr> <tr> <td>20th</td> <td>8</td> <td>+16</td> <td>&mdash;<br /><br /></td> </tr> </tbody> </table> <p>Class Level: This is the character's summoner level.</p> <p>Feats: This is the total number of feats possessed by an avatar. Avatars can select any feat that they qualify for, but they must possess the appropriate appendages to use some feats. Avatar feats are set once chosen.</p> <p>Armor Bonus: The number noted here is the avatar's base total armor bonus. This bonus may be split between an armor bonus and a natural armor bonus, as decided by the summoner. This number is modified by the avatar's base form. An avatar cannot wear armor of any kind, as the armor interferes with the summoner's connection to the avatar.</p> <p>Special: This includes a number of abilities gained by all avatars as they increase in power. Each of these bonuses is described below.</p> <p>Ability Score Increase (Ex): The avatar adds +1 to one of its ability scores.</p> <p>Darkvision (Ex): The avatar has darkvision out to a range of 60 feet.</p> <p>Link (Ex): A summoner and his avatar share a mental link allows for communication across any distance (as long as they are on the same plane). This communication is a free action, allowing the summoner to give orders to his avatar at any time. In addition, magic items interfere with the summoner's connection to his avatar. As a result, the summoner and his avatar share magic item slots. For example, if the summoner is wearing a ring, his avatar can wear no more than one ring. In case of a conflict, the items worn by the summoner remain active, and those used by the avatar become dormant. The avatar must possess the appropriate appendages to utilize a magic item.</p> <p>Evasion (Ex): If an avatar is subjected to an attack that normally allows a Reflex save for half damage, it takes no damage if it makes a successful saving throw.</p> <p>Devotion (Ex): An avatar gains a +4 morale bonus on Will saves against charm spells and effects.</p> <p>Improved Evasion (Ex): When subjected to an attack that allows a Reflex saving throw for half damage, an avatar takes no damage if it makes a successful saving throw and only half damage if the saving throw fails.</p>"
+        },
+        "hd": 0,
+        "hp": 0,
+        "links": {
+          "classAssociations": [
+            {
+              "level": 5,
+              "name": "Ability score increase",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pets.5PCcNUvL9j1NK3F9"
+            },
+            {
+              "level": 2,
+              "name": "Evasion",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pets.JZU1PR4mTi5OSzio"
+            },
+            {
+              "level": 6,
+              "name": "Devotion",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pets.LzLcZE9dn2LsdBkV"
+            },
+            {
+              "level": 1,
+              "name": "Link",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pets.6PKsxbtbl3FB4px7"
+            },
+            {
+              "level": 1,
+              "name": "Darkvision",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pets.lfLiTcxapvDOl4Yc"
+            },
+            {
+              "level": 14,
+              "name": "Improved Evasion",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pets.e7YHr2G6A7VsXETq"
+            }
+          ]
+        },
+        "savingThrows": {
+          "fort": {
+            "value": ""
+          },
+          "ref": {
+            "value": ""
+          },
+          "will": {
+            "value": ""
+          }
+        },
+        "subType": "npc"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!F56K9CZ28v5hthnK.hefudZOiNeCAxeIT"
+    },
+    {
+      "_id": "EWtSz7vPy9GbuMmK",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Link",
+      "system": {
+        "abilityType": "ex",
+        "associations": {
+          "classes": [
+            "Avatar"
+          ]
+        },
+        "description": {
+          "value": "<p>A summoner and his avatar share a mental link allows for communication across any distance (as long as they are on the same plane). This communication is a free action, allowing the summoner to give orders to his avatar at any time. In addition, magic items interfere with the summoner's connection to his avatar. As a result, the summoner and his avatar share magic item slots. For example, if the summoner is wearing a ring, his avatar can wear no more than one ring. In case of a conflict, the items worn by the summoner remain active, and those used by the avatar become dormant. The avatar must possess the appropriate appendages to utilize a magic item.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!F56K9CZ28v5hthnK.EWtSz7vPy9GbuMmK",
+      "flags": {}
+    },
+    {
+      "_id": "IekOzy4u0EpIvJpJ",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Darkvision",
+      "system": {
+        "abilityType": "ex",
+        "associations": {
+          "classes": [
+            "Avatar"
+          ]
+        },
+        "description": {
+          "value": "<p>The avatar has darkvision out to a range of 60 feet.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!F56K9CZ28v5hthnK.IekOzy4u0EpIvJpJ",
+      "flags": {}
+    },
+    {
+      "_id": "rqAwywWasBOFydKK",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "flags": {
+        "ffd20-pf1": {
+          "legacy": {
+            "links": {
+              "classAssociations": {
+                "65onrnLhu4TvJXRA": 1,
+                "zwTwP9UOBnznWsmR": 1
+              }
+            }
+          },
+          "mp": {
+            "auto": "no"
+          }
+        }
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/misc/ClassPrototype.png",
+      "name": "Avatar - Class - Alexander - Abilities",
+      "system": {
+        "bab": "",
+        "description": {
+          "value": "<p>This should be the level of the summoner</p> <p>The avatar and the summoner must remain within 100 feet of one another for the avatar to remain at full strength. If the avatar is beyond 100 feet but closer than 1,000 feet, its current and maximum hit point totals are reduced by 50%. If the avatar is more than 1,000 feet away but closer than 10,000 feet, its current and maximum hit point totals are reduced by 75%. If the avatar is more than 10,000 feet away, it is immediately returned to its home plane. Current hit points lost in this way are not restored when the avatar gets closer to its summoner, but its maximum hit point total does return to normal.</p> <p align=\"center\">An ancient weapon imbued with a sacred power. Alexander resembles a giant machine or construct with 2 large limb-like structures in the front it uses to tilt itself or slam into its opponents.</p> <p align=\"center\">Alexander doesn't have fingers and thus cannot perform delicate tasks with the hands, such as crafting or opening doors.</p> <p align=\"left\">Slots available: Armor, belt, chest, eyes, feet, head, headband, neck, shoulders, wrist</p> <h5>STARTING STATISTICS</h5> <p>Size: Medium; Speed: 20 ft.; AC: +2 natural armor; Attack: 2 slams (1d6); Ability Scores: Str 14, Dex 12, Con 16, Int 10, Wis 8, Cha 16; Special Qualities: Light immunity.</p> <h5>7TH LEVEL ADVANCEMENT</h5> <p>Size: Large; Reach: 10 ft; AC: +3 natural armor; Attack: 2 slams (1d8); Ability Scores: Str +4, Dex -2, Con +4</p> <h3>Limit Break (Su)</h3> <p>At 1st level, Alexander receives the Limit Break (Holy Judgment).</p> <p>Holy Judgment (Su): Alexander charges up beams that bombard a 30-ft.-radius area within 100 feet. Enemies within the area of effect take 1d6 points of holy damage per summoner level, with a Reflex save (DC 10 + half of the summoner's level + Alexander's Constitution modifier) for half damage.</p> <h3>Blast Punch (Ex)</h3> <p>At 2nd level, every 1d4+1 rounds as a swift action, Alexander can attempt a ranged touch attack roll against a target within 60 feet. If the attack is successful, the target takes an amount of holy damage equal to 1d4 + Alexander's Charisma modifier.</p> <h3>Light II (Sp)</h3> <p>At 4th level, Alexander is able to cast <a href=\"https://www.finalfantasyd20.com/magic/spells/l/light-ii\">Light II</a> like the spell. This spell-like ability consumes 2 MP from the summoner.</p> <h3>Lofty Challenge (Ex)</h3> <p>At 6th level, as a standard action, Alexander compels an enemy to fight him unless the target makes a successful Will save (DC 10 + half of the summoner's level + Alexander's Charisma modifier). On its turn, the target moves its speed towards Alexander, avoiding any other dangers along its path (including any movement that would provoke attacks of opportunity). The target may do nothing but move on its turn. If the target ends its move adjacent to Alexander, he can make an attack of opportunity against the target. This is a mind-affecting effect.</p> <h3>Steelcrusher (Ex)</h3> <p>At 8th level, every 1d4+1 rounds as a full round action, Alexander can slam down with both fists heavily. He uses two slam attacks at a -5 penalty, and each slam deals double damage.</p> <h3>Curaga (Sp)</h3> <p>At 10th level, Alexander is able to cast <a href=\"https://www.finalfantasyd20.com/magic/spells/c/curaga\">Curaga</a> like the spell. This is a spell-like ability and consumes 5 MP from the summoner.</p> <h3>Obliterator (Ex)</h3> <p>At 12th level, whenever Alexander hits with his slam attack, he may make a bull rush or trip combat maneuver against the target of his attack as a free action that does not provoke an attack of opportunity.</p> <h3>Sacrament (Su)</h3> <p>At 14th level, as a swift action, Alexander fires 4 beams of holy energy at his foes, up to 30 feet away. Each ray requires a ranged touch attack to hit and deals 4d6 points of holy damage. The rays may be fired at the same or different targets, but all rays must be aimed at targets within 30 feet of each other and fired simultaneously. This consumes 7 MP from the summoner. Blue mages may learn this ability as a 7th level spell (Knowledge: Planes DC 29).</p> <h3>Brutal Sanction (Ex)</h3> <p>At 16th level, every 1d4+1 rounds as a swift action, Alexander slams at great velocity and precision at a -5 penalty. If the attack hits, it is treated as a critical hit and deals double damage.</p> <h3>Purification (Su)</h3> <p>At 18th level, Alexander purifies his allies in a holy radiance. This ability functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/e/esunaga-greater\">Greater Esunaga</a>. This consumes 9 MP from the summoner. Blue mages may learn this ability as a 9th level spell (Knowledge: Planes DC 33).</p> <h3>Retributive Blast (Su)</h3> <p> </p> <p>At 20th level, every 1d4+1 rounds as a full-round action, Alexander charges a holy cannon then blasts creatures in a 50-ft.-cone. Creatures within the area of effect take 15d8 points of holy damage unless they make a successful Reflex save (DC 10 + half of the summoner's level + Alexander's Constitution modifier) for half damage.</p>"
+        },
+        "hd": 0,
+        "hp": 0,
+        "links": {
+          "classAssociations": [
+            {
+              "level": 2,
+              "name": "Blast Punch",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pets.K0mi9G83R0QAOjB1"
+            },
+            {
+              "level": 4,
+              "name": "Light II",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pets.SmKWpPV9wvzQgxcm"
+            },
+            {
+              "level": 1,
+              "name": "Limit Break: Holy Judgment",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pets.Hx6w7P1oPEf9h92E"
+            },
+            {
+              "level": 6,
+              "name": "Lofty Challenge",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pets.wsxIUZSw2c6mdoca"
+            },
+            {
+              "level": 10,
+              "name": "Curaga",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pets.PzXuqTVjYVYbrICi"
+            },
+            {
+              "level": 12,
+              "name": "Obliterator",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pets.wPFLaHFCHb2FBlWo"
+            },
+            {
+              "level": 14,
+              "name": "Sacrament",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pets.QBLE6RdHtsiCjY8Z"
+            },
+            {
+              "level": 8,
+              "name": "Steelcrusher",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pets.nFVlhSuEzPy4apYs"
+            },
+            {
+              "level": 16,
+              "name": "Brutal Sanction",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pets.wVI6a2KFIYbIWOlN"
+            },
+            {
+              "level": 18,
+              "name": "Purification",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pets.3RXuv5Gst0cCdsVl"
+            },
+            {
+              "level": 20,
+              "name": "Retributive Blast",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pets.v31OM3APsU7pt5h4"
+            },
+            {
+              "level": 1,
+              "name": "2 slams",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pets.u1BWYnMXQ2xCWe2i"
+            }
+          ]
+        },
+        "savingThrows": {
+          "fort": {
+            "value": ""
+          },
+          "ref": {
+            "value": ""
+          },
+          "will": {
+            "value": ""
+          }
+        },
+        "subType": "npc",
+        "tag": "avatarAlexander"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!F56K9CZ28v5hthnK.rqAwywWasBOFydKK"
+    },
+    {
+      "_id": "65onrnLhu4TvJXRA",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+      "name": "Limit Break: Holy Judgment",
+      "system": {
+        "actions": [
+          {
+            "_id": "19DN4GjBc8ps6G03",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "(@classes.avatarAbilities.level)d6",
+                  "types": [
+                    "light"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+            "measureTemplate": {
+              "size": "30",
+              "type": "circle"
+            },
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "ft",
+              "value": "100"
+            },
+            "save": {
+              "dc": "10 + (@classes.avatarAbilities.level/2) + @abilities.con.mod",
+              "description": "Reflex Half",
+              "type": "ref"
+            },
+            "tag": "Limit Break"
+          }
+        ],
+        "description": {
+          "value": "<p>Alexander charges up beams that bombard a 30-ft.-radius area within 100 feet. Enemies within the area of effect take 1d6 points of holy damage per summoner level, with a Reflex save (DC 10 + half of the summoner's level + Alexander's Constitution modifier) for half damage.</p>"
+        },
+        "proficient": true,
+        "subType": "ability",
+        "tag": "Limit Break",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+          "per": "day",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!F56K9CZ28v5hthnK.65onrnLhu4TvJXRA",
+      "flags": {}
+    },
+    {
+      "_id": "zwTwP9UOBnznWsmR",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "2 slams",
+      "system": {
+        "actions": [
+          {
+            "_id": "Wwsfi3X3GiYenWDc",
+            "ability": {
+              "attack": "str"
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "attackName": "Left Arm",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "sizeRoll(1, 6, @size)",
+                  "types": [
+                    "bludgeoning"
+                  ]
+                }
+              ]
+            },
+            "extraAttacks": {
+              "manual": [
+                {
+                  "formula": "0",
+                  "name": "Right Arm"
+                }
+              ],
+              "type": "custom"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "melee",
+              "units": "melee"
+            },
+            "tag": "2Slams"
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!F56K9CZ28v5hthnK.zwTwP9UOBnznWsmR",
+      "flags": {}
+    }
+  ],
+  "name": "Example Avatar Alexander",
+  "prototypeToken": {
+    "actorLink": true,
+    "disposition": 1,
+    "sight": {
+      "enabled": true
+    },
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Mount-Minion/02_Minion/toy_alexander.png"
+    }
+  },
+  "system": {
+    "attributes": {
+      "quadruped": false,
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Primary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "secondary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared"
+          },
+          "tertiary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          }
+        }
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      }
+    }
+  },
+  "type": "character",
+  "effects": [],
+  "_key": "!actors!F56K9CZ28v5hthnK",
+  "flags": {}
+}

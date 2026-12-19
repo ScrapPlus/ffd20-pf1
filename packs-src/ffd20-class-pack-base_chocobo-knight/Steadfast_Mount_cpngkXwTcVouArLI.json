@@ -1,0 +1,59 @@
+{
+  "_id": "cpngkXwTcVouArLI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Steadfast Mount",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "mTHF7FEkjkTzF36b",
+        "activation": {
+          "type": "hour"
+        },
+        "duration": {
+          "units": "day",
+          "value": "1"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "steadfastMount",
+        "target": {
+          "value": "Mount"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 2nd level, after the chocobo knight has spent 1 hour practicing with his mount, the mount gains a +1 dodge bonus to AC and a +1 morale bonus on saves, but only while the chocobo knight is mounted on it or adjacent to it. This bonus increases by +1 for every four levels after 2nd.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Training"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!cpngkXwTcVouArLI",
+  "flags": {}
+}

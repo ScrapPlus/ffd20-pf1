@@ -1,0 +1,60 @@
+{
+  "_id": "VLteQlupNGIwOUU7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "egKb7sAVRS3OHjse",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-musical.svg",
+  "name": "Joyful Noise",
+  "system": {
+    "actions": [
+      {
+        "_id": "5zgBXxRpFcHtiCrc",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "15-ft.-radius emanation centered on you",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds (maintained)(1 + Cha mod)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-musical.svg",
+        "measureTemplate": {
+          "size": "15",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You create sonic vibrations that negate any magical silencing effects within a 15-ft radius around you. Allies within the area of effect may ignore the effects of the Silenced status effect. While in the area, any silence effects continue their duration but are essentially disabled until the creature leaves the area.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/j/joyful-noise/\">Link to Spell on FFd20</a> This version updated on 03/27/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false,
+    "subschool": [
+      "Earth"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!VLteQlupNGIwOUU7",
+  "flags": {}
+}

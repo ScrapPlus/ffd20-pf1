@@ -1,0 +1,42 @@
+{
+  "_id": "TlwJfW3brQYL4Vbh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Dragoon Talent: Acrobatic Recovery (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "Er6kISBO7zz82vS3",
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/dragoon-talents/\">Dragoon Talents on FFd20</a> This version updated on 09/27/2023</p><h2>Acrobatic Recovery (Ex)</h2><h3>—</h3><h4>A dragoon with this talent can stand up from prone as a move action or a swift action without provoking an attack of opportunity. He can stand up from prone as a free action but this provokes an attack of opportunity. However, the dragoon can avoid provoking this attack of opportunity by successfully using the Acrobatics skill as if she were moving through a threatened square at full speed (a +10 to the DC).</h4>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Dragoon Talent"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!TlwJfW3brQYL4Vbh",
+  "flags": {}
+}

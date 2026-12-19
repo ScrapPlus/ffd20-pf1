@@ -1,0 +1,33 @@
+{
+  "_id": "hFAVGd7c6HW4Ax3X",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Armor Training",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, the gunbreaker further trains himself in the use of armor to protect himself and allies. Whenever he is wearing armor, he reduces the armor check penalty by 1 (to a minimum of 0) and increases the maximum Dexterity bonus allowed by his armor by 1. Every four levels thereafter (8th, 12th, 16th and 20th), these bonuses increase by +1 each time, to a maximum -5 reduction of the armor check penalty and a +5 increase of the maximum Dexterity bonus allowed. In addition, a gunbreaker can also move at his normal speed while wearing medium armor. At 8th level, a gunbreaker can move at his normal speed while wearing heavy armor.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Defencive"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!hFAVGd7c6HW4Ax3X",
+  "flags": {}
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "ZAcgsXfWkCNWkQmX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Romeo's Ballad II",
+  "system": {
+    "actions": [
+      {
+        "_id": "klim17pEBz4SPGUw",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You perform a romantic song, causing an enemy to be stopped in its tracks. Each round this song is in effect, an enemy within 30 feet of the bard suffers the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#stop\">Stop</a> status effect. Each time a new target is selected, the target gets the ability to make a Will save.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/romeos-ballad-ii/\">Romeo's Ballad II</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ZAcgsXfWkCNWkQmX",
+  "flags": {}
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "yO5oGP80OsaqnYq1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/finger/ring-stone-leaves-grey.webp",
+  "name": "Crystal Bangle",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "gtx2kqk6",
+        "formula": "30",
+        "target": "mhp",
+        "type": "untyped"
+      }
+    ],
+    "cl": 12,
+    "description": {
+      "unidentified": "<p>A bangle made of crystal, carved or grown its hard to tell which.</p>",
+      "value": "<p>This bangle grants the wearer +30 additional hit points.</p>\n<p>Aura moderate enhancing</p>\n<p>CL: 12th</p>\n<p>Spell Needed: Aid</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 48000,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!yO5oGP80OsaqnYq1",
+  "flags": {}
+}

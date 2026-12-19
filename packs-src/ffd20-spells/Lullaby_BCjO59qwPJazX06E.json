@@ -1,0 +1,64 @@
+{
+  "_id": "BCjO59qwPJazX06E",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "wyj6osq73CzmDKro",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Lullaby",
+  "system": {
+    "actions": [
+      {
+        "_id": "8c60UOSYzyRGRyzv",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "10",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "living creatures within a 10-ft.-radius burst"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Any creature within the area that fails a Will save becomes drowsy and inattentive, taking a -5 penalty on Perception checks and a -2 penalty on Will saves against sleep effects while the lullaby is in effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/l/lullaby/\">Lullaby</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!BCjO59qwPJazX06E",
+  "flags": {}
+}

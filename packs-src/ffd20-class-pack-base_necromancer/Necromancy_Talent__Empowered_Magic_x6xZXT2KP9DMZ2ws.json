@@ -1,0 +1,55 @@
+{
+  "_id": "x6xZXT2KP9DMZ2ws",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent: Empowered Magic",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "OEi6H1KiWRof4lml",
+        "activation": {
+          "type": "hour",
+          "unchained": {
+            "type": "hour"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p>The necromancer can cast one spell per day as if it were modified by the Empower Spell feat. This does not increase the MP cost or the level of the spell.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!x6xZXT2KP9DMZ2ws",
+  "flags": {}
+}

@@ -1,0 +1,186 @@
+{
+  "_id": "EcoYTDO3ZPhrRRUn",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "description": "if the roll to determine the type of gem is an odd roll, the gem is unworked, which means its value is equal to half the total value of a normal gem of that type, but it can made into a worked gem with a successful Craft (jewelry) check of the appropriate DC based on the gem's grade",
+  "displayRoll": true,
+  "formula": "1d100",
+  "img": "modules/ffd20-pf1/assets/gems/gem_1.PNG",
+  "name": "Least Semi-Precious Gem (Craft DC 10)",
+  "replacement": true,
+  "results": [
+    {
+      "_id": "iVm4djYw7yGK1kzu",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        8
+      ],
+      "text": "Agate @price[5+2d4]",
+      "type": "text",
+      "weight": 8,
+      "_key": "!tables.results!EcoYTDO3ZPhrRRUn.iVm4djYw7yGK1kzu"
+    },
+    {
+      "_id": "4coDLlzqPobTTqIY",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        9,
+        14
+      ],
+      "text": "Alabaster @price[5+2d4]",
+      "type": "text",
+      "weight": 6,
+      "_key": "!tables.results!EcoYTDO3ZPhrRRUn.4coDLlzqPobTTqIY"
+    },
+    {
+      "_id": "TyVRF9s5Bxc1xVQ1",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        15,
+        20
+      ],
+      "text": "Azurite @price[5+2d4]",
+      "type": "text",
+      "weight": 6,
+      "_key": "!tables.results!EcoYTDO3ZPhrRRUn.TyVRF9s5Bxc1xVQ1"
+    },
+    {
+      "_id": "GnpT6AVv2liLgAT2",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        21,
+        26
+      ],
+      "text": "Hematite @price[5+2d4]",
+      "type": "text",
+      "weight": 6,
+      "_key": "!tables.results!EcoYTDO3ZPhrRRUn.GnpT6AVv2liLgAT2"
+    },
+    {
+      "_id": "UkAg6qkh1En3QAz5",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        27,
+        34
+      ],
+      "text": "Lapis lazuli @price[5+2d4]",
+      "type": "text",
+      "weight": 8,
+      "_key": "!tables.results!EcoYTDO3ZPhrRRUn.UkAg6qkh1En3QAz5"
+    },
+    {
+      "_id": "aOwjsnaahwKnMCEC",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        35,
+        40
+      ],
+      "text": "Malachite @price[5+2d4]",
+      "type": "text",
+      "weight": 6,
+      "_key": "!tables.results!EcoYTDO3ZPhrRRUn.aOwjsnaahwKnMCEC"
+    },
+    {
+      "_id": "sIymtvQXkBTjKp4m",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        41,
+        48
+      ],
+      "text": "Obsidian @price[5+2d4]",
+      "type": "text",
+      "weight": 8,
+      "_key": "!tables.results!EcoYTDO3ZPhrRRUn.sIymtvQXkBTjKp4m"
+    },
+    {
+      "_id": "ALlv2pA15J57RQdd",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        49,
+        56
+      ],
+      "text": "Pearl, irregular freshwater @price[5+2d4]",
+      "type": "text",
+      "weight": 8,
+      "_key": "!tables.results!EcoYTDO3ZPhrRRUn.ALlv2pA15J57RQdd"
+    },
+    {
+      "_id": "7OQp4T6NAiF4Ppj3",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        57,
+        62
+      ],
+      "text": "Pyrite @price[5+2d4]",
+      "type": "text",
+      "weight": 6,
+      "_key": "!tables.results!EcoYTDO3ZPhrRRUn.7OQp4T6NAiF4Ppj3"
+    },
+    {
+      "_id": "kQ8EWk8Nj17lCXVL",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        63,
+        70
+      ],
+      "text": "Rhodochrosite @price[5+2d4]",
+      "type": "text",
+      "weight": 8,
+      "_key": "!tables.results!EcoYTDO3ZPhrRRUn.kQ8EWk8Nj17lCXVL"
+    },
+    {
+      "_id": "xJVTXLvBThHSIaoJ",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        71,
+        78
+      ],
+      "text": "Quartz, rock crystal @price[5+2d4]",
+      "type": "text",
+      "weight": 8,
+      "_key": "!tables.results!EcoYTDO3ZPhrRRUn.xJVTXLvBThHSIaoJ"
+    },
+    {
+      "_id": "Svpwvi5R7N5p0eax",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        79,
+        84
+      ],
+      "text": "Shell @price[5+2d4]",
+      "type": "text",
+      "weight": 6,
+      "_key": "!tables.results!EcoYTDO3ZPhrRRUn.Svpwvi5R7N5p0eax"
+    },
+    {
+      "_id": "CGuk8EHvSXn5SkMQ",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        85,
+        92
+      ],
+      "text": "Tigereye @price[5+2d4]",
+      "type": "text",
+      "weight": 8,
+      "_key": "!tables.results!EcoYTDO3ZPhrRRUn.CGuk8EHvSXn5SkMQ"
+    },
+    {
+      "_id": "FrymBrt0J1XkjSFl",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        93,
+        100
+      ],
+      "text": "Turquoise @price[5+2d4]",
+      "type": "text",
+      "weight": 8,
+      "_key": "!tables.results!EcoYTDO3ZPhrRRUn.FrymBrt0J1XkjSFl"
+    }
+  ],
+  "sort": 0,
+  "_key": "!tables!EcoYTDO3ZPhrRRUn"
+}

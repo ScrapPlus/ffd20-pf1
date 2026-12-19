@@ -1,0 +1,80 @@
+{
+  "_id": "GNsxeqSDrSYuKrve",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Scouring Winds",
+  "system": {
+    "actions": [
+      {
+        "_id": "yR9BdO7NG3tSuwLX",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6",
+              "types": [
+                "wind"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "effect": "sandstorm in 20-ft. radius, 20 ft. high",
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell brings forth a windstorm of stinging sand that blocks all vision. You can move the storm up to 30 feet each round as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a>. Any creature in the area takes 3d6 points of wind damage each round. The area is considered a windstorm. If a creature with spell resistance successfully resists this spell, it is unaffected by the winds and sand, but still unable to see within the area of the spell.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/scouring-winds/\">Link to Spell on FFd20</a> This version updated on 09/24/2023 </p>"
+    },
+    "descriptors": [
+      "Wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 7,
+        "Druid": 7,
+        "Geomancer": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!GNsxeqSDrSYuKrve",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ],
+      "srInfo": "see text"
+    }
+  }
+}

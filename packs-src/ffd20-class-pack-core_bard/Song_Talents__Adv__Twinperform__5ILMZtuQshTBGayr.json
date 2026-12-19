@@ -1,0 +1,53 @@
+{
+  "_id": "5ILMZtuQshTBGayr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Song Talents, Adv: Twinperform*",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "uXzCfCQvqTV6LQdF",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "twinperform"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>Once per day, the bard may perform two songs as a standard action, but the combined MP cost cannot exceed his caster level. The two songs must have the same casting time and if they have a target, the targets for the songs may be different.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Song Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!5ILMZtuQshTBGayr",
+  "flags": {}
+}

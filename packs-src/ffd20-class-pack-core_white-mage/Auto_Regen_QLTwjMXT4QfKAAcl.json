@@ -1,0 +1,86 @@
+{
+  "_id": "QLTwjMXT4QfKAAcl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "v98zhxJunCbPnEPi",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Auto-Regen",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "9qHh8plBQQSCGbgx",
+        "actionType": "heal",
+        "activation": {
+          "type": "passive",
+          "unchained": {
+            "type": "passive"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "min(floor((@attributes.hp.max/2) / @attributes.hp.value),1)*floor(([[@classes.whiteMage.level]]) / 7)",
+              "types": [
+                "Fast Healing"
+              ]
+            }
+          ]
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Only occures when below 50% health"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal"
+        },
+        "tag": "autoregen",
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "elqi1zgz",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "instructions": "<p>Change Fast Healing on the Attributes page to read as:</p><p># up to 50%</p><p>it will display every round the reminder</p>",
+      "value": "<p>At 7th level, the white mage begins regenerating hit points. The white mage gains Fast Healing 2 up to 50% health, gaining the Regen status effect that cannot be dispelled. At 14th level, the white mage's Fast Healing increases to 4.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Recovery"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "0",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!QLTwjMXT4QfKAAcl",
+  "flags": {}
+}

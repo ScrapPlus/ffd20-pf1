@@ -1,0 +1,97 @@
+{
+  "_id": "hrfog9cfctJUfc0u",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "JeLaotehyYMV4xZS",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Pillar of Light",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "mAdAheP2qKVr5hGh",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "([[@classes.whiteMage.level]])d6",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "round",
+          "value": "1+floor((@classes.whiteMage.level-1) / 4)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "nonlethal": true,
+        "notes": {
+          "effect": [
+            "all enemies are inflicted with light blindness for a duration"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal"
+        },
+        "save": {
+          "dc": "10+floor([[@classes.whiteMage.level]]/2)+@abilities.wis.mod",
+          "description": "Reflex for half",
+          "type": "ref"
+        },
+        "tag": "limitBreakPillarOfLight",
+        "target": {
+          "value": "30 ft area around white mage"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break causes the holy warden to emit a pillar of holy light to burst from him in a 30-ft.-radius, centered on him. All enemies within the area of effect take 1d6 points of holy damage per white mage level, a Reflex save (DC 10 + half of the white mage's level + his Wisdom modifier) reduces the damage by half. In addition, regardless of save, all enemies are inflicted with <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules/#Light_Blindness_Ex\">light blindness</a> for a duration of 1 round + 1 round per four white mage levels.</p> <p>This ability replaces one of the white mage's standard Limit Breaks.</p>"
+    },
+    "showInQuickbar": true,
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!hrfog9cfctJUfc0u",
+  "flags": {}
+}

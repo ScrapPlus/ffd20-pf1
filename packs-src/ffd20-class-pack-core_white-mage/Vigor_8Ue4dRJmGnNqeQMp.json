@@ -1,0 +1,58 @@
+{
+  "_id": "8Ue4dRJmGnNqeQMp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "dCEfutyXA1V94wWQ",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Vigor",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "iiKupzqoFpuoowkq",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "vigor"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>As a free action, the white mage adds temporary hit points to any healing spell she is casting. Affected targets gain 2 temporary hit point per level of the spell for a duration 1 round + her Wisdom modifier. The white mage may use this ability a number of times per day equal to 3 + her Wisdom modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "White Mage Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!8Ue4dRJmGnNqeQMp",
+  "flags": {}
+}

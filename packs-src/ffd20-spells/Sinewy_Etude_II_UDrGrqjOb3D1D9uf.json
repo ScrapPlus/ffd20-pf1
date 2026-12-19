@@ -1,0 +1,61 @@
+{
+  "_id": "UDrGrqjOb3D1D9uf",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Sinewy Etude II",
+  "system": {
+    "actions": [
+      {
+        "_id": "a5aRRkXA77LreyNt",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one ally"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This song functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/s/sinewy-etude/\">Sinewy Etude</a>, except it provides a +4 morale bonus to Strength.</p> <p> </p> <p>You play a song of might, enhancing one ally's Strength to great effect. Each round this song is in effect, the target gains a +2 morale bonus to Strength.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/sinewy-etude-ii/\">Sinewy Etude II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/sinewy-etude/\">Sinewy Etude</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!UDrGrqjOb3D1D9uf",
+  "flags": {}
+}

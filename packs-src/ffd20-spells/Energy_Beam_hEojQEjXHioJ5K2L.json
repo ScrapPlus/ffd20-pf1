@@ -1,0 +1,67 @@
+{
+  "_id": "hEojQEjXHioJ5K2L",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Energy Beam",
+  "system": {
+    "actions": [
+      {
+        "_id": "7sC85rrD5B8eVROS",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "area": "30-ft.-line",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(5,@cl))d4"
+            }
+          ]
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Reflex half"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Valefor, a winged feathery aeon who fires a beam of energy at your enemies. Enemies within the area of effect take 1d4 points of non-elemental damage per level (maximum 5d4), a Reflex save for half damage.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/energy-beam/\">Energy Beam</a></p>"
+    },
+    "descriptors": [
+      "Non-Elemental"
+    ],
+    "learnedAt": {
+      "class": {
+        "Summoner": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!hEojQEjXHioJ5K2L",
+  "flags": {}
+}

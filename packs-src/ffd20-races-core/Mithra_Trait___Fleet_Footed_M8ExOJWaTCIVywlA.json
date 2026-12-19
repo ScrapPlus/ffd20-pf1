@@ -1,0 +1,40 @@
+{
+  "_id": "M8ExOJWaTCIVywlA",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Mithra Trait - Fleet-Footed",
+  "system": {
+    "changes": [
+      {
+        "_id": "BmJUldBm",
+        "formula": "2",
+        "target": "init",
+        "type": "racial"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skill.acr",
+        "text": "+[[4]] to jump after a running start"
+      }
+    ],
+    "description": {
+      "value": "<h3>Feat and Skill Racial Traits</h3><p>Fleet-Footed:</p><p>Mithra receive Run as a bonus feat and a +2 racial bonus on initiative checks.</p><hr><p>Programming note</p><p>this ability is programmed with all alterations for run.</p><hr><p>Run Feat information</p><p><em>You are swift of foot.</em></p><p><strong>Benefits</strong><br>When running, you move five times your normal speed (if wearing medium, light, or no armor and carrying no more than a medium load) or four times your speed (if wearing heavy armor or carrying a heavy load). If you make a jump after a running start (see the Acrobatics skill description), you gain a +4 bonus on your Acrobatics check. While running, you retain your Dexterity bonus to your Armor Class.</p><p><strong>Normal</strong><br>You move four times your speed while running (if wearing medium, light, or no armor and carrying no more than a medium load) or three times your speed (if wearing heavy armor or carrying a heavy load), and you lose your Dexterity bonus to AC.</p>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Mithra"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!M8ExOJWaTCIVywlA",
+  "flags": {}
+}

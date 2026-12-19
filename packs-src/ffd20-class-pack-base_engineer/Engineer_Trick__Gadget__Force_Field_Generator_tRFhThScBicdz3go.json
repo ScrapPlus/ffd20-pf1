@@ -1,0 +1,33 @@
+{
+  "_id": "tRFhThScBicdz3go",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Gadget: Force Field Generator",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite(s): Engineer 6</p> <p>This medium-sized device enacts a force field, sheathing the engineer in a thin layer of shimmering energy that grants a number of bonus temporary hit points equal to half of the engineer's level x 5 (rounded down). All damage dealt to the engineer with an active force field is reduced from these hit points first. As long as the force field is active, the engineer is immune to critical hits. A force field has fast healing equal to half of the engineer's level, but once its hit points are reduced to 0, the force field shuts down and must be repaired, that takes an hour to do so. The force field generator has a hardness 10, 10 AC, and 30 hit points. It weighs 50 pounds. It takes two flasks of oil to maintain the force field for an hour.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!tRFhThScBicdz3go",
+  "flags": {}
+}

@@ -1,0 +1,56 @@
+{
+  "_id": "jilJxRKrALqMKfl1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Perfect Transformation",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "2A6xf3BIdFxCTZSR",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1+floor(([[@classes.berserker.level]]-1) / 4)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/02_General/limit_break.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "limitBreakPerfectTransformation"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Berserker",
+        "Werewolf"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the werewolf transform into hybrid or wolf form perfectly. For a duration of 1 round + 1 round per four berserker levels after 1st, the werewolf can freely transform into her hybrid or wolf form as a free action, without spending any rounds of transformation. In addition, she gains regeneration 5/silver. This limit break only requires a swift action.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!jilJxRKrALqMKfl1",
+  "flags": {}
+}

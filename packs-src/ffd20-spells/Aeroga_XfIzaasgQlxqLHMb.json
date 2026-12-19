@@ -1,0 +1,72 @@
+{
+  "_id": "XfIzaasgQlxqLHMb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Aeroga",
+  "system": {
+    "actions": [
+      {
+        "_id": "AmowugKI7KGxHtqv",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30-ft-radius spread",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d8",
+              "types": [
+                "wind"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/a/aera/\">Aera</a>, except it deals 1d8 points of wind damage per caster level (maximum 15d8) and the area of effect increases to a 30-ft-radius spread.</p> <p> </p> <p>An aera spell is the area of effect version of the aero spell. A blast of powerful winds explodes dealing 1d6 points of wind damage per caster level (maximum 10d6) to every creature within the area.</p>"
+    },
+    "descriptors": [
+      "Wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 5,
+        "Red Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/aeroga/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!XfIzaasgQlxqLHMb",
+  "flags": {}
+}

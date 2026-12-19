@@ -1,0 +1,50 @@
+{
+  "_id": "FxAyOGXd4sgRFZoW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gambit: Sudden Opportunity",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "x0eMYNmUCpYjnQ9a",
+        "activation": {
+          "type": "immediate"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "Gambit"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending a luck point, as an immediate action, a gambler can cause an attack of opportunity to occur just for him, this counts against his number of attacks of opportunity allowed in a round. Opponents subject to this attack of opportunity are considered flat-footed (against this one attack only).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/gambler-gambits/\">All Gambits</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Gambit",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!FxAyOGXd4sgRFZoW",
+  "flags": {}
+}

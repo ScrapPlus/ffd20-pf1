@@ -1,0 +1,57 @@
+{
+  "_id": "0uG1oGMggz5p8OFQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Reverse Gravity",
+  "system": {
+    "actions": [
+      {
+        "_id": "qIVHaINnmOXYgd48",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "up to one [[10 * @cl]] -ft. cube (S)",
+        "duration": {
+          "units": "spec",
+          "value": "[[ 1* @cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "none — see description"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell reverses gravity in an area, causing unattached objects and creatures in the area to fall upward and reach the top of the area in 1 round. If a solid object (such as a ceiling) is encountered in this fall, falling objects and creatures strike it in the same manner as they would during a normal downward fall. If an object or creature reaches the top of the area without striking anything, it remains there, oscillating slightly, until the spell ends. At the end of the spell duration, affected objects and creatures fall downward.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/reverse-gravity/\">Reverse Gravity</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!0uG1oGMggz5p8OFQ",
+  "flags": {}
+}

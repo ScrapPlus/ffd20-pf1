@@ -1,0 +1,54 @@
+{
+  "_id": "GD5CKHGcsPWUN32T",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "icons/svg/circle.svg",
+  "name": "Tek Laser",
+  "system": {
+    "actions": [
+      {
+        "_id": "nzrOmKVSzHypkrYZ",
+        "actionType": "save",
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6",
+              "types": [
+                "untyped"
+              ]
+            }
+          ]
+        },
+        "effect": "The caster emulates the laser blast of the warmech. All creatures caught within the area of effect take 5d8 points of non-elemental damage, a Reflex save for half damage. Those failing the Reflex save must make a Fortitude save or be stunned for 1d3 rounds.",
+        "img": "icons/svg/circle.svg",
+        "measureTemplate": {
+          "type": "cone"
+        },
+        "name": "Use",
+        "notes": {
+          "effect": [
+            "Targets make a Reflex Save and, if failed, a Fortitude Save"
+          ]
+        },
+        "save": {
+          "description": "Reflex Half, Fort no Stunned",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p></p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "learnedAt": null,
+    "level": 4,
+    "school": "multi"
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!GD5CKHGcsPWUN32T",
+  "flags": {}
+}

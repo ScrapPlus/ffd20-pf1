@@ -1,0 +1,27 @@
+{
+  "_id": "XTAvawUC39xUupjx",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/spells/protect-sky-1.jpg",
+  "name": "Mage Armor",
+  "system": {
+    "changes": [
+      {
+        "_id": "o4qpth3y",
+        "formula": "4",
+        "target": "aac",
+        "type": "base"
+      }
+    ],
+    "description": {
+      "value": "<p>An invisible but tangible field of force surrounds you, providing a +4 armor bonus to AC.</p> <p>Since mage armor is made of force, <a href=\"https://www.d20pfsrd.com/gamemastering/conditions#TOC-Incorporeal\">incorporeal</a> creatures can't bypass it the way they do normal armor.</p>"
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!XTAvawUC39xUupjx",
+  "flags": {}
+}

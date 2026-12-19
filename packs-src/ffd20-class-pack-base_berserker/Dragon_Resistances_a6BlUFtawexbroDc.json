@@ -1,0 +1,43 @@
+{
+  "_id": "a6BlUFtawexbroDc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Dragon Resistances",
+  "system": {
+    "associations": {
+      "classes": [
+        "Dragoner"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "8ebo8uae",
+        "formula": "1*floor(([[@classes.berserker.level]]+1) / 5)",
+        "target": "nac",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "[[5*floor((@classes.berserker.level+1) / 5)]] Elemental resistance based on their dragon type."
+      }
+    ],
+    "description": {
+      "value": "<p>At 4th level, the dragoner gains resist 5 against his elemental type and a +1 natural armor bonus. At 9th level, his elemental resistance increases to 10 and natural armor bonus increases to +2. At 14th level, his elemental resistance increases to 15 and natural armor bonus increases to +3. At 19th level, his elemental resistance increases to 20 and natural armor bonus increases to +4. These bonuses stack with the bonuses provided by dragon form.</p> <p>This ability replaces destructive, fearless killer, and indomitable will.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!a6BlUFtawexbroDc",
+  "flags": {}
+}

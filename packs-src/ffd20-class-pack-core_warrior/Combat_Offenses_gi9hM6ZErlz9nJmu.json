@@ -1,0 +1,37 @@
+{
+  "_id": "gi9hM6ZErlz9nJmu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Combat Offenses",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "AXlHEe30",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<h3><strong>Combat Offenses (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>)</strong></h3><p>At 2nd level, a warrior trains to always pull off the maneuver he has in mind. He gains a bonus feat from the “improved” feats for combat maneuvers, such as <a href=\"https://www.d20pfsrd.com/feats/combat-feats/improved-bull-rush-combat\">Improved Bull Rush</a>, even if he does not have the normal prerequisites for that feat.</p><p>This choice is made at 2nd level, and can be changed to a different “improved” maneuver feat at each new warrior level. This cannot be changed if it is used as a pre-requisite for another feat.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/#combat-offenses\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p><hr><p>Programming note</p><p>This grants a \"free\" feat, but its type is spoken for, please remember that this feat needs to be spent on improved feats.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!gi9hM6ZErlz9nJmu",
+  "flags": {}
+}

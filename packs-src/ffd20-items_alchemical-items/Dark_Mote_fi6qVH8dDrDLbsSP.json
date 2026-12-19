@@ -1,0 +1,97 @@
+{
+  "_id": "fi6qVH8dDrDLbsSP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/spells/light-sky-1.jpg",
+  "name": "Dark Mote",
+  "system": {
+    "actions": [
+      {
+        "_id": "gBdR99ILAaUDJ0et",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackName": "Ranged Touch attack",
+        "damage": {
+          "parts": [
+            {
+              "formula": "15d8",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/spells/light-sky-1.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "18",
+          "description": "Reflex partial",
+          "type": "ref"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "drk"
+    },
+    "cl": 15,
+    "description": {
+      "unidentified": "<p>A tuft of dark fibers</p>",
+      "value": "<p>Inflicts Darkga (15d8 shadow damage; DC 18 Reflex save).</p>\n<p>Aura: strong dark</p>\n<p>CL: 15th</p>\n<p>Spell Needed: Darkga</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 3750,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Tuft of dark fiber"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!fi6qVH8dDrDLbsSP",
+  "flags": {}
+}

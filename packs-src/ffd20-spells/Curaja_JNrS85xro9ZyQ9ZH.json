@@ -1,0 +1,72 @@
+{
+  "_id": "JNrS85xro9ZyQ9ZH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Curaja",
+  "system": {
+    "actions": [
+      {
+        "_id": "C6OR6qSNR6x3q4mp",
+        "actionType": "heal",
+        "activation": {
+          "type": "full"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "10 * (min(@cl, 20))",
+              "types": [
+                "hit points"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one or more living creatures, no two of which can be more than 30 ft. apart"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/c/curada/\">Curada</a>, except as noted above. The maximum number of hit points restored to each creature is 200.</p> <p> </p> <p>Curada enables you to channel positive energy into a creature to wipe away injury and afflictions. It immediately ends any and one of the following adverse conditions affecting the target: ability damage, berserk, blinded, burning, confused, dazed, dazzled, deafened, deprotect, deshell, disabled, diseased, exhausted, fatigued, feebleminded, frog, immobilized, imperil, insanity, mini, nauseated, petrified, poisoned, sapped, sickened, silenced, stunned, and zombie. It also cures 10 hit points of damage per level of the caster, to a maximum of 150 points at 15th level. Curada does not remove negative levels or restore permanently drained ability score points. In addition, the subject gains a +4 resistance bonus on saving throws against the status effect that was cured.</p> <p>If used against an undead creature, curada deals damage instead.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/curaja/\">Curaja</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/curada/\">Curada</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 8,
+        "White Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!JNrS85xro9ZyQ9ZH",
+  "flags": {}
+}

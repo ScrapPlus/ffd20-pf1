@@ -1,0 +1,77 @@
+{
+  "_id": "33FQwBn9ls8e1X1S",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Self Destruct",
+  "system": {
+    "actions": [
+      {
+        "_id": "z3zHq91OLtxfZRNv",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "[[5+ (5 * @cl)]]ft.-radius burst, centered on the caster",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(@cl)d6",
+              "types": [
+                "half fire/half bludgeoning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "(5 + (5 * @cl))",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal",
+          "value": "[[5 * @cl]]"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates a bomb to explode, dropping his HPs to -1 (and bleeding) and dealing 1d6 points of half fire/bludgeoning damage per level to everything within a 5-ft.-radius burst per level. This spell is unable to be created into an alchemical item through the use of Craft Alchemical Items feat. In addition, you are unable to cast this spell if you attempt to cast it while already at -1 or lower HP.</p> <hr /> <p>Learned From Bomb Family</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/self-destruct/\">Self Destruct</a></p>"
+    },
+    "descriptors": [
+      "fire"
+    ],
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 1
+      }
+    },
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!33FQwBn9ls8e1X1S",
+  "flags": {}
+}

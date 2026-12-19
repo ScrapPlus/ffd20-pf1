@@ -1,0 +1,72 @@
+{
+  "_id": "NyvCTrVPRGFKkYB1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Recall Agony",
+  "system": {
+    "actions": [
+      {
+        "_id": "nb6oLPGYCS2QibN7",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "4d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will half",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The fabric of time parts to your will, revealing wounds your foe has received in the past (or has yet to receive). That foe takes 4d6 points of non-elemental damage as the past (or future) impinges briefly on the present.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/recall-agony/\">Recall Agony</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!NyvCTrVPRGFKkYB1",
+  "flags": {}
+}

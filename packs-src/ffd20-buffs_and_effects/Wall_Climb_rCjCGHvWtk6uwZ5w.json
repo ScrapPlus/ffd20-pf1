@@ -1,0 +1,37 @@
+{
+  "_id": "rCjCGHvWtk6uwZ5w",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Wall Climb",
+  "system": {
+    "changes": [
+      {
+        "_id": "npy2fu56",
+        "formula": "20",
+        "operator": "set",
+        "target": "climbSpeed",
+        "type": "untyped"
+      },
+      {
+        "_id": "tar4xoxe",
+        "formula": "8",
+        "target": "skill.clm",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<p>Gains a climb speed of 20 feet and a +8 racial bonus on Climb skill checks</p>"
+    },
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!rCjCGHvWtk6uwZ5w",
+  "flags": {}
+}

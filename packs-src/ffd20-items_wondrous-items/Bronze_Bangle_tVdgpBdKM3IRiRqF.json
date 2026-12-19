@@ -1,0 +1,46 @@
+{
+  "_id": "tVdgpBdKM3IRiRqF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/finger/ring-band-engraved-lines-bronze.webp",
+  "name": "Bronze Bangle",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "gozxozt9",
+        "formula": "10",
+        "target": "mhp",
+        "type": "untyped"
+      }
+    ],
+    "cl": 4,
+    "description": {
+      "unidentified": "<p>A simple bangle of bronze with a few scratches in the surface.</p>",
+      "value": "<p>This bangle grants the wearer +10 additional hit points.</p>\n<p>Aura: moderate enhancing</p>\n<p>CL 4th</p>\n<p>Spell Needed: Aid</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 16000,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!tVdgpBdKM3IRiRqF",
+  "flags": {}
+}

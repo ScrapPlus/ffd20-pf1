@@ -1,0 +1,41 @@
+{
+  "_id": "UHwPnbtBifRo1sQZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/hand/glove-cuffed-studded-red.webp",
+  "name": "Burnt Gloves",
+  "system": {
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 4,
+    "description": {
+      "unidentified": "<p>Warm gloves.</p>",
+      "value": "<p>These gloves grant your melee/ranged attacks a chance to inflict Burning status (Fortitude DC 12) for 1d4 rounds. Firearms, gunblades, bows, crossbows, and slings bestow the enfeebling energy upon their ammunition.</p> <p>Aura: faint enfeebling/elemental (fire)</p> <p>CL: 4th</p> <p>Spell Needed: fire</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 4000,
+    "proficient": true,
+    "slot": "hands",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Gloves"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!UHwPnbtBifRo1sQZ",
+  "flags": {}
+}

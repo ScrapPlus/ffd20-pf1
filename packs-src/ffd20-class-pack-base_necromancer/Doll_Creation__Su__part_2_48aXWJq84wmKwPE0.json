@@ -1,0 +1,48 @@
+{
+  "_id": "48aXWJq84wmKwPE0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Doll-Creation (Su) part 2",
+  "system": {
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "IjdSNUwl",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      },
+      {
+        "_id": "GsOgqQcS",
+        "formula": "floor((@classes.necromancer.level+1)/2)",
+        "target": "skill.crf",
+        "type": "untyped"
+      },
+      {
+        "_id": "i926O9bC",
+        "formula": "floor((@classes.necromancer.level+1)/2)",
+        "target": "skill.crf",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<h3><strong>Doll-Creation (Su)</strong></h3><p>At 6th level, the dollmaker gains <a href=\"https://www.d20pfsrd.com/feats/item-creation-feats/craft-construct-item-creation/\">Craft Construct </a>as a bonus feat.</p><p>This ability replaces spell proficiency and secrets of the dead.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/archetypes/dollmaker/#doll-creation\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p><hr><p>Make sure to add the correct feat as this just adds a bonus feat.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!48aXWJq84wmKwPE0",
+  "flags": {}
+}

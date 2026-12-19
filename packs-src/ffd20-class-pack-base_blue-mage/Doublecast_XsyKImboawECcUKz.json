@@ -1,0 +1,50 @@
+{
+  "_id": "XsyKImboawECcUKz",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Doublecast",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "uJ9SaqpIkX9v1zUM",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 15th level, a blue mage can cast two spells using one standard action. Both of the spells must have the same standard action casting time. The blue mage can make any decisions concerning the spells independently of each other. Any target affected by both of the spells takes a -4 penalty on saves made against each spell. A blue mage receives a +4 bonus on caster level checks made to overcome spell resistance with these two spells. The blue mage may use this ability once per day at 15th level and one additional time per day at 20th level.</p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#armored-mage\">Link to Armored Mage on FFd20</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "1+floor((@classes.blueMage.level)/20)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!XsyKImboawECcUKz",
+  "flags": {}
+}

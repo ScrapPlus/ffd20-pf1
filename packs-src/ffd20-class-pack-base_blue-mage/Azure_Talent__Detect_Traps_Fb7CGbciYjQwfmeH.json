@@ -1,0 +1,53 @@
+{
+  "_id": "Fb7CGbciYjQwfmeH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Azure Talent: Detect Traps",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "fXk5KETMKSsFHjjd",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite(s): Scan class feature, improved scan azure talent</strong></p> <hr /> <p>The blue mage can now reveal mundane traps within the area of the Scan ability. The blue mage must also make a single Spellcraft check to reveal any magical traps in the area, and reveals any magical traps whose DC is reached (DC 15 + double the trap's spell level). The blue mage can use this ability a number of times per day equal to 3 + her Intelligence modifier.</p> <p>Link to Azure Talents on FFd20</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Azure Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.int.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Fb7CGbciYjQwfmeH",
+  "flags": {}
+}

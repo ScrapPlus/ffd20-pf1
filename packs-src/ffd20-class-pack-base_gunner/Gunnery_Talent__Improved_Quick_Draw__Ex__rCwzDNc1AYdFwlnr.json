@@ -1,0 +1,57 @@
+{
+  "_id": "rCwzDNc1AYdFwlnr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Gunnery Talent: Improved Quick Draw (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "TSmBxqBeK0AbDt5Z",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "init",
+        "text": "If the gunner is carrying a 1-handed firearm (either in her hand or in a holster), she may draw the firearm and make a single attack during a surprise round, even if you are Surprised."
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gunner/gunnery-talents/\">Link to Ability on FFd20</a> This version updated on 02/11/2024</p><hr><p>Improved Quick Draw (Ex)</p><p>Quick Draw feat</p><p>If the gunner is carrying a 1-handed firearm (either in her hand or in a holster), she may draw the firearm and make a single attack during a surprise round, even if you are Surprised.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Gunnery Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!rCwzDNc1AYdFwlnr",
+  "flags": {}
+}

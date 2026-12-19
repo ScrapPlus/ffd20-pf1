@@ -1,0 +1,62 @@
+{
+  "_id": "11CGQh2qBFf0XDfF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "AZbG8xzdXweuBESU",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-musical.svg",
+  "name": "Nixie's Lure",
+  "system": {
+    "actions": [
+      {
+        "_id": "uyxBW0A06yTlAKyi",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "all creatures within a 30-ft.-radius burst centered on you",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds (1 + cha mod)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-musical.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "24 Hit Dice of creatures"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This creates an unearthly and infectious song that seductively summons all who hear it.</p><p>Nixie's lure affects a maximum of 24 Hit Dice of creatures. Creatures in the area who fail their saves are lured by the song and move toward you using the most direct means available. If the path leads them into a dangerous area such as through fire or off a cliff, the creatures each receive a second saving throw to end the effect before moving into peril. Creatures lured by the song can take no actions other than to defend themselves. A victim within 5 feet of you simply stands still and for the duration of the song remains fascinated.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/n/nixies-lure/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!11CGQh2qBFf0XDfF",
+  "flags": {}
+}

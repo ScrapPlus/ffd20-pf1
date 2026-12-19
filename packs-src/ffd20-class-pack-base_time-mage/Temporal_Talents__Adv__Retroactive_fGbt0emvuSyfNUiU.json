@@ -1,0 +1,33 @@
+{
+  "_id": "fGbt0emvuSyfNUiU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Temporal Talents, Adv: Retroactive",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite(s): Steady Hand temporal talent<br />By spending two motes, a time mage can attempt the same physical action over and over, hopping back to his starting point each time if things don't work out for him. The time mage can make a single Strength-, Dexterity- or Constitution-based skill check with a result equal to 20 + his total skill bonus.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Temporal Talents, Advanced"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!fGbt0emvuSyfNUiU",
+  "flags": {}
+}

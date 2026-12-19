@@ -1,0 +1,59 @@
+{
+  "_id": "fJ6UzNyrxhCByiob",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Temporal Disjunction",
+  "system": {
+    "actions": [
+      {
+        "_id": "WrhqJAqT3UTLQ4LT",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "round"
+        },
+        "duration": {
+          "units": "perm"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Temporal disjunction causes the subject's own perceptions to lag moments behind actual events. The creature suffers a -2 penalty to his AC, attack rolls and saving throws, is considered to be flat-footed at all times and suffers a 20% miss chance on all his attacks. Targeted spells suffer a 50% chance of failure but area effect spells can be cast normally. This spell may be removed with a successful dispel but it is otherwise permanent.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/temporal-disjunction/\">Temporal Disjunction</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!fJ6UzNyrxhCByiob",
+  "flags": {}
+}

@@ -1,0 +1,53 @@
+{
+  "_id": "YB6fkxU4vhD4Jc2W",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith Talent: Magic Aid (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "NDAEZtB7AW89Qhnb",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "target": {
+          "value": "allied spellcaster within close range (25 feet + 5 feet/2 levels)"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p><hr><p>Magic Aid (Su)</p><p>—</p><p>As a standard action, the cleric can spend MP up to his maximum spell level to grant additional magic energy to an allied spellcaster within close range (25 feet + 5 feet/2 levels). If that ally casts a spell of an equal or lower MP cost before the beginning of his next turn, all level-dependent calculations and caster level checks the spell requires are made as if the ally's caster level were 2 higher. If MP spent is at least twice the MP cost of the spell his ally casts, his ally's caster level is treated as 4 higher instead. If his ally is able to cast more than one spell before the beginning of his next turn, only the first spell cast gains this bonus.</p><hr><p>Spend MP manually</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!YB6fkxU4vhD4Jc2W",
+  "flags": {}
+}

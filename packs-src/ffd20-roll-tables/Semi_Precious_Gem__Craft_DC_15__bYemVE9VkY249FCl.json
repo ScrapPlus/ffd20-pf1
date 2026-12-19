@@ -1,0 +1,138 @@
+{
+  "_id": "bYemVE9VkY249FCl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "description": "if the roll to determine the type of gem is an odd roll, the gem is unworked, which means its value is equal to half the total value of a normal gem of that type, but it can made into a worked gem with a successful Craft (jewelry) check of the appropriate DC based on the gem's grade",
+  "displayRoll": true,
+  "formula": "1d100",
+  "img": "modules/ffd20-pf1/assets/gems/gem_18.PNG",
+  "name": "Semi-Precious Gem (Craft DC 15)",
+  "replacement": true,
+  "results": [
+    {
+      "_id": "JUNjnfKoT6I6TBTI",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        10
+      ],
+      "text": "Amber @price[50+2d4*10]",
+      "type": "text",
+      "weight": 10,
+      "_key": "!tables.results!bYemVE9VkY249FCl.JUNjnfKoT6I6TBTI"
+    },
+    {
+      "_id": "SBdeJUr0H6cPNAWE",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        11,
+        20
+      ],
+      "text": "Amethyst @price[50+2d4*10]",
+      "type": "text",
+      "weight": 10,
+      "_key": "!tables.results!bYemVE9VkY249FCl.SBdeJUr0H6cPNAWE"
+    },
+    {
+      "_id": "8ntkWGWt4AXShexl",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        21,
+        30
+      ],
+      "text": "Chrysoberyl @price[50+2d4*10]",
+      "type": "text",
+      "weight": 10,
+      "_key": "!tables.results!bYemVE9VkY249FCl.8ntkWGWt4AXShexl"
+    },
+    {
+      "_id": "PMlmXyR53XyRderU",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        31,
+        40
+      ],
+      "text": "Coral @price[50+2d4*10]",
+      "type": "text",
+      "weight": 10,
+      "_key": "!tables.results!bYemVE9VkY249FCl.PMlmXyR53XyRderU"
+    },
+    {
+      "_id": "veQA6TY2DwXxKBGM",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        41,
+        50
+      ],
+      "text": "Garnet @price[50+2d4*10]",
+      "type": "text",
+      "weight": 10,
+      "_key": "!tables.results!bYemVE9VkY249FCl.veQA6TY2DwXxKBGM"
+    },
+    {
+      "_id": "u8QqVDIhySDqwl2F",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        51,
+        60
+      ],
+      "text": "Jade @price[50+2d4*10]",
+      "type": "text",
+      "weight": 10,
+      "_key": "!tables.results!bYemVE9VkY249FCl.u8QqVDIhySDqwl2F"
+    },
+    {
+      "_id": "7gEKs63zfhHGOheP",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        61,
+        70
+      ],
+      "text": "Jet @price[50+2d4*10]",
+      "type": "text",
+      "weight": 10,
+      "_key": "!tables.results!bYemVE9VkY249FCl.7gEKs63zfhHGOheP"
+    },
+    {
+      "_id": "t7EAkgkOpke5vuuu",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        71,
+        80
+      ],
+      "text": "Pearl, saltwater @price[50+2d4*10]",
+      "type": "text",
+      "weight": 10,
+      "_key": "!tables.results!bYemVE9VkY249FCl.t7EAkgkOpke5vuuu"
+    },
+    {
+      "_id": "Wwpity2Z08kZ3Ll3",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        81,
+        90
+      ],
+      "text": "Spinel, deep blue @price[50+2d4*10]",
+      "type": "text",
+      "weight": 10,
+      "_key": "!tables.results!bYemVE9VkY249FCl.Wwpity2Z08kZ3Ll3"
+    },
+    {
+      "_id": "fzci1oPhKFnWviJF",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        91,
+        100
+      ],
+      "text": "Tourmaline @price[50+2d4*10]",
+      "type": "text",
+      "weight": 10,
+      "_key": "!tables.results!bYemVE9VkY249FCl.fzci1oPhKFnWviJF"
+    }
+  ],
+  "sort": 0,
+  "_key": "!tables!bYemVE9VkY249FCl"
+}

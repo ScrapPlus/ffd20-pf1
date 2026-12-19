@@ -1,0 +1,80 @@
+{
+  "_id": "U9x197LgbWD2OZpa",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/head/mask-carved-wood-white.webp",
+  "name": "Ethereal Mask",
+  "system": {
+    "actions": [
+      {
+        "_id": "Z6ZAwKBw5m2b7x4H",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/equipment/head/mask-carved-wood-white.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Grants See invisibility for 30 minutes."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "etherealMask",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 3,
+    "description": {
+      "unidentified": "<p>A wispy-white masquerade mask with black outlines around the eyes that covers the upper part of the face.</p>",
+      "value": "<p>Price 450 gil; Slot -; CL 3rd; Weight 0.1 lb; Aura faint enhancing</p> <p> </p> <p>DESCRIPTION</p> <p>A wispy-white masquerade mask with black outlines around the eyes that covers the upper part of the face.</p> <p> </p> <p>EFFECTS</p> <p>When placed on the face, the mask turns into an ethereal vapour and coats the eye region of the user. For 30 minutes, the user can see invisible objects and creatures as well as ethereal ones with complete clarity, such as the See Invisibility spell. </p> <p> </p> <p>CONSTRUCTION REQUIREMENTS</p> <p>Cost 225 gil; Feats Craft Alchemical Item; Spells See Invisibility</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 450,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "A mask"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!U9x197LgbWD2OZpa",
+  "flags": {}
+}

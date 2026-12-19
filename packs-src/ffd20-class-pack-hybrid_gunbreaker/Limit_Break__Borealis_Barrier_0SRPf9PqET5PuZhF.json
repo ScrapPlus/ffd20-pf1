@@ -1,0 +1,62 @@
+{
+  "_id": "0SRPf9PqET5PuZhF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Borealis Barrier",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "sfqJjRtEOHT8Lpd0",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1+floor(([[@classes.gunbreaker.level]]-1) / 4)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "limitBreakBorealisBarrier"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, the sorceress knight receives the Limit Break (Borealis Barrier), which is usable when his ward is at half health or less.</p> <p>This Limit Break allows the sorceress knight's will to protect his ward to shine through. The sorceress knight's Aurora ability activates, without using any rounds per day, for both the sorceress knight and his ward. In addition, for a duration of 1 round + 1 round per four gunbreaker levels after 1st, the sorceress knight's ward gains DR/- equal to 1 + 1 for every four gunbreaker levels after 1st, which stacks with all other forms of DR. Any damage this DR prevents is instead dealt to the sorceress knight instead.</p> <p>This ability replaces one of the gunbreaker's standard Limit Breaks.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@attributes.limitbreak.value",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!0SRPf9PqET5PuZhF",
+  "flags": {}
+}

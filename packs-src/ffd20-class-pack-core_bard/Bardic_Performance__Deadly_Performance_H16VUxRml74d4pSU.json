@@ -1,0 +1,33 @@
+{
+  "_id": "H16VUxRml74d4pSU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Bardic Performance: Deadly Performance",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>A bard of 20th level or higher can use his performance to cause one enemy to die from joy or sorrow. To be affected, the target must be able to see and hear the bard perform for 1 full round and be within 30 feet. The target receives a Will save (DC 10 + half of the bard's level + his Charisma modifier) to negate the effect. If a creature's saving throw succeeds, the target is dazed for 1d4 rounds, and the bard cannot use deadly performance on that creature again for 24 hours. If a creature's saving throw fails, it dies. Deadly performance is a <a href=\"https://www.finalfantasyd20.com/magic/#mind-affecting\">mind-affecting</a> death effect that relies on audible and visual components.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Bardic Performance"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!H16VUxRml74d4pSU",
+  "flags": {}
+}

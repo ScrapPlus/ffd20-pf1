@@ -1,0 +1,84 @@
+{
+  "_id": "wNiM9fdx1DX28TjO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NUfIn4LDYA5Nya0d",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Woundga",
+  "system": {
+    "actions": [
+      {
+        "_id": "Obz5IpBtLqbLXI4V",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "20-ft.-radius burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "8d6",
+              "types": [
+                "nonelemental"
+              ]
+            },
+            {
+              "formula": "3d4",
+              "types": [
+                "bleed"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[3d6]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Fortitude partial",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Your enemies' flesh violently ruptures and begins spurting blood, dealing 8d6 points of non-elemental damage. Creatures who fail the saving throw take 3d4 bleed damage per round for the duration of the spell or until they receive magical healing. Success negates the bleed damage.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/woundga/\">Woundga</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 6
+      }
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!wNiM9fdx1DX28TjO",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "drknel"
+      ]
+    }
+  }
+}

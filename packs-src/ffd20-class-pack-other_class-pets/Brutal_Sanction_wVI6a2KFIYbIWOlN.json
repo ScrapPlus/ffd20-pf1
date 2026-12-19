@@ -1,0 +1,82 @@
+{
+  "_id": "wVI6a2KFIYbIWOlN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Brutal Sanction",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "bKiHug3IhwliYYO0",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "swift"
+        },
+        "attackBonus": "-5",
+        "attackName": "Left Arm",
+        "critConfirmBonus": "60",
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 6, @size)",
+              "types": [
+                "bludgeoning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "round",
+          "value": "1d4+1"
+        },
+        "extraAttacks": {
+          "formula": {
+            "count": "1"
+          },
+          "manual": [
+            {
+              "formula": "-5",
+              "name": "Right Arm"
+            }
+          ],
+          "type": "custom"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "melee",
+          "units": "melee"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>At 16th level, every 1d4+1 rounds as a swift action, Alexander slams at great velocity and precision at a -5 penalty. If the attack hits, it is treated as a critical hit and deals double damage.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wVI6a2KFIYbIWOlN",
+  "flags": {}
+}

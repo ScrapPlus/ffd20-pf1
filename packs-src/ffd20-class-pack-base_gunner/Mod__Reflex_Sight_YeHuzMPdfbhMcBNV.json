@@ -1,0 +1,40 @@
+{
+  "_id": "YeHuzMPdfbhMcBNV",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mod: Reflex Sight",
+  "system": {
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "d8xx65dt",
+        "formula": "1",
+        "target": "rattack",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p><strong>Cost:</strong> 1,500 gil</p> <p>With a lens and reflective overlay at its focus, an optical collimator produces a virtual image of a reticle providing a +1 bonus on attack rolls. This cannot be used with Night Vision.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunsmith Modification"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!YeHuzMPdfbhMcBNV",
+  "flags": {}
+}

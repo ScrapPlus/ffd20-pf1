@@ -1,0 +1,74 @@
+{
+  "_id": "MeAPH0qYrGdHgW38",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Torrent Spikes",
+  "system": {
+    "actions": [
+      {
+        "_id": "N9NgBwtwkhSpnAt8",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A watery aura covers the subject touched by this spell. Anytime creatures attacking with natural weapons, unarmed strikes, or handheld weapons successfully strike the subject of this spell take 1d6 points of water damage.</p> <p><a title=\"Torrent Spikes\" href=\"https://www.finalfantasyd20.com/magic/spells/t/torrent-spikes/\">Torrent Spikes</a></p>"
+    },
+    "descriptors": [
+      "water"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 4,
+        "Red Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!MeAPH0qYrGdHgW38",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "ele"
+      ]
+    }
+  }
+}

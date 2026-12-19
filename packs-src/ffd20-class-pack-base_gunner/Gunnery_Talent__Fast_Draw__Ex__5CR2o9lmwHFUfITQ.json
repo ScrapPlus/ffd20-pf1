@@ -1,0 +1,51 @@
+{
+  "_id": "5CR2o9lmwHFUfITQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Gunnery Talent: Fast Draw (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "CDRVO7dIWeGnFnlr",
+        "activation": {
+          "type": "move"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gunner/gunnery-talents/\">Link to Ability on FFd20</a> This version updated on 02/11/2024</p><hr><p>Fast Draw (Ex)</p><p>—</p><p>The gunner can draw a ranged weapon as part of the action used to make an attack with it. She can draw a hidden weapon (see the Sleight of Hand skill) as a move action.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Gunnery Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!5CR2o9lmwHFUfITQ",
+  "flags": {}
+}

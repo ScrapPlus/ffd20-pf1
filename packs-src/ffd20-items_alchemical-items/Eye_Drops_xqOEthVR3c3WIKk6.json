@@ -1,0 +1,81 @@
+{
+  "_id": "xqOEthVR3c3WIKk6",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/potions/minor-empty.jpg",
+  "name": "Eye Drops",
+  "system": {
+    "actions": [
+      {
+        "_id": "M2IZ0UvD8jqVfELs",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/items/potions/minor-empty.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Cures Blind status."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "eyeDrops",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 3,
+    "description": {
+      "unidentified": "<p>A small vial of silver liquid with a pipette.</p>",
+      "value": "<p>Cures Blind status. </p> <p>usage: contact </p> <p>Aura: faint healing</p> <p>CL: 3rd </p> <p>Spell Needed: Blindna</p> <p> </p> <p>' a small vial of silver liquid with a pipette. when applied to the eyes it cures most forms of blindness.'</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 300,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Unknown potion"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!xqOEthVR3c3WIKk6",
+  "flags": {}
+}

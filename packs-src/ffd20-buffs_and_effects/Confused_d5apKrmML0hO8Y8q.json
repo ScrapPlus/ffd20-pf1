@@ -1,0 +1,20 @@
+{
+  "_id": "d5apKrmML0hO8Y8q",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Confused_Marker.png",
+  "name": "Confused",
+  "system": {
+    "description": {
+      "value": "<p>This status effect causes the character to do random actions. A confused character's actions are determined by rolling percentage at the beginning of his turn: </p><ul><li><p>01-25 act normally, </p></li><li><p>26-50 do nothing but babble incoherently, </p></li><li><p>51-75 deal 1d8 points of damage + Str modifier to self with item in hand, </p></li><li><p>76-100 attack nearest creature (for this purpose, a familiar counts as part of the subject's self). </p></li></ul><p>A confused character that can't carry out the indicated action does nothing but babble incoherently. Attackers are not at any special advantage when attacking a confused character. Any confused character that is attacked automatically attacks its attackers on its next turn, as long as it is still confused when its turn comes. A confused character does not make attacks of opportunity against any creature that is not already devoted to attacking (either because of its recent action or because it has just been attacked).</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!d5apKrmML0hO8Y8q",
+  "flags": {}
+}

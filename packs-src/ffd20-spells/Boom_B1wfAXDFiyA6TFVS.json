@@ -1,0 +1,72 @@
+{
+  "_id": "B1wfAXDFiyA6TFVS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Boom",
+  "system": {
+    "actions": [
+      {
+        "_id": "yoH9Kzq99sKmueRv",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A loud thundercrack is created next to the ear of your target. He instantly suffers 1 point of non-elemental damage. In addition, he must make a Fortitude save or suffer a -2 penalty to Concentration checks for 1d3 rounds because of the ringing in the ears.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/boom/\">Boom</a></p>"
+    },
+    "descriptors": [
+      "Lightning"
+    ],
+    "learnedAt": {
+      "class": {
+        "Bard": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!B1wfAXDFiyA6TFVS",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "_id": "tXoB5jiZ4ohPH1S1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Potions/Alchemy_35_invisibility_flask.png",
+  "name": "Elixir",
+  "system": {
+    "actions": [
+      {
+        "_id": "U1xwq4y5a7lUP7aR",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "40",
+              "types": [
+                "HP"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/Potions/Alchemy_35_invisibility_flask.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Restores 20 MP"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "personal",
+          "value": "10"
+        },
+        "tag": "antidote",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 17,
+    "description": {
+      "unidentified": "<p>A bottle filled with purple fluid, it seems to cling to the sides with a strange thickness.</p>",
+      "value": "<p>Restores 40 HP and 20 MP.</p>\n<p>Aura: strong healing</p>\n<p>CL: 17th</p>\n<p>Spell Needed: Arise</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 10000,
+    "subType": "alchIngested",
+    "unidentified": {
+      "name": "Unknown Potion"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!tXoB5jiZ4ohPH1S1",
+  "flags": {}
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "u9hhNqYBHykLOOpN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Innate Spells",
+  "system": {
+    "abilityType": "sp",
+    "associations": {
+      "classes": [
+        "Black Mage",
+        "Magus"
+      ]
+    },
+    "description": {
+      "value": "<p>As the black mage's mastery of magic grows deeper, he learns to cast a small number of spells without spending magic points. Beginning at 6th level, a black mage may select one 1st-<wbr />level black magic spell he knows and is able to cast. He may now cast this spell once per day as a spell-<wbr />like ability without needing to spend MP. The caster level for this spell is equal to the black mage's caster level. At 9th level and every three levels thereafter (12th, 15th, and 18th level), the black mage may select an additional spell which he can cast once per day as a spell-<wbr />like ability. The maximum spell level which can be chosen at each of these intervals is indicated on the table below.</p> <h2>Table: Innate Spells</h2> <p> </p> <table> <thead> <tr> <th>Level</th> <th>Maximum Spell Level</th> </tr> </thead> <tbody> <tr> <td>6th</td> <td>1st</td> </tr> <tr> <td>9th</td> <td>2nd or lower</td> </tr> <tr> <td>12th</td> <td>3rd or lower</td> </tr> <tr> <td>15th</td> <td>4th or lower</td> </tr> <tr> <td>18th</td> <td>5th or lower</td> </tr> </tbody> </table>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Spells"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!u9hhNqYBHykLOOpN",
+  "flags": {}
+}

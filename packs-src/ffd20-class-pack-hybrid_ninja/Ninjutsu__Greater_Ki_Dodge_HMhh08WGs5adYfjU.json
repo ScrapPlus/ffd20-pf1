@@ -1,0 +1,31 @@
+{
+  "_id": "HMhh08WGs5adYfjU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "TgKcLQ7Kdsr8SejQ",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Ninjutsu: Greater Ki Dodge",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite(s): Ki Dodge ninjutsu<br /><br />A ninja's ki dodge ability grants total concealment (50% miss chance). Using this ninjutsu uses up 2 ki points.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!HMhh08WGs5adYfjU",
+  "flags": {}
+}

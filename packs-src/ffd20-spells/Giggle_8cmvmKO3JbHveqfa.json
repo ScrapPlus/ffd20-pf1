@@ -1,0 +1,61 @@
+{
+  "_id": "8cmvmKO3JbHveqfa",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Giggle",
+  "system": {
+    "actions": [
+      {
+        "_id": "aLJ0J35hPftQ0Tuk",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target suddenly finds something humorous enough to start giggling, and the laughter lasts for one full round. While the target can still move and attack normally, he is unable to speak, or use bardic abilities or cast spells that rely on verbalization, until he stops giggling.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/giggle/\">Giggle</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!8cmvmKO3JbHveqfa",
+  "flags": {}
+}

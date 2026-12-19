@@ -1,0 +1,36 @@
+{
+  "_id": "KqwpDmkiwg4JyMkH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Blood Bond",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Avatar"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "ref",
+        "text": "When subjected to an attack that allows a Reflex saving throw for half damage, an avatar takes no damage if it makes a successful saving throw and only half damage if the saving throw fails."
+      }
+    ],
+    "description": {
+      "value": "<p>After a chocobo knight has achieved 18th level, the bond between him and his chocobo grows so strong that the chocobo gains a +2 bonus on all attack rolls, checks and saves if it witnesses the chocobo knight being threatened or harmed. This bonus lasts as long as the threat is immediate and apparent.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!KqwpDmkiwg4JyMkH",
+  "flags": {}
+}

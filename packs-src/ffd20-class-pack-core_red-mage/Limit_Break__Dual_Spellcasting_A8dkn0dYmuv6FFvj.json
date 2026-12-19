@@ -1,0 +1,62 @@
+{
+  "_id": "A8dkn0dYmuv6FFvj",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Dual Spellcasting",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "nVkg2Rwk5HM2ztMT",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.redMage.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Red Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the red mage to cast 1 healing spell and 1 damaging spell with the same standard action for a duration of 1 round + 1 round per four red mage levels after 1st. MP must be paid for both spells, and both spells must have a cast time of 1 standard action. </p><p>This limit break requires only a swift action.</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!A8dkn0dYmuv6FFvj",
+  "flags": {}
+}

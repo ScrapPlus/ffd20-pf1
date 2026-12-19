@@ -1,0 +1,97 @@
+{
+  "_id": "3v5goRcUhYT9IEOr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/gems/gem_48.PNG",
+  "name": "Lightning Gem",
+  "system": {
+    "actions": [
+      {
+        "_id": "KN1tcLwEZ0RGzRyX",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack or AC 5 Square",
+        "damage": {
+          "parts": [
+            {
+              "formula": "10d6",
+              "types": [
+                "lightning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/gems/gem_48.PNG",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "16",
+          "description": "Reflex partial",
+          "type": "ref"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Area"
+        }
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 10,
+    "description": {
+      "unidentified": "<p>A purple gem</p>",
+      "value": "<p>Inflicts Thundara (10d6 lightning damage; DC 16 Reflex save).</p>\n<p>Aura: moderate elemental (lightning)</p>\n<p>CL: 10th</p>\n<p>Spell Needed: Thundara</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1500,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Purple gem"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!3v5goRcUhYT9IEOr",
+  "flags": {}
+}

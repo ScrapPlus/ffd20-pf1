@@ -1,0 +1,64 @@
+{
+  "_id": "CDcl1kFpg1pIRoCE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Stop",
+  "system": {
+    "actions": [
+      {
+        "_id": "UF3GZnB6DKVcigz3",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[(floor(@cl/2))]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target of this spell receives the Stop status effect. The victim is unable to move and act (is helpless) for the duration of the spell or until cured.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/stop/\">Stop</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 9,
+        "Time Mage": 7
+      }
+    },
+    "level": 9,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!CDcl1kFpg1pIRoCE",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "crn",
+        "enf"
+      ]
+    }
+  }
+}

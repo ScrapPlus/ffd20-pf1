@@ -1,0 +1,72 @@
+{
+  "_id": "LCHCWJxWjTXIo5i7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Recall Death",
+  "system": {
+    "actions": [
+      {
+        "_id": "QTCWLCFefTXxXFUr",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will partial — see description",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>As <a href=\"https://www.finalfantasyd20.com/magic/spells/r/recall-agony/\">Recall Agony</a>, except the wounds revealed by folding the fourth dimension are potentially fatal. If the target fails its Will save, it dies. If the save succeeds, the target instead takes 5d6 points of non-elemental damage.</p> <p> </p> <p>The fabric of time parts to your will, revealing wounds your foe has received in the past (or has yet to receive). That foe takes 4d6 points of non-elemental damage as the past (or future) impinges briefly on the present.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/recall-death/\">Recall Death</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/recall-agony/\">Recall Agony</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "Death"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!LCHCWJxWjTXIo5i7",
+  "flags": {}
+}

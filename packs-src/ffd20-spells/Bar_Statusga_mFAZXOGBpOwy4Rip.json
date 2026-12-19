@@ -1,0 +1,60 @@
+{
+  "_id": "mFAZXOGBpOwy4Rip",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Bar-Statusga",
+  "system": {
+    "actions": [
+      {
+        "_id": "idYpxFbF4OxtcR5f",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "all allies within a 30-ft. burst, centered on the caster",
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/b/bar-status/\">Bar-Status</a>, except it affects all allies within a 30-ft. radius and they gain a +6 resistance bonus of saving throws against status effects instead.</p> <p> </p> <p>A soft white aura surrounds the individual you touch. The subject gains a +4 resistance bonus on saving throws against status effects.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/bar-statusga/\">Bar-Statusga</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/bar-status/\">Bar-Status</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!mFAZXOGBpOwy4Rip",
+  "flags": {}
+}

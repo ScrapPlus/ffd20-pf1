@@ -1,0 +1,56 @@
+{
+  "_id": "wKpJDYl5rj2GPYRX",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ESpqdWEkW4HH9cSb",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/succor.png",
+  "name": "Advance Tutorial",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "lerIuOeVOXnNBgeO",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Scholar"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"advance-tutorial\">Advance Tutorial (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 16th level, the scholar can touch another creature and, for 1 round, grant her the benefits of one of her spells without actually casting it. She cannot select a spell with an instantaneous duration or a spell that would not benefit the creature in some way if she casts it on her. This only affects the creature she touches no matter how many creatures it would normally affect. The scholar can use this ability a number of times per day equal to her highest mental ability score modifier.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "max(@abilities.int.mod, @abilities.wis.mod)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wKpJDYl5rj2GPYRX",
+  "flags": {}
+}

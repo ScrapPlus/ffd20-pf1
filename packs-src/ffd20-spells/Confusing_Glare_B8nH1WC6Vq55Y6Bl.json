@@ -1,0 +1,53 @@
+{
+  "_id": "B8nH1WC6Vq55Y6Bl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "icons/svg/eye.svg",
+  "name": "Confusing Glare",
+  "system": {
+    "actions": [
+      {
+        "_id": "eOzOtWKyEXzSnFM0",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "cone-shaped burst",
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous/[[1d4]] rounds"
+        },
+        "img": "icons/svg/eye.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the mind-affecting gaze of the ahriman's eye to all creatures within the 30 foot cone also have to be facing the ahriman must make a Will save or are inflicted with Confused status for 1d4 rounds.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "descriptors": [
+      "mindAffecting"
+    ],
+    "learnedAt": null,
+    "level": 6,
+    "school": "enf",
+    "subschool": [
+      "charm"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!B8nH1WC6Vq55Y6Bl",
+  "flags": {}
+}

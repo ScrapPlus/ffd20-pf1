@@ -1,0 +1,254 @@
+{
+  "_id": "Q9wXyw10M3gWMgSc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/classes/Astrologian.png",
+  "name": "Astrologian",
+  "system": {
+    "classSkills": {
+      "apr": true,
+      "crf": true,
+      "fly": true,
+      "hea": true,
+      "kar": true,
+      "kdu": true,
+      "ken": true,
+      "kge": true,
+      "khi": true,
+      "klo": true,
+      "kna": true,
+      "kno": true,
+      "kpl": true,
+      "kre": true,
+      "lin": true,
+      "per": true,
+      "pro": true,
+      "spl": true,
+      "knowledge.technology": true
+    },
+    "description": {
+      "value": "<p><em>Ever has man coveted knowledge, and none more so than that of his fate. Thus did he labor to master the skill of foresight—but initial efforts bore little fruit. That is, until he looked to the stars above, which foretell the coming seasons, and learned to read the heavens. Though this gift is known today as astrology, the people of Sharlayan saw fit to not only read the stars, but to write their movements as well. By attuning their aetherial energies to that of constellations, they learned to wield magicks with heretofore unseen properties. Thus was astromancy born—a new form of magick which grants its users power over fate. Employing a star globe and divining deck in their miraculous deeds, fortune always smiles upon these masters of arcana.</em></p><p><strong>Role: </strong>Utilizing a star globe and divination deck, the astrologian seeks to bend fate to their will. Their star globe and knowledge of astrology grants them the power needed to heal the wound of their allies. Through determined and dedicated use of their divination deck, the astrologian is able to read and alter the fate of their compatriots, often times enhancing their normal abilities to a superhuman state, or granting them aetherial infused protection. Truly any party lucky to have the healing and support of an astrologian is blessed by the heavens.</p><p><strong>Alignment:</strong> Any</p><p><strong>Hit Die:</strong> d6</p><p><strong>Starting Wealth:</strong> 2d6 × 10 gil (average 70 gil.) In addition, each character begins play with an outfit worth 10 gil or less.</p><p><strong>Class Skills</strong><br>The astrologian's class skills (and the key ability for each skill) are Appraise (Int), Craft (Int), Fly (Dex), Heal (Wis), Knowledge (all) (Int), Linguistics (Int), Perception (Wis), Profession (Wis), and Spellcraft (Int).</p><p><strong>Skill Points Per Level:</strong> 4 + Int modifier</p><p><em><strong>Class Main Ability Scores:<br></strong></em>The astrologian mainly focuses on DEX for combat and WIS for their class features and spellcasting, as well as CHA for an optional class feature.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/\">Link to Class on FFd20</a> This version updated on 04/09/2023</p><hr><h2>Table: Astrologian</h2><table><thead><tr><th>Level</th><th>Base Attack Bonus</th><th>Fort Save</th><th>Ref Save</th><th>Will Save</th><th>Special</th><th>MP</th><th>Spell Level</th></tr></thead><tbody><tr><td>Type</td><td>1/2</td><td>Bad</td><td>Bad</td><td>Good</td><td>—</td><td>—</td><td>—</td></tr><tr><td>1st</td><td>+0</td><td>+0</td><td>+0</td><td>+2</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#draw\">Draw</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#globe\">Star Globe</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#prescience\">Prescience</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#spell-proficiency\">Spell Proficiency</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#cantrips\">Cantrips</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#limit-breaks\">Limit Breaks</a></td><td>3</td><td>1st</td></tr><tr><td>2nd</td><td>+1</td><td>+0</td><td>+0</td><td>+3</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#astrology-secret\">Astrology Secret</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#forewarned\">Forewarned</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#fateful-touch\">Fateful Touch</a></td><td>4</td><td>1st</td></tr><tr><td>3rd</td><td>+1</td><td>+1</td><td>+1</td><td>+3</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#anticipate-danger\">Anticipate Danger</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#lightspeed\">Lightspeed</a></td><td>5</td><td>2nd</td></tr><tr><td>4th</td><td>+2</td><td>+1</td><td>+1</td><td>+4</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#astrology-secret\">Astrology Secret</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#royal-road\">Royal Road</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#insight\">Insight</a></td><td>6</td><td>2nd</td></tr><tr><td>5th</td><td>+2</td><td>+1</td><td>+1</td><td>+4</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#clear-mind\">Clear Mind</a> I, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#the-heavenly-paths\">The Heavenly Paths</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#minor-arcana\">Minor Arcana</a></td><td>8</td><td>3rd</td></tr><tr><td>6th</td><td>+3</td><td>+2</td><td>+2</td><td>+5</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#astrology-secret\">Astrology Secret</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#essential-dignity\">Essential Dignity</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#knowledge\">Knowledge of the Ages</a></td><td>11</td><td>3rd</td></tr><tr><td>7th</td><td>+3</td><td>+2</td><td>+2</td><td>+5</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#do-over\">Do-Over</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#astral\">Astral Guidance</a></td><td>15</td><td>4th</td></tr><tr><td>8th</td><td>+4</td><td>+2</td><td>+2</td><td>+6</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#astrology-secret\">Astrology Secret</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#sect-power\">Sect Power</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#spread\">Spread</a></td><td>20</td><td>4th</td></tr><tr><td>9th</td><td>+4</td><td>+3</td><td>+3</td><td>+6</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#synastry\">Synastry</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#future-sight\">Future Sight</a></td><td>26</td><td>5th</td></tr><tr><td>10th</td><td>+5</td><td>+3</td><td>+3</td><td>+7</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#astrology-secret\">Astrology Secret</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#clear-mind\">Clear Mind</a> II, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#divination\">Divination</a></td><td>32</td><td>5th</td></tr><tr><td>11th</td><td>+5</td><td>+3</td><td>+3</td><td>+7</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#sect-power\">Sect Power</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#sleeve-draw\">Sleeve Draw</a></td><td>39</td><td>6th</td></tr><tr><td>12th</td><td>+6/+1</td><td>+4</td><td>+4</td><td>+8</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#advanced-astrology-secret\">Advanced Astrology Secret</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#shuffle\">Shuffle</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#tugging-strands\">Tugging Strands</a></td><td>47</td><td>6th</td></tr><tr><td>13th</td><td>+6/+1</td><td>+4</td><td>+4</td><td>+8</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#foretell\">Foretell</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#far-seer\">Far Seer</a></td><td>56</td><td>7th</td></tr><tr><td>14th</td><td>+7/+2</td><td>+4</td><td>+4</td><td>+9</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#advanced-astrology-secret\">Advanced Astrology Secret</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#sect-power\">Sect Power</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#defy-death\">Defy Death</a></td><td>65</td><td>7th</td></tr><tr><td>15th</td><td>+7/+2</td><td>+5</td><td>+5</td><td>+9</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#clear-mind\">Clear Mind</a> III, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#neutral-sect\">Neutral Sect</a></td><td>75</td><td>8th</td></tr><tr><td>16th</td><td>+8/+3</td><td>+5</td><td>+5</td><td>+10</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#advanced-astrology-secret\">Advanced Astrology Secret</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#time-dilation\">Time Dilation</a></td><td>86</td><td>8th</td></tr><tr><td>17th</td><td>+8/+3</td><td>+5</td><td>+5</td><td>+10</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#sect-power\">Sect Power</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#read-the-stars\">Read the Stars</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#chosen-destiny\">Chosen Destiny</a></td><td>98</td><td>9th</td></tr><tr><td>18th</td><td>+9/+4</td><td>+6</td><td>+6</td><td>+11</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#advanced-astrology-secret\">Advanced Astrology Secret</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#collective-unconscious\">Collective Unconscious</a></td><td>110</td><td>9th</td></tr><tr><td>19th</td><td>+9/+4</td><td>+6</td><td>+6</td><td>+11</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#destiny-realized\">Destiny Realized</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#heavens\">The Heavens to Us</a></td><td>122</td><td>9th</td></tr><tr><td>20th</td><td>+10/+5</td><td>+6</td><td>+6</td><td>+12</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#advanced-astrology-secret\">Advanced Astrology Secret</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#clear-mind\">Clear Mind</a> IV, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#master-astrologian\">Master Astrologian</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#sect-power\">Sect Power</a></td><td>135</td><td>9th</td></tr></tbody></table><p>All of the following are class features of the astrologian.</p><h3>Weapon and Armor Proficiency</h3><p>Astrologians are proficient with the club, sling, power rod, power staff, and quarterstaff, but not with any type of armor or shield. Heavier armor interferes with an astrologian's movements, which can cause her spells with somatic components to fail.</p><h3>Limit Breaks (Su)</h3><p>At 1st level, the astrologian receives the Limit Breaks (Galaxy Stop and Kinetic Card).</p><p><em>Galaxy Stop (Su):</em> This Limit Break causes the universe to move in a way beyond fate's predestined plans. All enemies within a 30-ft.-radius of the astrologian are stunned for 1 round + 1 round per four astrologian levels after 1st. A successful Will save (DC 10 + half of the astrologian's level + her Wisdom modifier) negates this effect. Additionally, it either removes one negative status effect from an ally or one positive status effect from an enemy, plus an additional removal per four astrologian levels after 1st.</p><p><em>Kinetic Card (Su):</em> This Limit Break allows the astrologian to fire a barrage of tarot cards in a 30-ft.-cone. Enemies within the area of effect take 2d6 points of non-elemental damage plus an additional 2d6 per four astrologian levels after 1st. A successful Reflex save (DC 10 + half of the astrologian's level + her Wisdom modifier) halves the damage. In addition, if enemies fail the saving throw, the tarot card explodes (no save), dealing 1d6 points of fire damage plus an additional 1d6 per four astrologian levels after 1st.</p><h3>Spells</h3><p>An astrologian casts astromancy spells which are drawn from the <a href=\"https://www.finalfantasyd20.com/magic/spells-by-class/astrologian/\">astrologian spell list</a>. An astrologian begins play with 3 1st level astromancy spells of her choice. The astrologian also selects a number of additional 1st-level spells equal to her Wisdom modifier to add to her list of spells. Each time a character attains a new astrologian level, she gains two spells of her choice to add to her list of spells. The two free spells must be of spell levels she can cast. Like most mages, an astrologian can find or purchase scrolls with spells to add to her repertoire.</p><p>To learn or cast a spell, the astrologian must have a Wisdom score equal to at least 10 + the spell level (Wis 11 for 1st-level spells, Wis 12 for 2nd-level spells, and so forth). The Difficulty Class for a saving throw against an astrologian's spell is 10 + the spell level + the astrologian's Wisdom modifier. In addition, an astrologian gains additional MP for having a high attribute (Wisdom—see <strong>Table: Bonus MP per Day (by Spell Level)</strong> on the <a href=\"https://www.finalfantasyd20.com/system-rules/mp-system/\">MP System page</a>).</p><h3>Star Globe  (Su)</h3><p>Beginning of 1st level, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a>, the astrologian is able to summon a star globe.  A star globe is a floating, glowing, core in which a deck of tarot cards floats in an orbit around. It is the central foci for the astrologian's <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#draw\">Draw</a> abilities.</p><p>Functioning only in the hands of an astrologian, as a standard action, the star globe sends out a blast of energy that deals 1d4 + Wisdom modifier points of non-elemental damage. The astrologian must make a ranged touch attack that has a set range of 25 feet + 5 feet per two astrologian levels after 1st. The star globe disappears if the astrologian is unconscious, dead, or if it leaves the astrologian's hands for any length of time.</p><p>A star globe floats over one of the astrologian's hands and only requires that hand to fire. This weapon cannot be upgraded, except for certain astrologian secrets such as <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/astrology-secrets/#:~:text=had%20cast%20weird.-,Enchanted,-Globe%20(Su\">Enchanted Globe</a>, but can be selected for weapon feats. The globe cannot be disarmed or sundered.</p><h3>Spell Proficiency (Ex)</h3><p>Astrologians are considered to have the <a href=\"https://www.d20pfsrd.com/feats/combat-feats/precise-shot-combat/\">Precise Shot</a> feat while casting spells, using class features that require ranged touch or using any magical items that require ranged touch.</p><h3>Cantrips</h3><p>Astrologians learn a number of cantrips, or 0-level spells. These spells are cast like any other spell, but they do not consume MP and may be used again. Astrologians begin with 4 0-level spells and gain an additional 0-level spell every three levels after 1st level.</p><h3>Prescience (Su)</h3><p>At 1st level, at the beginning of the astrologian's turn, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a>, she may roll a single d20. At any point before her next turn, she may use the result of this roll as the result of any d20 roll she is required to make. If she does not use the d20 result before her next turn, it is lost. She can use this ability a number of times per day equal to 3 + her Wisdom modifier.</p><h3>Draw (Su)</h3><p>Also at 1st level, an astrologian utilizes a special deck of tarot cards that float around her star globe. As a swift action, she may draw a card at random, rolling a 1d6 (see below). Once drawn, an astrologian may imbue the effects of the card on a single target within 30 feet. At 5th level and every four levels thereafter, the effects of the card increases by 1. The duration of the card's effect lasts a number of rounds equal to the astrologian's Wisdom modifier. The astrologian may use this ability a number of times per day equal to her astrologian level + her Wisdom modifier.<br></p><h2>Astrologian: Draw</h2><table><thead><tr><th>d6</th><th>Tarot Card</th><th>Benefit</th></tr></thead><tbody><tr><td>1</td><td>The Arrow (Su)</td><td>This card grants the target a +1 luck bonus to attack rolls.</td></tr><tr><td>2</td><td>The Balance (Su)</td><td>This card grants the target a +1 luck bonus to damage rolls.</td></tr><tr><td>3</td><td>The Bole (Su)</td><td>This card provides a damage reduction of 1/- to the target.</td></tr><tr><td>4</td><td>The Ewer (Su)</td><td>This card grants the target a +1 luck bonus on saving throws.</td></tr><tr><td>5</td><td>The Shield (Su)</td><td>This card grants the target a +1 luck bonus to AC.</td></tr><tr><td>6</td><td>The Spire (Su)</td><td>This card grants the target Fast Healing 2.</td></tr></tbody></table><p></p><h3>Forewarned (Su)</h3><p>At 2nd level, the astrologian may use her Wisdom modifier instead of her Dexterity modifier on initiative rolls. At 20th level, anytime she rolls initiative, assume the roll resulted in a natural 20.</p><h3>Fateful Touch (Su)</h3><p>At 2nd level, the astrologian can save her Prescience for future use, or bestow it unto others. After using Prescience, the astrologian can touch a creature as a standard action, transferring its result to them. They can use this result for any one d20 roll within the next minute.</p><h3>Astrology Secret (Su)</h3><p>At 2nd level, and every two astrologian levels thereafter, an astrologian uncovers a new secret about the celestial bodies that grants her powers and abilities. The astrologian must select a secret from the list of secrets below. If a secret is chosen at a later level, the astrologian gains all of the abilities and bonuses granted by that secret based on her current level. Unless otherwise noted, activating the power of a secret is a standard action. Unless otherwise noted, the DC to save against these secrets is equal to 10 + half of the astrologian's level + her Wisdom modifier.</p><ul><li>A complete list of astrology secrets can be found here: <a href=\"http://finalfantasyd20.com/classes/base-classes/astrologian/astrology-secrets/\">Astrology Secrets</a></li></ul><h3>Anticipate Danger (Su)</h3><p>At 3rd level, the astrologian's knowledge of the future allows her to anticipate danger. She gains a +1 bonus to Perception checks and a +1 <a href=\"https://www.d20pfsrd.com/basics-ability-scores/glossary#TOC-Dodge-Bonus\">dodge bonus</a> to AC. These bonuses increase by +1 at 6th level and every four astrologian levels thereafter.</p><h3>Lightspeed (Su)</h3><p>At 3rd level, the astrologian may cast any healing or damage spell as a swift action, but it deals half as it normally would. She may use this ability a number of times per day equal to 3 + her Wisdom modifier.</p><h3>Royal Road (Su)</h3><p>At 4th level, the astrologian's understanding of fortunetelling has grown considerably, allowing her to augment her tarot cards further. After she uses the <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#draw\">Draw</a> ability, she may use a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a> to convert that card into an empowerment for a future reading up to 1 minute from the conversion. This empowerment affects the next card that the astrologian uses to empower an ally, from either the <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#draw\">Draw</a> ability or <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#spread\">Spread</a> ability.</p><ul><li>If the Balance or the Bole card is drawn, the effects are doubled.</li><li>If the Arrow or the Shield card is drawn, the duration is doubled.</li><li>If the Ewer or the Spire card is drawn, all allies within a 20-ft.-radius of the astrologian receive the effects.</li></ul><h3>Insight (Su)</h3><p>At 4th level, as an <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#immediate\">immediate action</a>, the astrologian can immediately gain a bonus to her Reflex saving throws equal to her astrologian level. This bonus lasts until the beginning of her next turn. She can use this ability a number of times per day equal to 3 + her Wisdom modifier.</p><h3>Minor Arcana (Su)</h3><p>At 5th level, whenever the astrologian draws a card, she can spend two additional charges of it (to a total of 3) as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a> to convert it into the Lord of Crowns when Balance, Arrow, or Shield, or the Lady of Crowns when Bole, Ewer, or Spire. These cards still gain the benefits of <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#royal-road\">Royal Road</a>.</p><ul><li><p><em>Lord of Crowns (Su):</em> This card grants the bonuses of all three cards of Balance, Arrow, and Shield.</p></li><li><p><em>Lady of Crowns (Su):</em> This card grants the bonuses of all three cards of Bole, Ewer, and Spire.</p></li></ul><h3>Clear Mind (Ex)</h3><p>Starting at 5th level, an astrologian can regain her MP quicker. The astrologian must be relaxed and must be free from overt distractions, such as combat raging nearby or other loud noises. For example, she could be riding in the back of a carriage and benefit from this ability. The astrologian does not gain this recovery if she is asleep or unconscious. The astrologian regains 1 MP per hour. This increases by 1 for every five astrologian levels after 5th.</p><h3>The Heavenly Paths (Su)</h3><p>At 5th level, early on in astrologian's studies, she learns about two different sects that map the stars using the positions of the sun and the moon and these two sects are reflective of their reference points. The Diurnal Sect uses the sun as their reference point, creating star maps with the sun being the key to navigation, while the Nocturnal Sect uses the moon as the reference point. The astrologian imbues herself with a specific sect and draws the powers from them. The astrologian may switch between sects as a swift action.</p><ul><li><em>Diurnal Sect (Su):</em> The astrologian is able to empower her healing spells with the power of the sun. When she casts a spell that restores the hit points of an ally, she may leave a regenerative effect. After the spell is cast, allies affected gain Fast Healing equal to the spell's level for a number of rounds equal to the astrologian's Wisdom modifier. Multiple healing spells do not stack, but refreshes the duration.</li><li><em>Nocturnal Sect (Su):</em> The astrologian is able to empower her healing spells with the power of the moon. When she casts a spell that restores the hit points of an ally, she may leave a shielding effect. After the spell is cast, allies affected gain Damage Reduction/- equal to the spell's level for a number of rounds equal to the astrologian's Wisdom modifier. Multiple healing spells do not stack, but refreshes the duration.</li></ul><h3>Essential Dignity (Su)</h3><p>At 6th level, the astrologian's healing spells become empowered as if using <a href=\"https://www.finalfantasyd20.com/feats/metamagic-feats/empower-spell/\">Empower Spell</a> metamagic feat when healing any ally that is below 50% health, including area of effect healing spells. The same creature cannot benefit from this effect more than once per encounter.</p><h3>Knowledge of the Ages (Su)</h3><p>At 6th level, the astrologian can search through time to recall some bit of forgotten lore or information. As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a>, she can retry any Knowledge skill check she has made within the past minute, gaining an insight bonus on the check equal to her Wisdom modifier. This ability can be used on the same knowledge check multiple times. She can use this ability a number times per day equal to her Wisdom modifier.</p><h3>Astral Guidance (Su)</h3><p>At 7th level, the astrologian can grant the power of the stars to an ally. As a standard action, she can touch an ally and transfer an amount of MP up to her Wisdom modifier. She can use this ability a number of times per day equal to 3 + Wisdom modifier.</p><h3>Do-Over (Su)</h3><p>At 7th level, as an <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#immediate\">immediate action</a>, the astrologian may immediately reroll a failed skill check, saving throw or attack roll. She must accept the second roll regardless of its value. She can use this ability once per day at 7th level, and one additional time per day for every four astrologian levels beyond 7th.</p><h3>Spread (Su)</h3><p>At 8th level, the astrologian's studies into astromancy has led her to a better understanding of reading fortunes. As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a> after using the <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#draw\">Draw</a> ability, the astrologian may set a drawn card aside for later use. This card is added to her spread and can be activated as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a> during her turn. The card sits in her spread until used and may only have 1 card at a time in her spread. The card in the spread expires anytime the astrologian is unconscious.</p><h3>Sect Powers (Su)</h3><p>Starting at 8th level, the astrologian receives powers from her sect. She receives a power at 8th level and after 3 levels thereafter. She must be in a sect required by the power.</p><ul><li>A complete list of sect powers can be found here: <a href=\"http://finalfantasyd20.com/classes/base-classes/astrologian/sect-powers/\">Sect Powers</a></li></ul><h3>Synastry (Su)</h3><p>At 9th level, the astrologian can create an aetheric bond with an ally. As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a>, the astrologian can choose an ally within 30 feet to bond with and any healing spells the astrologian casts that heals a creature not affected by the bond heals the bonded ally for half of the amount the spell healed for. This ability lasts for a number of rounds equal to the astrologian's Wisdom modifier and is usable a number of times per day equal to her Wisdom modifier.</p><h3>Future Sight (Su)</h3><p>At 9th level, once each day, the astrologian may declare that an action she has just taken did not happen. She may then take a different action. She can do this after the results of her action are known. The mixing of future and present is disorienting. She is shaken for 1d4 rounds after she uses this ability. This does not stack with other fear effects, but nothing can remove this condition. At 12th level, and every three astrologian levels thereafter, she can use this ability an additional time per day.</p><h3>Divination (Su)</h3><p>At 10th level, the astrologian can bestow a powerful effect on herself and her nearby allies. The astrologian and any allies within 30 feet are granted a +2 bonus on damage rolls for each drawn card in effect for a number of rounds equal to her Wisdom modifier. At 15th and 20th level, this bonus increases by 1 for each drawn card in effect. The astrologian can use this ability a number of times per day equal to her Wisdom modifier.</p><h3>Sleeve Draw (Su)</h3><p>At 11th level, the astrologian can draw multiple cards. As a swift action, the astrologian draws 2 cards of the same type. At 15th and 19th level, the number of cards drawn increases by 1.</p><h3>Tugging Strands (Su)</h3><p>At 12th level, the astrologian can force a creature within line of sight to reroll any one roll that it has just made before the result of the roll is revealed, as an <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#immediate\">immediate action</a>. The result of the reroll must be taken, even if it is worse than the original roll. She can use this ability once per day at 12th level, and one additional time per day for every four astrologian levels beyond 12th.</p><h3>Shuffle (Su)</h3><p>At 12th level, the astrologian has mastered basic fortunetelling, allowing her to manipulate fate in her readings to a certain extent. After using the <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#draw\">Draw</a> ability, she may use a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a> to redraw from the deck, effectively rerolling. The drawn card is returned to the deck to be read another day, and she may use the <a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/#draw\">Draw</a> ability again. She may use this ability a number of times per day equal to 3 + her Wisdom modifier.</p><h3>Advanced Astrology Secrets (Ex or Su)</h3><p>At 12th, and every two levels thereafter, an astrologian learns further secrets to assist her in manipulating spells and other forms of magic. She may choose one of the following advanced astrology secrets in place of an astrology secret. Secrets marked with an asterisk add effects to an astrologian's spellcasting ability. Only one of these secrets can be applied to an individual spell and the decision must be made before the spell is cast.</p><ul><li>A complete list of advanced astrology secrets can be found here: <a href=\"http://finalfantasyd20.com/classes/base-classes/astrologian/astrology-secrets/\">Advanced Astrology Secrets</a></li></ul><h3>Foretell (Su)</h3><p>At 13th level, the astrologian can utter a prediction of the immediate future. While her foretelling is in effect, she emits a 30-foot aura of fortune that aids her allies or hinders her enemies, as chosen by the astrologian at the time of prediction. If she chooses to aid, she and her allies gain a +2 luck bonus on ability checks, attack rolls, caster level checks, saving throws, and skill checks. If she chooses to hinder, her enemies take a -2 penalty on those rolls instead. She can use this ability for a number of rounds per day equal to her Wisdom modifier. These rounds do not need to be consecutive.</p><h3>Far Seer (Su)</h3><p>At 13th level, an astrologian learns a method of divination that is especially suited for divining and understanding the future, but not for directly harming opponents. For the purpose of determining what level spell she expends when spending MP, the astrologian treats the spell level of spells that predict the future (such as augury and divination) as one spell level lower (minimum spell level 1st).</p><h3>Defy Death (Su)</h3><p>At 14th level, once per day, when an attack or spell that causes damage would result in the astrologian's death, she may attempt a DC 20 Will save. If successful, she is instead reduced to -1 hit points and are automatically stabilized; if she succeeds and already have less than -1 hit points, she instead takes no damage.</p><h3>Neutral Sect (Su)</h3><p>At 15th level, the astrologian can enter the neutral sect stance. For a number of rounds equal to her Wisdom modifier, the astrologian gains the effects of both of her Heavenly Paths. The astrologian can use this ability a number of times per day equal to her Wisdom modifier.</p><h3>Time Dilation (Su)</h3><p>At 16th level, the astrologian pulses out a time dilation, enabling her to rewrite time a little bit. The astrologian and her allies within a 30-ft.-radius that have any daily abilities regains one use. This ability may be only used once a day and is not affected by itself.</p><h3>Read the Stars (Su)</h3><p>Many charlatans claim to read the stars and portend weal or woe, but an astrologian truly has this ability. At 17th level, when the astrologian casts augury and the die roll succeeds, she and up to 10 allies gain a +1 insight bonus to ability checks, skill checks, saving throws, and attack rolls for 24 hrs. If the divination roll fails, she and her allies instead incur a -2 penalty on those rolls.</p><h3>Chosen Destiny (Ex)</h3><p>At 17th level, the astrologian is the master of her own destiny. Whenever the astrologian makes a saving throw against an enfeebling spell or effect, she may roll twice and take the better result. In addition, once per day, the astrologian can treat any one d20 roll as if the result were a natural 20. She must declare the use of this ability before the roll is made.</p><h3>Collective Unconscious (Su)</h3><p>At 18th level, the astrologian creates a 20-ft.-radius dome over herself, centered on her. It lasts a number of rounds equal to her Wisdom modifier, and while inside the dome, the astrologian and her allies gain Fast Healing equal to half of her astrologian levels and damage is reduced by 50%. The astrologian must concentrate on this ability as a full-round action each round otherwise the ability stops. This ability is usable only once per day, even if it ended prematurely.</p><h3>The Heavens to Us (Su)</h3><p>At 19th level, the astrologian has honed her ability to call material from the stars. She can fill an area equal to a 60-ft.-diameter sphere with the void of space within 100 feet, which deals 10d6 points of ice damage and immediately suffocates all creatures within the sphere, a Fortitude save (DC 10 + half of the astrologian's level + her Wisdom modifier) for half damage and staggered for 1 round rather than suffocated. She can use this ability a number of times per day equal to her Wisdom modifier.</p><h3>Destiny Realized (Su)</h3><p>At 19th level, the astrologian's moment of destiny is at hand. Any critical threats made against her only confirm if the second roll results in a natural 20 on the die. Any critical threats she scores with a spell are automatically confirmed. Once per day, she can automatically succeed at one caster level check made to overcome spell resistance. She must use this ability before making the roll.</p><h3>Master Astrologian (Su)</h3><p>Upon achieving 20th level, the astrologian's rapport with the heavens grants her perfect harmony with the universe. She receives an insight bonus on all saving throws equal to her Wisdom modifier. She automatically stabilizes if she is below 0 hit points, is immune to fear effects and to critical hits. Should the astrologian die, she is reborn 3 days later in the form of a star child, who matures over the course of 7 days (treat as the <a href=\"https://www.finalfantasyd20.com/magic/spells/r/raise/\"><em>raise</em></a> spell).</p><h2>Favored Class Bonuses</h2><p>Instead of receiving an additional skill rank or hit point whenever they gain a level in a favored class, some races have the option of choosing from a number of other bonuses, depending upon their favored classes. The following options are available to the listed race who have astrologian as their favored class, and unless otherwise stated, the bonus applies each time you select the listed favored class reward.</p><ul><li><a href=\"https://www.finalfantasyd20.com/races/core-races/dwarf/\"><strong>Dwarf</strong></a><strong>:</strong> Select one item creation feat known by the astrologian. Whenever he crafts an item using that feat, the amount of progress he makes in an 8-hour period increases by 200 gil (50 gil if crafting while adventuring). This does not reduce the cost of the item; it just increases the rate at which the item is crafted.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/elvaan/\"><strong>Elvaan</strong></a><strong>:</strong> Add +1/3 times per day for the draw ability.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/galka/\"><strong>Galka</strong></a><strong>:</strong> Add +1/2 to any one Knowledge skill.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/guado/\"><strong>Guado</strong></a><strong>:</strong> The astrologian gains +1/6th of an astrology secret.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/half-breed/\"><strong>Half-Breed</strong></a><strong>:</strong> Add one spell known from the astrologian spell list. This spell must be at least one level below the highest spell level the astrologian can cast.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/hume/\"><strong>Hume</strong></a><strong>:</strong> Add one spell known from the astrologian spell list. This spell must be at least one level below the highest spell level the astrologian can cast.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/kojin/\"><strong>Kojin</strong></a><strong>:</strong> Add +1/3 times per day for the draw ability.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/lambkin/\"><strong>Lambkin</strong></a><strong>:</strong> Add one spell known from the astrologian spell list. This spell must be at least one level below the highest spell level the astrologian can cast.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/mithra/\"><strong>Mithra</strong></a><strong>:</strong> Add +1/4 to the astrologian's Reflex saving throws versus area effects.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/moogle/\"><strong>Moogle</strong></a><strong>:</strong> Select one item creation feat known by the astrologian. Whenever he crafts an item using that feat, the amount of progress he makes in an 8-hour period increases by 200 gil (50 gil if crafting while adventuring). This does not reduce the cost of the item; it just increases the rate at which the item is crafted.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/nu-mou/\"><strong>Nu Mou</strong></a><strong>:</strong> Add one spell known from the astrologian spell list. This spell must be at least one level below the highest spell level the astrologian can cast.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/tarutaru/\"><strong>Tarutaru</strong></a><strong>:</strong> Add a +1 bonus on concentration checks when casting astrologian spells.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/tonkin/\"><strong>Tonkin</strong></a><strong>:</strong> Add +1/4 to the astrologian's Reflex saving throws versus area effects.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/varg/\"><strong>Varg</strong></a><strong>:</strong> Add +1/3 times per day for the draw ability.</li></ul>"
+    },
+    "hd": 6,
+    "hp": 6,
+    "links": {
+      "classAssociations": [
+        {
+          "level": 1,
+          "name": "Spells",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.4kEqjcFxJqdDJYYc"
+        },
+        {
+          "level": 1,
+          "name": "Star Globe",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.Zstk1E0vgaQtw6bc"
+        },
+        {
+          "level": 1,
+          "name": "Star Globe  (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.02U9RXxStfFlnzqw"
+        },
+        {
+          "level": 1,
+          "name": "Spell Proficiency (Ex)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.sAojvZCT8Ubwkdk3"
+        },
+        {
+          "level": 1,
+          "name": "Prescience (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.G4fjn8bHEEBt3n5s"
+        },
+        {
+          "level": 1,
+          "name": "Draw (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.xb0IzTZY06AC0u55"
+        },
+        {
+          "level": 1,
+          "name": "Limit Break: Second Wind",
+          "uuid": "Compendium.ffd20-pf1.ffd20-traits.Item.6DZK1PHIk1xja2c1"
+        },
+        {
+          "level": 1,
+          "name": "Limit Break: Kinetic Card",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.g6w2t7wYWCgbL6Zc"
+        },
+        {
+          "level": 1,
+          "name": "Limit Break: Galaxy Stop",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.cbWRsi29sLIBlTma"
+        },
+        {
+          "level": 2,
+          "name": "Forewarned (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.4vwnVXyxkOcPLfyF"
+        },
+        {
+          "level": 2,
+          "name": "Anticipate Danger (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.k1LTST3ehamjFzIR"
+        },
+        {
+          "level": 2,
+          "name": "Fateful Touch (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.4vpL8dKCnoB9tZIX"
+        },
+        {
+          "level": 3,
+          "name": "Lightspeed (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.ywqMPRQEwhQ2dzXb"
+        },
+        {
+          "level": 4,
+          "name": "Royal Road (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.XUyvOEdPeJmV6wZG"
+        },
+        {
+          "level": 4,
+          "name": "Insight (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.TmYAJ6pMfIsLRmsS"
+        },
+        {
+          "level": 5,
+          "name": "Minor Arcana (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.F5ce8rPVTMD4v9mM"
+        },
+        {
+          "level": 5,
+          "name": "Clear Mind",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.eW7RDawLUmG8iYSC"
+        },
+        {
+          "level": 5,
+          "name": "The Heavenly Paths (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.17Ux0m1zXVrk7UtT"
+        },
+        {
+          "level": 6,
+          "name": "Essential Dignity (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.sciDsVln0oZsdWBF"
+        },
+        {
+          "level": 6,
+          "name": "Knowledge of the Ages (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.8qrQ8QGxiJaHSJ0Z"
+        },
+        {
+          "level": 7,
+          "name": "Do-Over (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.197ijHE2mIDmdN1E"
+        },
+        {
+          "level": 8,
+          "name": "Spread (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.msbWutWpToUhXkEZ"
+        },
+        {
+          "level": 9,
+          "name": "Synastry (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.sfWzR2Lr4dcZMBt5"
+        },
+        {
+          "level": 9,
+          "name": "Future Sight (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.0DDsamlS9BAmqKMZ"
+        },
+        {
+          "level": 10,
+          "name": "Divination (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.dmwIBWQ8AJuEtFov"
+        },
+        {
+          "level": 11,
+          "name": "Sleeve Draw (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.NW4w1AaNIUVUS2wK"
+        },
+        {
+          "level": 12,
+          "name": "Tugging Strands (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.igGzvygsW1BMueeR"
+        },
+        {
+          "level": 13,
+          "name": "Foretell (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.SuH81g5VmiNf2HjM"
+        },
+        {
+          "level": 13,
+          "name": "Far Seer (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.cZpJeTDnXjL28B8s"
+        },
+        {
+          "level": 14,
+          "name": "Defy Death (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.cDvVBAxymqmi4OjW"
+        },
+        {
+          "level": 15,
+          "name": "Neutral Sect (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.Yu3XOyOAT7iQaRcL"
+        },
+        {
+          "level": 16,
+          "name": "Time Dilation (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.imMueJgqyAAXno8p"
+        },
+        {
+          "level": 16,
+          "name": "Chosen Destiny (Ex)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.vAF4xtrxkFb9SzRX"
+        },
+        {
+          "level": 17,
+          "name": "Read the Stars (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.C05R1ilMGXK4aSmU"
+        },
+        {
+          "level": 18,
+          "name": "The Heavens to Us (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.T7yxKaPeP9JHTnHp"
+        },
+        {
+          "level": 19,
+          "name": "Destiny Realized (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.EXYCx8xJHsrVhKTa"
+        },
+        {
+          "level": 20,
+          "name": "Master Astrologian (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_astrologian.Item.dvfFedjRSNz2IENE"
+        }
+      ]
+    },
+    "savingThrows": {
+      "will": {
+        "value": "high"
+      }
+    },
+    "skillsPerLevel": 4,
+    "weaponProf": [
+      "club",
+      "sling",
+      "power rod",
+      "power staff",
+      "quarterstaff"
+    ]
+  },
+  "type": "class",
+  "effects": [],
+  "_key": "!items!Q9wXyw10M3gWMgSc",
+  "flags": {
+    "ffd20-pf1": {
+      "mp": {
+        "progression": "fullCaster",
+        "castingStat": "wis",
+        "manual": 3
+      },
+      "classType": "base",
+      "parentClass": "Astrologian"
+    }
+  }
+}

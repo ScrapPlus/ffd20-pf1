@@ -1,0 +1,47 @@
+{
+  "_id": "Xj6xyN3oHxVx36DI",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fPCyDvZI1CYRysvq",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Gatherer Profession (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Disciple of the Land"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "xaWgdxIb",
+        "formula": "2",
+        "target": "skill.pro",
+        "type": "competence"
+      }
+    ],
+    "description": {
+      "instructions": "<p>Make sure to add the items to the sheet</p>",
+      "value": "<h3 id=\"gatherer-profession\">Gatherer Profession (Ex)</h3><p>At 1st level, a disciple of the land must choose one of the three professions: Botanist, Fisher, Miner.</p><ul><li>A botanist receives the following items for free: A @UUID[Compendium.pf1.weapons-and-ammo.Item.F9GR4mUpehjkNdMj]{handaxe} and a @UUID[Compendium.pf1.weapons-and-ammo.Item.oAb9EXEzaLRGfYxL]{sickle}.</li><li>A fisher receives the following items for free: A @UUID[Compendium.pf1.items.Item.tucunelukgvzsqgx]{fishhook}, @UUID[Compendium.pf1.items.Item.zosmyhxryrpqcrlk]{fishing tackle}, @UUID[Compendium.pf1.items.Item.ollwxbprzkekqhhf]{fishing net}, and a @UUID[Compendium.pf1.weapons-and-ammo.Item.ETT1LsO2zXg9J551]{brass knife}.</li><li>A miner receives the following items for free: A @UUID[Compendium.pf1.weapons-and-ammo.Item.PDVR2OAcIJTtYT21]{pickaxe} and @UUID[Compendium.pf1.weapons-and-ammo.Item.Dwk80eD0rB93lPnN]{light hammer}.</li></ul><p>A disciple of the land is proficient with all received weapons from his gatherer profession in addition to his starting weapon proficiency. In addition, a disciple of the land receives a +2 competence bonus on Profession checks.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-20",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/npc-classes/disciple-of-the-land/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Xj6xyN3oHxVx36DI",
+  "flags": {}
+}

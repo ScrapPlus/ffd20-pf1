@@ -1,0 +1,58 @@
+{
+  "_id": "Aw6u5Lw0rXYcNJce",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith Talent: Calling (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "pmALa8rzw3OFQvnl",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p><hr><p>Calling (Ex)</p><p>—</p><p>The cleric can make a short prayer as a standard action, filling him with confidence in his abilities. At any point in the next minute, he can receive a competence bonus on an ability check, attack roll, saving throw, or skill check equal to his Charisma modifier. He must declare that he is using this bonus before the roll is made. He can use this ability up to three times + his Charisma modifier per day.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "maxFormula": "3+@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Aw6u5Lw0rXYcNJce",
+  "flags": {}
+}

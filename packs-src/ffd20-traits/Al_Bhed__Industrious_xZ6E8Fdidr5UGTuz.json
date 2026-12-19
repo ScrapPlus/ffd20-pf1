@@ -1,0 +1,43 @@
+{
+  "_id": "xZ6E8Fdidr5UGTuz",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Al Bhed: Industrious",
+  "system": {
+    "actions": [
+      {
+        "_id": "NeXAFBCyJO3boMFW",
+        "description": "<p>When you successfully use the aid another action to aid an ally's Craft or Profession check, that character gains an additional +1 trait bonus on the check (in addition to the +2 bonus normally granted for successfully aiding another). If you have a racial bonus on that skill, your ally gains a +2 trait bonus instead.</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Aid Another",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You are helpful and hardworking.</p><h1>BENEFIT</h1><p>When you successfully use the aid another action to aid an ally's Craft or Profession check, that character gains an additional +1 trait bonus on the check (in addition to the +2 bonus normally granted for successfully aiding another). If you have a racial bonus on that skill, your ally gains a +2 trait bonus instead.</p><hr><p><a href=\"https://www.finalfantasyd20.com/traits/race-traits/industrious-al-bhed/\">Link to Trait on FFd20</a>This version updated on 09/12/2023</p>"
+    },
+    "subType": "trait",
+    "tags": [
+      "Al Bhed"
+    ],
+    "traitType": "race",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!xZ6E8Fdidr5UGTuz",
+  "flags": {}
+}

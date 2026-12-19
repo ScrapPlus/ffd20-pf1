@@ -1,0 +1,61 @@
+{
+  "_id": "FLI2JLWvbhj7ur1B",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Piercing Shriek",
+  "system": {
+    "actions": [
+      {
+        "_id": "dhpfsfjmanEbJ5fd",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You emit an ear-splitting shriek which can be heard only by the target of this song; all other observers merely see you screaming silently. The target suffers wracking pain from the scream, gaining the staggered condition. This song has no effect on deaf creatures and cannot penetrate an area of silence.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/piercing-shriek/\">Piercing Shriek</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!FLI2JLWvbhj7ur1B",
+  "flags": {}
+}

@@ -1,0 +1,69 @@
+{
+  "_id": "4xCaufhA5WcshZL3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "osIS8aOwRvXtoQqO",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Ohspellra",
+  "system": {
+    "actions": [
+      {
+        "_id": "DRCXmnXmCGXcYpVj",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds(1 round/level) or until discharged"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "[[@cl]] creatures(one creature/level), within 30 ft. of each other"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <em>@UUID[Compendium.ffd20-pf1.ffd20-spells.4pKBOV380FCqtq7V]{Ohspell}</em>, except that it affects multiple creatures.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/o/ohspellra/\">Link to Spell on FFd20</a> This version updated on 03/27/2023</p><hr /><p>Upon casting this spell, the caster picks an elemental type (earth, fire, ice, lightning, water, or wind). This spell infuses the weapon touched with elemental energy. The next time this weapon strikes a creature, it discharges the elemental energy. The weapon deals damage of the elemental type chosen instead of the physical damage it would normally do. The weapon loses this property if its wielder drops it or otherwise loses contact with it. </p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/o/ohspell/\">Link to Spell on FFd20</a></p>"
+    },
+    "descriptors": [
+      "All"
+    ],
+    "learnedAt": {
+      "class": {
+        "Red Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!4xCaufhA5WcshZL3",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "ele"
+      ]
+    }
+  }
+}

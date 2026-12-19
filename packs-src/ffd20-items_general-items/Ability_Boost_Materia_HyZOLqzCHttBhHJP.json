@@ -1,0 +1,40 @@
+{
+  "_id": "HyZOLqzCHttBhHJP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/gems/materia-purple.PNG",
+  "name": "Ability Boost Materia",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 8,
+    "description": {
+      "value": "<p>Type independent; Rarity uncommon<br />Price (Materia Level) 4,000 gil (L1); 16,000 gil (L2); 36,000 gil (L3)<br />Attachable Slot any<br />Aura moderate enhancing; Caster Level 8th<br />Activation &mdash;</p> <p>When affixed to a piece of worn equipment or weapon, this materia provides the user the enhancement bonus to a chosen ability score.</p> <h5>BONUS</h5> <ul> <li>Level 1: This provides a +2 enhancement bonus to any of the ability scores. The ability score is chosen when the materia reaches level 1 and may not be changed later.</li> <li>Level 2: This provides a +4 enhancement bonus to any of the ability scores. The ability score is chosen when the materia reaches level 1 and may not be changed later.</li> <li>Level 3: This provides a +6 enhancement bonus to any of the ability scores. The ability score is chosen when the materia reaches level 1 and may not be changed later.</li> </ul>"
+    },
+    "equipmentSubtype": "",
+    "hp": {
+      "base": 10
+    },
+    "price": 2000,
+    "proficient": true,
+    "slot": "any",
+    "subType": "materia",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!HyZOLqzCHttBhHJP",
+  "flags": {
+    "ffd20-pf1": {
+      "materia": true,
+      "materiaSlot": "any"
+    }
+  }
+}

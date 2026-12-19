@@ -1,0 +1,57 @@
+{
+  "_id": "4liAnpjbJpTIyEA2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Blast III",
+  "system": {
+    "actions": [
+      {
+        "_id": "jrgAvqzWYnQwE9Wl",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "one creature afflicted with Squalled status effect"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/b/blast/\">blast</a>, but the knockback increases to 15 feet and requires a DC 25 Acrobatics check to not fall prone.</p> <p> </p> <p>The target for this spell requires the Squalled status effect to be in effect. Once you cast this spell, the Squalled status effect is removed and the creature knocked back 5 feet by a gust of wind. The target must also make a DC 15 Acrobatics to not fall prone.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blast-iii/\">Blast III</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blast/\">Blast</a></p>"
+    },
+    "descriptors": [
+      "Wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!4liAnpjbJpTIyEA2",
+  "flags": {}
+}

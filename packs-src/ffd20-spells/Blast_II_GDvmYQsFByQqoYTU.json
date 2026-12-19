@@ -1,0 +1,62 @@
+{
+  "_id": "GDvmYQsFByQqoYTU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Blast II",
+  "system": {
+    "actions": [
+      {
+        "_id": "N8kXKbWlRba6eCRd",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Reflex negates",
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature afflicted with Squalled status effect"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target for this spell requires the Squalled status effect to be in effect. Once you cast this spell, the Squalled status effect is removed and the creature knocked back 5 feet by a gust of wind. The target must also make a DC 20 Acrobatics to not fall prone.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blast-ii/\">Blast II</a></p>"
+    },
+    "descriptors": [
+      "Wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!GDvmYQsFByQqoYTU",
+  "flags": {}
+}

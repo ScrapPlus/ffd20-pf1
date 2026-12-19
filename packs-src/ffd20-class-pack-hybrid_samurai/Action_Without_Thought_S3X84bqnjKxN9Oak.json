@@ -1,0 +1,47 @@
+{
+  "_id": "S3X84bqnjKxN9Oak",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Action Without Thought",
+  "system": {
+    "associations": {
+      "classes": [
+        "Samurai"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "6jc2xapc",
+        "formula": "2",
+        "target": "init",
+        "type": "competence"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "Cannot be caught flat-footed, nor does he lose his Dexterity bonus to AC if the attacker is invisible. He still loses his Dexterity bonus to AC if immobilized."
+      },
+      {
+        "target": "ac",
+        "text": "A samurai with this ability can still lose his Dexterity bonus to AC if an opponent successfully uses the feint action against him"
+      }
+    ],
+    "description": {
+      "value": "<p>Action Without Thought (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</p> <p>Having mastered the tenets of battle, the samurai is able to act instantly and without consideration of the consequences, confident his actions are correct. At 2nd level, the samurai cannot be caught flat-footed, nor does he lose his Dexterity bonus to AC if the attacker is invisible. He still loses his Dexterity bonus to AC if immobilized. A samurai with this ability can still lose his Dexterity bonus to AC if an opponent successfully uses the feint action against him. In addition, he gains a +2 competence bonus to initiative.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!S3X84bqnjKxN9Oak",
+  "flags": {}
+}

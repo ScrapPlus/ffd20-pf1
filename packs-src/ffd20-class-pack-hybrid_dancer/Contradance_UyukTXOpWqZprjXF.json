@@ -1,0 +1,57 @@
+{
+  "_id": "UyukTXOpWqZprjXF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Contradance",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "oskIBKGqFBDEnBuw",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "day",
+          "value": "1"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>Also at 7th level, as a swift action, the next waltz used while under the effects of Contradance is affected by the <a href=\"https://www.finalfantasyd20.com/feats/metamagic-feats/empower-spell/\">Empower Spell</a> feat. If Healing Waltz was used, the effect will extend to a 30-ft.-area centered on the target player. This ability is usable once per day, plus an additional time per four dancer levels after 7th.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Metamagic"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor((@classes.dancer.level - 3)/4)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!UyukTXOpWqZprjXF",
+  "flags": {}
+}

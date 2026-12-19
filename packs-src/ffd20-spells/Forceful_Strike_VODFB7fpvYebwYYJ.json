@@ -1,0 +1,70 @@
+{
+  "_id": "VODFB7fpvYebwYYJ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Forceful Strike",
+  "system": {
+    "actions": [
+      {
+        "_id": "wjat53a2H6SmiQr7",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 10))d4",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You cast this spell as you strike a creature with a melee weapon, unarmed strike, or natural attack to unleash a concussive blast of force. You deal normal weapon damage from the blow, but also deal an additional amount of non-elemental damage equal to 1d4 points per caster level (maximum of 10d4). The force of the blow may be enough to knock the target backward as well. To determine if the target is pushed back, make a combat maneuver check with a bonus equal to your caster level to resolve a bull rush attempt against the creature struck. You do not move as a result of this free bull rush, but it can push the target back if it defeats the target's CMD. A successful Fortitude save halves the force damage and negates the bull rush effect.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/forceful-strike/\">Forceful Strike</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 4,
+        "Paladin": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!VODFB7fpvYebwYYJ",
+  "flags": {}
+}

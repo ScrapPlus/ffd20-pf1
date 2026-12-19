@@ -1,0 +1,63 @@
+{
+  "_id": "mWcQkFBZ2AyZWZb7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Incorporeal Form (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "ZZR1TNM4MuO3Mxf6",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1+floor((@classes.necromancer.level-1) / 4)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "target": {
+          "value": "Self"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p><em>Incorporeal Form ( </em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\"><em>Su </em></a><em>): </em>This Limit Break allows the necromancer to become incorporeal for 1 round + 1 round per four necromancer levels after 1st. While in this form, the necromancer gains the <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/creature-types/#TOC-Incorporeal-Subtype\">incorporeal </a>subtype. He only takes half damage from corporeal sources. Likewise, the necromancer's spells deal only half damage to corporeal creatures. Spells and other effects that do not deal damage function normally. </p><p>This limit break requires only a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action </a>.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/#class-features\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!mWcQkFBZ2AyZWZb7",
+  "flags": {}
+}

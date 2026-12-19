@@ -1,0 +1,769 @@
+{
+  "_id": "brAjhqxAqDFB1Dmt",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/bestiary/Ghoul.png",
+  "items": [
+    {
+      "_id": "L69cNgczKLD2ne93",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/affliction_07.jpg",
+      "name": "Undead",
+      "system": {
+        "bab": "med",
+        "classSkills": {
+          "clm": true,
+          "dis": true,
+          "fly": true,
+          "int": true,
+          "kar": true,
+          "kre": true,
+          "per": true,
+          "sen": true,
+          "spl": true,
+          "ste": true
+        },
+        "description": {
+          "value": "<p>Undead are once-living creatures animated by spiritual or supernatural forces.</p> <h2>Features</h2> <p>An undead creature has the following features.</p> <ul> <li>d8 Hit Die.</li> <li>Base attack bonus equal to 3/4 total Hit Dice (medium progression).</li> <li>Good <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Will\">Will</a> Saves.</li> <li>Skill points equal to 4 + Int modifier (minimum 1) per Hit Die. Many undead, however, are mindless and gain no skill points or feats. The following are class skills for undead: <a href=\"https://www.d20pfsrd.com/skills/climb\">Climb</a>, <a href=\"https://www.d20pfsrd.com/skills/disguise\">Disguise</a>, <a href=\"https://www.d20pfsrd.com/skills/fly\">Fly</a>, <a href=\"https://www.d20pfsrd.com/skills/intimidate\">Intimidate</a>, <a href=\"https://www.d20pfsrd.com/skills/knowledge\">Knowledge</a> (arcane), <a href=\"https://www.d20pfsrd.com/skills/knowledge\">Knowledge</a> (religion), <a href=\"https://www.d20pfsrd.com/skills/perception\">Perception</a>, <a href=\"https://www.d20pfsrd.com/skills/sense-motive\">Sense Motive</a>, <a href=\"https://www.d20pfsrd.com/skills/spellcraft\">Spellcraft</a>, and <a href=\"https://www.d20pfsrd.com/skills/stealth\">Stealth</a>.</li> </ul> <h2>Traits</h2> <p>An undead creature possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li>No Constitution score. Undead use their <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores/#Charisma_Cha\">Charisma</a> score in place of their Constitution score when calculating hit points, <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> saves, and any special ability that relies on Constitution (such as when calculating a breath weapon's DC).</li> <li><a href=\"https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Darkvision\">Darkvision</a> 60 feet.</li> <li>Immunity to all mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms).</li> <li>Immunity to death effects, disease, paralysis, poison, sleep effects, and stunning.</li> <li>Not subject to nonlethal damage, <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Ability-Damage-and-Drain-Ex-or-Su-\">ability drain</a>, or energy drain. Immune to <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Ability-Damage-and-Drain-Ex-or-Su-\">damage</a> to its physical ability scores (Constitution, Dexterity, and <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Strength-Str-\">Strength</a>), as well as to exhaustion and fatigue effects.</li> <li>Cannot heal damage on its own if it has no <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> score, although it can be healed. Negative energy (such as an inflict spell) can heal undead creatures. The fast healing special quality works regardless of the creature's <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> score.</li> <li>Immunity to any effect that requires a <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> save (unless the effect also works on objects or is harmless).</li> <li>Not at risk of death from massive damage, but is immediately destroyed when reduced to 0 hit points.</li> <li>Not affected by <a href=\"https://www.d20pfsrd.com/magic/all-spells/r/raise-dead\">raise dead</a> and <a href=\"https://www.d20pfsrd.com/magic/all-spells/r/reincarnate\">reincarnate</a> spells or abilities. Resurrection and <a href=\"https://www.d20pfsrd.com/magic/all-spells/t/true-resurrection\">true resurrection</a> can affect undead creatures. These spells turn undead creatures back into the living creatures they were before becoming undead.</li> <li>Proficient with its natural weapons, all simple weapons, and any weapons mentioned in its entry.</li> <li>Proficient with whatever type of armor (light, medium, or heavy) it is described as wearing, as well as all lighter types. Undead not indicated as wearing armor are not proficient with armor. Undead are proficient with shields if they are proficient with any form of armor.</li> <li>Undead do not breathe, eat, or sleep.</li> </ul>"
+        },
+        "hp": 10,
+        "level": 3,
+        "savingThrows": {
+          "will": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 4,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!brAjhqxAqDFB1Dmt.L69cNgczKLD2ne93",
+      "flags": {}
+    },
+    {
+      "_id": "QL2atqwWa42NYthT",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/power-attack.jpg",
+      "name": "Power Attack",
+      "system": {
+        "description": {
+          "value": "                <i>You can make exceptionally deadly melee attacks by sacrificing accuracy for strength.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Str 13, base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You can choose to take a -1 penalty on all melee attack rolls and combat maneuver checks to gain a +2 bonus on all melee damage rolls. This bonus to damage is increased by half (+50%) if you are making an attack with a two-handed weapon, a one handed weapon using two hands, or a primary natural weapon that adds 1-1/2 times your Strength modifier on damage rolls. This bonus to damage is halved (-50%) if you are making an attack with an off-hand weapon or secondary natural weapon. When your base attack bonus reaches +4, and every 4 points thereafter, the penalty increases by -1 and the bonus to damage increases by +2. You must choose to use this feat before making an attack roll, and its effects last until your next turn. The bonus damage does not apply to touch attacks or effects that do not deal hit point damage.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!brAjhqxAqDFB1Dmt.QL2atqwWa42NYthT",
+      "flags": {}
+    },
+    {
+      "_id": "MvlmGWQIr29gBayv",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/toughness.jpg",
+      "name": "Toughness",
+      "system": {
+        "changes": [
+          {
+            "_id": "bl5pemy2",
+            "formula": "max(3, @attributes.hd.total)",
+            "target": "mhp",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>You have enhanced physical stamina.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain +3 hit points. For every Hit Die you possess beyond 3, you gain an additional +1 hit point. If you have more than 3 Hit Dice, you gain +1 hit points whenever you gain a Hit Die (such as when you gain a level).</p></p>"
+        },
+        "tags": [
+          "General",
+          "Defensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!brAjhqxAqDFB1Dmt.MvlmGWQIr29gBayv",
+      "flags": {}
+    },
+    {
+      "_id": "2MJQoAbSYL8sGoP4",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-head.jpg",
+      "name": "Bite",
+      "system": {
+        "actions": [
+          {
+            "_id": "IIUCeF37ppLxtvzr",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Bite",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6+1",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "round",
+              "value": "1d4+1"
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-head.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "effect": [
+                "Paralysis"
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee"
+            },
+            "save": {
+              "dc": "15",
+              "description": "Negates paralysis",
+              "type": "fort"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!brAjhqxAqDFB1Dmt.2MJQoAbSYL8sGoP4",
+      "flags": {}
+    },
+    {
+      "_id": "JFp7YEoybSTXYenZ",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-head.jpg",
+      "name": "Critical Attack (Ex)",
+      "system": {
+        "actions": [
+          {
+            "_id": "C4Swl88vVRfj9DII",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1.5
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Bite",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6+1",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "round",
+              "value": "1d4+1"
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-head.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "effect": [
+                "Paralysis"
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee"
+            },
+            "save": {
+              "dc": "15",
+              "description": "Negates paralysis",
+              "type": "fort"
+            },
+            "tag": "bite"
+          }
+        ],
+        "description": {
+          "value": "<p>Once every 1d4 rounds as a standard action, the ghoul can inflict more pain than normal. If they succeed at hitting with their bite attack, the damage is 1d6+4 x 1.5 for total damage.</p>"
+        },
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!brAjhqxAqDFB1Dmt.JFp7YEoybSTXYenZ",
+      "flags": {}
+    },
+    {
+      "_id": "xEkw5NgGuJvMCMRw",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-skin.jpg",
+      "name": "Leech (Su)",
+      "system": {
+        "actions": [
+          {
+            "_id": "z0RdZe1v80ZpWfLG",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "2d6",
+                  "types": [
+                    "dark"
+                  ]
+                }
+              ]
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-skin.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "ft",
+              "value": "30"
+            },
+            "save": {
+              "dc": "15",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Once per day, a ghoul can leech the blood from a target within 30 feet. The target must make a Fortitude save (DC 15) or take 2d6 points of shadow damage and the ghoul is healed for that much. Blue mages may learn this ability as a 2nd level spell (Knowledge: Religion DC 19).</p>"
+        },
+        "proficient": true,
+        "subType": "racialAbility",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "maxFormula": "1",
+          "per": "day",
+          "value": 1
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!brAjhqxAqDFB1Dmt.xEkw5NgGuJvMCMRw",
+      "flags": {}
+    },
+    {
+      "_id": "dgSRMVQ9bt26SdP1",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/liquid-green.jpg",
+      "name": "Sickening Breath (Su)",
+      "system": {
+        "actions": [
+          {
+            "_id": "x8inXEP5WoHrCOeD",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard"
+            },
+            "duration": {
+              "units": "round",
+              "value": "1d4"
+            },
+            "img": "systems/pf1/icons/items/inventory/liquid-green.jpg",
+            "measureTemplate": {
+              "size": "15",
+              "type": "cone"
+            },
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "personal"
+            },
+            "save": {
+              "dc": "15",
+              "description": "Fortitude negates",
+              "type": "fort"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>A ghoul can breathe out a foul breath in a 15-ft.-cone. Creatures within the area of effect must make a Fortitude save (DC 15) or suffer a -2 penalty to Attack rolls and skill checks for 1d4 rounds. Blue mages may learn this ability as a 1st level spell (Knowledge: Religion DC 17).</p>"
+        },
+        "proficient": true,
+        "subType": "racialAbility",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!brAjhqxAqDFB1Dmt.dgSRMVQ9bt26SdP1",
+      "flags": {}
+    },
+    {
+      "_id": "CHt2CgqfYkq6VE0e",
+      "_stats": {
+        "compendiumSource": "Item.omnkk2oKniBoh6JE",
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/item-bag.svg",
+      "name": "Undead",
+      "system": {
+        "creatureTypes": [
+          "undead"
+        ]
+      },
+      "type": "race",
+      "effects": [],
+      "_key": "!actors.items!brAjhqxAqDFB1Dmt.CHt2CgqfYkq6VE0e",
+      "flags": {}
+    }
+  ],
+  "name": "Ghoul",
+  "prototypeToken": {
+    "sight": {
+      "enabled": true
+    },
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/bestiary/Ghoul.png"
+    }
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 18
+      },
+      "con": {
+        "value": null
+      },
+      "dex": {
+        "value": 15
+      },
+      "int": {
+        "value": 13
+      },
+      "str": {
+        "value": 17
+      },
+      "wis": {
+        "value": 14
+      }
+    },
+    "attributes": {
+      "hpAbility": "cha",
+      "naturalAC": 2,
+      "quadruped": false,
+      "savingThrows": {
+        "fort": {
+          "ability": "cha"
+        }
+      },
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Primary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "quaternary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Quaternary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "secondary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "autoSpellLevels": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared"
+          },
+          "tertiary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          }
+        }
+      }
+    },
+    "details": {
+      "alignment": "ce",
+      "biography": {
+        "value": "<p><a href=\"https://www.finalfantasyd20.com/bestiary/undead/zombie-family/ghoul/\">Ghoul</a></p> <p>This humanoid creature has long, sharp teeth, and its pallid flesh is stretched tightly over its starved frame.</p>"
+      },
+      "cr": {
+        "base": 2
+      },
+      "notes": {
+        "value": "<h5>Languages</h5> <p>Common</p> <h5>TACTICS</h5> <p>During Combat The ghoul starts combat with Sickening Breath unless their hungry then they swarm the closest target. When below 50% health, ghouls tend to use Leech.</p>"
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "mod": 0,
+        "rank": 3,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "mod": 0,
+        "rank": 3,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "mod": 0,
+        "rank": 3,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "mod": 0,
+        "rank": 3,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "mod": 0,
+        "rank": 3,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "ci": [
+        "bleed",
+        "charmed",
+        "disabled",
+        "diseased",
+        "doom",
+        "exhausted",
+        "fatigued",
+        "immobilized",
+        "paralyzed",
+        "poisoned",
+        "sleep",
+        "stunned",
+        "mind-affecting effects"
+      ],
+      "di": [
+        "Absorb Dark",
+        "non-lethal",
+        "ability drain",
+        "energy drain"
+      ],
+      "dv": [
+        "light"
+      ],
+      "eres": {
+        "custom": "Channel Resistance +2"
+      },
+      "senses": {
+        "custom": "Darkvision 60 feet"
+      }
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!brAjhqxAqDFB1Dmt",
+  "flags": {}
+}

@@ -1,0 +1,913 @@
+{
+  "_id": "5OtNfk7lA2iZtpwb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/bestiary/ObjetdArt.png",
+  "items": [
+    {
+      "_id": "QuqA2rWHRf8aaqHG",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/mech_7.jpg",
+      "name": "Construct",
+      "system": {
+        "bab": "high",
+        "description": {
+          "value": "<p>A construct is an animated object or artificially created creature.</p> <h2>Features</h2> <p>A construct has the following features.</p> <ul> <li>d10 Hit Die.</li> <li>Base attack bonus equal to total Hit Dice (fast progression).</li> <li>No good saving throws.</li> <li>Skill points equal to 2 + Int modifier (minimum 1) per Hit Die. However, most constructs are mindless and gain no skill points or feats. Constructs do not have any class skills, regardless of their <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores/#Intelligence_Int\">Intelligence</a> scores.</li> <li>Construct Size Bonus Hit Points Fine — Diminutive — Tiny — Small 10 Medium 20 Large 30 Huge 40 Gargantuan 60 Colossal 80</li> </ul> <h2>Traits</h2> <p>A construct possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li>No Constitution score. Any DCs or other statistics that rely on a Constitution score treat a construct as having a score of 10 (no bonus or penalty).</li> <li>Low-light vision.</li> <li>Darkvision 60 feet.</li> <li>Immunity to all mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms).</li> <li>Immunity to disease, death effects, necromancy effects, paralysis, poison, sleep effects, and stunning.</li> <li>Cannot heal damage on its own, but often can be repaired via exposure to a certain kind of effect (see the creature's description for details) or through the use of the <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/monster-feats#TOC-Craft-Construct-Item-Creation-\">Craft Construct</a> feat. Constructs can also be healed through spells such as <a href=\"https://www.d20pfsrd.com/magic/all-spells/m/make-whole\">make whole</a>. A construct with the fast healing special quality still benefits from that quality.</li> <li>Not subject to <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Ability-Damage-and-Drain-Ex-or-Su-\">ability damage</a>, <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Ability-Damage-and-Drain-Ex-or-Su-\">ability drain</a>, fatigue, exhaustion, energy drain, or nonlethal damage.</li> <li>Immunity to any effect that requires a <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> save (unless the effect also works on objects, or is harmless).</li> <li>Not at risk of death from massive damage. Immediately destroyed when reduced to 0 hit points or less.</li> <li>A construct cannot be raised or resurrected.</li> <li>A construct is hard to destroy, and gains bonus hit points based on size, as shown on the following table.</li> </ul> <ul> <li>Proficient with its natural weapons only, unless generally humanoid in form, in which case proficient with any weapon mentioned in its entry.</li> <li>Proficient with no armor.</li> <li>Constructs do not breathe, eat, or sleep.</li> </ul> <h2>Construct Size Bonus Hit Points</h2> <table> <tbody> <tr> <td>Fine</td> <td>10</td> </tr> <tr> <td>Diminutive</td> <td>10</td> </tr> <tr> <td>Tiny</td> <td>10</td> </tr> <tr> <td>Small</td> <td>10</td> </tr> <tr> <td>Medium</td> <td>20</td> </tr> <tr> <td>Large</td> <td>30</td> </tr> <tr> <td>Huge</td> <td>40</td> </tr> <tr> <td>Gargantuan</td> <td>60</td> </tr> <tr> <td>Colossal</td> <td>80</td> </tr> </tbody> </table>"
+        },
+        "hd": 10,
+        "hp": 10,
+        "level": 8,
+        "skillsPerLevel": 2,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!5OtNfk7lA2iZtpwb.QuqA2rWHRf8aaqHG",
+      "flags": {
+        "ffd20-pf1": {
+          "mp": {
+            "auto": "no"
+          }
+        }
+      }
+    },
+    {
+      "_id": "hguBoxgiHZDmFMmC",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/races/android.png",
+      "name": "Construct Traits (Ex)",
+      "system": {
+        "abilityType": "ex",
+        "changes": [
+          {
+            "_id": "nsos8r7e",
+            "formula": "20",
+            "target": "mhp",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "<p>Constructs are immune to death effects, disease, mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms), necromancy effects, <a draggable=\"false\" data-pack=\"pf1.conditions\" data-id=\"8zG4yDD2zGVSAJFH\">paralysis</a>, poison, sleep, <a draggable=\"false\" data-pack=\"pf1.conditions\" data-id=\"assqfdN6G1URo9MZ\">stun</a>, and any effect that requires a Fortitude save (unless the effect also works on objects or is harmless). Constructs are not subject to ability damage, ability drain, <a draggable=\"false\" data-pack=\"pf-content.pf-universal-monster-rules\" data-id=\"iRhl8Dcw1nH9RAZi\">energy drain</a>, <a draggable=\"false\" data-pack=\"pf1.conditions\" data-id=\"I1cKXhfBaFIrL9Ix\">exhaustion</a>, <a draggable=\"false\" data-pack=\"pf1.conditions\" data-id=\"nku8mgRBNt0iXqzB\">fatigue</a>, or nonlethal damage. Constructs are not at risk of death from taking massive damage.</p> <p> </p> <p><em>Format</em>: construct traits</p> <p><em>Location</em>: Immune.</p>"
+        },
+        "subType": "misc",
+        "tags": [
+          "Universal Monster Rules"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!5OtNfk7lA2iZtpwb.hguBoxgiHZDmFMmC",
+      "flags": {}
+    },
+    {
+      "_id": "FXGAfuOLbfRd1IQ4",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/07_MNK/shoulder_tackle.png",
+      "name": "Slam",
+      "system": {
+        "actions": [
+          {
+            "_id": "2FyAFuD1QQFQpCyE",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6"
+                }
+              ]
+            },
+            "extraAttacks": {
+              "manual": [
+                {}
+              ],
+              "type": "custom"
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/07_MNK/shoulder_tackle.png",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "tag": "slam"
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!5OtNfk7lA2iZtpwb.FXGAfuOLbfRd1IQ4",
+      "flags": {}
+    },
+    {
+      "_id": "M0f4WPGfim0oqmDh",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Keen Weapons",
+      "system": {
+        "description": {
+          "value": "<p>After it has engaged in at least 1 round of combat, a shield statue's weapons automatically gain the benefits of keen weapon (CL 6th). This effect persists until the end of the battle.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!5OtNfk7lA2iZtpwb.M0f4WPGfim0oqmDh",
+      "flags": {}
+    },
+    {
+      "_id": "xiipSFT6sfLbzOp3",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Rank Fighting",
+      "system": {
+        "description": {
+          "value": "<p>Whenever a shield statue is adjacent to another a shield statue, it gains a +2 dodge bonus to its AC and a +2 bonus on saving throws, attack rolls, and damage rolls.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!5OtNfk7lA2iZtpwb.xiipSFT6sfLbzOp3",
+      "flags": {}
+    },
+    {
+      "_id": "jh6TKMBcS2cwiHuo",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/improved-initiative.jpg",
+      "name": "Improved Initiative",
+      "system": {
+        "changes": [
+          {
+            "_id": "ign7okhi",
+            "formula": "4",
+            "target": "init",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>Your quick reflexes allow you to react rapidly to danger.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +4 bonus on initiative checks.</p></p>"
+        },
+        "tags": [
+          "Combat"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!5OtNfk7lA2iZtpwb.jh6TKMBcS2cwiHuo",
+      "flags": {}
+    },
+    {
+      "_id": "0E3sRAamlrA8sHN4",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/two-weapon-fighting.jpg",
+      "name": "Two-Weapon Fighting",
+      "system": {
+        "description": {
+          "value": "                <i>You can fight with a weapon wielded in each of your hands. You can make one extra attack each round with the secondary weapon.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Dex 15.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> Your penalties on attack rolls for fighting with two weapons are reduced. The penalty for your primary hand lessens by 2 and the one for your off hand lessens by 6. See Two-Weapon Fighting in Combat.</p></p>\n            <br />\n                <p><b>Normal</b></p>\n                <p><p> If you wield a second weapon in your off hand, you can get one extra attack per round with that weapon. When fighting in this way you suffer a -6 penalty with your regular attack or attacks with your primary hand and a -10 penalty to the attack with your off hand. If your off-hand weapon is light, the penalties are reduced by 2 each. An unarmed strike is always considered light.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Weapon",
+          "Two Weapons",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!5OtNfk7lA2iZtpwb.0E3sRAamlrA8sHN4",
+      "flags": {}
+    },
+    {
+      "_id": "dDZEsvIU4xLPl6kw",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/weapon-focus.jpg",
+      "name": "Weapon Focus",
+      "system": {
+        "description": {
+          "value": "                <i>Choose one type of weapon. You can also choose unarmed strike or grapple (or ray, if you are a spellcaster) as your weapon for the purposes of this feat.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Proficiency with selected weapon, base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain a +1 bonus on all attack rolls you make using the selected weapon.</p></p>\n            <br />\n                <p><b>Special</b></p>\n                <p><p> You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new type of weapon.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Weapon",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!5OtNfk7lA2iZtpwb.dDZEsvIU4xLPl6kw",
+      "flags": {}
+    },
+    {
+      "_id": "DGOci6StvHx2b8vT",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/weapon-focus.jpg",
+      "name": "Weapon Focus",
+      "system": {
+        "description": {
+          "value": "                <i>Choose one type of weapon. You can also choose unarmed strike or grapple (or ray, if you are a spellcaster) as your weapon for the purposes of this feat.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Proficiency with selected weapon, base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain a +1 bonus on all attack rolls you make using the selected weapon.</p></p>\n            <br />\n                <p><b>Special</b></p>\n                <p><p> You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new type of weapon.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Weapon",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!5OtNfk7lA2iZtpwb.DGOci6StvHx2b8vT",
+      "flags": {}
+    },
+    {
+      "_id": "PZezygh91gNh2Nqz",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/weapons/longsword.png",
+      "name": "Longsword",
+      "system": {
+        "actions": [
+          {
+            "_id": "NdrpVoFrB20wF0gZ",
+            "ability": {
+              "attack": "str",
+              "critRange": 19,
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "sizeRoll(1, 8, @size)",
+                  "types": [
+                    "slashing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "extraAttacks": {
+              "formula": {
+                "bonus": "@formulaicAttack * -5",
+                "count": "ceil(@attributes.bab.total / 5) - 1"
+              },
+              "type": "custom"
+            },
+            "img": "systems/pf1/icons/items/weapons/longsword.png",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "tag": "longsword"
+          }
+        ],
+        "description": {
+          "value": "<p><em>This sword is about 3½ feet in length.</em></p> <p><strong>Eastern Version</strong>: Hwandudaedo This heavy sword consists of large straight blade with a thick back and wickedly sharpened edge. It is equivalent to a longsword.</p>"
+        },
+        "hardness": 10,
+        "hp": {
+          "base": 5
+        },
+        "links": {
+          "children": [
+            {
+              "name": "Longsword",
+              "uuid": ".Item.Fru1k1cqA872eObn"
+            }
+          ]
+        },
+        "price": 15,
+        "proficient": true,
+        "showInQuickbar": false,
+        "subType": "martial",
+        "uses": {
+          "value": 0
+        },
+        "weaponSubtype": "1h",
+        "weight": {
+          "value": 4
+        }
+      },
+      "type": "weapon",
+      "effects": [],
+      "_key": "!actors.items!5OtNfk7lA2iZtpwb.PZezygh91gNh2Nqz",
+      "flags": {}
+    },
+    {
+      "_id": "VEcK9qL7KxHllwYg",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/weapons/sword-short.PNG",
+      "name": "Shortsword",
+      "system": {
+        "actions": [
+          {
+            "_id": "jIpK9ugcnX1JYvOr",
+            "ability": {
+              "attack": "str",
+              "critRange": 19,
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "sizeRoll(1, 6, @size)",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "extraAttacks": {
+              "formula": {
+                "bonus": "@formulaicAttack * -5",
+                "count": "ceil(@attributes.bab.total / 5) - 1"
+              },
+              "type": "custom"
+            },
+            "img": "systems/pf1/icons/items/weapons/sword-short.PNG",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "tag": "shortsword"
+          }
+        ],
+        "description": {
+          "value": "<p><em>Short swords are some of the most common weapons found in any martial society, and thus designs are extremely varied, depending on the region and creator. Most are around 2 feet in length. Their blades can be curved or straight, single- or double-edged, and wide or narrow. Hilts may be ornate or simple, with crossguards, basket hilts, or no guard at all. Such weapons are often used on their own, but can also be paired as a matched set, or used in conjunction with a dagger or longer sword.</em></p>"
+        },
+        "hardness": 10,
+        "hp": {
+          "base": 2
+        },
+        "links": {
+          "children": [
+            {
+              "name": "Shortsword",
+              "uuid": ".Item.shqoEZFQp2P6WKrm"
+            }
+          ]
+        },
+        "price": 10,
+        "proficient": true,
+        "showInQuickbar": false,
+        "subType": "martial",
+        "uses": {
+          "value": 0
+        },
+        "weight": {
+          "value": 2
+        }
+      },
+      "type": "weapon",
+      "effects": [],
+      "_key": "!actors.items!5OtNfk7lA2iZtpwb.VEcK9qL7KxHllwYg",
+      "flags": {}
+    },
+    {
+      "_id": "Fru1k1cqA872eObn",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/weapons/longsword.png",
+      "name": "Longsword",
+      "system": {
+        "actions": [
+          {
+            "_id": "oJk6oT763pJtHqhu",
+            "ability": {
+              "attack": "str",
+              "critRange": 19,
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "attackBonus": "-1",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "sizeRoll(1, 8, @size)",
+                  "types": [
+                    "slashing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "extraAttacks": {
+              "manual": [
+                {
+                  "formula": "-5",
+                  "name": "Attack 2"
+                }
+              ],
+              "type": "custom"
+            },
+            "img": "systems/pf1/icons/items/weapons/longsword.png",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "weapon",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!5OtNfk7lA2iZtpwb.Fru1k1cqA872eObn",
+      "flags": {}
+    },
+    {
+      "_id": "shqoEZFQp2P6WKrm",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/weapons/sword-short.PNG",
+      "name": "Shortsword",
+      "system": {
+        "actions": [
+          {
+            "_id": "sdwZzhWGl9IQOkAe",
+            "ability": {
+              "attack": "str",
+              "critRange": 19,
+              "damage": "str",
+              "damageMult": 0.5
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "attackBonus": "-1",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "sizeRoll(1, 6, @size)",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "systems/pf1/icons/items/weapons/sword-short.PNG",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            }
+          }
+        ],
+        "held": "2h",
+        "proficient": true,
+        "subType": "weapon",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!5OtNfk7lA2iZtpwb.shqoEZFQp2P6WKrm",
+      "flags": {}
+    }
+  ],
+  "name": "Objet d'Art",
+  "prototypeToken": {
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/bestiary/ObjetdArt.png"
+    }
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 1
+      },
+      "dex": {
+        "value": 16
+      },
+      "int": {
+        "value": 1
+      },
+      "str": {
+        "value": 16
+      },
+      "wis": {
+        "value": 11
+      }
+    },
+    "attributes": {
+      "quadruped": false,
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Primary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "secondary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared"
+          },
+          "tertiary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          }
+        }
+      }
+    },
+    "details": {
+      "cr": {
+        "base": 6
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "dr": {
+        "custom": "5/bludgeoning"
+      },
+      "dv": [
+        "ice"
+      ],
+      "eres": {
+        "custom": "Fire 5, Earth 10"
+      }
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!5OtNfk7lA2iZtpwb",
+  "flags": {}
+}

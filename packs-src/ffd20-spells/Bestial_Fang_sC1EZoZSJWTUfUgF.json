@@ -1,0 +1,63 @@
+{
+  "_id": "sC1EZoZSJWTUfUgF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Bestial Fang",
+  "system": {
+    "actions": [
+      {
+        "_id": "6jbsDKhJGzMJ3fIZ",
+        "ability": {
+          "attack": "str"
+        },
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackBonus": "1",
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] minutes (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "living creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>@Compendium[ffd20-pf1.buffs-and-effects.Syy9gSx9HKz3i2pk]{Bestial Fang}</p> <p>The caster emulates a nakk's ability to enhance herself or an ally with magical strength. Magic fang gives one natural weapon or unarmed strike of the subject a +1 enhancement bonus on attack and damage rolls. The spell can affect a slam attack, fist, bite, or other natural weapon. The spell does not change an unarmed strike's damage from nonlethal damage to lethal damage.</p> <hr /> <p>Learned From Mesmanir, Nakk and Unicorn</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/bestial-fang/\">Bestial Fang</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 1
+      }
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!sC1EZoZSJWTUfUgF",
+  "flags": {}
+}

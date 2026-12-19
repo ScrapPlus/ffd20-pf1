@@ -1,0 +1,71 @@
+{
+  "_id": "uU9eEw9lYVSTC1m5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fhzn37nr08JeKq1c",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Imperilra",
+  "system": {
+    "actions": [
+      {
+        "_id": "QyFiLXHORKo9fWf2",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "10-ft.-radius burst",
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous/1d8 rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will partial"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>An imperilra spell is the area of effect version of the imperil spell. They take 7 points of damage from 1d6 elements chosen randomly by rolling 1d6 (1 = fire, 2 = ice, 3 = wind, 4 = earth, 5 = lightning, 6 = water), and are afflicted with the Imperil status, corresponding to the elements determined. A successful Will save negates the Imperil status.</p> <p><a title=\"Imperilra\" href=\"https://www.finalfantasyd20.com/magic/spells/i/imperilra/\" target=\"_blank\">Imperilra</a></p> <p><a title=\"Imperil\" href=\"https://www.finalfantasyd20.com/magic/spells/i/imperil/\" target=\"_blank\">Imperil</a></p>"
+    },
+    "descriptors": [
+      "All"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 4,
+        "Red Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!uU9eEw9lYVSTC1m5",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

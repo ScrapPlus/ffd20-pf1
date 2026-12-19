@@ -1,0 +1,30 @@
+{
+  "_id": "ePs61WNG5mmgIt5t",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Lethal Accuracy",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 16, Accurate Stance, Deadly Accuracy rage powers</p> <p> </p> <p>While in the accurate stance, the berserker's critical multiplier for damage increases by 1 (a &times;2 multiplier becomes &times;3, a &times;3 multiplier becomes &times;4, and a &times;4 multiplier becomes &times;5).</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ePs61WNG5mmgIt5t",
+  "flags": {}
+}

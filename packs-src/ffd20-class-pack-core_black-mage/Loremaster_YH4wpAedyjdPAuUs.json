@@ -1,0 +1,35 @@
+{
+  "_id": "YH4wpAedyjdPAuUs",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Loremaster",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Black Mage",
+        "Magus"
+      ]
+    },
+    "description": {
+      "value": "<p>At 11th level, the black mage becomes a master of lore and can take 10 on any Knowledge skill check that he has ranks in. A black mage can choose not to take 10 and can instead roll normally. In addition, once per day, the black mage can take 20 on any Knowledge skill check as a standard action.</p>"
+    },
+    "showInQuickbar": true,
+    "subType": "classFeat",
+    "tags": [
+      "Skills"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!YH4wpAedyjdPAuUs",
+  "flags": {}
+}

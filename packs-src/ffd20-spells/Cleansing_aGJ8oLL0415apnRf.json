@@ -1,0 +1,70 @@
+{
+  "_id": "aGJ8oLL0415apnRf",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Cleansing",
+  "system": {
+    "actions": [
+      {
+        "_id": "hxTJ19EtGCu3dwwk",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true
+        },
+        "target": {
+          "value": "[[1*@cl]] creatures, within 30 ft. of each other"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Crusader, a holy descendent of Alexander who cures allies of Disease and Poison status effects. You must make a caster level check (1d20 + caster level) against the DC of the Disease or Poison status effect affecting the target. Success means that the status effects are cured.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/cleansing/\">Cleansing</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!aGJ8oLL0415apnRf",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "heal"
+      ]
+    }
+  }
+}

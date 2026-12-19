@@ -1,0 +1,81 @@
+{
+  "_id": "nFVlhSuEzPy4apYs",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Steelcrusher",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "uJqyEPMfdoJ19GXs",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 2
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "full"
+        },
+        "attackBonus": "-5",
+        "attackName": "Left Arm",
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(2, 6, @size)",
+              "types": [
+                "bludgeoning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "round",
+          "value": "1d4+1"
+        },
+        "extraAttacks": {
+          "formula": {
+            "count": "1"
+          },
+          "manual": [
+            {
+              "formula": "-5",
+              "name": "Right Arm"
+            }
+          ],
+          "type": "custom"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "melee",
+          "units": "melee"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>At 8th level, every 1d4+1 rounds as a full round action, Alexander can slam down with both fists heavily. He uses two slam attacks at a -5 penalty, and each slam deals double damage.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!nFVlhSuEzPy4apYs",
+  "flags": {}
+}

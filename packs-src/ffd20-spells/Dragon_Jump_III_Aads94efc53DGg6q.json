@@ -1,0 +1,64 @@
+{
+  "_id": "Aads94efc53DGg6q",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Dragon Jump III",
+  "system": {
+    "actions": [
+      {
+        "_id": "1Z528tWmD77nCqWc",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 minute/3 levels (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The subject gets a +30 enhancement bonus on Acrobatics checks made to attempt high jumps or long jumps.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dragon-jump-iii/\">Dragon Jump III</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 5,
+        "Druid": 5,
+        "Geomancer": 5,
+        "Red Mage": 5,
+        "White Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Aads94efc53DGg6q",
+  "flags": {}
+}

@@ -1,0 +1,60 @@
+{
+  "_id": "J0Zc0QmGnOUlT53k",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "egKb7sAVRS3OHjse",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-ninja.svg",
+  "name": "Jubaku",
+  "system": {
+    "actions": [
+      {
+        "_id": "Po3ROBDTiZUy2zFc",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-ninja.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target of this ninjutsu receives the Paralyzed status effect for 1 round. A paralyzed character is frozen in place and unable to move or act. A paralyzed character has effective Dexterity and Strength scores of 0 and is helpless, but can take purely mental actions. A winged creature flying in the air at the time that it becomes paralyzed cannot flap its wings and falls. A paralyzed swimmer can't swim and may drown. A creature can move through a space occupied by a paralyzed creature—ally or not. Each square occupied by a paralyzed creature, however, counts as 2 squares to move through.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/j/jubaku\">Link to Spell on FFd20</a> This version updated on 03/27/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Ninja": 4
+      }
+    },
+    "level": 4,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!J0Zc0QmGnOUlT53k",
+  "flags": {}
+}

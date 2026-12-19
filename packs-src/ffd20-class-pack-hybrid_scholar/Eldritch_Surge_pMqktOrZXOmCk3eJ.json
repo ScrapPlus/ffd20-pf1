@@ -1,0 +1,60 @@
+{
+  "_id": "pMqktOrZXOmCk3eJ",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ESpqdWEkW4HH9cSb",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/dissipation.png",
+  "name": "Eldritch Surge",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "FQWyWZO4HPGeAcg4",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/dissipation.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "eldritchSurge"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Scholar"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"eldritch-surge\">Eldritch Surge (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 9th level, a scholar can, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, pour more power into her spells and abilities. She can add 2 to the caster level and DC of a spell, or increase her effective scholar level by 2 when using a scholar exploit. She becomes fatigued upon using this ability. If she is already fatigued, she becomes exhausted. If she's already exhausted, or something would prevent her from becoming fatigued or exhausted, she cannot use this ability. This ability does not stack with spending points from her arcane reservoir to increase the spell's caster level or DC (as the arcane reservoir class feature).</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!pMqktOrZXOmCk3eJ",
+  "flags": {}
+}

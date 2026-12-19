@@ -1,0 +1,48 @@
+{
+  "_id": "DoVT71dhLNV1ii3v",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Gunnery Talent: Retreating Fire (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "lk7PJl0xW977NLhd",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gunner/gunnery-talents/\">Link to Ability on FFd20 </a>This version updated on 02/11/2024</p><hr><p>Retreating Fire (Ex)</p><p>Gunner 6</p><p>When moving away from a pursuing target, if the gunner either runs or uses two move actions during this turn, she can make a single ranged attack with a -5 penalty as part of her move action.</p><hr><p>To use</p><p>Use a attack of the correct weapon under attacks and put -5 into the attack roll bonus</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Gunnery Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!DoVT71dhLNV1ii3v",
+  "flags": {}
+}

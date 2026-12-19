@@ -1,0 +1,66 @@
+{
+  "_id": "dIiqoWD8nQszAUuI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Rescue",
+  "system": {
+    "actions": [
+      {
+        "_id": "Qe9cDTX1bNTSBhjP",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one allied creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You pull one willing ally toward you, potentially rescuing them from combat. This spell targets one ally within the close range of you, and moves them to a free space adjacent to you. The ally being pulled toward you does not provoke any opportunity attacks against them while being magically forced toward you.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/rescue/\">Rescue</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 3,
+        "Paladin": 3,
+        "Red Mage": 3,
+        "White Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!dIiqoWD8nQszAUuI",
+  "flags": {}
+}

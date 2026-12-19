@@ -1,0 +1,649 @@
+{
+  "_id": "Y6IzgT1osZLTF05q",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/skills/green_28.jpg",
+  "items": [
+    {
+      "_id": "R0UmEDNDRWulwh4F",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/nature_06.jpg",
+      "name": "Plant",
+      "system": {
+        "bab": "med",
+        "classSkills": {
+          "per": true,
+          "ste": true
+        },
+        "description": {
+          "value": "<p>This type comprises vegetable creatures. Note that regular plants, such as one finds growing in gardens and fields, lack Wisdom and <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores/#Charisma_Cha\">Charisma</a> scores and are not creatures, but objects, even though they are alive.</p> <h2>Features</h2> <p>A plant creature has the following features.</p> <ul> <li>d8 Hit Die.</li> <li>Base attack bonus equal to 3/4 total Hit Dice (medium progression).</li> <li>Good <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> saves.</li> <li>Skill points equal to 2 + Int modifier (minimum 1) per Hit Die. Some plant creatures, however, are mindless and gain no skill points or feats. The following are class skills for plants: <a href=\"https://www.d20pfsrd.com/skills/perception\">Perception</a> and <a href=\"https://www.d20pfsrd.com/skills/stealth\">Stealth</a>.</li> </ul> <h2>Traits</h2> <p>A plant creature possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li>Low-light vision.</li> <li>Immunity to all mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms).</li> <li>Immunity to paralysis, poison, polymorph, sleep effects, and stunning.</li> <li>Proficient with its natural weapons only.</li> <li>Not proficient with armor.</li> <li>Plants breathe and eat, but do not sleep.</li> </ul>"
+        },
+        "level": 3,
+        "savingThrows": {
+          "fort": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 2,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!Y6IzgT1osZLTF05q.R0UmEDNDRWulwh4F",
+      "flags": {
+        "ffd20-pf1": {
+          "mp": {
+            "auto": "no"
+          }
+        }
+      }
+    },
+    {
+      "_id": "2f5K35f0jFuNttK5",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/blind-fight.jpg",
+      "name": "Blind-Fight",
+      "system": {
+        "description": {
+          "value": "                <i>You are skilled at attacking opponents that you cannot clearly perceive.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> In melee, every time you miss because of concealment (see Combat), you can reroll your miss chance percentile roll one time to see if you actually hit.</p><p>An invisible attacker gets no advantages related to hitting you in melee. That is, you don't lose your Dexterity bonus to Armor Class, and the attacker doesn't get the usual +2 bonus for being invisible. The invisible attacker's bonuses do still apply for ranged attacks, however.</p><p>You do not need to make Acrobatics skill checks to move at full speed while blinded.</p></p>\n            <br />\n                <p><b>Normal</b></p>\n                <p><p> Regular attack roll modifiers for invisible attackers trying to hit you apply, and you lose your Dexterity bonus to AC. The speed reduction for darkness and poor visibility also applies.</p></p>\n            <br />\n                <p><b>Special</b></p>\n                <p><p> The Blind-Fight feat is of no use against a character who is the subject of a <i>blink</i> spell.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Offensive",
+          "Defensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!Y6IzgT1osZLTF05q.2f5K35f0jFuNttK5",
+      "flags": {}
+    },
+    {
+      "_id": "vIFJtp1hU65r1UZ7",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/weapon-finesse.jpg",
+      "name": "Weapon Finesse",
+      "system": {
+        "description": {
+          "value": "                <i>You are trained in using your agility in melee combat, as opposed to brute strength.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> With a light weapon, rapier, whip, or spiked chain made for a creature of your size category, you may use your Dexterity modifier instead of your Strength modifier on attack rolls. If you carry a shield, its armor check penalty applies to your attack rolls.</p></p>\n            <br />\n                <p><b>Special</b></p>\n                <p><p> Natural weapons are considered light weapons.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Weapon"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!Y6IzgT1osZLTF05q.vIFJtp1hU65r1UZ7",
+      "flags": {}
+    },
+    {
+      "_id": "91QudTjGOmAOR8kk",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/commodities/wood/bark-beige.webp",
+      "name": "Funguar Body",
+      "system": {
+        "hp": {
+          "base": 10
+        },
+        "price": 75,
+        "subType": "tradeGoods",
+        "uses": {
+          "value": 0
+        },
+        "weight": {
+          "value": 10
+        }
+      },
+      "type": "loot",
+      "effects": [],
+      "_key": "!actors.items!Y6IzgT1osZLTF05q.91QudTjGOmAOR8kk",
+      "flags": {}
+    },
+    {
+      "_id": "HNHx6RmWAXqOeA0A",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/commodities/biological/mouth-toothed-purple.webp",
+      "name": "Bite",
+      "system": {
+        "actions": [
+          {
+            "_id": "Bk55URdFpP4SmBRN",
+            "ability": {
+              "attack": "str"
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6",
+                  "types": [
+                    "bludgeoning"
+                  ]
+                }
+              ]
+            },
+            "img": "icons/commodities/biological/mouth-toothed-purple.webp",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "effect": [
+                "frequency 1/round for 4 rounds; effect poisoned and fatigue; cure no saves"
+              ],
+              "footer": [
+                "Save on Injury"
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "save": {
+              "dc": "14",
+              "description": "Fort Resists",
+              "type": "fort"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!Y6IzgT1osZLTF05q.HNHx6RmWAXqOeA0A",
+      "flags": {}
+    },
+    {
+      "_id": "kdeA4G614Wim6Bug",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/commodities/biological/tentacle-thorned-green.webp",
+      "name": "2 Slams",
+      "system": {
+        "actions": [
+          {
+            "_id": "Miq6GFXAEd0kjHgh",
+            "ability": {
+              "attack": "str"
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "full"
+            },
+            "attackBonus": "-3",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d3",
+                  "types": [
+                    "bludgeoning"
+                  ]
+                }
+              ]
+            },
+            "extraAttacks": {
+              "formula": {
+                "bonus": "0",
+                "count": "1"
+              },
+              "type": "custom"
+            },
+            "img": "icons/commodities/biological/tentacle-thorned-green.webp",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "effect": [
+                "frequency 1/round for 4 rounds; effect poisoned and fatigue; cure no saves"
+              ],
+              "footer": [
+                "Save on Injury"
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "save": {
+              "dc": "140",
+              "description": "Fort Resists",
+              "type": "fort"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!Y6IzgT1osZLTF05q.kdeA4G614Wim6Bug",
+      "flags": {}
+    },
+    {
+      "_id": "9HeOX4yJhlHFJj0i",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/commodities/materials/bowl-powder-grey.webp",
+      "name": "Dream Pollen",
+      "system": {
+        "actions": [
+          {
+            "_id": "ZOv34TokcNPSoTbE",
+            "actionType": "save",
+            "activation": {
+              "type": "standard"
+            },
+            "img": "icons/commodities/materials/bowl-powder-grey.webp",
+            "measureTemplate": {
+              "size": "15",
+              "type": "circle"
+            },
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "effect": [
+                "[1d4] rounds sleep for up to 3 HD worth of creatures"
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "personal",
+              "value": "15"
+            },
+            "save": {
+              "dc": "13",
+              "description": "Will Negates",
+              "type": "will"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>1/day, a funguar can fill the air with drowsiness within a 15-ft.-radius. Creatures within the area of effect must make a Will save (DC 13) or be inflicted with sleep status for 1d4 rounds can only effect up to 3 HD worth. Blue mages may learn this ability as a 2nd level spell (Knowledge: Nature DC 19).</p>"
+        },
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "per": "day",
+          "value": 1
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!Y6IzgT1osZLTF05q.9HeOX4yJhlHFJj0i",
+      "flags": {}
+    }
+  ],
+  "name": "Funguar",
+  "prototypeToken": {
+    "texture": {
+      "scaleX": 0.8,
+      "scaleY": 0.8,
+      "src": "systems/pf1/icons/skills/green_28.jpg"
+    }
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 15
+      },
+      "con": {
+        "value": 16
+      },
+      "dex": {
+        "value": 15
+      },
+      "int": {
+        "value": 7
+      },
+      "wis": {
+        "value": 14
+      }
+    },
+    "attributes": {
+      "naturalAC": 2,
+      "quadruped": false,
+      "speed": {
+        "land": {
+          "base": 20
+        }
+      },
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Primary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "secondary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared"
+          },
+          "tertiary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          }
+        }
+      }
+    },
+    "details": {
+      "cr": {
+        "base": 2
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "dv": [
+        "Fire"
+      ],
+      "eres": {
+        "custom": "Earth 5, Ice 5, Lightning 10"
+      },
+      "senses": {
+        "custom": "Darkvision 60 ft., Low-light vision"
+      },
+      "size": "sm"
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!Y6IzgT1osZLTF05q",
+  "flags": {}
+}

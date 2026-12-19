@@ -1,0 +1,30 @@
+{
+  "_id": "rZIDhwANBDV865sx",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Battle Roar",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 6, Intimidating Glare rage power</p> <p> </p> <p>When the berserker successfully demoralizes an opponent using intimidating glare, he also deals 1d6 points of non-elemental damage to that opponent.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!rZIDhwANBDV865sx",
+  "flags": {}
+}

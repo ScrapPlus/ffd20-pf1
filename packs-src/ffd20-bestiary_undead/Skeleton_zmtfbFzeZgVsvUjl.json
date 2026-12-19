@@ -1,0 +1,840 @@
+{
+  "_id": "zmtfbFzeZgVsvUjl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/bestiary/Skeleton.png",
+  "items": [
+    {
+      "_id": "L69cNgczKLD2ne93",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/affliction_07.jpg",
+      "name": "Undead",
+      "system": {
+        "bab": "med",
+        "classSkills": {
+          "clm": true,
+          "dis": true,
+          "fly": true,
+          "int": true,
+          "kar": true,
+          "kre": true,
+          "per": true,
+          "sen": true,
+          "spl": true,
+          "ste": true
+        },
+        "description": {
+          "value": "<p>Undead are once-living creatures animated by spiritual or supernatural forces.</p> <h2>Features</h2> <p>An undead creature has the following features.</p> <ul> <li>d8 Hit Die.</li> <li>Base attack bonus equal to 3/4 total Hit Dice (medium progression).</li> <li>Good <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Will\">Will</a> Saves.</li> <li>Skill points equal to 4 + Int modifier (minimum 1) per Hit Die. Many undead, however, are mindless and gain no skill points or feats. The following are class skills for undead: <a href=\"https://www.d20pfsrd.com/skills/climb\">Climb</a>, <a href=\"https://www.d20pfsrd.com/skills/disguise\">Disguise</a>, <a href=\"https://www.d20pfsrd.com/skills/fly\">Fly</a>, <a href=\"https://www.d20pfsrd.com/skills/intimidate\">Intimidate</a>, <a href=\"https://www.d20pfsrd.com/skills/knowledge\">Knowledge</a> (arcane), <a href=\"https://www.d20pfsrd.com/skills/knowledge\">Knowledge</a> (religion), <a href=\"https://www.d20pfsrd.com/skills/perception\">Perception</a>, <a href=\"https://www.d20pfsrd.com/skills/sense-motive\">Sense Motive</a>, <a href=\"https://www.d20pfsrd.com/skills/spellcraft\">Spellcraft</a>, and <a href=\"https://www.d20pfsrd.com/skills/stealth\">Stealth</a>.</li> </ul> <h2>Traits</h2> <p>An undead creature possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li>No Constitution score. Undead use their <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores/#Charisma_Cha\">Charisma</a> score in place of their Constitution score when calculating hit points, <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> saves, and any special ability that relies on Constitution (such as when calculating a breath weapon's DC).</li> <li><a href=\"https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Darkvision\">Darkvision</a> 60 feet.</li> <li>Immunity to all mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms).</li> <li>Immunity to death effects, disease, paralysis, poison, sleep effects, and stunning.</li> <li>Not subject to nonlethal damage, <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Ability-Damage-and-Drain-Ex-or-Su-\">ability drain</a>, or energy drain. Immune to <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Ability-Damage-and-Drain-Ex-or-Su-\">damage</a> to its physical ability scores (Constitution, Dexterity, and <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Strength-Str-\">Strength</a>), as well as to exhaustion and fatigue effects.</li> <li>Cannot heal damage on its own if it has no <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> score, although it can be healed. Negative energy (such as an inflict spell) can heal undead creatures. The fast healing special quality works regardless of the creature's <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> score.</li> <li>Immunity to any effect that requires a <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> save (unless the effect also works on objects or is harmless).</li> <li>Not at risk of death from massive damage, but is immediately destroyed when reduced to 0 hit points.</li> <li>Not affected by <a href=\"https://www.d20pfsrd.com/magic/all-spells/r/raise-dead\">raise dead</a> and <a href=\"https://www.d20pfsrd.com/magic/all-spells/r/reincarnate\">reincarnate</a> spells or abilities. Resurrection and <a href=\"https://www.d20pfsrd.com/magic/all-spells/t/true-resurrection\">true resurrection</a> can affect undead creatures. These spells turn undead creatures back into the living creatures they were before becoming undead.</li> <li>Proficient with its natural weapons, all simple weapons, and any weapons mentioned in its entry.</li> <li>Proficient with whatever type of armor (light, medium, or heavy) it is described as wearing, as well as all lighter types. Undead not indicated as wearing armor are not proficient with armor. Undead are proficient with shields if they are proficient with any form of armor.</li> <li>Undead do not breathe, eat, or sleep.</li> </ul>"
+        },
+        "hp": 5,
+        "savingThrows": {
+          "will": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 4,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!zmtfbFzeZgVsvUjl.L69cNgczKLD2ne93",
+      "flags": {}
+    },
+    {
+      "_id": "ITaFJZyEBn5V9cCq",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/armor/leather.PNG",
+      "name": "Leather Armor",
+      "system": {
+        "armor": {
+          "dex": 6,
+          "value": 2
+        },
+        "description": {
+          "value": "<p>Leather armor is made up of multiple overlapping pieces of leather, boiled to increase their natural toughness and then deliberately stitched together. Although not as sturdy as metal armor, the flexibility it allows wearers makes it among the most widely used types of armor.</p>"
+        },
+        "hardness": 2,
+        "hp": {
+          "base": 10
+        },
+        "price": 10,
+        "proficient": true,
+        "spellFailure": 10,
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        },
+        "weight": {
+          "value": 15
+        }
+      },
+      "type": "equipment",
+      "effects": [],
+      "_key": "!actors.items!zmtfbFzeZgVsvUjl.ITaFJZyEBn5V9cCq",
+      "flags": {}
+    },
+    {
+      "_id": "XH3UTZCNRZX1RLqC",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/weapons/scimitar.PNG",
+      "name": "Scimitar",
+      "system": {
+        "actions": [
+          {
+            "_id": "v5BOhlQfSzHqlk1r",
+            "ability": {
+              "attack": "str",
+              "critRange": 18,
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "sizeRoll(1, 6, @size)",
+                  "types": [
+                    "slashing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "extraAttacks": {
+              "formula": {
+                "bonus": "@formulaicAttack * -5",
+                "count": "ceil(@attributes.bab.total / 5) - 1"
+              },
+              "type": "custom"
+            },
+            "img": "systems/pf1/icons/items/weapons/scimitar.PNG",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "tag": "scimitar"
+          }
+        ],
+        "broken": true,
+        "description": {
+          "value": "<p><em>This curved sword is shorter than a longsword and longer than a shortsword. Only the outer edge is sharp, and the back is flat, giving the blade a triangular cross-section.</em></p>"
+        },
+        "hardness": 10,
+        "hp": {
+          "base": 5
+        },
+        "links": {
+          "children": [
+            {
+              "name": "Broken Scimitar",
+              "uuid": ".Item.j6itVUKMTXcwxJan"
+            }
+          ]
+        },
+        "price": 15,
+        "proficient": true,
+        "showInQuickbar": false,
+        "subType": "martial",
+        "uses": {
+          "value": 0
+        },
+        "weaponSubtype": "1h",
+        "weight": {
+          "value": 4
+        }
+      },
+      "type": "weapon",
+      "effects": [],
+      "_key": "!actors.items!zmtfbFzeZgVsvUjl.XH3UTZCNRZX1RLqC",
+      "flags": {}
+    },
+    {
+      "_id": "j6itVUKMTXcwxJan",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/weapons/scimitar.PNG",
+      "name": "Broken Scimitar",
+      "system": {
+        "actions": [
+          {
+            "_id": "n0CRIeqn0tTrJCV6",
+            "ability": {
+              "attack": "str",
+              "critRange": 18
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "sizeRoll(1, 6, @size)",
+                  "types": [
+                    "slashing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "systems/pf1/icons/items/weapons/scimitar.PNG",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "weapon",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!zmtfbFzeZgVsvUjl.j6itVUKMTXcwxJan",
+      "flags": {}
+    },
+    {
+      "_id": "TplXYTnKrXJfeumH",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/improved-initiative.jpg",
+      "name": "Improved Initiative",
+      "system": {
+        "changes": [
+          {
+            "_id": "ign7okhi",
+            "formula": "4",
+            "target": "init",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>Your quick reflexes allow you to react rapidly to danger.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +4 bonus on initiative checks.</p></p>"
+        },
+        "tags": [
+          "Combat"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!zmtfbFzeZgVsvUjl.TplXYTnKrXJfeumH",
+      "flags": {}
+    },
+    {
+      "_id": "wSbirKQ9vWong8Px",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-talon-green.jpg",
+      "name": "Claw",
+      "system": {
+        "actions": [
+          {
+            "_id": "6x4SNvArzbOBfIqG",
+            "ability": {
+              "damage": "str",
+              "damageMult": 0.5
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackBonus": "-3",
+            "attackName": "Claw",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d4",
+                  "types": [
+                    "slashing"
+                  ]
+                }
+              ]
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-talon-green.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!zmtfbFzeZgVsvUjl.wSbirKQ9vWong8Px",
+      "flags": {}
+    },
+    {
+      "_id": "DawoRtvd9I922Xil",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-talon-green.jpg",
+      "name": "2 Claws",
+      "system": {
+        "actions": [
+          {
+            "_id": "v0QTcqf08Cl9x9K5",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Claws",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d4",
+                  "types": [
+                    "slashing"
+                  ]
+                }
+              ]
+            },
+            "extraAttacks": {
+              "formula": {
+                "count": "1",
+                "label": "Claw"
+              },
+              "type": "custom"
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-talon-green.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee"
+            },
+            "tag": "claw",
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!zmtfbFzeZgVsvUjl.DawoRtvd9I922Xil",
+      "flags": {}
+    },
+    {
+      "_id": "z15hpJV9NxJRa1nI",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/commodities/bones/bones-broken-marrow-white-red.webp",
+      "name": "Marrow Drain (Su)",
+      "system": {
+        "actions": [
+          {
+            "_id": "hclPrvMIaPhZ7j7T",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d3+1",
+                  "types": [
+                    "manapoint"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "icons/commodities/bones/bones-broken-marrow-white-red.webp",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "ft",
+              "value": "30"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude negates",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature with MP"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Once a day, a skeleton can siphon magic points off a single target within 30 ft. The target must make a Fortitude save (DC 11) or be drained for 1d3+1 MP which heals the skeleton for the same amount in HP. This does not work on creature's with no MP. Blue mages may learn this ability as a 1st level spell (Knowledge: Religion DC 17).</p>"
+        },
+        "proficient": true,
+        "subType": "racialAbility",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "maxFormula": "1",
+          "per": "day",
+          "value": 1
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!zmtfbFzeZgVsvUjl.z15hpJV9NxJRa1nI",
+      "flags": {}
+    },
+    {
+      "_id": "w4vlHB92HJ3NBsoo",
+      "_stats": {
+        "compendiumSource": "Item.omnkk2oKniBoh6JE",
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/item-bag.svg",
+      "name": "Undead",
+      "system": {
+        "creatureTypes": [
+          "undead"
+        ]
+      },
+      "type": "race",
+      "effects": [],
+      "_key": "!actors.items!zmtfbFzeZgVsvUjl.w4vlHB92HJ3NBsoo",
+      "flags": {}
+    }
+  ],
+  "name": "Skeleton",
+  "prototypeToken": {
+    "sight": {
+      "enabled": true
+    },
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/bestiary/Skeleton.png"
+    }
+  },
+  "system": {
+    "abilities": {
+      "con": {
+        "value": null
+      },
+      "dex": {
+        "value": 14
+      },
+      "int": {
+        "value": null
+      },
+      "str": {
+        "value": 15
+      }
+    },
+    "attributes": {
+      "hpAbility": "cha",
+      "naturalAC": 2,
+      "quadruped": false,
+      "savingThrows": {
+        "fort": {
+          "ability": "cha"
+        }
+      },
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Primary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "quaternary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Quaternary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "secondary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "autoSpellLevels": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared"
+          },
+          "tertiary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          }
+        }
+      }
+    },
+    "details": {
+      "alignment": "ne",
+      "biography": {
+        "value": "<p><a href=\"https://www.finalfantasyd20.com/bestiary/undead/skeleton-family/skeleton/\">Skeleton</a></p> <p>This creature appears to be nothing but a set of animated bones. Pinpoints of red light smolder in its empty eye sockets.</p>"
+      },
+      "cr": {
+        "base": 0.3375
+      },
+      "notes": {
+        "value": "<h5>TACTICS</h5> <p>During Combat The skeleton usually picks the closest target unless ordered to pick another.</p>"
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "ci": [
+        "bleed",
+        "charmed",
+        "disabled",
+        "diseased",
+        "doom",
+        "exhausted",
+        "fatigued",
+        "immobilized",
+        "paralyzed",
+        "poisoned",
+        "sleep",
+        "stunned",
+        "mind-affecting effects"
+      ],
+      "di": [
+        "Absorb Dark"
+      ],
+      "dr": {
+        "custom": "5/bludgeoning"
+      },
+      "dv": [
+        "fire",
+        "light"
+      ],
+      "senses": {
+        "custom": "Darkvision 60 feet"
+      }
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!zmtfbFzeZgVsvUjl",
+  "flags": {}
+}

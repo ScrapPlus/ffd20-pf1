@@ -1,0 +1,121 @@
+{
+  "_id": "gFFJpAVXFO8G5jPl",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "d4z3WxTIKTrLhXN2",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/dreadwyrm_trance.png",
+  "name": "Blood Pact",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "DRPsHCXHvKXEnJHj",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "description": "<ul style=\"box-sizing: border-box; user-select: text; scrollbar-width: thin; scrollbar-color: var(--color-scrollbar) var(--color-scrollbar-track); margin: 0.5em 0px; padding: 0px 0px 0px 1.5em; color: rgb(25, 24, 19); font-family: Signika, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><li style=\"box-sizing: border-box; user-select: text; scrollbar-width: thin; scrollbar-color: var(--color-scrollbar) var(--color-scrollbar-track); align-items: center;\"><span style=\"font-family: Signika, sans-serif\"><em style=\"box-sizing: border-box; user-select: text; scrollbar-width: thin; scrollbar-color: var(--color-scrollbar) var(--color-scrollbar-track);\">Empower:</em> While empowered, an avatar gains a +4 morale bonus to its casting stat. It also gains a +2 bonus to caster level.</span></li></ul>",
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/dreadwyrm_trance.png",
+        "name": "Empower",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "bloodPact"
+      },
+      {
+        "_id": "B15kFjFyP9N8k4PJ",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "description": "<ul style=\"box-sizing: border-box; user-select: text; scrollbar-width: thin; scrollbar-color: var(--color-scrollbar) var(--color-scrollbar-track); margin: 0.5em 0px; padding: 0px 0px 0px 1.5em; color: rgb(25, 24, 19); font-family: Signika, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><li style=\"box-sizing: border-box; user-select: text; scrollbar-width: thin; scrollbar-color: var(--color-scrollbar) var(--color-scrollbar-track); align-items: center;\"><span style=\"font-family: Signika, sans-serif\"><em style=\"box-sizing: border-box; user-select: text; scrollbar-width: thin; scrollbar-color: var(--color-scrollbar) var(--color-scrollbar-track);\">Rage:</em> While in rage, an avatar gains a +4 morale bonus to its Strength and Constitution, as well as a +2 morale bonus on Will saves. In addition, it takes a -2 penalty to Armor Class. The increase to Constitution grants the avatar 2 hit points per Hit Dice, but these disappear when the rage ends and are not lost first like temporary hit points. While in rage, an avatar cannot use any Charisma-, Dexterity-, or Intelligence-based skills (except Acrobatics, Fly, Intimidate, and Ride) or any ability that requires patience or concentration. If an avatar falls unconscious, his rage immediately ends.</span></li></ul>",
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/dreadwyrm_trance.png",
+        "name": "Rage",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "bloodPact"
+      },
+      {
+        "_id": "UNvsDKzE8TEL4SmV",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "description": "<ul style=\"box-sizing: border-box; user-select: text; scrollbar-width: thin; scrollbar-color: var(--color-scrollbar) var(--color-scrollbar-track); margin: 0.5em 0px; padding: 0px 0px 0px 1.5em; color: rgb(25, 24, 19); font-family: Signika, sans-serif; font-size: 13px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;\"><li style=\"box-sizing: border-box; user-select: text; scrollbar-width: thin; scrollbar-color: var(--color-scrollbar) var(--color-scrollbar-track); align-items: center;\"><span style=\"font-family: Signika, sans-serif\"><em style=\"box-sizing: border-box; user-select: text; scrollbar-width: thin; scrollbar-color: var(--color-scrollbar) var(--color-scrollbar-track);\">Ward:</em> While in ward, an avatar gains a +2 dodge bonus to its AC, +2 resistance bonus to all saving throws, and a damage reduction of 2/-. In addition, it takes a -2 penalty to Attack and Damage rolls. While in ward, an avatar cannot use any Charisma-, Dexterity-, or Intelligence-based skills (except Acrobatics, Fly, Intimidate, and Ride) or any ability that requires patience or concentration.</span></li></ul>",
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/dreadwyrm_trance.png",
+        "name": "Ward",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "bloodPact"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Summoner"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Buffs are linked on main skill, they should be added to your summon manually</p>",
+      "value": "<h3 id=\"blood-pact\">Blood Pact (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 3rd level, a summoner can enter a blood pact with his avatar, calling upon his avatar's inner reserves of strength and ferocity or defense and tenacity. As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, the summoner can cause his avatar to enter a blood pact for 1 minute. The avatar can only have 1 blood pact at a time. The summoner can use this ability a number of times per day equal to half his summoner level.</p><ul><li><em>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.PXNd2dW51j58fuui]{Empower}:</em> While empowered, an avatar gains a +4 morale bonus to its casting stat. It also gains a +2 bonus to caster level.</li><li><em>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.UtxKRq9h8z2tapVI]{Rage}:</em> While in rage, an avatar gains a +4 morale bonus to its Strength and Constitution, as well as a +2 morale bonus on Will saves. In addition, it takes a -2 penalty to Armor Class. The increase to Constitution grants the avatar 2 hit points per Hit Dice, but these disappear when the rage ends and are not lost first like temporary hit points. While in rage, an avatar cannot use any Charisma-, Dexterity-, or Intelligence-based skills (except Acrobatics, Fly, Intimidate, and Ride) or any ability that requires patience or concentration. If an avatar falls unconscious, his rage immediately ends.</li><li><em>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.LkAkfbOp3WnqngXg]{Ward}:</em> While in ward, an avatar gains a +2 dodge bonus to its AC, +2 resistance bonus to all saving throws, and a damage reduction of 2/-. In addition, it takes a -2 penalty to Attack and Damage rolls. While in ward, an avatar cannot use any Charisma-, Dexterity-, or Intelligence-based skills (except Acrobatics, Fly, Intimidate, and Ride) or any ability that requires patience or concentration.</li></ul><p>When the blood pact ends, the avatar is fatigued for a minute after. A summoner cannot cause his avatar to enter a new blood pact while fatigued or exhausted but can otherwise cause his avatar to enter a blood pact multiple times during a single encounter or combat. If an avatar falls unconscious, its blood pact immediately ends, placing it in peril of death.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-20",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Avatar"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor(@classes.summoner.level/2)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!gFFJpAVXFO8G5jPl",
+  "flags": {}
+}

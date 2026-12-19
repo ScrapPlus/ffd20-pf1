@@ -1,0 +1,33 @@
+{
+  "_id": "V9aBcn69AE1M2XEX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gunbreaker Talents: Improved Form-Switch",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>The gunbreaker can use form-switch as a move action instead or once as a free action during a full attack. When taking the full attack action, he may treat the other form as an off-hand weapon for an extra attack, but may only gain this one regardless of any two-weapon fighting feats he may have.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunbreaker Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!V9aBcn69AE1M2XEX",
+  "flags": {}
+}

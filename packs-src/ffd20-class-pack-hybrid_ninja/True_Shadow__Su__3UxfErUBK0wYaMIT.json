@@ -1,0 +1,60 @@
+{
+  "_id": "3UxfErUBK0wYaMIT",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "aAmxIbd3RaXQcwEO",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/all_fours.png",
+  "name": "True Shadow (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "TINwl3QnRnzKyyNo",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "hour",
+          "value": "1"
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja - Archetype"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "allSavingThrows",
+        "text": "He always takes minimum damage from heat, cold, hunger/thirst, or fatigue environmental effects and does not suffer the Fatigued status effect when damage is taken from these sources."
+      }
+    ],
+    "description": {
+      "instructions": "<p>Link under Shadow Surge charges</p><p>Make a second character sheet for this transformation</p>",
+      "value": "<h3 id=\"true-shadow\">True Shadow (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 19th level, a nightshade can spend 3 shadow surges to assume to form of a <a href=\"https://www.d20pfsrd.com/bestiary/monster-listings/undead/shadow/\">shadow</a>, an undead shade, for 1 hour. Unlike a normal shadow, the nightshade cannot create spawn. While in this form, a nightshade receives a +4 bonus on Will saves made to halve the damage from positive channeled energy and cannot be turned or commanded. He can also communicate intelligibly with other creatures. This shadow form otherwise has the same statistics and abilities as the nightshade. If a nightshade is destroyed while in this shadow form, he must attempt a DC 15 Fortitude save. If the saving throw fails, the nightshade gains one permanent negative level and cannot assume this shadow form for 30 days. A successful saving throw avoids this negative level and restriction.</p><p>This ability replaces hidden master.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-17",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/archetypes/nightshade/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "per": "day"
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!3UxfErUBK0wYaMIT",
+  "flags": {}
+}

@@ -1,0 +1,62 @@
+{
+  "_id": "PUPCnMdQEAitmRZp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mystic Dance: Healing Waltz II",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "PL2UiHXRIknTKPEx",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "30"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite(s):</strong> Dancer 14, Healing Waltz<br /><br />A dancer can perform a dance that cures status effects on an ally within 30 feet. Ally within range is affected by a <a href=\"https://www.finalfantasyd20.com/magic/spells/e/esuna-greater\">Greater Esuna</a> spell, using her dancer level as her caster level.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Mystic Dance",
+      "Cleanse"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@resources.kiPool.value",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!PUPCnMdQEAitmRZp",
+  "flags": {}
+}

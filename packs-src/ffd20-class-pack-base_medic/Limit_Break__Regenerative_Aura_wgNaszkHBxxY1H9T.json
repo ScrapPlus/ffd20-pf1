@@ -1,0 +1,77 @@
+{
+  "_id": "wgNaszkHBxxY1H9T",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Regenerative Aura",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "nVkg2Rwk5HM2ztMT",
+        "actionType": "heal",
+        "activation": {
+          "type": "swift"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "5+(floor(((@classes.medic.level) -1)/4)*3)",
+              "types": [
+                "Fast Healing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.medic.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "measureTemplate": {
+          "size": "15",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break creates an aura around the medic that extends out to 15 feet, granting all allies within the area of effect of Fast Healing of 5 + 3 per four medic levels after 1st. This limit break lasts for a duration of 1 round + 1 round per four medic levels after 1st. In addition, each round this limit break is in effect allows the medic to cure one status effect per person within the area of effect as a free action. </p><p>This limit break requires only a swift action.</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wgNaszkHBxxY1H9T",
+  "flags": {}
+}

@@ -1,0 +1,72 @@
+{
+  "_id": "5FQfu9Pb7u5Fx2XK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Dread",
+  "system": {
+    "actions": [
+      {
+        "_id": "yLpxroU00cHCm5nS",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one living creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell fills a single subject with a feeling of horrible dread that causes it to become shaken.</p>"
+    },
+    "descriptors": [
+      "emotion",
+      "fear",
+      "mindAffecting"
+    ],
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 1,
+        "Necromancer": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!5FQfu9Pb7u5Fx2XK",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

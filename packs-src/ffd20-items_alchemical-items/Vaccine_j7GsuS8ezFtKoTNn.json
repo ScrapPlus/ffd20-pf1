@@ -1,0 +1,81 @@
+{
+  "_id": "j7GsuS8ezFtKoTNn",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/potions/unique-8.jpg",
+  "name": "Vaccine",
+  "system": {
+    "actions": [
+      {
+        "_id": "4IV9GJXGUliZ2msY",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/items/potions/unique-8.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Cures Disease status."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "personal",
+          "value": "10"
+        },
+        "tag": "vaccine",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 5,
+    "description": {
+      "unidentified": "<p>A strange potion, it doesnt have a stopper.</p>",
+      "value": "<p>Cures Disease status.</p>\n<p>Usage ingested</p>\n<p>Aura faint healing</p>\n<p>CL: 5th</p>\n<p>Spell needed: Cleanse</p>\n<p>'A vial of clear liquid'</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 700,
+    "subType": "alchIngested",
+    "unidentified": {
+      "name": "Strange Potion"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!j7GsuS8ezFtKoTNn",
+  "flags": {}
+}

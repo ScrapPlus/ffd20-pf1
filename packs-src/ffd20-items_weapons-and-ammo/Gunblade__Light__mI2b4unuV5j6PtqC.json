@@ -1,0 +1,86 @@
+{
+  "_id": "mI2b4unuV5j6PtqC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/swords/greatsword-crossguard-embossed-gold.webp",
+  "name": "Gunblade (Light)",
+  "system": {
+    "actions": [
+      {
+        "_id": "e9PXLxxS7VlmsTWJ",
+        "ability": {
+          "attack": "str",
+          "critRange": 19,
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 6, @size)",
+              "types": [
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/swords/greatsword-crossguard-embossed-gold.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        },
+        "tag": "gunbladeStandard"
+      }
+    ],
+    "description": {
+      "unidentified": "<p>A strange chunk of metal with engravings.</p>",
+      "value": "<p>This light gunblade is a small sword with a trigger mechanic at the hilt, usually the hilt itself resembles a revolver, with the short blade attached to the end. This gunblade focuses on the use of elemental cartridges that load at the hilt, and when the trigger is pulled, releases energy from the cartridge within the inner barrel of the blade causing a small explosion at the edge of the blade. This weapon is a combination of a wakizashi and revolver, requiring a move action to reload.</p>"
+    },
+    "hardness": 8,
+    "hp": {
+      "base": 10
+    },
+    "price": 475,
+    "proficient": true,
+    "showInQuickbar": false,
+    "unidentified": {
+      "name": "Technological device"
+    },
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "",
+    "weight": {
+      "value": 5
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!mI2b4unuV5j6PtqC",
+  "flags": {}
+}

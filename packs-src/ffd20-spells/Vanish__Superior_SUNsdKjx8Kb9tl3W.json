@@ -1,0 +1,71 @@
+{
+  "_id": "SUNsdKjx8Kb9tl3W",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "WORyR1H3LhXUM6Qn",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Vanish, Superior",
+  "system": {
+    "actions": [
+      {
+        "_id": "1qrWLi6LYWMaSlLm",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "minute"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 minute/3 levels (D)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "self or a creature or object weighing no more than [[100*@cl]] lbs.(100 lbs./level)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>As you complete the spell, your senses dull somewhat. Upon releasing the spell's energy on your desired subject, your senses clear, although the spell's recipient can no longer be perceived.</p><p>This powerful illusion functions like Vanish, except that it masks image, scent, and sound-alike preventing speech and the casting of spells with somatic components (though the subject remains able to detect scents and can hear as normal), concealing the subject from all senses except touch. As with greater vanish, this spell doesn't end if the subject attacks. While invisible, the subject exudes no scent and is undetectable by scent, blindsense, tremorsense, and blindsight.</p><p>Superior vanish renders the recipient immune to detection by see invisibility, although creatures under the effect of the spell can be detected by true seeing. Certain mundane conditions (such as leaving footprints) can also render a subject detectable.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/v/vanish-superior/\">Link to Spell on FFd20</a> This version updated on 04/07/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Illusionist": 9
+      }
+    },
+    "level": 9,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false,
+    "subschool": [
+      "charm"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!SUNsdKjx8Kb9tl3W",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "ill",
+        "enh"
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "_id": "uyPxzTwWI3Aqr3Qf",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Talent, Adv: Battle Commander (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "7SdUC3OlGDGC132V",
+        "activation": {
+          "type": "full"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/warrior-talents/\">Warrior Talents on FFd20</a> This version updated on 09/23/2023</p><hr><h2>Battle Commander (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h2><h3>Battle Meditation advanced warrior talent</h3><p>The warrior is trained to direct his allies in pitched battles. His Battle Meditation grants a +2 insight bonus on attack rolls instead of the normal +1.</p><hr><p>This talent allows the warrior and his allies to work together seamlessly and with a level of precision. As a full-round action, he can give himself and all allies within 30 feet of him a +1 insight bonus on attack rolls that lasts until the end of the encounter. This bonus does not extend to allies outside the range of the effect, even if they move within 30 feet of the warrior later on. Allies who benefit from the Battle Meditation must remain within 30 feet of him to retain the insight bonus, and they lose it if the warrior is knocked unconscious or killed. This is a mind-affecting effect.</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-core_warrior.4u0gAEz3RqExO441]{Battle Meditation Buff, Adv}</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Warrior Talent, Adv"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!uyPxzTwWI3Aqr3Qf",
+  "flags": {}
+}

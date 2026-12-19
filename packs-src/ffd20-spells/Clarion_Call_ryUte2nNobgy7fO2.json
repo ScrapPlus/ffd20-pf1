@@ -1,0 +1,61 @@
+{
+  "_id": "ryUte2nNobgy7fO2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Clarion Call",
+  "system": {
+    "actions": [
+      {
+        "_id": "DUVZH7iZ1oTm4Sut",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "harmless": true,
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The subject of this song gains two benefits. First, the affected creature gains the ability to create a sound like the blast of a mighty horn or trumpet simply by miming the action of sounding one. Second, the subject can speak in a booming voice that carries easily over great distances, lowering the DC of any check to hear what is said by -15.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/clarion-call\">Clarion Call</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "ill",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ryUte2nNobgy7fO2",
+  "flags": {}
+}

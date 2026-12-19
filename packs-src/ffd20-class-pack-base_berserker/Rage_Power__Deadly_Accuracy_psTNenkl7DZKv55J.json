@@ -1,0 +1,30 @@
+{
+  "_id": "psTNenkl7DZKv55J",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Deadly Accuracy",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 4, Accurate Stance rage power</p> <p> </p> <p>If the berserker scores a critical threat while in the accurate stance, he applies double the accurate stance's bonus when rolling to confirm the critical.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!psTNenkl7DZKv55J",
+  "flags": {}
+}

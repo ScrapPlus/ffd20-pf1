@@ -1,0 +1,52 @@
+{
+  "_id": "Q3wVBesPuLpmlKnA",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/neck/amulet-round-gold-blue.webp",
+  "name": "Diamond Amulet",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "ekddvv6p",
+        "formula": "4",
+        "target": "wis",
+        "type": "enh"
+      },
+      {
+        "_id": "vfgyfugo",
+        "formula": "4",
+        "target": "con",
+        "type": "enh"
+      }
+    ],
+    "cl": 12,
+    "description": {
+      "unidentified": "<p>A diamond set in a gold finding with a gold chain.</p>",
+      "value": "<p>This amulet grants a +4 enhancement bonus to Wisdom and Constitution, and prevents the wearer from being inflicted with Silence status.</p> <p>Aura Moderate enhancing</p> <p>CL: 12th</p> <p>Spell Needed: Lesser Moogle's Wisdom, Lesser Dwarf's Endurance, Bar-status</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 56000,
+    "proficient": true,
+    "slot": "neck",
+    "subType": "wondrous",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!Q3wVBesPuLpmlKnA",
+  "flags": {}
+}

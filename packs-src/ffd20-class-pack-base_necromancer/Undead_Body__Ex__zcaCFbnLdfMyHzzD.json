@@ -1,0 +1,36 @@
+{
+  "_id": "zcaCFbnLdfMyHzzD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Undead Body (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "DR [[floor((@classes.necromancer.level+2)/4)]]/-"
+      }
+    ],
+    "description": {
+      "value": "<h3>Undead Body (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Starting at 2nd level, a necromancer begins his journey into undeath. The first symptom is his body's increased resilience to physical harm. He gains DR 1/-. As the necromancer increases in level, this DR increases in effectiveness, to DR 2/- at 6th level, DR 3/- at 10th level, DR 4/- at 14th level, and DR 5/- at 18th level.</p><p>Current DR [[floor((@classes.necromancer.level+2)/4)]]/-</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/#undead-body\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!zcaCFbnLdfMyHzzD",
+  "flags": {}
+}

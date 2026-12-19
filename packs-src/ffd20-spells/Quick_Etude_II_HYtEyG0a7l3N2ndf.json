@@ -1,0 +1,65 @@
+{
+  "_id": "HYtEyG0a7l3N2ndf",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "KPnWALo5RSlIEiL7",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-musical.svg",
+  "name": "Quick Etude II",
+  "system": {
+    "actions": [
+      {
+        "_id": "5RveOiZ0zMHbzblk",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds (maintained)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-musical.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "allies within 30 ft. of you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You play the song of fast reflexes, enhancing nearby allies' Armor Class to dodge ranged attacks better. Each round this song is in effect, the targets gain a +4 dodge bonus to Armor Class against ranged attacks. </p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/q/quick-etude-ii/\">Link to Spell on FFd20</a> This version updated on 03/28/2023</p><hr /><p>@UUID[Compendium.ffd20-pf1.ffd20-spells.SI8H6ppDhqhZGi1P]{Quick Etude}</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!HYtEyG0a7l3N2ndf",
+  "flags": {}
+}

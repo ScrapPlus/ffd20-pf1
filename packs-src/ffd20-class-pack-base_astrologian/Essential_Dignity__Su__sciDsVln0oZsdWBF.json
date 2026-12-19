@@ -1,0 +1,41 @@
+{
+  "_id": "sciDsVln0oZsdWBF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/essential_dignity.png",
+  "name": "Essential Dignity (Su)",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "spellEffect",
+        "text": "If target is under 50% health, the spell is under the \"Empowered Spell\" effect."
+      }
+    ],
+    "description": {
+      "value": "<p>At 6th level, the astrologian's healing spells become empowered as if using <a href=\"https://www.finalfantasyd20.com/feats/metamagic-feats/empower-spell/\">Empower Spell</a> metamagic feat when healing any ally that is below 50% health, including area of effect healing spells.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Healing",
+      "Metamagic",
+      "Spells"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!sciDsVln0oZsdWBF",
+  "flags": {}
+}

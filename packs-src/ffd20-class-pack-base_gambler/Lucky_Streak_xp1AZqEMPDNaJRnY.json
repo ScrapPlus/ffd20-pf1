@@ -1,0 +1,50 @@
+{
+  "_id": "xp1AZqEMPDNaJRnY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Lucky Streak",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "4jOKCYVPHO5ET7r5",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>Sometimes, there's too much money on the table to cut and run. At 6th level, as a swift action, the gambler may trigger a state where his force of personality imposes itself upon the world and keeps him alive in the face of unlikely odds. He gains a +4 morale bonus to Charisma and may add his Charisma modifier as a bonus to his saving throws and Armor Class. This state lasts for a duration of 1 round + his Charisma modifier, after which time he is fatigued until the end of the encounter. He may use this ability once per day, plus one additional time per day for every four gambler levels above 6th.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/#lucky-streak\">Lucky Streak</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "1+floor([[@classes.gambler.level]]-6/4)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!xp1AZqEMPDNaJRnY",
+  "flags": {}
+}

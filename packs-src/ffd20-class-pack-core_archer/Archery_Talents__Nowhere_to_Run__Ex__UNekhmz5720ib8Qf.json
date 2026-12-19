@@ -1,0 +1,55 @@
+{
+  "_id": "UNekhmz5720ib8Qf",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "aRkG5IzZh9Id8RHf",
+  "img": "icons/svg/card-hand.svg",
+  "name": "Archery Talents: Nowhere to Run (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "Txxq7e7XT9yqxlp3",
+        "activation": {
+          "type": "aoo",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Archer"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"archery-talents\">Archery Talents (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>As an archer gains experience, he learns a number of talents that aid him against his foes. Starting at 2nd level, an archer gains one archery talent. He gains an additional archery talent for every 2 levels of archer attained after 2nd level. Unless otherwise stated, an archer cannot select an individual talent more than once. Talents marked with an asterisk(*) cannot be combined with other asterisked talents, and each of these talents can only be used once per round each.</p><ul><li>A complete list of archery talents can be found here: <a href=\"http://finalfantasyd20.com/classes/core-classes/archer/archery-talents/\">Archery Talents</a></li></ul><h3>Nowhere to Run (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Hunter's Target archery talent</p><p>Once per turn, whenever an opponent whom the archer selected for his Hunter's Target attempts to withdraw (whether from the archer or an ally), he can make an Attack of Opportunity against that target.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-09",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/archer/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "1",
+      "per": "round",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!UNekhmz5720ib8Qf",
+  "flags": {}
+}

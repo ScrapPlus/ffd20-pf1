@@ -1,0 +1,51 @@
+{
+  "_id": "pkzXcofJNPGzUGpo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Death's Kiss (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "EusRwIEvEK9BZjdG",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "special"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<h3>Death's Kiss (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 13th level, when the necromancer casts a necromancy spell that conjures or creates undead, those created gain bonus hit points equal to half his necromancer level and gain a bonus to any saving throws versus effects that would damage, turn, or destroy them equal to his Charisma modifier.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/#deaths-kiss\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!pkzXcofJNPGzUGpo",
+  "flags": {}
+}

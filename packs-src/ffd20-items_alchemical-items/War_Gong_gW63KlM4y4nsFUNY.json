@@ -1,0 +1,89 @@
+{
+  "_id": "gW63KlM4y4nsFUNY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/tools/instruments/drum-hand-tan.webp",
+  "name": "War Gong",
+  "system": {
+    "actions": [
+      {
+        "_id": "9vhv6K4aiZnNM4xB",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackName": "Ranged Touch attack",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/tools/instruments/drum-hand-tan.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Inflicts Berserk status for [[1d8]] rounds"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "19",
+          "description": "Will Negates",
+          "type": "will"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 11,
+    "description": {
+      "unidentified": "<p>A simple white ribbon.</p>",
+      "value": "<p>Inflicts Berserk status for 1d8 rounds (DC 19 Will save).</p>\n<p>Aura: strong enfeebling</p>\n<p>CL: 11th</p>\n<p>Spell Needed: Berserk</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 500,
+    "subType": "alchContact",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!gW63KlM4y4nsFUNY",
+  "flags": {}
+}

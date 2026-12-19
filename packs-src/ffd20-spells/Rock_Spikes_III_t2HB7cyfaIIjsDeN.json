@@ -1,0 +1,80 @@
+{
+  "_id": "t2HB7cyfaIIjsDeN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Rock Spikes III",
+  "system": {
+    "actions": [
+      {
+        "_id": "pKyGWcKubC1uLHES",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6",
+              "types": [
+                "earth"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/r/rock-spikes/\">Rock Spikes</a>, except it deals 5d6 points of earth damage instead.</p> <p> </p> <p>An aura of rocky spikes covers the subject touched by this spell. Anytime creatures attacking with natural weapons, unarmed strikes, or handheld weapons successfully strike the subject of this spell take 1d6 points of earth damage.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/rock-spikes-iii/\">Rock Spikes III</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/rock-spikes/\">Rock Spikes</a></p>"
+    },
+    "descriptors": [
+      "earth"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!t2HB7cyfaIIjsDeN",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "ele"
+      ]
+    }
+  }
+}

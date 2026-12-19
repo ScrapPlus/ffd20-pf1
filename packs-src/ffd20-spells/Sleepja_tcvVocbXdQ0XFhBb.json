@@ -1,0 +1,67 @@
+{
+  "_id": "tcvVocbXdQ0XFhBb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Sleepja",
+  "system": {
+    "actions": [
+      {
+        "_id": "kgHBoAtVn9oRUJmy",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "any creatures within 50ft of each other"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The spell causes any number of creatures within 50 feet of each other to receive the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#sleep\">Sleep</a> status effect. The victims fall into a magical slumber, can only be woken with a standard action. The targets of this spell must each have HD of 10 or less to be affected by this spell.</p> <p>Sleep: This status effect causes the character to fall into a magical slumber. He is considered helpless. Slapping or wounding awakens an affected creature, but normal noise does not. Awakening a creature is a standard action (an application of the aid another action)</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/sleepja/\">Sleepja</a></p>"
+    },
+    "descriptors": [
+      "mindAffecting"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 5,
+        "White Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "charm"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!tcvVocbXdQ0XFhBb",
+  "flags": {}
+}

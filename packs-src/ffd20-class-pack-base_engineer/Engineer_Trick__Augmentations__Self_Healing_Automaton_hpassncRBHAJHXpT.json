@@ -1,0 +1,33 @@
+{
+  "_id": "hpassncRBHAJHXpT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Augmentations: Self-Healing Automaton",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite(s): Engineer 6</p> <p>The engineer augments his Automaton to use his Repair ability on command. The Automaton can use the Repair ability utilizing all the same bonuses as if the engineer himself was using it. When using the repair ability on itself the Automaton may do so as a swift action. Each use of this ability by the Automaton subtracts from the engineer's uses of that ability for the day.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!hpassncRBHAJHXpT",
+  "flags": {}
+}

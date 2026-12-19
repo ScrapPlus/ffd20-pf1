@@ -1,0 +1,62 @@
+{
+  "_id": "9eptjyA6NRSGQ5hS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Erase",
+  "system": {
+    "actions": [
+      {
+        "_id": "rRKiLKX7Adhiv8aM",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous, 1 round/4 levels (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will partial (object)",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Swallowing the target in arcane magic, purple hexagon-like shields appear across the creature, shattering into pieces.</p> <p>The targeted creature has its <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#reflect\">reflect</a> status effect removed. If the target fails their Will saving throw they cannot benefit from <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#reflect\">reflect</a> for 1 round per 4 caster levels. This spell pierces the effects of <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#reflect\">reflect</a>. This spell counters the <a href=\"https://www.finalfantasyd20.com/magic/spells/r/reflect/\">reflect</a> spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/erase/\">Erase</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 7,
+        "Necromancer": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!9eptjyA6NRSGQ5hS",
+  "flags": {}
+}

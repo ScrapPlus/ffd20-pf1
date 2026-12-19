@@ -1,0 +1,47 @@
+{
+  "_id": "OKAx85mSXyJg3Iru",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "OnjSNS9JSXu5ghly",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-JobIcons/03_DPS/Class/Archer.png",
+  "name": "Archery Style, Improved (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Archer"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "EuLPKHnr",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "instructions": "<p>Make sure to take one of the linked feats.</p>",
+      "value": "<h3 id=\"improved-archery-style\">Improved Archery Style (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 5th level, an archer’s aptitude in his archery improves. He gains one of the following feats as a bonus feat or a feat from the previous ability: <a href=\"http://www.d20pfsrd.com/feats/combat-feats/crossbow-mastery-combat\">Crossbow Mastery</a>, <a href=\"https://www.d20pfsrd.com/feats/combat-feats/expert-sniper-combat/\">Expert Sniper</a>, <a href=\"https://www.d20pfsrd.com/feats/combat-feats/improved-precise-shot-combat-final/\">Improved Precise Shot</a>, <a href=\"http://www.d20pfsrd.com/feats/combat-feats/parting-shot-combat\">Parting Shot</a>, and <a href=\"http://www.d20pfsrd.com/feats/combat-feats/manyshot-combat-final\">Manyshot</a>, even if he does not have the normal prerequisites for that feat. As before, the benefits of this ability apply only when he wears light or no armor. He loses all benefits of this ability when wearing medium or heavy armor.</p><p>@UUID[Compendium.pf-content.pf-feats.Item.cKthdANSm9kgKc29]{Crossbow Mastery}</p><p>@UUID[Compendium.pf-content.pf-feats.Item.oyMcDftKfn3jiPkl]{Expert Sniper}</p><p>@UUID[Compendium.pf1.feats.Item.h1vqUG9Kh3f7oKWK]{Improved Precise Shot}</p><p>@UUID[Compendium.pf-content.pf-feats.Item.3jOyHy00LpOvKz3O]{Parting Shot}</p><p>@UUID[Compendium.pf1.feats.Item.w23dO02t0poRrno0]{Manyshot}</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-09",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/archer/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!OKAx85mSXyJg3Iru",
+  "flags": {}
+}

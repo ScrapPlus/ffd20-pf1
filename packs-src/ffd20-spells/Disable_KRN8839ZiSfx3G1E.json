@@ -1,0 +1,65 @@
+{
+  "_id": "KRN8839ZiSfx3G1E",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Disable",
+  "system": {
+    "actions": [
+      {
+        "_id": "TxeecCPNoQGNgHHN",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target of this spell receives the Disable status effect. The victim is unable to act normally. A disabled creature can only take move actions for the duration of the spell or until cured.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/disable/\">Disable</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 4,
+        "White Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!KRN8839ZiSfx3G1E",
+  "flags": {}
+}

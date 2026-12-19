@@ -1,0 +1,74 @@
+{
+  "_id": "RsAQieEM0WCbVz61",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/TankRollAction/anticipation.png",
+  "name": "Reaver Talent - Aura of Pain",
+  "system": {
+    "actions": [
+      {
+        "_id": "ZwVBIC0L5twMd3RU",
+        "actionType": "save",
+        "activation": {
+          "type": "swift"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(1+floor(@classes.darkKnight.level/4))d6",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/TankRollAction/anticipation.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "15"
+        },
+        "save": {
+          "dc": "10+@abilities.cha.mod+floor(@classes.darkKnight.level/2)",
+          "type": "will"
+        },
+        "target": {
+          "value": "Center on self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>As a swift action, the reaver may activate this talent as a sustained mode. Radiating an aura of psychic pain, the reaver takes constant shadow damage while this mode is active, as do all enemies nearby.</p><p>The reaver and any enemies within a 15-ft.-radius take 1d6 points of shadow damage and an additional +1d6 damage per four dark knight levels per round while this mode is activated.</p><p>Enemies can make a Will save (DC 10 + half of the dark knight's level + his Charisma modifier) to reduce damage by half.</p><p>This mode uses up 3 stamina points of the reaver's current and maximum stamina pool.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/archetypes/reaver/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "misc",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!RsAQieEM0WCbVz61",
+  "flags": {}
+}

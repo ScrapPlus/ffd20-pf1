@@ -1,0 +1,32 @@
+{
+  "_id": "oQBSk51kO3kX9n1d",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/ice-aura.svg",
+  "name": "Faith Talent: For the Faith (Ex) - Cleric",
+  "system": {
+    "changes": [
+      {
+        "_id": "fV1aQKJ5",
+        "formula": "@abilities.cha.mod",
+        "target": "attack",
+        "type": "morale"
+      }
+    ],
+    "description": {
+      "value": "<p>The cleric can call upon his faith to bolster himself in combat. As a free action, the cleric can call out the name of his deity, granting him a morale bonus on attack rolls equal to his Charisma modifier for 1 round. In addition, any allies within 30 feet that share his faith also receive half this bonus (minimum +1). The cleric can use this ability once per day, plus one additional time per day at 12th level and every four levels thereafter.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!oQBSk51kO3kX9n1d",
+  "flags": {}
+}

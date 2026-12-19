@@ -1,0 +1,39 @@
+{
+  "_id": "smMK6T8ggSmgdi5a",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fPCyDvZI1CYRysvq",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Spells",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Lil’ Witch"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Adjust class to reflect the correct stat and mp value, THERE IT NOT A AUTO OPTION</p>",
+      "value": "<h3 id=\"spells\"><strong>Spells</strong></h3><p>A lil’ witch casts either black mage spells or white mage spells, which are drawn from the <a href=\"https://www.finalfantasyd20.com/magic/spells-by-class/black-mage/\">black mage</a> or <a href=\"https://www.finalfantasyd20.com/magic/spells-by-class/white-mage/\">white mage</a> spell list. On creation, the lil’ witch decides what spell list she will learn. A lil’ witch begins play with 1 1st level spell of her choice. The lil’ witch also selects a number of additional 1st-level spells equal to her Intelligence modifier to add to her list of spells. Each time a character attains a new lil' witch level, she gains one spell of her choice to add to her list of spells. The free spell must be of spell levels she can cast. Like most mages, a lil' witch can find or purchase scrolls with spells to add to her repertoire.</p><p>To learn or cast a spell, the lil' witch must have an Intelligence score equal to at least 10 + the spell level (Int 11 for 1st-level spells, Int 12 for 2nd-level spells, and so forth). The Difficulty Class for a saving throw against a lil' witch’s spell is 10 + the spell level + the Lil' witch’s Intelligence modifier. In addition, a lil' witch gains additional MP for having a high attribute (Intelligence—see Table: Bonus MP per Day (by Spell Level) on the <a href=\"https://www.finalfantasyd20.com/system-rules/mp-system/\">MP System page</a>).</p><p>If the lil’ witch selects white mage spells, she uses her Wisdom score instead of Intelligence.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-20",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/npc-classes/lil-witch/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!smMK6T8ggSmgdi5a",
+  "flags": {}
+}

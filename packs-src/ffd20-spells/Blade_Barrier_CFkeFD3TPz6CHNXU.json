@@ -1,0 +1,67 @@
+{
+  "_id": "CFkeFD3TPz6CHNXU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Blade Barrier",
+  "system": {
+    "actions": [
+      {
+        "_id": "YJ3nrC4WPthd2i9D",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d6",
+              "types": [
+                "wind"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes (D)"
+        },
+        "effect": "wall of whirling blades up to [[20*@cl]] ft. long, or a ringed wall of whirling blades with a radius of up to 5 ft. per two levels; either form is 20 ft. high",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Reflex half or Reflex negates — see description",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>An immobile, vertical curtain of whirling blades shaped of pure wind springs into existence. Any creature passing through the wall takes 1d6 points of wind damage per caster level (maximum 15d6), with a Reflex save for half damage. If you evoke the barrier so that it appears where creatures are, each creature takes damage as if passing through the wall. Each such creature can avoid the wall (ending up on the side of its choice) and thus take no damage by making a successful Reflex save. A blade barrier provides cover (+4 bonus to AC, +2 bonus on Reflex saves) against attacks made through it.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blade-barrier/\">Blade Barrier</a></p>"
+    },
+    "descriptors": [
+      "Wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!CFkeFD3TPz6CHNXU",
+  "flags": {}
+}

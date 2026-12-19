@@ -1,0 +1,30 @@
+{
+  "_id": "8sAI73jgwvSssa6Q",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Raging Climber",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>While raging, the berserker gains a natural climb speed equal to his land speed.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!8sAI73jgwvSssa6Q",
+  "flags": {}
+}

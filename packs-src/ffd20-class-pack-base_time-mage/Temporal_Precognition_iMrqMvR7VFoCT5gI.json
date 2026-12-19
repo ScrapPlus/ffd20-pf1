@@ -1,0 +1,67 @@
+{
+  "_id": "iMrqMvR7VFoCT5gI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Temporal Precognition",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "JS301VBw8wR73yyO",
+        "activation": {
+          "type": "passive",
+          "unchained": {
+            "type": "passive"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "personal"
+        },
+        "tag": "temporalPrecognition",
+        "target": {
+          "value": "+[[floor([[@classes.timeMage.level]]/4)]] insight bonuson attack rolls, skill checks, or saving throws"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, the time mage gains the ability to see small instances of the future, and gains a +1 insight bonus on attack rolls, skill checks, or saving throws. At the beginning of each round, he can choose where to apply his insight bonus to, and this bonus applies to any actions related to his choice until the end of the round. This insight bonus increases by 1 for every four levels after 4th.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@classes.timeMage.level",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!iMrqMvR7VFoCT5gI",
+  "flags": {}
+}

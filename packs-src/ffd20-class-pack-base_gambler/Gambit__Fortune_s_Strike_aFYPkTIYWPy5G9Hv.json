@@ -1,0 +1,53 @@
+{
+  "_id": "aFYPkTIYWPy5G9Hv",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gambit: Fortune's Strike",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "rvaN88EcdEIehvLv",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "Gambit",
+        "target": {
+          "value": "Self"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>The gambler can spend a luck point, as a swift action, to increase his damage with his weapon for the next strike. Upon a successful hit, the gambler rolls 2d6. If the rolls are double 6's, he does maximum damage (in addition to the 12 he just rolled) with the strike. If the rolls are snake-eyes (double 1's), he stabs himself accidentally with his normal damage (including the 2 he just rolled). Any rolls between are the extra damage he does to the creature.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/gambler-gambits/\">All Gambits</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Gambit",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!aFYPkTIYWPy5G9Hv",
+  "flags": {}
+}

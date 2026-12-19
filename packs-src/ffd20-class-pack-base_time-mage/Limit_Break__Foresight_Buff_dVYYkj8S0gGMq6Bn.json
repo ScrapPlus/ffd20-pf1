@@ -1,0 +1,34 @@
+{
+  "_id": "dVYYkj8S0gGMq6Bn",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Foresight Buff",
+  "system": {
+    "changes": [
+      {
+        "_id": "WxskqxUF",
+        "formula": "(floor(((@classes.timeMage.level) +3)/4))*2",
+        "target": "ac",
+        "type": "insight"
+      },
+      {
+        "_id": "BYjoePyX",
+        "formula": "(floor(((@classes.timeMage.level) +3)/4))*2",
+        "target": "ref",
+        "type": "insight"
+      }
+    ],
+    "description": {
+      "value": "<p>This Limit Break grants the time mage a powerful temporal sixth sense in relation to himself. The time mage receives instantaneous warnings of impending danger or harm. For a duration of 1 round + 1 round per four time mage levels after 1st, the time mage can't be surprised or flat-footed. In addition, the limit break gives the time mage a general idea of what action the character might take to best protect himself (duck, jump right, close the eyes, and so on) and gives the time mage a +2 insight bonus to AC and to Reflex saves. This bonus improves by 2 per four time mage levels after 1st. This insight bonus is lost whenever the time mage would lose a Dexterity bonus to AC.</p><hr><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_time-mage.jLKUGy4ML4BkpyPO]{Limit Break: Foresight}</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!dVYYkj8S0gGMq6Bn",
+  "flags": {}
+}

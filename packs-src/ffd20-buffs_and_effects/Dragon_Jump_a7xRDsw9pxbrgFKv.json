@@ -1,0 +1,29 @@
+{
+  "_id": "a7xRDsw9pxbrgFKv",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/08_DRG/jump.png",
+  "name": "Dragon Jump",
+  "system": {
+    "contextNotes": [
+      {
+        "target": "skill.acr",
+        "text": "+[[min(30,max(10,(10 * @item.level)))]] enhancement bonus to jumping"
+      }
+    ],
+    "description": {
+      "value": "<p>Set level to level of the spell used (1-3)</p> <p>Subject gains a +10 enhancement bonus on all Acrobatics checks to jump.</p>"
+    },
+    "level": null,
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!a7xRDsw9pxbrgFKv",
+  "flags": {}
+}

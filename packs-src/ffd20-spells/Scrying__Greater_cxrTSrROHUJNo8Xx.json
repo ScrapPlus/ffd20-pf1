@@ -1,0 +1,56 @@
+{
+  "_id": "cxrTSrROHUJNo8Xx",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Scrying, Greater",
+  "system": {
+    "actions": [
+      {
+        "_id": "ntpiG1cnbdZ7efm9",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 * @cl]] hour"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "seeText"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/s/scrying/\">Scrying</a>, except as noted above. Additionally, all of the following spells function reliably through the sensor: <a href=\"https://www.finalfantasyd20.com/magic/spells/c/cure/\">cure</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/cure-ii/\">cure II</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/cure-iii/\">cure III</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/r/read-magic/\">read magic</a>, and <a href=\"https://www.finalfantasyd20.com/magic/spells/t/tongues/\">tongues</a>.</p> <p> </p> <p>You can observe a creature at any distance. If the subject succeeds on a Will save, the spell fails. The difficulty of the save depends on how well your knowledge of the subject and what sort of physical connection (if any) you have to that creature. Furthermore, if the subject is on another plane, it gets a +5 bonus on its Will save.</p> <p> </p> <p>Knowledge Will Save Modifier</p> <p>None* +10</p> <p>Secondhand (you have heard of the subject) +5</p> <p>Firsthand (you have met the subject) +0</p> <p>Familiar (you know the subject well) -5</p> <p>Connection Will Save Modifier</p> <p>Likeness or picture -2</p> <p>Possession or garment -4</p> <p>Body part, lock of hair, bit of nail, etc. -10</p> <p> </p> <p>*You must have some sort of connection (see below) to a creature of which you have no knowledge.</p> <p> </p> <p>If the save fails, you can see and hear the subject and its surroundings (approximately 10 feet in all directions of the subject). If the subject moves, the sensor follows at a speed of up to 150 feet.</p> <p> </p> <p>As with all scrying spells, the sensor has your full visual acuity, including any magical effects. In addition, the following spells have a 5% chance per caster level of operating through the sensor: detect snares and pits, detect secret doors, detect magic, and message.</p> <p> </p> <p>If the save succeeds, you can't attempt to scry on that subject again for at least 24 hours.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/scrying/\">Scrying, Greater</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/scrying/\">Scrying</a></p> <footer> <nav> <ul></ul> </nav> </footer><footer> <nav> <ul></ul> </nav> </footer>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!cxrTSrROHUJNo8Xx",
+  "flags": {}
+}

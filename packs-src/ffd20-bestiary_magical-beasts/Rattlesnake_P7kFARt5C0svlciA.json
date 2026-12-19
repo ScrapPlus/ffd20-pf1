@@ -1,0 +1,825 @@
+{
+  "_id": "P7kFARt5C0svlciA",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/bestiary/rattlesnake.png",
+  "items": [
+    {
+      "_id": "V3YPzwp0upAosqHL",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/green_13.jpg",
+      "name": "Magical Beast (Reptilian)",
+      "system": {
+        "bab": "high",
+        "changes": [
+          {
+            "_id": "4bz5quhs",
+            "formula": "4",
+            "target": "skill.per",
+            "type": "racial"
+          },
+          {
+            "_id": "cw6v7uve",
+            "formula": "4",
+            "target": "skill.ste",
+            "type": "racial"
+          },
+          {
+            "_id": "khufrljr",
+            "formula": "8",
+            "target": "skill.acr",
+            "type": "racial"
+          }
+        ],
+        "classSkills": {
+          "acr": true,
+          "clm": true,
+          "fly": true,
+          "per": true,
+          "ste": true,
+          "swm": true
+        },
+        "description": {
+          "value": "<p>Magical beasts are similar to animals but can have <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> scores higher than 2 (in which case the magical beast knows at least one language, but can't necessarily speak). Magical beasts usually have supernatural or extraordinary abilities, but are sometimes merely bizarre in appearance or habits.</p> <h2>Features</h2> <p>A magical beast has the following features.</p> <ul> <li>d10 Hit Die.</li> <li>Base attack bonus equal to total Hit Dice (fast progression).</li> <li>Good <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> and <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Reflex\">Reflex</a> saves.</li> <li>Skill points equal to 2 + Int modifier (minimum 1) per Hit Die. The following are class skills for magical beasts: <a href=\"https://www.d20pfsrd.com/skills/acrobatics\">Acrobatics</a>, <a href=\"https://www.d20pfsrd.com/skills/climb\">Climb</a>, <a href=\"https://www.d20pfsrd.com/skills/fly\">Fly</a>, <a href=\"https://www.d20pfsrd.com/skills/perception\">Perception</a>, <a href=\"https://www.d20pfsrd.com/skills/stealth\">Stealth</a>, <a href=\"https://www.d20pfsrd.com/skills/swim\">Swim</a>.</li> </ul> <h2>Traits</h2> <p>A magical beast possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li><a href=\"https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Darkvision\">Darkvision</a> 60 feet.</li> <li><a href=\"https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Low-Light-Vision\">Low-light vision</a>.</li> <li>Proficient with its natural weapons only.</li> <li>Proficient with no armor.</li> <li>Magical beasts breathe, eat, and sleep.</li> </ul>"
+        },
+        "hd": 10,
+        "hp": 41,
+        "level": 8,
+        "savingThrows": {
+          "fort": {
+            "value": "high"
+          },
+          "ref": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 2,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!P7kFARt5C0svlciA.V3YPzwp0upAosqHL",
+      "flags": {}
+    },
+    {
+      "_id": "xEzzYAgS67baNGcD",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/dodge.jpg",
+      "name": "Dodge",
+      "system": {
+        "changes": [
+          {
+            "_id": "9onhsept",
+            "formula": "1",
+            "target": "ac",
+            "type": "dodge"
+          }
+        ],
+        "description": {
+          "value": "                <i>Your training and reflexes allow you to react swiftly to avoid an opponents' attacks.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Dex 13.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain a +1 dodge bonus to your AC. A condition that makes you lose your Dex bonus to AC also makes you lose the benefits of this feat.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Defensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!P7kFARt5C0svlciA.xEzzYAgS67baNGcD",
+      "flags": {}
+    },
+    {
+      "_id": "aWY947figSTKPbsO",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/improved-initiative.jpg",
+      "name": "Improved Initiative",
+      "system": {
+        "changes": [
+          {
+            "_id": "ign7okhi",
+            "formula": "4",
+            "target": "init",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>Your quick reflexes allow you to react rapidly to danger.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +4 bonus on initiative checks.</p></p>"
+        },
+        "tags": [
+          "Combat"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!P7kFARt5C0svlciA.aWY947figSTKPbsO",
+      "flags": {}
+    },
+    {
+      "_id": "wvbYISUkqHTonOYx",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/toughness.jpg",
+      "name": "Toughness",
+      "system": {
+        "changes": [
+          {
+            "_id": "bl5pemy2",
+            "formula": "max(3, @attributes.hd.total)",
+            "target": "mhp",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>You have enhanced physical stamina.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain +3 hit points. For every Hit Die you possess beyond 3, you gain an additional +1 hit point. If you have more than 3 Hit Dice, you gain +1 hit points whenever you gain a Hit Die (such as when you gain a level).</p></p>"
+        },
+        "tags": [
+          "General",
+          "Defensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!P7kFARt5C0svlciA.wvbYISUkqHTonOYx",
+      "flags": {}
+    },
+    {
+      "_id": "dO5kg5i6Llxa0jwC",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/weapon-focus.jpg",
+      "name": "Weapon Focus (Bite)",
+      "system": {
+        "description": {
+          "value": "                <i>Choose one type of weapon. You can also choose unarmed strike or grapple (or ray, if you are a spellcaster) as your weapon for the purposes of this feat.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Proficiency with selected weapon, base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain a +1 bonus on all attack rolls you make using the selected weapon.</p></p>\n            <br />\n                <p><b>Special</b></p>\n                <p><p> You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new type of weapon.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Weapon",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!P7kFARt5C0svlciA.dO5kg5i6Llxa0jwC",
+      "flags": {}
+    },
+    {
+      "_id": "uWpWlW3iUP0PowUv",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-head.jpg",
+      "name": "Bite",
+      "system": {
+        "actions": [
+          {
+            "_id": "zIrgM935zRTfUSV0",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1.5
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackBonus": "1",
+            "attackName": "Bite",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "3d6",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-head.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "effect": [
+                "Grab"
+              ],
+              "footer": [
+                "Poison frequency 1/round for 6 rounds; effect Sap status effect and 1d3 Con damage; cure 1 save."
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "ft",
+              "value": "15"
+            },
+            "save": {
+              "dc": "19",
+              "description": "Fortitude negates poison",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!P7kFARt5C0svlciA.uWpWlW3iUP0PowUv",
+      "flags": {}
+    },
+    {
+      "_id": "KgNcZVbGZYbqJ9Vu",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-head.jpg",
+      "name": "Critical Attack (Ex)",
+      "system": {
+        "actions": [
+          {
+            "_id": "iOT9tg4bnbBHuOD4",
+            "ability": {
+              "attack": "str"
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackBonus": "1",
+            "attackName": "Bite",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "floor((3d6+12) *1.5)",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-head.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "effect": [
+                "Grab"
+              ],
+              "footer": [
+                "Poison frequency 1/round for 6 rounds; effect Sap status effect and 1d3 Con damage; cure 1 save."
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "ft",
+              "value": "15"
+            },
+            "save": {
+              "dc": "19",
+              "description": "Fortitude negates poison",
+              "type": "fort"
+            },
+            "tag": "bite",
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Once every 1d3 rounds as a standard action, the rattlesnake can inflict more pain than normal. If they succeed at hitting with their bite attack, the damage is 3d6+12 x 1.5 for total damage.</p>"
+        },
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!P7kFARt5C0svlciA.KgNcZVbGZYbqJ9Vu",
+      "flags": {}
+    },
+    {
+      "_id": "O723oY99p2TLL8yG",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-skin.jpg",
+      "name": "Leech (Su)",
+      "system": {
+        "actions": [
+          {
+            "_id": "BSo8A5hQOxLbyGVE",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "2d6",
+                  "types": [
+                    "dark"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-skin.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "ft",
+              "value": "30"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude negates",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>A rattlesnake can leech the blood from a target within 30 feet. The target must make a Fortitude save (DC 15) or take 2d6 points of shadow damage and the rough viper is healed for that much. Blue mages may learn this ability as a 2nd level spell (DC 19).</p>"
+        },
+        "proficient": true,
+        "subType": "racialAbility",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!P7kFARt5C0svlciA.O723oY99p2TLL8yG",
+      "flags": {}
+    },
+    {
+      "_id": "8IcrfvxYER55ZOON",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/item-bag.svg",
+      "name": "Grapple",
+      "system": {
+        "contextNotes": [
+          {
+            "target": "cmb",
+            "text": "+4 grapple"
+          }
+        ],
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!P7kFARt5C0svlciA.8IcrfvxYER55ZOON",
+      "flags": {}
+    },
+    {
+      "_id": "6JhZSb55aVfC8TbQ",
+      "_stats": {
+        "compendiumSource": "Item.ylj9wICzUmzTQTIN",
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/item-bag.svg",
+      "name": "Magical Beast",
+      "system": {
+        "creatureSubtypes": [
+          "reptilian"
+        ],
+        "creatureTypes": [
+          "magicalBeast"
+        ],
+        "description": {
+          "value": "<p>Base Magical Beast Race type.</p>"
+        }
+      },
+      "type": "race",
+      "effects": [],
+      "_key": "!actors.items!P7kFARt5C0svlciA.6JhZSb55aVfC8TbQ",
+      "flags": {}
+    }
+  ],
+  "name": "Rattlesnake",
+  "prototypeToken": {
+    "height": 3,
+    "sight": {
+      "enabled": true
+    },
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/bestiary/rattlesnake.png"
+    },
+    "width": 3
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 2
+      },
+      "con": {
+        "value": 20
+      },
+      "dex": {
+        "value": 14
+      },
+      "int": {
+        "value": 1
+      },
+      "str": {
+        "value": 26
+      },
+      "wis": {
+        "value": 16
+      }
+    },
+    "attributes": {
+      "cmdNotes": "Can't be tripped",
+      "naturalAC": 12,
+      "quadruped": false,
+      "speed": {
+        "climb": {
+          "base": 30
+        },
+        "swim": {
+          "base": 30
+        }
+      },
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Primary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "quaternary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Quaternary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "secondary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "autoSpellLevels": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared"
+          },
+          "tertiary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          }
+        }
+      }
+    },
+    "details": {
+      "biography": {
+        "value": "<p><a href=\"https://www.finalfantasyd20.com/bestiary/magical-beasts/viper-family/rattlesnake/\">Rattlesnake</a><br />An enormous coil of muscle and scales is pale purple with bright blue stripes, and possesses a foot long rattle which twitches ominously at the tip.</p>"
+      },
+      "cr": {
+        "base": 6
+      },
+      "notes": {
+        "value": "<h1>Rattlesnake</h1><p>An enormous coil of muscle and scales is pale purple with bright blue stripes, and possesses a foot long rattle which twitches ominously at the tip.</p><h3>Rattlesnake (CR 6)</h3><p><strong>XP</strong> 2,400<br>N Huge Magical Beast (<a href=\"https://www.finalfantasyd20.com/bestiary/creature-properties/#reptilian\">Reptilian</a>)<br><strong>Init</strong> +6;<strong> Senses</strong> Low-light vision, scent; Perception +16</p><h5>DEFENSE</h5><p><strong>AC</strong> 23, touch 11, flat-footed 20 (+2 dex, +1 dodge, +12 natural, -2 size)<br><strong>hp</strong> 89 (8d10+48)<br><strong>Fort</strong> +11, <strong>Ref</strong> +8, <strong>Will</strong> +5<br><strong>Immune</strong> poison;<strong> Resist</strong> Water 15<br><strong>Weakness </strong>Ice</p><h5>OFFENSE</h5><p><strong>Speed</strong> 30 ft., climb 30 ft., swim 30 ft.<br><strong>Melee</strong> Bite +15 (3d6+12 plus poison and grab)<br><strong>Space </strong>15 ft.;<strong> Reach</strong> 15 ft.<br><strong>Special Attacks</strong> Constrict (3d6+12), Critical Attack, Leech</p><h5>STATISTICS</h5><p><strong>Str</strong> 26, <strong>Dex</strong> 14, <strong>Con</strong> 20, <strong>Int</strong> 1, <strong>Wis</strong> 16, <strong>Cha</strong> 2<br><strong>Base Atk</strong> +8; <strong>CMB</strong> +18 (+22 grapple); <strong>CMD</strong> 30 (can't be tripped)<br><strong>Feats</strong> Dodge, Improved Initiative, Toughness, Weapon Focus (Bite)<br><strong>Skills</strong> Acrobatics +18, Climb +20, Perception +16, Stealth +14, Swim +22; <strong>Racial Modifiers</strong> +4 Perception, +4 Stealth, +8 Acrobatics</p><h5>SPECIAL ABILITIES</h5><h3>Critical Attack (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Once every 1d3 rounds as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, the rattlesnake can inflict more pain than normal. If they succeed at hitting with their bite attack, the damage is 3d6+12 x 1.5 for total damage.</p><h3>Leech (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>A rattlesnake can leech the blood from a target within 30 feet. The target must make a Fortitude save (DC 15) or take 2d6 points of shadow damage and the rough viper is healed for that much. Blue mages may learn this ability as a 2nd level spell (DC 19).</p><h3>Poison (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Bite - injury; save Fort DC 19; frequency 1/round for 6 rounds; effect Sap status effect and 1d3 Con damage; cure 1 save.</p>"
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "mod": 0,
+        "rank": 5,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "mod": 0,
+        "rank": 1,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "mod": 0,
+        "rank": 6,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "mod": 0,
+        "rank": 13,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "mod": 0,
+        "rank": 3,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "ci": [
+        "poisoned"
+      ],
+      "dv": [
+        "ice"
+      ],
+      "eres": {
+        "custom": "Water +15"
+      },
+      "senses": {
+        "custom": "Low-light vision, scent",
+        "ll": {
+          "enabled": true
+        }
+      },
+      "size": "huge"
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!P7kFARt5C0svlciA",
+  "flags": {}
+}

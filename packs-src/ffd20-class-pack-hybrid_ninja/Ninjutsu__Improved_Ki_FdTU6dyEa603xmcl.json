@@ -1,0 +1,51 @@
+{
+  "_id": "FdTU6dyEa603xmcl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "TgKcLQ7Kdsr8SejQ",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Ninjutsu: Improved Ki",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "12zLOLdMeZ6To7fB",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "ninjutsuImprovedKi"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "description": {
+      "value": "<p>The ninja has improved the ki powers possessed by all ninja. As long as she has at least 1 point in her ki pool, she gains a bonus to all Acrobatics skill checks made to jump equal to half her level. By spending 2 points from her ki pool, a ninja can make two additional attacks at her highest attack bonus with a -2 penalty to all attacks, but she can do so only when making a full attack. In addition, she can spend 2 points to increase her speed by 40 feet for 1 round. Finally, a ninja can spend 2 points from her ki pool to give herself a +8 insight bonus on Stealth checks for [[1*@cl]] rounds. Each of these powers is activated as a swift action.</p>"
+    },
+    "showInQuickbar": true,
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!FdTU6dyEa603xmcl",
+  "flags": {}
+}

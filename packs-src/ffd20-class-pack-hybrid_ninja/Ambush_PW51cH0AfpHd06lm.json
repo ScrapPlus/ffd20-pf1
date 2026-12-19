@@ -1,0 +1,63 @@
+{
+  "_id": "PW51cH0AfpHd06lm",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NeslaF9QYbYUbkeY",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/dream_within_a_dream.png",
+  "name": "Ambush",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "emhjOfI3yoY0olj2",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "hiddenMaster"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "init",
+        "text": "When she acts in the surprise round, she can take a move action, standard action, and swift action during the surprise round, not just a move or standard action."
+      }
+    ],
+    "description": {
+      "value": "<h3 id=\"ambush\">Ambush (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 11th level, a ninja becomes fully practiced in the art of ambushing. When she acts in the surprise round, she can take a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a>, <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, and <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a> during the surprise round, not just a move or <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-12",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/#ambush"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!PW51cH0AfpHd06lm",
+  "flags": {}
+}

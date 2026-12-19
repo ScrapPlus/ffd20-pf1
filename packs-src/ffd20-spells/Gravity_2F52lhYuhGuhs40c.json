@@ -1,0 +1,73 @@
+{
+  "_id": "2F52lhYuhGuhs40c",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Gravity",
+  "system": {
+    "actions": [
+      {
+        "_id": "FyclkmeuGFm6oOS0",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature above 1 HP"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You weaken your foe with crushing gravity. The target must make a Fortitude save or lose half of his current hit point total (rounded down).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/gravity/\">Gravity</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 5,
+        "Black Mage": 5,
+        "Necromancer": 5,
+        "Time Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!2F52lhYuhGuhs40c",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "BMIPlbdNKbb1A5FR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Mounted Expertise",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>A chocobo knight of 9th level or higher is highly skilled at fighting while riding his mount. Before making any rolls when using the attack action or the full attack action while mounted on his mount in melee, a chocobo knight may shift points between his attack rolls and his Armor Class. A penalty subtracted from an attack roll applies as a dodge bonus to his AC; a penalty subtracted from Armor Class applies as a bonus on all attack rolls for that round. The points adjusted with the mounted expertise ability may not exceed the chocobo knight's base attack bonus. All changes to attack rolls and AC persist until the chocobo knight's next action.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Mount"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!BMIPlbdNKbb1A5FR",
+  "flags": {}
+}

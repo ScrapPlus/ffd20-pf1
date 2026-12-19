@@ -1,0 +1,81 @@
+{
+  "_id": "7gTBOFrY6bfnlqQU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Gaia's Wrath",
+  "system": {
+    "actions": [
+      {
+        "_id": "kBhg5QgYAUqn8W0K",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "area": "30-ft.-radius spread",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(15,@cl))d6",
+              "types": [
+                "earth"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1*@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Reflex half — see description"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Titan, a great giant who rends the very earth asunder. Titan conjures an earthquake to rumble underneath your enemies within the area of effect, dealing 1d6 points of earth damage per caster level (maximum 15d6) and inflicts the Weighted status effect, a successful Reflex save for half damage and negates the status effect.</p> <p><a title=\"Gaia's Wrath\" href=\"https://www.finalfantasyd20.com/magic/spells/g/gaias-wrath/\" target=\"_blank\">Gaia's Wrath</a></p>"
+    },
+    "descriptors": [
+      "earth"
+    ],
+    "learnedAt": {
+      "class": {
+        "Summoner": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!7gTBOFrY6bfnlqQU",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "ele"
+      ]
+    }
+  }
+}

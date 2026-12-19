@@ -1,0 +1,37 @@
+{
+  "_id": "CzLKEzDIJxr9oGCt",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Aisha",
+  "system": {
+    "changes": [
+      {
+        "_id": "gxmjak2p",
+        "formula": "min(8,max(4,(4 * [[@item.level]])))",
+        "target": "damage",
+        "type": "untyped"
+      },
+      {
+        "_id": "ommo8s90",
+        "formula": "min(8,max(4,(4 * [[@item.level]])))",
+        "target": "attack",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>Set level for effect</p> <p>1 = Ichi</p> <p>2= Ni</p> <hr /> <p>You pinpoint parts of a target's body and break down the energies of the target, making a melee touch attack. If successful, you cause them to suffer a -4 penalty on attack and damage rolls for 1 round per ninja level.</p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aisha-ichi\">Aisha-Ichi</a></p> <hr /> <p>You pinpoint parts of a target's body and break down the energies of the target, making a melee touch attack. If successful, you cause them to suffer a -8 penalty on attack and damage rolls for 1 round per ninja level.</p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aisha-ni\">Aisha-Ni</a></p>"
+    },
+    "level": null,
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!CzLKEzDIJxr9oGCt",
+  "flags": {}
+}

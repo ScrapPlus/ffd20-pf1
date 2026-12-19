@@ -1,0 +1,53 @@
+{
+  "_id": "F7CD89fxqBTCXbuX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Song Talents: Empowered Song",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "3rHwvbl5SQxKn7Ch",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "empoweredSong"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>The bard can perform one song per day as if it were modified by the Empower Song feat. This does not increase the MP cost or the level of the song.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Song Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!F7CD89fxqBTCXbuX",
+  "flags": {}
+}

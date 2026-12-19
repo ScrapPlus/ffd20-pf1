@@ -1,0 +1,30 @@
+{
+  "_id": "qM28Z9S7DOmNLwpU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Inspire Ferocity",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Reckless Stance rage power</p> <p> </p> <p>While in the reckless stance, the berserker imparts the stance's bonus and penalty to all willing allies within 30 feet of him.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!qM28Z9S7DOmNLwpU",
+  "flags": {}
+}

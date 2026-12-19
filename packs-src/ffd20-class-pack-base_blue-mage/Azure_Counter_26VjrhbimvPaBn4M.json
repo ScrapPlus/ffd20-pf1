@@ -1,0 +1,48 @@
+{
+  "_id": "26VjrhbimvPaBn4M",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Azure Counter",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "l9ZfzFN9Eaww3KHq",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Starting at 9th level, a blue mage can attempt to counter a monster's special attack. If the blue mage knows the blue magic spell and has a readied action, she may make a caster level check against a DC of 11 + the monster's CR. If she succeeds, the monster loses its action.</p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#armored-mage\">Link to Armored Mage on FFd20</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!26VjrhbimvPaBn4M",
+  "flags": {}
+}

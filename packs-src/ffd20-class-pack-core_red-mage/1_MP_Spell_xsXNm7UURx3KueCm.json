@@ -1,0 +1,56 @@
+{
+  "_id": "xsXNm7UURx3KueCm",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "1 MP Spell",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "hDdnR3mwaI92VkZZ",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "1MpSpellSu"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Red Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 18th level, three times per day, as a free action, a red mage can reduce the cost of his next spell to 1 MP. The use of this ability cannot be used with metamagic feats.</p> <p> </p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 3
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!xsXNm7UURx3KueCm",
+  "flags": {}
+}

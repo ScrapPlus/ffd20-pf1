@@ -1,0 +1,74 @@
+{
+  "_id": "ws9tcgtI64khte8q",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Meteor",
+  "system": {
+    "actions": [
+      {
+        "_id": "lkQDPni2vUpFjLmf",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "80-ft.-radius burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "15d10",
+              "types": [
+                "half fire/half earth"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "80",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You summon forth a massive meteor that comes crashing down from the heavens, incinerating those caught in its wake. Creatures within the area of effect take 15d10 points of damage (half in fire damage, the other half in earth damage), with creatures within the inner 20-ft.radius burst taking maximized damage and also reducing the Evasion class feature by one step (ie: Improved Evasion &gt; Evasion &gt; Nothing). A Reflex save is allowed for half damage. You must be in an outside environment to cast this spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/meteor/\">Meteor</a></p>"
+    },
+    "descriptors": [
+      "Earth/Fire"
+    ],
+    "learnedAt": {
+      "class": {
+        "Time Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ws9tcgtI64khte8q",
+  "flags": {}
+}

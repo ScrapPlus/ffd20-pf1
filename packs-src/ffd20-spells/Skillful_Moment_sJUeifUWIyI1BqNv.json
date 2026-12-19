@@ -1,0 +1,59 @@
+{
+  "_id": "sJUeifUWIyI1BqNv",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Skillful Moment",
+  "system": {
+    "actions": [
+      {
+        "_id": "xkr5J94s4JhWMwQc",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "self"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Upon casting this spell, you channel a future result of one designated course of action into an act you're about to perform. When casting this spell, choose one skill. The round after you cast this spell, you may take 20 on the chosen skill as a single standard action. You only gain this benefit on the skill noted at the time of the spell's casting, gaining no bonus to any other skill. If you do not make the skill check in the round immediately following the spell's casting, the benefit is lost.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/skillful-moment/\">Skillful Moment</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!sJUeifUWIyI1BqNv",
+  "flags": {}
+}

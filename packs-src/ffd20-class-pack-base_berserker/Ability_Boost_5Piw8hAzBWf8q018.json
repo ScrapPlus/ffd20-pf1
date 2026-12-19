@@ -1,0 +1,33 @@
+{
+  "_id": "5Piw8hAzBWf8q018",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Ability Boost",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Dragoner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 3rd level, as a dragoner gains levels, his ability scores increase. He gains a +2 bonus to one ability score of his choice plus an additional score (to a maximum of +6 to any one stat) for every four berserker levels attained after 3rd. These increases stack and are gained as if through level advancement.</p> <p>This ability replaces danger sense.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Stats"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!5Piw8hAzBWf8q018",
+  "flags": {}
+}

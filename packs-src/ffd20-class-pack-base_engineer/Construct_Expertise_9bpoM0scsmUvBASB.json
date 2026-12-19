@@ -1,0 +1,32 @@
+{
+  "_id": "9bpoM0scsmUvBASB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Construct Expertise",
+  "system": {
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 15th level, the engineer gains the Craft Construct feat. The engineer does not need to meet the prerequisites for this feat. He uses his engineer levels as his effective caster level when creating constructs. The engineer can eschew spells needed to craft a construct, but the costs to craft are doubled, or he must have access to the prerequisite spells, either through use of a magical item or cast by another spellcaster.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Feat"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!9bpoM0scsmUvBASB",
+  "flags": {}
+}

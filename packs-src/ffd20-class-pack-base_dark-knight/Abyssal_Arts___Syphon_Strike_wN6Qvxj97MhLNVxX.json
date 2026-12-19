@@ -1,0 +1,31 @@
+{
+  "_id": "wN6Qvxj97MhLNVxX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/dark_arts.png",
+  "name": "Abyssal Arts - Syphon Strike",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>As a swift action, the dark knight's blade is infused with draining power causing his next first successful attack to restore HP equal to half the damage dealt.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/abyssal-arts/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "floor(@classes.darkKnight.level /2) + @abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wN6Qvxj97MhLNVxX",
+  "flags": {}
+}

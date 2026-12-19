@@ -1,0 +1,54 @@
+{
+  "_id": "uJlC4FUXINoPimxp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith Talent, Adv: Bless Army (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "vo7XjCqFvhIgOCxB",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "2"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p><hr><p>Bless Army (Su)</p><p>Channel Energy class feature</p><p>A cleric can raise his holy symbol high and give a blessing to the army he is leading. The cleric's army gains a +1 bonus to the army's attack rolls and AC. This is a sacred bonus if the cleric is good-aligned and it is a profane bonus if the cleric is evil-aligned. Using this ability requires the cleric to expend two uses of her channel energy ability. This bonus lasts for 1 battle, and it must be performed during the first round of the battle.</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_cleric.84LNlX909ecmQ5lP]{Faith Talent, Adv: Bless Army (Su)}</p><hr><p>Link this ability to channel energy under Links&gt;Charges</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!uJlC4FUXINoPimxp",
+  "flags": {}
+}

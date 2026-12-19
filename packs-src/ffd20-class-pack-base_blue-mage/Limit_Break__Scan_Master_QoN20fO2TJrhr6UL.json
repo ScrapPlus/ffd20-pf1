@@ -1,0 +1,57 @@
+{
+  "_id": "QoN20fO2TJrhr6UL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Scan Master",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "DsbMXkKzxc34jvoG",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "floor((@classes.blueMage.level+3)/4)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break coats the eyes of the blue mage with displays and integral information about all beasts she looks upon. For a duration of 1 round + 1 round per four blue mage levels after 1st, the blue mage can identify the elemental weaknesses, elemental resistances, elemental absorption, and elemental immunities of her foes, she also reduces their effectiveness by 1 stage (Absorb &gt; Immunity &gt; Resistance 20 &gt; No Resistance &gt; Weakness) for the duration with her attacks and blue mage spells. </p><p>This limit break requires only a swift action.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#limit-breaks\">Link to Limit Break on FFd20</a></p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!QoN20fO2TJrhr6UL",
+  "flags": {}
+}

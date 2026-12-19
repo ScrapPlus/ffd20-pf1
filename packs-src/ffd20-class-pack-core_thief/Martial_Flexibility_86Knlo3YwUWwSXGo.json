@@ -1,0 +1,55 @@
+{
+  "_id": "86Knlo3YwUWwSXGo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Martial Flexibility",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "UqpFYe9xnCd3ilLf",
+        "activation": {
+          "type": "move"
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Thief",
+        "Solid Snake"
+      ]
+    },
+    "description": {
+      "value": "<p>A solid snake can take a move action to gain the benefit of a combat feat he doesn't possess. This effect lasts for 1 minute. The solid snake must meet all the feat's prerequisites. He may use this ability a number of times per day equal to 3 + half his thief level. The solid snake can use this ability again before the duration expires in order to replace the previous combat feat with another choice. If a combat feat has a daily use limitation (such as Stunning Fist), any uses of that combat feat while using this ability count toward that feat's daily limit.</p> <p>At 6th level, a solid snake can use this ability to gain the benefit of two combat feats at the same time. He may select one feat as a swift action or two feats as a move action. He may use one of these feats to meet a prerequisite of the second feat; doing so means that he cannot replace a feat currently fulfilling another's prerequisite without also replacing those feats that require it. Each individual feat selected counts toward his daily uses of this ability.</p> <p>At 10th level, a solid snake can use this ability to gain the benefit of three combat feats at the same time. He may select one feat as a free action, two feats as a swift action, or three feats as a move action. He may use one of the feats to meet a prerequisite of the second and third feats, and use the second feat to meet a prerequisite of the third feat. Each individual feat selected counts toward his daily uses of this ability.</p> <p>At 12th level, a solid snake can use this ability to gain the benefit of one combat feat as an immediate action or three combat feats as a swift action. Each individual feat selected counts toward his daily uses of this ability.</p> <p>At 20th level, a solid snake can use this ability to gain the benefit of any number of combat feats as a swift action. Each feat selected counts toward his daily uses of this ability.</p> <p> </p> <p>This ability replaces finesse training.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+(floor((@classes.thief.level-1)/2))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!86Knlo3YwUWwSXGo",
+  "flags": {}
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "hXxhMo5d6tdV68xX",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "d4z3WxTIKTrLhXN2",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/devotion.png",
+  "name": "Life Link",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "Va8Jwc8Rm6f7v9ic",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Summoner"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"life-link\">Life Link (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 2nd level, a summoner forms a close bond with his avatar. Whenever the avatar takes enough damage to send it back to its home plane, as a reaction to the damage, the summoner can sacrifice any number of hit points he has without using an action. Each hit point sacrificed in this way prevents 1 point of damage done to the avatar. This can prevent the avatar from being sent back to its home plane.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-20",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!hXxhMo5d6tdV68xX",
+  "flags": {}
+}

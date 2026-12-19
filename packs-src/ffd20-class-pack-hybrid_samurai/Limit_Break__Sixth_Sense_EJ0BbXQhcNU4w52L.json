@@ -1,0 +1,61 @@
+{
+  "_id": "EJ0BbXQhcNU4w52L",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Sixth Sense",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "Am9PXgq7d1X5KRRo",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1+(floor(([[@classes.samurai.level]]-1) / 4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/02_General/limit_break.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "limitBreakFightAsOne"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Samurai"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the samurai to sense all incoming attacks and dodge with relative ease. Any melee or range attacks automatically misses unless a natural roll of 20 is rolled, and even then, the critical threat is unconfirmed unless another natural roll of 20 is rolled. This lasts for a duration of 1 round + 1 round per four samurai levels after 1st. This limit break requires only a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!EJ0BbXQhcNU4w52L",
+  "flags": {}
+}

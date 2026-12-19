@@ -1,0 +1,90 @@
+{
+  "_id": "RmkuozITYKSzWSEf",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/leather/scales-blue-white.webp",
+  "name": "Dragon Scale",
+  "system": {
+    "actions": [
+      {
+        "_id": "6OzfZHmLc9Fo7ulE",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack",
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6+10",
+              "types": [
+                "water"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/leather/scales-blue-white.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "17",
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 10,
+    "description": {
+      "unidentified": "<p>A single scale, large and damp.</p>",
+      "value": "<p>Inflicts Water III (5d6+10 water damage; DC 17 Fortitude partial save).</p> <p>Aura: moderate elemental (water)</p> <p>CL: 10th</p> <p>Spell Needed: Water III</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1500,
+    "subType": "alchContact",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!RmkuozITYKSzWSEf",
+  "flags": {}
+}

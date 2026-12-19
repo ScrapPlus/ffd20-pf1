@@ -1,0 +1,71 @@
+{
+  "_id": "jDNMj4jdSbWZm6o0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Magic Shield",
+  "system": {
+    "actions": [
+      {
+        "_id": "RtybmMiDnGNBqJP1",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true
+        },
+        "target": {
+          "value": "one creature/2 levels (maximum of 5)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth the Zona Seeker, an advanced esper that bestows magical protection upon you and your allies. The subjects of this spell within 30 feet of each other are protected by a shield that helps protect against magical attacks. The targets gain a +2 morale bonus to Saving Throws versus spells for the duration of the spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/magic-shield/\">Magic Shield</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!jDNMj4jdSbWZm6o0",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "enh"
+      ]
+    }
+  }
+}

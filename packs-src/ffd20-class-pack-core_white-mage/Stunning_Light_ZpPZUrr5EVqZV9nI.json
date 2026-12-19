@@ -1,0 +1,36 @@
+{
+  "_id": "ZpPZUrr5EVqZV9nI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "JeLaotehyYMV4xZS",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Stunning Light",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 7th level, a holy warden learns to increase the effectiveness of bright light on creatures with light blindness. Daylight spells cast by the holy warden or other sources of bright light he wields cause creatures with light blindness within the area of bright light to become stunned for 1 round in addition to being blinded if they fail the save.</p> <p>This ability replaces auto-regen.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Spells"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor(([[@classes.whiteMage.level]]) / 4)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ZpPZUrr5EVqZV9nI",
+  "flags": {}
+}

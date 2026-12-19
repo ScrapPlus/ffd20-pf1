@@ -1,0 +1,70 @@
+{
+  "_id": "fKgCAxBmt3QAB4Nt",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Slowja",
+  "system": {
+    "actions": [
+      {
+        "_id": "GinX5NIz11WMx5lu",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30-ft.-radius burst",
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/s/slowga\">Slowga</a>, except it affects an enhanced version of the Slow status effect. Creatures in the area of effect suffer a -2 penalty on Attack rolls, -2 penalty on Reflex saves, moves at quarter movement, and can only take 1 standard action a round.</p> <p> </p> <p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/s/slow/\">Slow</a>, except it affects all creatures within the area of effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/slowja/\">Slowja</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/slowga/\">Slowga</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 9,
+        "Time Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!fKgCAxBmt3QAB4Nt",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "crn",
+        "enf"
+      ]
+    }
+  }
+}

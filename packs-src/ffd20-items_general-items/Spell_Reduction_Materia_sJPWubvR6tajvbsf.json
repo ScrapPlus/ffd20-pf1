@@ -1,0 +1,40 @@
+{
+  "_id": "sJPWubvR6tajvbsf",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/gems/materia-purple.PNG",
+  "name": "Spell Reduction Materia",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 12,
+    "description": {
+      "value": "<p>Type independent; Rarity rare<br />Price (Materia Level) 30,000 gil (L1); 50,000 gil (L2); 80,000 gil (L3)<br />Attachable Slot any<br />Aura moderate enhancing; Caster Level 12th<br />Activation &mdash;</p> <p>When affixed to a piece of worn equipment or weapon, this materia provides the user a defense against spells targeting the user.</p> <h5>BONUS</h5> <ul> <li>Level 1: Spells targeted against the user count as 1 caster level less for determining numerical values such as damage, duration, distance, etc (not saves).</li> <li>Level 2: Spells targeted against the user count as 2 caster levels less for determining numerical values such as damage, duration, distance, etc (not saves).</li> <li>Level 3: Spells targeted against the user count as 3 caster levels less for determining numerical values such as damage, duration, distance, etc (not saves).</li> </ul>"
+    },
+    "equipmentSubtype": "",
+    "hp": {
+      "base": 10
+    },
+    "price": 15000,
+    "proficient": true,
+    "slot": "any",
+    "subType": "materia",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!sJPWubvR6tajvbsf",
+  "flags": {
+    "ffd20-pf1": {
+      "materia": true,
+      "materiaSlot": "any"
+    }
+  }
+}

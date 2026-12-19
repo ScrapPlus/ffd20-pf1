@@ -1,0 +1,87 @@
+{
+  "_id": "TV6AruGPeFB2kqGo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Potions/faint.png",
+  "name": "Hi-Ether",
+  "system": {
+    "actions": [
+      {
+        "_id": "JHtbUGwNz1IG4iTf",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6+3",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/Potions/faint.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "2d6+3 mp"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "personal",
+          "value": "10"
+        },
+        "tag": "antidote",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 11,
+    "description": {
+      "unidentified": "<p>A slender bottle of blue-colored fluid.</p>",
+      "value": "<p>Price 3,500 gil; Slot -; CL 11th; Weight 0.1 lb; Aura moderate healing</p> <h5>DESCRIPTION</h5> <p>A slender bottle of blue-colored energy drink infused with magical powers, able to moderately refresh the mind and moderately calm the spirit.</p> <h5>EFFECTS</h5> <p>Once imbibed, the user restores 2d6+3 magic points. </p> <h5>CONSTRUCTION REQUIREMENTS</h5> <p>Cost 1,750 gil; Feats <a href=\"https://www.finalfantasyd20.com/feats/item-creation-feats/craft-alchemical-item/\">Craft Alchemical Item</a>; Spells <a href=\"https://www.finalfantasyd20.com/magic/spells/c/cure-iv/\">Cure IV</a></p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 3500,
+    "subType": "alchIngested",
+    "unidentified": {
+      "name": "Unknown Potion"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!TV6AruGPeFB2kqGo",
+  "flags": {}
+}

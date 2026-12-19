@@ -1,0 +1,64 @@
+{
+  "_id": "7cjmgPH1zCQArGod",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Sonic Dive",
+  "system": {
+    "actions": [
+      {
+        "_id": "wiEjfjUbxSrgqnMV",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "area": "allies within a 15-ft.-radius centered on you",
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "15"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Quetzalli, a massive bird creature who imbues the essence of a dragoon upon your allies. Allies within the area of effect deal an extra 1d6 points of damage when charging. </p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/sonic-dive/\">Sonic Dive</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!7cjmgPH1zCQArGod",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "enh"
+      ]
+    }
+  }
+}

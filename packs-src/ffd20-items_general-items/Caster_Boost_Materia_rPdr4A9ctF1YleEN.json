@@ -1,0 +1,40 @@
+{
+  "_id": "rPdr4A9ctF1YleEN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/gems/materia-purple.PNG",
+  "name": "Caster Boost Materia",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 12,
+    "description": {
+      "value": "<p>Type independent; Rarity rare<br />Price (Materia Level) 30,000 gil (L1); 50,000 gil (L2); 80,000 gil (L3)<br />Attachable Slot any<br />Aura moderate enhancing; Caster Level 12th<br />Activation &mdash;</p> <p>When affixed to a piece of worn equipment or weapon, this materia provides the user the bonus to his caster level.</p> <h5>BONUS</h5> <ul> <li>Level 1: This provides the user a +1 materia bonus to caster level.</li> <li>Level 2: This provides the user a +2 materia bonus to caster level.</li> <li>Level 3: This provides the user a +3 materia bonus to caster level.</li> </ul>"
+    },
+    "equipmentSubtype": "",
+    "hp": {
+      "base": 10
+    },
+    "price": 15000,
+    "proficient": true,
+    "slot": "any",
+    "subType": "materia",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!rPdr4A9ctF1YleEN",
+  "flags": {
+    "ffd20-pf1": {
+      "materia": true,
+      "materiaSlot": "any"
+    }
+  }
+}

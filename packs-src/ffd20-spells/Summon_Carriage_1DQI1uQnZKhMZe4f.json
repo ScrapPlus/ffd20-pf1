@@ -1,0 +1,58 @@
+{
+  "_id": "1DQI1uQnZKhMZe4f",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Summon Carriage",
+  "system": {
+    "actions": [
+      {
+        "_id": "IGuSECY2JlojjQmz",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] hours (D)"
+        },
+        "effect": "one quasi-real carriage, horses, and driver",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You summon a fine wooden carriage with whatever cosmetic embellishments you desire. It is well constructed, although not exceptionally ostentatious. The carriage can carry up to six Medium or Small passengers. When conjured, the carriage comes with a team of two quasi-real light horses, which are already harnessed to the carriage. At your command, an invisible coachman can assume the role of driver and direct the carriage, although it can't perform any complex or dangerous driving, and fails any checks made to drive the carriage in such conditions. At the end of the spell's duration, the carriage, horses, and coachman disappear into nothingness, depositing everything on or in it on the ground in its space.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-carriage/\">Summon Carriage</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!1DQI1uQnZKhMZe4f",
+  "flags": {}
+}

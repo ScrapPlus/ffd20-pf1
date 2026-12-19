@@ -1,0 +1,48 @@
+{
+  "_id": "yo8Bk6yR25nLig9I",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ImDh3G8COWIp3KOB",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/09_NIN/shukuchi.png",
+  "name": "Ninja Trick: Graceful Toss (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "rangedWeapon",
+        "text": "Whenever a ninja with this trick makes a ranged attack with a thrown ranged weapon, she adds her Dexterity modifier instead of her Strength modifier to the damage roll. If any effect would prevent the ninja from adding her Strength modifier to the damage roll, she does not add her Dexterity modifier."
+      }
+    ],
+    "description": {
+      "instructions": "<p>Most Tricks need some manual adjustment. Check changes and details before making any adjustments.</p>",
+      "value": "<p>Starting at 2nd level, a ninja gains one ninja trick. She gains one additional ninja trick for every 2 levels attained after 2nd. Unless otherwise noted, a ninja cannot select an individual ninja trick more than once. Talents marked with an asterisk add effects to a ninja's sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the attack roll is made.</p><hr /><h3>Graceful Toss (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Finesse Training class feature or ninja trick</p><p>Whenever a ninja with this trick makes a ranged attack with a thrown ranged weapon, she adds her Dexterity modifier instead of her Strength modifier to the damage roll. If any effect would prevent the ninja from adding her Strength modifier to the damage roll, she does not add her Dexterity modifier.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-18",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/ninja-tricks/"
+      }
+    ],
+    "subType": "misc",
+    "tags": [
+      "Ninja Trick"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!yo8Bk6yR25nLig9I",
+  "flags": {}
+}

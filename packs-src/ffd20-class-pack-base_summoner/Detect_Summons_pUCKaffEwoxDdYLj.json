@@ -1,0 +1,56 @@
+{
+  "_id": "pUCKaffEwoxDdYLj",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "d4z3WxTIKTrLhXN2",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/wyrmwave.png",
+  "name": "Detect Summons",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "ULMiE2LlDxlXgaiC",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use",
+        "target": {
+          "value": "Single Creature"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Summoner"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"detect-summons\">Detect Summons (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 4th level, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, a summoner can target a single creature he can see and determine if it has been summoned to its current plane from another. This ability reveals if the target has been conjured by a summoning spell, and allows the summoner to attempt a Spellcraft check to identify the spell that conjured it (using the same DC as if the summoner had witnessed the spell being cast).</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-20",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Summons"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!pUCKaffEwoxDdYLj",
+  "flags": {}
+}

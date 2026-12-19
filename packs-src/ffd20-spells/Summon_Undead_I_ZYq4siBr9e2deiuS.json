@@ -1,0 +1,59 @@
+{
+  "_id": "ZYq4siBr9e2deiuS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Summon Undead I",
+  "system": {
+    "actions": [
+      {
+        "_id": "WHyLUoZHd2vs47tI",
+        "activation": {
+          "type": "round",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds (D)"
+        },
+        "effect": "one summoned undead creature",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use"
+      }
+    ],
+    "description": {
+      "value": "<p>This spell summons a single creature of the undead type to do your bidding, the creature must already be of the undead type, you cannot apply the undead type to any creature that isn't undead. The summoned creature can be of any undead subtype that you choose each time you cast the spell with a CR rating of 1/3 or lower. It appears where you designate and acts immediately, on your turn. It attacks your opponents to the best of its ability. If you can communicate with the creature, you can direct it not to attack, to attack particular enemies, or to perform other actions. You choose which kind of creature to summon, and you can change that choice each time you cast the spell. Creatures summoned with this spell, or any higher variants, cannot have the Boss, Mini-Boss, Archfiend, or Primal subtypes.</p> <p>A summoned undead creature cannot summon or otherwise conjure, create, animate, or make another creature appear, nor can it use any teleportation or planar travel abilities. Undead creatures cannot be summoned into an environment that cannot support them. Creatures summoned using this spell cannot use spells or spell-like abilities that duplicate spells with expensive material components, nor can they use any beneficial items that they come with on any creature but themselves.</p> <p>When you use a summoning spell to summon a creature with an alignment or elemental subtype, it is a spell of that type. Creatures always have an alignment that matches yours, regardless of their usual alignment. Summoning these creatures makes the summoning spell's type match your alignment.</p> <p>Summon Limitations: Since summoned creatures can bog down combat encounters, as well as overwhelm due to numbers, GMs may feel the need to limit the amount of summon spells active at once. Ask your GM which of the following rules they follow, Single Limit is the default:</p> <ul> <li>Single Limit: You can only have 1 summon spell active at any one time. Another casting of a summon spell will replace the previous creature/s</li> <li>Ability Modifier Limit: You can only have summoned a number of creatures equal to your casting modifier. Any creature/s over the limit can replace previous creatures or won't be summoned.</li> <li>No Limits: You can summon as many creatures as you wish.</li> </ul> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-undead-i/\">Summon Undead I</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 1
+      }
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ZYq4siBr9e2deiuS",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sumdrk"
+      ]
+    }
+  }
+}

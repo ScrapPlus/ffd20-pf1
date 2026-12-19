@@ -1,0 +1,66 @@
+{
+  "_id": "tHW5ktECRdIEUW7r",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "description": "if the roll to determine the type of gem is an odd roll, the gem is unworked, which means its value is equal to half the total value of a normal gem of that type, but it can made into a worked gem with a successful Craft (jewelry) check of the appropriate DC based on the gem's grade",
+  "displayRoll": true,
+  "formula": "1d100",
+  "img": "modules/ffd20-pf1/assets/gems/gem_28.PNG",
+  "name": "Lesser Precious Gem (Craft DC 25)",
+  "replacement": true,
+  "results": [
+    {
+      "_id": "AATC7NYwuHyrKvrN",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        25
+      ],
+      "text": "Diamond, small  @price[500+2d4*100]",
+      "type": "text",
+      "weight": 25,
+      "_key": "!tables.results!tHW5ktECRdIEUW7r.AATC7NYwuHyrKvrN"
+    },
+    {
+      "_id": "BhhVNtGzaLsL0qm1",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        26,
+        50
+      ],
+      "text": "Emerald  @price[500+2d4*100]",
+      "type": "text",
+      "weight": 25,
+      "_key": "!tables.results!tHW5ktECRdIEUW7r.BhhVNtGzaLsL0qm1"
+    },
+    {
+      "_id": "Rl6vhJEoVOJUVews",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        51,
+        75
+      ],
+      "text": "Ruby, small  @price[500+2d4*100]",
+      "type": "text",
+      "weight": 25,
+      "_key": "!tables.results!tHW5ktECRdIEUW7r.Rl6vhJEoVOJUVews"
+    },
+    {
+      "_id": "VxCI2RQJOEmwS8dF",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        76,
+        100
+      ],
+      "text": "Sapphire  @price[500+2d4*100]",
+      "type": "text",
+      "weight": 25,
+      "_key": "!tables.results!tHW5ktECRdIEUW7r.VxCI2RQJOEmwS8dF"
+    }
+  ],
+  "sort": 0,
+  "_key": "!tables!tHW5ktECRdIEUW7r"
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "Hxg2knDp1agEd879",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "TgKcLQ7Kdsr8SejQ",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Ninjutsu: Acrobatic Master",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "Q6O4syHug21slb9W",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "nonlethal": true,
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "ninjutsuAcrobaticMaster"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "description": {
+      "value": "<p>As a swift action, a ninja with this ninjutsu can focus her ki to grant her a +20 bonus on one Acrobatics check of her choice made before the start of her next turn. Using this ability expends 1 ki point from her ki pool.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Hxg2knDp1agEd879",
+  "flags": {}
+}

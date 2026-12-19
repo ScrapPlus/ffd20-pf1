@@ -1,0 +1,62 @@
+{
+  "_id": "KMPOJa9fTMBPLSV5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Daylight",
+  "system": {
+    "actions": [
+      {
+        "_id": "FVw3buq44elopoFE",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[10*@cl]] minutes (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "object touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You touch an object when you cast this spell, causing the object to shed bright light in a 60-foot radius. This illumination increases the light level for an additional 60 feet by one step (darkness becomes dim light, dim light becomes normal light, and normal light becomes bright light). Creatures that take penalties in bright light take them while within the 60-foot radius of this magical light. Despite its name, this spell is not the equivalent of daylight for the purposes of creatures that are damaged or destroyed by such light. If daylight is cast on a small object that is then placed inside or under a light-proof covering, the spell's effects are blocked until the covering is removed. Daylight brought into an area of magical darkness (or vice versa) is temporarily negated, so that the otherwise prevailing light conditions exist in the overlapping areas of effect. Daylight counters or dispels any darkness spell of equal or lower level, such as darkness and blacklight.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/daylight/\">Daylight</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 3,
+        "Paladin": 3,
+        "White Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "lit",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!KMPOJa9fTMBPLSV5",
+  "flags": {}
+}

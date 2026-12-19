@@ -1,0 +1,71 @@
+{
+  "_id": "XcgvD6U2jxahMCzX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "wlE2G6JcfTLnLapk",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+  "name": "100-Kuponze Swipe",
+  "system": {
+    "actions": [
+      {
+        "_id": "NzDjX7GYX80fYU9y",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30 ft cone-shaped burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "7d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "cone"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates Ruffletuft Kupta Kapa by summoning a great axe and swinging it in an arch in front of them. All creatures caught within the area of effect take 7d6 points of non-elemental damage, a Reflex save for half damage.</p><p><strong>Learned From</strong> Ruffletuft Kupta Kapa &amp; Good King Moggle Mog XII</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 4
+      }
+    },
+    "level": 4,
+    "school": "nel",
+    "sources": [
+      {
+        "date": "2025-03-24",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/100-kuponze-swipe/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!XcgvD6U2jxahMCzX",
+  "flags": {}
+}

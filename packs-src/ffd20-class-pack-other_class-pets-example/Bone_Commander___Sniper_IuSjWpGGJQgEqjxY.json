@@ -1,0 +1,742 @@
+{
+  "_id": "IuSjWpGGJQgEqjxY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/races/creature-types/undead.png",
+  "items": [
+    {
+      "_id": "W37BhIlLHqEkSzqQ",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/races/dna.png",
+      "name": "Bone Sniper",
+      "system": {
+        "armorProf": [
+          "lgt"
+        ],
+        "changes": [
+          {
+            "_id": "4j9kkiv7",
+            "formula": "2",
+            "target": "str",
+            "type": "racial"
+          },
+          {
+            "_id": "pc63xhoy",
+            "formula": "6",
+            "target": "dex",
+            "type": "racial"
+          },
+          {
+            "_id": "mjlf6bnt",
+            "formula": "4",
+            "target": "wis",
+            "type": "racial"
+          },
+          {
+            "_id": "iyqt2u6q",
+            "formula": "-2",
+            "target": "cha",
+            "type": "racial"
+          },
+          {
+            "_id": "ze3a99ux",
+            "formula": "30",
+            "target": "landSpeed",
+            "type": "racial"
+          },
+          {
+            "_id": "1qpqk8ks",
+            "formula": "1",
+            "target": "nac",
+            "type": "racial"
+          },
+          {
+            "_id": "3vz16di6",
+            "formula": "floor((@classes.boneCommanderAbilities.level+3)/5)+floor(@classes.boneCommanderAbilities.level/5)",
+            "target": "dex",
+            "type": "base"
+          },
+          {
+            "_id": "5mx73ezo",
+            "formula": "floor((@classes.boneCommanderAbilities.level+3)/5)+floor(@classes.boneCommanderAbilities.level/5)",
+            "target": "wis",
+            "type": "base"
+          },
+          {
+            "_id": "rjj17x3p",
+            "formula": "floor(@classes.boneCommanderAbilities.level/5)",
+            "target": "str",
+            "type": "base"
+          }
+        ],
+        "creatureTypes": [
+          "undead"
+        ],
+        "description": {
+          "value": "<p>Bone Sniper</p> <h5>STARTING STATISTICS</h5> <p>Size: Medium; Speed: 30 ft.; AC: +1 natural armor; Attack: 2 claws (1d4); Ability Scores: Str 12, Dex 16, Con -, Int 10, Wis 14, Cha 8; Primary Ability Scores: Dexterity, Wisdom; Secondary Ability Score: Strength; Special Qualities: darkvision (60'), DR 5/bludgeoning, gains <a href=\"https://www.finalfantasyd20.com/classes/core-classes/archer/#aim\">Aim</a> as an archer of the same level as its hit dice - 3 (minimum of 1) and gains weapon and armor proficiencies of an archer.</p>"
+        },
+        "weaponProf": [
+          "simple",
+          "all non-exotic bows",
+          "all non-exotic crossbows"
+        ]
+      },
+      "type": "race",
+      "effects": [],
+      "_key": "!actors.items!IuSjWpGGJQgEqjxY.W37BhIlLHqEkSzqQ",
+      "flags": {}
+    },
+    {
+      "_id": "L3vUGPZhjceouUYG",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "flags": {
+        "ffd20-pf1": {
+          "legacy": {
+            "links": {
+              "classAssociations": {
+                "Lmo9Uum0AquQpgCl": 1
+              }
+            }
+          },
+          "parentClass": "Necromancer"
+        }
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Bone Commander - HD - Bone Sniper",
+      "system": {
+        "armorProf": [
+          "lgt"
+        ],
+        "bab": "med",
+        "changes": [
+          {
+            "_id": "lcnjxowa",
+            "formula": "floor(@classes.boneCommanderHd.level/3)",
+            "target": "nac",
+            "type": "base"
+          }
+        ],
+        "classSkills": {
+          "acr": true,
+          "clm": true,
+          "dis": true,
+          "int": true,
+          "kar": true,
+          "kre": true,
+          "per": true,
+          "sen": true,
+          "spl": true,
+          "ste": true,
+          "swm": true
+        },
+        "description": {
+          "value": "<p>Make sure this classes level follows the chart below for HD.</p> <p>The necromancer develops a strong connection to the mystic powers of death and learns to walk a path between the living and the dead. He begins play with a bone commander of his choice: Warrior, Rogue, Sniper, or Wizard. This bone commander is a loyal companion that accompanies the necromancer on his adventures and can communicate in common with a raspy voice. It takes a full-<wbr />round action to summon a bone commander. If the necromancer dies, his bone commander is destroyed, and the necromancer must perform a necromantic ritual that requires 8 hours of uninterrupted concentration and costs 100 gil per necromancer level in material components to summon a new bone commander.</p> <p>Table: Bone Commander Base Statistics</p> <table> <thead> <tr> <td>Class<br />Level</td> <td>HD</td> <td>BAB</td> <td>Fort</td> <td>Ref</td> <td>Will</td> <td>Skills</td> <td>Feats</td> <td>Aim Bonus</td> </tr> </thead> <tbody> <tr> <td>1st</td> <td>2</td> <td>+1</td> <td>+0</td> <td>+0</td> <td>+3</td> <td>8</td> <td>1</td> <td>1</td> </tr> <tr> <td>2nd</td> <td>3</td> <td>+2</td> <td>+1</td> <td>+1</td> <td>+3</td> <td>12</td> <td>2</td> <td>1</td> </tr> <tr> <td>3rd</td> <td>3</td> <td>+2</td> <td>+1</td> <td>+1</td> <td>+3</td> <td>12</td> <td>2</td> <td>1</td> </tr> <tr> <td>4th</td> <td>4</td> <td>+3</td> <td>+1</td> <td>+1</td> <td>+4</td> <td>16</td> <td>2</td> <td>1</td> </tr> <tr> <td>5th</td> <td>5</td> <td>+3</td> <td>+1</td> <td>+1</td> <td>+4</td> <td>20</td> <td>3</td> <td>1</td> </tr> <tr> <td>6th</td> <td>6</td> <td>+4</td> <td>+2</td> <td>+2</td> <td>+5</td> <td>24</td> <td>3</td> <td>1</td> </tr> <tr> <td>7th</td> <td>6</td> <td>+4</td> <td>+2</td> <td>+2</td> <td>+5</td> <td>24</td> <td>3</td> <td>1</td> </tr> <tr> <td>8th</td> <td>7</td> <td>+5</td> <td>+2</td> <td>+2</td> <td>+5</td> <td>28</td> <td>4</td> <td>1</td> </tr> <tr> <td>9th</td> <td>8</td> <td>+6</td> <td>+2</td> <td>+2</td> <td>+6</td> <td>32</td> <td>4</td> <td>2</td> </tr> <tr> <td>10th</td> <td>9</td> <td>+6</td> <td>+3</td> <td>+3</td> <td>+6</td> <td>36</td> <td>5</td> <td>2</td> </tr> <tr> <td>11th</td> <td>9</td> <td>+6</td> <td>+3</td> <td>+3</td> <td>+7</td> <td>36</td> <td>5</td> <td>2</td> </tr> <tr> <td>12th</td> <td>10</td> <td>+7</td> <td>+3</td> <td>+3</td> <td>+7</td> <td>40</td> <td>5</td> <td>2</td> </tr> <tr> <td>13th</td> <td>11</td> <td>+8</td> <td>+3</td> <td>+3</td> <td>+7</td> <td>44</td> <td>6</td> <td>2</td> </tr> <tr> <td>14th</td> <td>12</td> <td>+9</td> <td>+4</td> <td>+4</td> <td>+8</td> <td>48</td> <td>6</td> <td>2</td> </tr> <tr> <td>15th</td> <td>12</td> <td>+9</td> <td>+4</td> <td>+4</td> <td>+8</td> <td>48</td> <td>6</td> <td>2</td> </tr> <tr> <td>16th</td> <td>13</td> <td>+9</td> <td>+4</td> <td>+4</td> <td>+9</td> <td>52</td> <td>7</td> <td>3</td> </tr> <tr> <td>17th</td> <td>14</td> <td>+10</td> <td>+5</td> <td>+5</td> <td>+9</td> <td>56</td> <td>7</td> <td>3</td> </tr> <tr> <td>18th</td> <td>15</td> <td>+11</td> <td>+5</td> <td>+5</td> <td>+9</td> <td>60</td> <td>8</td> <td>3</td> </tr> <tr> <td>19th</td> <td>15</td> <td>+11</td> <td>+5</td> <td>+5</td> <td>+9</td> <td>60</td> <td>8</td> <td>3</td> </tr> <tr> <td>20th</td> <td>16</td> <td>+12</td> <td>+5</td> <td>+5</td> <td>+10</td> <td>64</td> <td>8</td> <td>3</td> </tr> </tbody> </table> <p>Class Level: The character's necromancer level. The necromancer's class levels stack with levels of any other classes that are entitled to a bone commander for the purpose of determining the bone commander's statistics.</p> <p> </p> <p>HD: This is the total number of eight-<wbr />sided (d8) Hit Dice the bone commander possesses, but it possesses no Constitution score. Bone commanders use their Charisma score in place of their Constitution score.</p> <p>BAB: This is the bone commander's base attack bonus. Bone commanders do not gain additional attacks using their natural weapons for a high base attack bonus.</p> <p>Fort/Ref/Will: These are the bone commander's base saving throw bonuses. A bone commander has good Will saves.</p> <p>Skills: This lists the total skill ranks for the bone commander. Bone commanders can assign skill ranks to any skill listed below. A bone commander cannot have more ranks in a skill than it has Hit Dice.</p> <p>Bone commanders can have ranks in any of the following skills:</p> <p>Acrobatics, Climb, Disguise, Intimidate, Knowledge (arcana), Knowledge (religion), Perception, Sense Motive, Spellcraft, Stealth, and Swim. In addition, at 1st level, the necromancer can choose 4 additional skills to be class skills for his bone commander.</p> <p>Feats: This is the total number of feats possessed by a bone commander. Bone commanders can select any feat that they qualify for. Bone commander feats are set once chosen.</p> <p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/archer/#aim\">Aim</a> as an archer of the same level as its hit dice - 3 (minimum of 1) and gains weapon and armor proficiencies of an archer.</p>"
+        },
+        "level": 2,
+        "links": {
+          "classAssociations": [
+            {
+              "level": 1,
+              "name": "Aim",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_archer.Item.6F17p6x2hj7pMg3B"
+            }
+          ]
+        },
+        "savingThrows": {
+          "will": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 4,
+        "subType": "racial",
+        "tag": "boneCommanderHd",
+        "weaponProf": [
+          "simple",
+          "all non-exotic bows",
+          "all non-exotic crossbows"
+        ]
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!IuSjWpGGJQgEqjxY.L3vUGPZhjceouUYG"
+    },
+    {
+      "_id": "Lmo9Uum0AquQpgCl",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Aim",
+      "system": {
+        "abilityType": "ex",
+        "associations": {
+          "classes": [
+            "Archer"
+          ]
+        },
+        "description": {
+          "value": "<p>Also at 1st level, an archer can aim at an opponent he can see as a move action. The archer then gains a +1 insight bonus on Bluff, Knowledge, Perception, Sense Motive, and Survival checks attempted against that opponent, and a +1 insight bonus on bow and crossbow attack and damage rolls against it. An archer can only maintain these bonuses against one opponent at a time; these bonuses remain in effect until either the opponent is dead or the archer aims at a new target.</p> <p>At 5th, 10th, 15th, and 20th levels, the bonuses on bow and crossbow attack rolls, damage rolls, and skill checks against an aimed target increase by 1. In addition, at each such interval, the archer is able to maintain these bonuses against an additional aimed target at the same time. The archer may discard this connection to an aimed target as a free action, allowing him to aim at another target in its place.</p> <p>At 7th level, an archer can aim at an opponent as a move or swift action.</p>"
+        },
+        "subType": "classFeat",
+        "tags": [
+          "Combat"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IuSjWpGGJQgEqjxY.Lmo9Uum0AquQpgCl",
+      "flags": {}
+    },
+    {
+      "_id": "K7SlXjoteuqQRWiA",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "flags": {
+        "ffd20-pf1": {
+          "legacy": {
+            "links": {
+              "classAssociations": {
+                "2JRsk2AOBM5XapUa": 1,
+                "5p5CaVGzWKZMiKbF": 1,
+                "88H9Ppb6VIPYlydS": 1,
+                "gqDXiYnpNnOssyQs": 1
+              }
+            }
+          },
+          "parentClass": "Necromancer"
+        }
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Bone Commander - Abilities",
+      "system": {
+        "bab": "med",
+        "changes": [
+          {
+            "_id": "lcnjxowa",
+            "formula": "floor((@classes.boneCommanderAbilities.level+3)/5)+floor(@classes.boneCommanderAbilities.level/5)",
+            "target": "nac",
+            "type": "base"
+          }
+        ],
+        "classSkills": {
+          "acr": true,
+          "clm": true,
+          "dis": true,
+          "int": true,
+          "kar": true,
+          "kre": true,
+          "per": true,
+          "sen": true,
+          "spl": true,
+          "ste": true,
+          "swm": true
+        },
+        "description": {
+          "value": "<p>Adjust skill points to negitive int to ensure correct count.</p> <p>The necromancer develops a strong connection to the mystic powers of death and learns to walk a path between the living and the dead. He begins play with a bone commander of his choice: Warrior, Rogue, Sniper, or Wizard. This bone commander is a loyal companion that accompanies the necromancer on his adventures and can communicate in common with a raspy voice. It takes a full-<wbr />round action to summon a bone commander. If the necromancer dies, his bone commander is destroyed, and the necromancer must perform a necromantic ritual that requires 8 hours of uninterrupted concentration and costs 100 gil per necromancer level in material components to summon a new bone commander.</p> <h2></h2> <h2>Table: Bone Commander Base Statistics</h2> <table> <thead> <tr> <th>Class<br />Level</th> <th>Special</th> </tr> </thead> <tbody> <tr> <td>1st</td> <td>Undead traits, armor / weapon proficiency, shared spells, link</td> </tr> <tr> <td>2nd</td> <td>&mdash;</td> </tr> <tr> <td>3rd</td> <td>Evasion</td> </tr> <tr> <td>4th</td> <td>Ability score increase</td> </tr> <tr> <td>5th</td> <td>&mdash;</td> </tr> <tr> <td>6th</td> <td>&mdash;</td> </tr> <tr> <td>7th</td> <td>&mdash;</td> </tr> <tr> <td>8th</td> <td>&mdash;</td> </tr> <tr> <td>9th</td> <td>Ability score increase</td> </tr> <tr> <td>10th</td> <td>&mdash;</td> </tr> <tr> <td>11th</td> <td>&mdash;</td> </tr> <tr> <td>12th</td> <td>&mdash;</td> </tr> <tr> <td>13th</td> <td>&mdash;</td> </tr> <tr> <td>14th</td> <td>Ability score increase</td> </tr> <tr> <td>15th</td> <td>Improved Evasion</td> </tr> <tr> <td>16th</td> <td>&mdash;</td> </tr> <tr> <td>17th</td> <td>&mdash;</td> </tr> <tr> <td>18th</td> <td>&mdash;</td> </tr> <tr> <td>19th</td> <td>&mdash;</td> </tr> <tr> <td>20th</td> <td>Ability score increase</td> </tr> </tbody> </table> <p><em>Class Level:</em> The character's necromancer level. The necromancer's class levels stack with levels of any other classes that are entitled to a bone commander for the purpose of determining the bone commander's statistics.</p> <p> </p> <p><em>HD:</em> This is the total number of eight-<wbr />sided (d8) Hit Dice the bone commander possesses, but it possesses no Constitution score. Bone commanders use their Charisma score in place of their Constitution score.</p> <p><em>BAB:</em> This is the bone commander's base attack bonus. Bone commanders do not gain additional attacks using their natural weapons for a high base attack bonus.</p> <p><em>Fort/Ref/Will:</em> These are the bone commander's base saving throw bonuses. A bone commander has good Will saves.</p> <p><em>Skills:</em> This lists the total skill ranks for the bone commander. Bone commanders can assign skill ranks to any skill listed below. A bone commander cannot have more ranks in a skill than it has Hit Dice.</p> <p>Bone commanders can have ranks in any of the following skills:</p> <p>Acrobatics, Climb, Disguise, Intimidate, Knowledge (arcana), Knowledge (religion), Perception, Sense Motive, Spellcraft, Stealth, and Swim. In addition, at 1st level, the necromancer can choose 4 additional skills to be class skills for his bone commander.</p> <p><em>Feats:</em> This is the total number of feats possessed by a bone commander. Bone commanders can select any feat that they qualify for. Bone commander feats are set once chosen.</p> <p><em>Armor Bonus: </em>The number noted here is an improvement to the bone commander's existing natural armor bonus.</p> <p><em>Primary Ability Bonus:</em> Add this bonus to the bone commander's two primary ability scores. The bone commander's primary ability scores are determined by its base form.</p> <p><em>Secondary Ability Bonus:</em> Add this bonus to the bone commander's secondary ability score. The bone commander's secondary ability score is determined by its base form.</p> <p><em>Ability Score Increase (Ex):</em> The bone commander adds +1 to any one of its ability scores.</p> <p><em>Undead Traits (Ex):</em> The bone commander has darkvision out to a range of 60 feet, has immunity to poison, sleep, disable, immobilize and stunning status effects. Immunity to any effect that requires a Fortitude save (unless the effect also works on objects or is harmless). Not at risk of death from massive damage, but is immediately destroyed when reduced to 0 hit points. Not affected by <a href=\"https://www.finalfantasyd20.com/magic/spells/r/raise/\">Raise</a> spells or abilities. Absorbs any shadow damage, and takes half again as much from holy damage.</p> <p><em>Armor/Weapon Proficiency (Ex):</em> The bone commander is proficient with weapons and armor according to the class they emulate (as noted above).</p> <p><em>Share Spells (Ex):</em> The necromancer may cast a spell with a target of \"You\" on his bone commander (as a touch range spell) instead of on himself. A necromancer may cast spells on his bone commander even if the spells normally do not affect creatures of the companion's type (undead). This ability does not allow the bone commander to share abilities that are not spells, even if they function like spells.</p> <p><em>Link (Ex):</em> A necromancer and his bone commander share a mental link allows for communication across any distance (as long as they are on the same plane). This communication is a free action, allowing the necromancer to give orders to his bone commander at any time. In addition, magic items interfere with the necromancer's connection to his bone commander. As a result, the necromancer and his bone commander share magic item slots. For example, if the necromancer is wearing a ring, his bone commander can wear no more than one ring. In case of a conflict, the items worn by the necromancer remain active, and those used by the bone commander become dormant. The bone commander must possess the appropriate appendages to utilize a magic item.</p> <p><em>Evasion (Ex):</em> If a bone commander is subjected to an attack that normally allows a Reflex save for half damage, it takes no damage if it makes a successful saving throw.</p> <p> </p> <p><em>Improved Evasion (Ex):</em> When subjected to an attack that allows a Reflex saving throw for half damage, a bone commander takes no damage if it makes a successful saving throw and only half damage if the saving throw fails.</p>"
+        },
+        "hd": 0,
+        "hp": 0,
+        "links": {
+          "classAssociations": [
+            {
+              "level": 1,
+              "name": "Undead Traits",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.eaRwpCw86TpNpbdH"
+            },
+            {
+              "level": 1,
+              "name": "Share Spells",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.OVGVkvsE3WioZHxJ"
+            },
+            {
+              "level": 1,
+              "name": "Link",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.62B9XByCHcyWDI7r"
+            },
+            {
+              "level": 3,
+              "name": "Evasion",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.Ii63TrRkKnldOngz"
+            },
+            {
+              "level": 15,
+              "name": "Improved Evasion",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.8otNz5tYdWkgFb1v"
+            },
+            {
+              "level": 4,
+              "name": "Ability score increase",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.cusbbxb74GMmMEiO"
+            },
+            {
+              "level": 1,
+              "name": "Claws",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.yFsr98OcGT7Kq2Il"
+            }
+          ]
+        },
+        "savingThrows": {
+          "will": {
+            "value": "high"
+          }
+        },
+        "subType": "racial",
+        "tag": "boneCommanderAbilities"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!IuSjWpGGJQgEqjxY.K7SlXjoteuqQRWiA"
+    },
+    {
+      "_id": "2JRsk2AOBM5XapUa",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Undead Traits",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<p>The bone commander has darkvision out to a range of 60 feet, has immunity to poison, sleep, disable, immobilize and stunning status effects. Immunity to any effect that requires a Fortitude save (unless the effect also works on objects or is harmless). Not at risk of death from massive damage, but is immediately destroyed when reduced to 0 hit points. Not affected by <a href=\"https://www.finalfantasyd20.com/magic/spells/r/raise/\">Raise</a> spells or abilities. Absorbs any shadow damage, and takes half again as much from holy damage.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IuSjWpGGJQgEqjxY.2JRsk2AOBM5XapUa",
+      "flags": {}
+    },
+    {
+      "_id": "88H9Ppb6VIPYlydS",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Share Spells",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<p>The necromancer may cast a spell with a target of \"You\" on his bone commander (as a touch range spell) instead of on himself. A necromancer may cast spells on his bone commander even if the spells normally do not affect creatures of the companion's type (undead). This ability does not allow the bone commander to share abilities that are not spells, even if they function like spells.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IuSjWpGGJQgEqjxY.88H9Ppb6VIPYlydS",
+      "flags": {}
+    },
+    {
+      "_id": "gqDXiYnpNnOssyQs",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Link",
+      "system": {
+        "abilityType": "ex",
+        "associations": {
+          "classes": [
+            "Bone Commander"
+          ]
+        },
+        "description": {
+          "value": "<p>A necromancer and his bone commander share a mental link allows for communication across any distance (as long as they are on the same plane). This communication is a free action, allowing the necromancer to give orders to his bone commander at any time. In addition, magic items interfere with the necromancer's connection to his bone commander. As a result, the necromancer and his bone commander share magic item slots. For example, if the necromancer is wearing a ring, his bone commander can wear no more than one ring. In case of a conflict, the items worn by the necromancer remain active, and those used by the bone commander become dormant. The bone commander must possess the appropriate appendages to utilize a magic item.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IuSjWpGGJQgEqjxY.gqDXiYnpNnOssyQs",
+      "flags": {}
+    },
+    {
+      "_id": "5p5CaVGzWKZMiKbF",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/creatures/claws/claw-talons-glowing-purple.webp",
+      "name": "Claws",
+      "system": {
+        "actions": [
+          {
+            "_id": "heEcIxBVpjcR9wXt",
+            "ability": {
+              "damage": "str",
+              "damageMult": 1.5
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d4",
+                  "types": [
+                    "slashing"
+                  ]
+                }
+              ]
+            },
+            "extraAttacks": {
+              "formula": {
+                "count": "2"
+              },
+              "type": "custom"
+            },
+            "img": "icons/creatures/claws/claw-talons-glowing-purple.webp",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "tag": "claws"
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!IuSjWpGGJQgEqjxY.5p5CaVGzWKZMiKbF",
+      "flags": {}
+    }
+  ],
+  "name": "Bone Commander - Sniper",
+  "prototypeToken": {
+    "actorLink": true,
+    "disposition": 1,
+    "sight": {
+      "enabled": true
+    },
+    "texture": {
+      "src": "systems/pf1/icons/races/creature-types/undead.png"
+    }
+  },
+  "system": {
+    "attributes": {
+      "quadruped": false,
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Primary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "quaternary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Quaternary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "secondary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "autoSpellLevels": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared"
+          },
+          "tertiary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          }
+        }
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "dr": {
+        "custom": "DR 5/bludgeoning"
+      },
+      "senses": {
+        "custom": "darkvision (60')"
+      }
+    }
+  },
+  "type": "character",
+  "effects": [],
+  "_key": "!actors!IuSjWpGGJQgEqjxY",
+  "flags": {}
+}

@@ -1,0 +1,41 @@
+{
+  "_id": "2fkfOqfzOoVw6oBD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/jewelry/ring-ruby.jpg",
+  "name": "Holy Ring",
+  "system": {
+    "aura": {
+      "school": "lit"
+    },
+    "cl": 4,
+    "description": {
+      "unidentified": "<p>A silvery ring with a inlay on the face.</p>",
+      "value": "<p>This ring adds +1d6 points of holy damage to melee/ranged weapon attacks, including unarmed and natural. Firearms, gunblades, bows, crossbows, and slings bestow the elemental energy upon their ammunition.</p> <p>Aura: moderate light</p> <p>CL: 4th</p> <p>Spell Needed: Light</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 4000,
+    "proficient": true,
+    "slot": "ring",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Silver ring"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!2fkfOqfzOoVw6oBD",
+  "flags": {}
+}

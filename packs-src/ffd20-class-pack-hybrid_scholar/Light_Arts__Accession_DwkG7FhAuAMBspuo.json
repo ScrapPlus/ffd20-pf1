@@ -1,0 +1,63 @@
+{
+  "_id": "DwkG7FhAuAMBspuo",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ESpqdWEkW4HH9cSb",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/ruin.png",
+  "name": "Light Arts: Accession",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "mcKwgd7wc4pbi4HD",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/ruin.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "lightArtsAccession"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Scholar"
+      ]
+    },
+    "description": {
+      "instructions": "<p>The duration will need to be manually adjusted.</p>",
+      "value": "<h3 id=\"light-arts-accession\">Light Arts: Accession (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 7th level, 3 times per day, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a>, a scholar may double the duration of her next Enhancing spell.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3",
+      "per": "day",
+      "value": 3
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!DwkG7FhAuAMBspuo",
+  "flags": {}
+}

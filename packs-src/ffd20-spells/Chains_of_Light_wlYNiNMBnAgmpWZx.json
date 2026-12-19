@@ -1,0 +1,69 @@
+{
+  "_id": "wlYNiNMBnAgmpWZx",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Chains of Light",
+  "system": {
+    "actions": [
+      {
+        "_id": "yI9Z9lku5OGAXftC",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Reflex negates",
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A creature targeted by this spell is held immobile by glowing golden chains composed of pure light. The creature is paralyzed and held in place, but may attempt a new saving throw each round to end the effect. While held by the golden chains, a creature cannot use any sort of extradimensional travel and similar spells and spell-like abilities. The spell does not affect creatures that are already in ethereal or astral form when the spell is cast.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/chains-of-light/\">Chains of Light</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Paladin": 4,
+        "White Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!wlYNiNMBnAgmpWZx",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "lit",
+        "sum"
+      ]
+    }
+  }
+}

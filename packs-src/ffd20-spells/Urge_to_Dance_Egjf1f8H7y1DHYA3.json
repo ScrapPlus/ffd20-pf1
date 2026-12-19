@@ -1,0 +1,71 @@
+{
+  "_id": "Egjf1f8H7y1DHYA3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Bwi8Z5hE1k3UOalu",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Urge to Dance",
+  "system": {
+    "actions": [
+      {
+        "_id": "eDgWZ3F50mX2BoTE",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1d4+1]] rounds(1d4+1 rounds)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will partial",
+          "type": "will"
+        },
+        "target": {
+          "value": "living creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The subject feels an undeniable urge to dance and begins doing so, complete with foot shuffling and tapping. The spell effect makes it impossible for the subject to do anything other than caper and prance in place. The effect imposes a -4 penalty to Armor Class and a -10 penalty on Reflex saves, and it negates any Armor Class bonus granted by a shield the target holds. The dancing subject provokes attacks of opportunity each round on its turn. A successful Will save reduces the duration of this effect to 1 round.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/u/urge-to-dance/\">Link to Spell on FFd20</a> This version updated on 03/30/2023</p><hr /><p>@UUID[Compendium.ffd20-pf1.ffd20-buffs_and_effects.dK9xVfYiCbRefdiS]{Urge to Dance}</p>"
+    },
+    "descriptors": [
+      "mindAffecting"
+    ],
+    "learnedAt": {
+      "class": {
+        "Illusionist": 8
+      }
+    },
+    "level": 8,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "charm"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Egjf1f8H7y1DHYA3",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "illenf"
+      ]
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "_id": "Lfcj6CPYwjgbxim2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Constrict",
+  "system": {
+    "actions": [
+      {
+        "_id": "TjnpRBAACEv9R3JE",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude negates"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth the Remora, a group of piranha-like fishes that attaches themselves to a single enemy, slowing them down. The target of this spell receives the Slow status effect. The victim suffers a -1 penalty on Attack rolls, -1 penalty on Reflex saves, moves at half movement, and can only take 1 standard action a round.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/constrict/\">Constrict</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Lfcj6CPYwjgbxim2",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "enf"
+      ]
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "_id": "4BVII7YoKDBkJe7y",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Holy Ice",
+  "system": {
+    "actions": [
+      {
+        "_id": "NA3IZzCTdugYUFo9",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "effect": "wall of ice or flying ice javelins (see text)",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Reflex negates or none (see description)",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell creates a large mass of frozen holy water that can be used for one of two effects.</p> <p>Holy Ice Wall: This functions like wall of ice (hemisphere or plane). Any creature that touches or attacks the ice wall with melee attacks takes 1 point of holy damage; extended contact with the wall (such as standing or walking on it) deals 1d6 points of holy damage. Even when the ice has been broken through, a sheet of frigid holy air remains. Any creature that steps through it (including the one who broke through the wall) takes 1d6 points of damage + 1 point per caster level (no save); half of this damage is ice damage and the other half is holy damage.</p> <p>Holy Ice Javelins: The spell creates a number of javelins of frozen holy water in your square equal to half your caster level (max of 10), which hurl themselves toward one or more targets that are no more than 10 feet away from each other. These javelins are hurled all at once, you must select all your targets before hurling them. You must succeed on ranged attack rolls (one per javelin) against normal AC to hit the target with the javelin, using your caster level + your Wisdom modifier to hit. The javelins deal 1d6 points of ice damage each, plus 1 point of holy damage per caster level (max of 15). The javelins are destroyed by this attack whether they hit or miss.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/holy-ice/\">Holy Ice</a></p>"
+    },
+    "descriptors": [
+      "Ice"
+    ],
+    "learnedAt": {
+      "class": {
+        "White Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!4BVII7YoKDBkJe7y",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "litele"
+      ]
+    }
+  }
+}

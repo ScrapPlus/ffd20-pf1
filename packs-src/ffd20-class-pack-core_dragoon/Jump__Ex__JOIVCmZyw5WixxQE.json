@@ -1,0 +1,35 @@
+{
+  "_id": "JOIVCmZyw5WixxQE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Jump (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "skill.acr",
+        "text": "+[[@classes.dragoon.level]] all Acrobatic skill checks for jumping and is treated as though he got a running start and has the Run feat, regardless of whether or not he gets a running start."
+      }
+    ],
+    "description": {
+      "value": "<h3>Jump (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 1st level, a dragoon trains for years in the ability to leap astounding and even supernatural distances. The dragoon adds his dragoon levels to all Acrobatic skill checks for jumping. A dragoon's ability to jump with his Acrobatic checks is treated as though he got a running start and has the <a href=\"https://www.d20pfsrd.com/feats/general-feats/run/\">Run</a> feat, regardless of whether or not he gets a running start. The dragoon may long jump as part of a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a> or charge action, allowing him to ignore difficult terrain for the distance he jumps. The dragoon uses his jump's Acrobatics check to resolve against all opponents CMD while long jumping or high jumping through threatened squares, but takes the +10 to DC for moving at full speed while doing so.</p><p>A dragoon's maximum jump distance is 2x his base speed, as if charging, instead of being <a href=\"https://www.d20pfsrd.com/SKILLS/acrobatics/#Jumping_and_Falling\">limited by his normal base speed</a> (30-foot land speed = 60-foot jump maximum). Starting at 3rd level and for every 3rd level thereafter, the dragoon further increases his maximum jump distance by an additional 10 feet.</p><p>Should the dragoon utilize any of his base speed for movement on his turn, subtract that distance from his maximum jump distance to determine the distance he has left to jump.</p><p>Max jump distance boost: [[floor((@classes.dragoon.level+2)/3)*10]] feet</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!JOIVCmZyw5WixxQE",
+  "flags": {}
+}

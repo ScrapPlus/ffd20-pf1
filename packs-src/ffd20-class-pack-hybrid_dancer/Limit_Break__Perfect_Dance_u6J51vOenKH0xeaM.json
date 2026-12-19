@@ -1,0 +1,57 @@
+{
+  "_id": "u6J51vOenKH0xeaM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Perfect Dance",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "ivc3rRr63xfY5YxR",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "floor((@classes.dancer.level+3)/4)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/02_General/limit_break.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the dancer to perfect her dancing moves on the battlefield. For a duration of 1 round + 1 round per four dancer levels after 1st, the dancer gains a +2 dodge bonus to AC, +2 competence bonus to Attack rolls and skill checks. These bonuses improve by +2 for every four dancer levels attained after 1st. This limit break requires only a swift action.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!u6J51vOenKH0xeaM",
+  "flags": {}
+}

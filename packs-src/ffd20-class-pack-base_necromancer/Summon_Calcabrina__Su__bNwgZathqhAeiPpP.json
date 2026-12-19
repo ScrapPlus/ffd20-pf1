@@ -1,0 +1,53 @@
+{
+  "_id": "bNwgZathqhAeiPpP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Summon Calcabrina (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "waKQUHFwJz0sbsPt",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<h3><strong>Summon Calcabrina (Su)</strong></h3><p>At 13th level, the dollmaker summons the likeness of the terrifying dolls in existance, the <a href=\"https://www.finalfantasyd20.com/bestiary/bosses/calcabrina-family/calcabrina/\">Calcabrina </a>, for 1 minute. Only 1 Calcabrina can be summoned at a time. The dollmaker can use this ability up to 3 times per day.</p><p>This ability replaces death's kiss.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/archetypes/dollmaker/#summon-calcabrina\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "3",
+      "per": "day",
+      "value": 3
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!bNwgZathqhAeiPpP",
+  "flags": {}
+}

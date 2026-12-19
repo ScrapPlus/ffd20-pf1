@@ -1,0 +1,57 @@
+{
+  "_id": "qQKz8Av2wiyaZn9V",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Legion's Blessing (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "fbZytRaenaHjUUed",
+        "activation": {
+          "type": "full"
+        },
+        "area": "all allies within 10 feet of the cleric",
+        "duration": {
+          "units": "seeText"
+        },
+        "img": "icons/svg/book.svg",
+        "measureTemplate": {
+          "size": "10",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p>At 16th level, a cleric gains the ability to confer beneficial magic to a large group of allies surrounding the cleric. As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#full-round\">full-round action</a>, the cleric may confer the effects of a single-targeted spell or song to all allies within 10 feet of the cleric. The spell or song must have a cast time of standard or less, must be harmless enhancing, and must not have a range of Personal. Using Legion's Blessing expends the MP of the spell, and an additional 3 MP without increasing the spell level. Metamagic may be added as normal. The cleric can use this ability a number of times equal to 3 + his Charisma modifier. If Legion's Blessing is used with a Song, its effects reapply at the start of every round to its initial targets as long as they are within the song's range.</p><hr><p>MP needs to be spent manually</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "3+@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!qQKz8Av2wiyaZn9V",
+  "flags": {}
+}

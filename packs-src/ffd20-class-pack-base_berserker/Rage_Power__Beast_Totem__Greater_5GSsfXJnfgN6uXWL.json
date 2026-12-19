@@ -1,0 +1,30 @@
+{
+  "_id": "5GSsfXJnfgN6uXWL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Beast Totem, Greater",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 12, Beast Totem rage power</p> <p> </p> <p>While raging, the berserker gains the pounce special ability, allowing him to make a full attack at the end of a charge. In addition, the damage from his claws increases to 1d8 (1d6 if Small) and the claws deal x 3 damage on a critical hit.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!5GSsfXJnfgN6uXWL",
+  "flags": {}
+}

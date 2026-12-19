@@ -1,0 +1,33 @@
+{
+  "_id": "jYkqaWQBpOEeAEJs",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Gadget: Pneumatic Launcher",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>This gadget looks like a large-barreled, two-handed musket with a complex firing mechanism. As a standard action, the engineer loads it with any object able to be shoved down the mouth of the barrel, which is roughly 6 inches wide. When activated as an attack action, the pneumatic launcher pushes the object out with incredible force, using compressed air stored inside a brass tank on the gadget's underside. The object can travel up to 200 feet before impacting the ground. It is an exotic weapon with a range increment of 40 feet and a critical rating of &times;2. If it hits, it deals 1d6 bludgeoning damage as well as any other effects caused by the chosen ammunition (GM's discretion). Fragile objects stuffed down the barrel&mdash;such as a glass bottle, pottery, or even bags of marbles, shards of glass, kitchen utensils&mdash;simply shatters upon being launched, spraying a 15-foot cone of jagged shards from the weapon. This effect deals 1d6 slashing damage to all in the affected area, prompting a Reflex save to halve the damage. Each tank of pressurized air holds enough charge for 10 shots. Once emptied the tanks must be recharged by operating a hand crank to pressurize the air within for a minute per shot (maximum 10). It weighs 5 pounds.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!jYkqaWQBpOEeAEJs",
+  "flags": {}
+}

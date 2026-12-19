@@ -1,0 +1,81 @@
+{
+  "_id": "V3ptpDbH8AH9vvK3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Thunder III",
+  "system": {
+    "actions": [
+      {
+        "_id": "MSCCfQyf8AMpflAb",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6 + @ablMod + min(@cl, 15)",
+              "types": [
+                "lightning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; 1d8 rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Reflex partial (object) — see description",
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/t/thunder\">Thunder</a>, except it deals 5d6 points of lightning damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +15) and inflicts the Static status effect for 1d8 rounds. A successful Reflex save prevents the status effect from taking effect.</p> <p> </p> <p>You direct a bolt of lightning at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of lightning damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +5) and inflicts the Static status effect for 1d4 rounds. A successful Reflex save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/thunder-iii/\">Thunder III</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/thunder/\">Thunder</a></p>"
+    },
+    "descriptors": [
+      "Lightning"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 3,
+        "Red Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!V3ptpDbH8AH9vvK3",
+  "flags": {}
+}

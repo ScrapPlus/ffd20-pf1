@@ -1,0 +1,36 @@
+{
+  "_id": "BZWkb4fKQgCNGdLE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "dCEfutyXA1V94wWQ",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Augment Spell",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "instructions": "<p>When taking this talent, you will need to manually change your spells. This is not automaticly handled.</p>",
+      "value": "<p>Any spell the white mage knows that has a variable that increases by caster level which has a maximum, that maximum is increased by the equivalent of one additional caster level. Thus, a white mage with this talent heals a maximum of 1d6+6 hit points with cure, and deals a maximum of 11d4 holy damage with holy.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "White Mage Talent",
+      "White Mage Talent, Advanced"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!BZWkb4fKQgCNGdLE",
+  "flags": {}
+}

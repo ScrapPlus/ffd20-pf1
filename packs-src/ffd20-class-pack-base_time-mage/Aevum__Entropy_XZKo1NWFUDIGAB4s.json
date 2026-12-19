@@ -1,0 +1,79 @@
+{
+  "_id": "XZKo1NWFUDIGAB4s",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Aevum: Entropy",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "QNqj9q3EWM3tbS0t",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min([[@classes.timeMage.level]],15))d8"
+            }
+          ]
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "footer": [
+            "This damage bypasses hardness and DR."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "melee",
+          "units": "ft",
+          "value": "100+10*[[@classes.timeMage.level]]"
+        },
+        "tag": "aevumEntropy"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>The time mage can force a target to suddenly feel the effects of aging, which damages and weakens it. He spends an aevum and makes a ranged touch attack as a standard action against any target he can see within 100 ft. + 10 ft./time mage level. If he hits the target, it takes 1d8 points of damage per class level of the time mage (to a maximum of 15d8). This damage bypasses hardness and DR.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Attack"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor([[@classes.timeMage.level]]-1/4)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!XZKo1NWFUDIGAB4s",
+  "flags": {}
+}

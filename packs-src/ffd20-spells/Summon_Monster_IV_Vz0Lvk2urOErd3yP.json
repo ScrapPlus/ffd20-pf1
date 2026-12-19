@@ -1,0 +1,57 @@
+{
+  "_id": "Vz0Lvk2urOErd3yP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Summon Monster IV",
+  "system": {
+    "actions": [
+      {
+        "_id": "MwljSoYuj8z194h3",
+        "activation": {
+          "type": "round",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "effect": "one summoned creature",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        }
+      }
+    ],
+    "description": {
+      "value": "<h2>Table: Summon Monster IV</h2> <table> <thead> <tr> <th>Creature</th> <th>Subtype(s)</th> </tr> </thead> <tbody> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/summoned-creatures/summoned-creature-bennu/\">Bennu*</a></td> <td>(Avian, Fire, [holy/shadow])</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/summoned-creatures/summoned-creature-black-shark/\">Black Shark*</a></td> <td>(Aquatic [holy/shadow])</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/summoned-creatures/summoned-creature-black-widow/\">Black Widow*</a></td> <td>[(holy/shadow)]</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/outsiders/hedgehog-pie-family/boundfat/\">Boundfat</a></td> <td>(Daemon, Evil, Extraplanar)</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/outsiders/elemental-family/\">Elemental (Medium)</a></td> <td>(Elemental, Extraplanar)</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/summoned-creatures/summoned-creature-desertpede/\">Desertpede*</a></td> <td>[(holy/shadow)]</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/outsiders/imp-family/garchimacera/\">Garchimacera</a></td> <td>(Devil, Evil, Extraplanar, Lawful)</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/summoned-creatures/summoned-creature-murussu/\">Murussu*</a></td> <td>[(holy/shadow)]</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/summoned-creatures/summoned-creature-sabertusk/\">Sabertusk*</a></td> <td>[(holy/shadow)]</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/summoned-creatures/summoned-creature-stunner/\">Stunner*</a></td> <td>[(holy/shadow)]</td> </tr> </tbody> </table> <p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-monster-i/\">Summon Monster I</a>, except that you can summon one creature from the 4th-level list with a CR rating of 4 or lower, 1d3 creatures of the same kind from the <a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-monster-iii\">3rd-level list</a>, or 1d4+1 creatures of the same kind from the <a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-monster-ii\">2nd-level</a> or lower lists.</p> <p><a title=\"Summon Monster IV\" href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-monster-iv/\" target=\"_blank\">Summon Monster IV</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Vz0Lvk2urOErd3yP",
+  "flags": {}
+}

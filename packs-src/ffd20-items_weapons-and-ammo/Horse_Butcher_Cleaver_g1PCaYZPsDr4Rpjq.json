@@ -1,0 +1,84 @@
+{
+  "_id": "g1PCaYZPsDr4Rpjq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/tools/cooking/knife-cleaver-steel-grey.webp",
+  "name": "Horse Butcher Cleaver",
+  "system": {
+    "actions": [
+      {
+        "_id": "c18lIKq6Y8LU4dMu",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 1.5
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 12, @size)",
+              "types": [
+                "bludgeoning",
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/tools/cooking/knife-cleaver-steel-grey.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>An over-sized meat cleaver that requires two hands to wield. Made of a thick round wooden handle and a wrought iron blade, this weapon is more about the weight you put into it than the single edge blade itself; which is more like an axe blade than an actual sword blade. Most of the strikes used with this weapon are broad and many are delivered overhead. Cleave attempts made with this weapon gain a +2 to damage rolls.</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 20,
+    "proficient": true,
+    "properties": {
+      "snd": true
+    },
+    "showInQuickbar": false,
+    "subType": "chef",
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "2h",
+    "weight": {
+      "value": 20
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!g1PCaYZPsDr4Rpjq",
+  "flags": {}
+}

@@ -1,0 +1,75 @@
+{
+  "_id": "jCIn9isMPDuSerg8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/potions/unique-4.jpg",
+  "name": "Mega Potion",
+  "system": {
+    "actions": [
+      {
+        "_id": "n8OU7DOn9VoAjd9w",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/items/potions/unique-4.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 13,
+    "description": {
+      "unidentified": "<p>A wide bottle of green-colored energy drink</p>",
+      "value": "<p>Price 4,550 gil; Slot -; CL 13th; Weight 0.1 lb; Aura strong healing</p> <h5>DESCRIPTION</h5> <p>A wide bottle of green-colored energy drink infused with magical powers, able to close wounds and heal deathly injuries.</p> <h5>EFFECTS</h5> <p>Once imbibed, the user restores to full hit points.</p> <h5>CONSTRUCTION REQUIREMENTS</h5> <p>Cost 2,275 gil; Feats <a href=\"https://www.finalfantasyd20.com/feats/item-creation-feats/craft-alchemical-item/\">Craft Alchemical Item</a>; Spells <a href=\"https://www.finalfantasyd20.com/magic/spells/f/full-cure/\">Full-Cure</a></p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 4550,
+    "subType": "alchIngested",
+    "unidentified": {
+      "name": "Strange Potion"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!jCIn9isMPDuSerg8",
+  "flags": {}
+}

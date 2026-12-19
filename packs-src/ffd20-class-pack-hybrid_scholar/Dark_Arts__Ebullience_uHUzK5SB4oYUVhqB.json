@@ -1,0 +1,62 @@
+{
+  "_id": "uHUzK5SB4oYUVhqB",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ESpqdWEkW4HH9cSb",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/ruin_ii.png",
+  "name": "Dark Arts: Ebullience",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "OqjrfRtd2Npz7pDV",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/ruin_ii.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "darkArtsEbullience"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Scholar"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"dark-arts-ebullience\">Dark Arts: Ebullience (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 15th level, 3 times per day, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a>, a scholar may maximize her next dark or elemental spell.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3",
+      "per": "day",
+      "value": 3
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!uHUzK5SB4oYUVhqB",
+  "flags": {}
+}

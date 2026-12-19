@@ -1,0 +1,75 @@
+{
+  "_id": "oXKn4gfH63kU1xtO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Stormbolts",
+  "system": {
+    "actions": [
+      {
+        "_id": "3Nm1zGERnqBkA5Xy",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30-ft.-radius spread, centered on you",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d6",
+              "types": [
+                "lightning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Fortitude half — see description",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>When you cast this spell, lightning spills forth from your body in all directions. The bolts do not harm natural vegetation or creatures in the area you wish to exclude from damage. Any other creatures within the area take 1d6 points of lightning damage per caster level (maximum 15d6), inflicted with the Static status effect, and are stunned for 1 round. A successful Saving Throw halves the damage and negates the stun and status effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/stormbolts/\">Stormbolts</a></p>"
+    },
+    "descriptors": [
+      "Lightning"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 8,
+        "Geomancer": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!oXKn4gfH63kU1xtO",
+  "flags": {}
+}

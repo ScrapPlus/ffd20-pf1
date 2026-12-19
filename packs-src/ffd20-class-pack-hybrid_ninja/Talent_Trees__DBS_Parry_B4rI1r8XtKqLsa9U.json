@@ -1,0 +1,30 @@
+{
+  "_id": "B4rI1r8XtKqLsa9U",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "U2ESDuYHoLHpvXAk",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Talent Trees: DBS Parry",
+  "system": {
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "description": {
+      "value": "<p>Parry: At a cost of 20 stamina points, as an immediate action, the nightblade can negate a melee attack by rolling an opposed attack roll, DC = the opponent's attack roll. He must have a melee weapon in hand, and he must be aware of his foe and not flat-footed.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!B4rI1r8XtKqLsa9U",
+  "flags": {}
+}

@@ -1,0 +1,67 @@
+{
+  "_id": "6DZK1PHIk1xja2c1",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Second Wind",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "nVkg2Rwk5HM2ztMT",
+        "actionType": "heal",
+        "activation": {
+          "type": "swift"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "max(@abilities.con.value,floor(@attributes.hp.max/4))",
+              "types": [
+                "HP"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This Limit Break allows a character to regain a number of hit points equal to their Constitution score or 1/4th of their total health rounded down, whichever is higher. This limit break requires only a swift action.</p><hr><p>Limit Breaks are special abilities unique to FFd20 that all base and prestige classes get at 1st level. To activate a limit break, most require a standard action (though some limit breaks allow swift actions to be used) and you can only activate a limit break while your health (or the health of your animal companion, automaton, bone commander, etc. that is within 50 feet of you, must also be alive) is 50% or less. All limit breaks are considered supernatural (Su) abilities unless stated otherwise. In addition, you cannot activate a limit break while you have another one activated or is in effect (like some that have durations).</p><hr><p>At 1st level, you get 1 limit break usage per day, and every four character levels thereafter, you gain an additional limit break usage.</p><p>Limitbreak uses: [[floor((@attributes.hd.total+3)/4)]]</p><hr><h3>Instructions for setup</h3><p>Remove duplicates of this limitbreak</p><p>Add all other Limitbreaks under this one in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!6DZK1PHIk1xja2c1",
+  "flags": {}
+}

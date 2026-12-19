@@ -1,0 +1,33 @@
+{
+  "_id": "buRxtZyi9TlyuStg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gunbreaker Talents: Offensive Verbiage",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites: Threat Control gunbreaker talent or Antagonize feat</p> <p>This talent allows the gunbreaker to make all around him feel anger towards him. When using the Antagonize feat, use the same check against all enemies within a 30-ft.-radius of the gunbreaker.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunbreaker Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!buRxtZyi9TlyuStg",
+  "flags": {}
+}

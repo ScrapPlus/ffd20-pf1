@@ -1,0 +1,54 @@
+{
+  "_id": "osmx7vXODcYBXDZB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Mirage Dive (Ex)",
+  "system": {
+    "actions": [
+      {
+        "_id": "x3wqF3GLn6hdQ4Ll",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "@classes.dragoon.level"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "changeFlags": {
+      "mediumArmorFullSpeed": true
+    },
+    "description": {
+      "value": "<h3>Mirage Dive (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 13th level, by spending 1 point of dragon blood as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, the azure dragoon conjures a mirage of himself in an open square within 30 feet, which may persist for a number of rounds equal to the azure dragoon's level. Upon commanding the image with a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a>, it may perform a high jump to dive attack or a long jump charge to strike an eligible target from its location. If a high jump was chosen, reduce the Acrobatics skill check DC multiplier to 1 for that high jump. Because this image is effectively incorporeal, it is not affected by environmental limitations (low ceilings, walls, etc), but the azure dragoon must still have vision of the target. Any abilities that augment a dive attack are not applicable to the mirage. The azure dragoon may only have one mirage active at a time, with it dissipating after its attack is resolved.</p><p>This ability replaces multi-jump.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#armor-training\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p><hr><p>Programming note</p><p></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!osmx7vXODcYBXDZB",
+  "flags": {}
+}

@@ -1,0 +1,44 @@
+{
+  "_id": "zOmHxKfCgWQNUmyb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Hume Trait - Cetra Skilled",
+  "system": {
+    "changes": [
+      {
+        "_id": "6TlQPh9P",
+        "formula": "2",
+        "target": "skill.kar",
+        "type": "racial"
+      },
+      {
+        "_id": "hXbFRySR",
+        "formula": "2",
+        "target": "skill.kpl",
+        "type": "racial"
+      }
+    ],
+    "classSkills": {
+      "kar": true,
+      "kpl": true
+    },
+    "description": {
+      "value": "<p>Replacing the skilled trait from the base heritage, please remember that any trait that replace skilled would replace this, or is unable to be swapped.</p><h2>Cetra Skilled:</h2><p>Cetras gain a +2 racial bonus on Knowledge (Arcana and Planes) skill checks and these two Knowledge skills are class skills. In addition, they gain a bonus language of their choice.</p><hr><p>Pick bonus language under Details.</p>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Hume"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!zOmHxKfCgWQNUmyb",
+  "flags": {}
+}

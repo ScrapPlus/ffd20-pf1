@@ -1,0 +1,33 @@
+{
+  "_id": "v6pPrsLvK0FU9rcT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Technique: Mathematical Shooting",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>As a full round action, the engineer can make a single ranged attack adding his Intelligence modifier to the attack roll. He also adds his Intelligence modifier as a precision bonus to the damage roll.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!v6pPrsLvK0FU9rcT",
+  "flags": {}
+}

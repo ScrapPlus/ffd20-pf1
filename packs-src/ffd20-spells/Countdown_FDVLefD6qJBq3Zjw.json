@@ -1,0 +1,71 @@
+{
+  "_id": "FDVLefD6qJBq3Zjw",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Countdown",
+  "system": {
+    "actions": [
+      {
+        "_id": "tceFtixz1HfTdZCM",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "2d4 rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Similar to the condemn spell, the target can be of any alignment. The victim of this spell has 2d4 rounds to be cured before he falls to 0 hit points. The subject falls unconscious once the spell has ended, and may be revived when healed.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/countdown/\">Countdown</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 7,
+        "Necromancer": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "Death"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!FDVLefD6qJBq3Zjw",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "_id": "RWoc0sAkfem80kof",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Diaga",
+  "system": {
+    "actions": [
+      {
+        "_id": "buCI6mCZg8ON3Pho",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature/two levels (maximum of 5)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/d/dia-iii/\">Dia III</a>, except it affects one creature per two levels (maximum of 5) within 30 feet of each other.</p> <p> </p> <p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/d/dia/\">dia</a>, except the penalty increases to -6.</p> <p> </p> <p>A bright light shines in the target's eyes, momentarily distracting him. The target affected by this spell suffers a -2 penalty on Attack rolls and Skill checks.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/diaga/\">Diaga</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dia-iii/\">Dia III</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dia/\">Dia</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!RWoc0sAkfem80kof",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "lit"
+      ]
+    }
+  }
+}

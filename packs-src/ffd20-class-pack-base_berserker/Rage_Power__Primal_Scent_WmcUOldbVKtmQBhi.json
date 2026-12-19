@@ -1,0 +1,30 @@
+{
+  "_id": "WmcUOldbVKtmQBhi",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Primal Scent",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 8, Scent ability</p> <p> </p> <p>When using scent, the berserker adds half his berserker level on Survival checks made to track by scent and on Perception checks to pinpoint the location of creatures he cannot see. If he pinpoints the location of a creature that has total concealment, he treats it as having concealment.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!WmcUOldbVKtmQBhi",
+  "flags": {}
+}

@@ -1,0 +1,42 @@
+{
+  "_id": "LMWzsmetqW5nT95q",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Magitek Jockey",
+  "system": {
+    "changes": [
+      {
+        "_id": "xsNTWZlg",
+        "formula": "1",
+        "target": "skill.drive",
+        "type": "trait"
+      },
+      {
+        "_id": "wfU53D9b",
+        "formula": "1",
+        "target": "skill.pilot",
+        "type": "trait"
+      }
+    ],
+    "classSkills": {
+      "drive": true,
+      "pilot": true
+    },
+    "description": {
+      "value": "<p>Since you were young, you've always been fascinated with driving and piloting a magitek.</p><h1>BENEFIT</h1><p>You gain a +1 trait bonus on Drive and Pilot skills checks and they are always a class skill for you.</p><hr><p><a href=\"https://www.finalfantasyd20.com/traits/regional-traits/magitek-jockey/\">Link to Trait on FFd20</a> This version updated on 09/12/2023</p>"
+    },
+    "subType": "trait",
+    "traitType": "region",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!LMWzsmetqW5nT95q",
+  "flags": {}
+}

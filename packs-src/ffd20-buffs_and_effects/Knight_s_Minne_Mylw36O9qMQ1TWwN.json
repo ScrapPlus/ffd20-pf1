@@ -1,0 +1,31 @@
+{
+  "_id": "Mylw36O9qMQ1TWwN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Bard-Song-Buff.png",
+  "name": "Knight's Minne",
+  "system": {
+    "changes": [
+      {
+        "_id": "7bc2sqqz",
+        "formula": "min(6,max(2,(2 * [[@item.level]])))",
+        "target": "ac",
+        "type": "deflection"
+      }
+    ],
+    "description": {
+      "value": "<p>You play the song of the knight, enhancing nearby allies Armor Class to deflect attacks better. Each round this song is in effect, the targets gain a +2/4/6 deflection bonus to Armor Class.</p><hr><p>Set the level of this buff to the version of the spell used.</p><p>@UUID[Compendium.ffd20-pf1.ffd20-spells.RTNg4I3QQakdsJPV]{Knight's Minne}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-spells.y431dScuJeTCaWE3]{Knight's Minne II}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-spells.6SBU8c4XVa45sOh7]{Knight's Minne III}</p>"
+    },
+    "level": null,
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!Mylw36O9qMQ1TWwN",
+  "flags": {}
+}

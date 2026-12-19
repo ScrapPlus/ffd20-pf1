@@ -1,0 +1,65 @@
+{
+  "_id": "YAzHBOXbGohZqV5L",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Distressing Tone",
+  "system": {
+    "actions": [
+      {
+        "_id": "b1j9waR51RYzSFFZ",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30 ft radius",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "all creatures within 30 feet"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You create a powerful tone that vibrates living flesh. Targets must save or gain the sickened condition. Creatures that are immune to critical hits are immune to this song.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/distressing-tone/\">Distressing Tone</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!YAzHBOXbGohZqV5L",
+  "flags": {}
+}

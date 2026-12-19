@@ -1,0 +1,57 @@
+{
+  "_id": "371FiXRWLg0hTquw",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Gunnery Talent: Gun Kata (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "VdlPm0eeOY8xfuSg",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "melee",
+        "text": "She threatens the area around her as she normally would when wielding a melee weapon. Additionally, whenever she makes a successful melee attack with an unarmed strike or firearm against a creature, she can, as a swift action make a ranged attack with a -2 penalty against the same creature with her firearm; this attack does not provoke an attack of opportunity due to firing in melee."
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gunner/gunnery-talents/\">Link to Ability on FFd20</a> This version updated on 02/11/2024</p><hr><p>Gun Kata (Ex)</p><p>—</p><p>While wielding a firearm, the gunner can still make both unarmed strikes with the hands used to wield it or with the firearm itself as an improvised weapon (She is considered proficient with both, taking no attacks of opportunity nor penalties to the attack roll); if she does, she gains any enhancement bonuses to attack or damage rolls her firearm possesses (this bonus cannot exceed +5). She threatens the area around her as she normally would when wielding a melee weapon. Additionally, whenever she makes a successful melee attack with an unarmed strike or firearm against a creature, she can, as a swift action make a ranged attack with a -2 penalty against the same creature with her firearm; this attack does not provoke an attack of opportunity due to firing in melee.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Gunnery Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!371FiXRWLg0hTquw",
+  "flags": {}
+}

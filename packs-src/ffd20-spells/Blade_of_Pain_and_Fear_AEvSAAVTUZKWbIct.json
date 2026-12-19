@@ -1,0 +1,55 @@
+{
+  "_id": "AEvSAAVTUZKWbIct",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Blade of Pain and Fear",
+  "system": {
+    "actions": [
+      {
+        "_id": "dqH9pMghqDQACewo",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds (D)"
+        },
+        "effect": "swordlike column of gnashing teeth",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will partial",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A three-foot-long column of disembodied gnashing teeth springs forth from your hand. For the duration of the spell, you can make melee touch attacks that deal 1d6 points of shadow damage +1 point per two caster levels (maximum +10). Your Strength modifier does not apply to the damage. A creature that you successfully deal damage to must also make a Will saving throw or become frightened for 1d4 rounds.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blade-of-pain-and-fear/\">Blade of Pain and Fear </a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "drk",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!AEvSAAVTUZKWbIct",
+  "flags": {}
+}

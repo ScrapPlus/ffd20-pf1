@@ -1,0 +1,30 @@
+{
+  "_id": "yrnkQwrqUzUDXyF9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Damage Reduction",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>At 7th level, a berserker gains damage reduction 1/-. At 10th level and every three berserker levels thereafter, this damage reduction increases by 1. This damage reduction is doubled against nonlethal damage.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!yrnkQwrqUzUDXyF9",
+  "flags": {}
+}

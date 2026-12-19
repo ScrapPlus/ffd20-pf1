@@ -1,0 +1,48 @@
+{
+  "_id": "9OIJZHVtGqCvTGki",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/gems/materia-purple.PNG",
+  "name": "MP Materia",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "ezhgcn0g",
+        "formula": "0",
+        "target": "mmp",
+        "type": "untyped"
+      }
+    ],
+    "cl": 12,
+    "description": {
+      "value": "<p>Type independent; Rarity rare<br />Price (Materia Level) 30,000 gil (L1); 50,000 gil (L2); 80,000 gil (L3)<br />Attachable Slot any<br />Aura moderate enhancing; Caster Level 12th<br />Activation &mdash;</p> <p>When affixed to a piece of worn equipment or weapon, this materia provides the user with additional magic points.</p> <h5>BONUS</h5> <ul> <li>Level 1: This grants the user 5 additional maximum magic points.</li> <li>Level 2: This grants the user 10 additional maximum magic points.</li> <li>Level 3: This grants the user 15 additional maximum magic points.</li> </ul>"
+    },
+    "equipmentSubtype": "",
+    "hp": {
+      "base": 10
+    },
+    "price": 15000,
+    "proficient": true,
+    "slot": "any",
+    "subType": "materia",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!9OIJZHVtGqCvTGki",
+  "flags": {
+    "ffd20-pf1": {
+      "materia": true,
+      "materiaSlot": "any"
+    }
+  }
+}

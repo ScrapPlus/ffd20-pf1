@@ -1,0 +1,63 @@
+{
+  "_id": "6SbphUqG6eIJOAAt",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Aisha-Ni",
+  "system": {
+    "actions": [
+      {
+        "_id": "wZpR3tFlbWR5ENyG",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "msak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>@Compendium[ffd20-pf1.buffs-and-effects.CzLKEzDIJxr9oGCt]{Aisha}</p> <p>You pinpoint parts of a target's body and break down the energies of the target, making a melee touch attack. If successful, you cause them to suffer a -8 penalty on attack and damage rolls for 1 round per ninja level.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Ninja": 6
+      }
+    },
+    "level": 6,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/aisha-ni/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!6SbphUqG6eIJOAAt",
+  "flags": {}
+}

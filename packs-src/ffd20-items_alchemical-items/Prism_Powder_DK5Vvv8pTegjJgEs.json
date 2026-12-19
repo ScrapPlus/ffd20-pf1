@@ -1,0 +1,82 @@
+{
+  "_id": "DK5Vvv8pTegjJgEs",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/materials/powder-red-green-yellow.webp",
+  "name": "Prism Powder",
+  "system": {
+    "actions": [
+      {
+        "_id": "4zqbN7YdKqatfSzs",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/materials/powder-red-green-yellow.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Grants Vanish for [[1d6]] rounds."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 7,
+    "description": {
+      "unidentified": "<p>powder of many colours</p>",
+      "value": "<p>Grants Vanish for 1d6 rounds.</p>\n<p>Aura: moderate enhancing</p>\n<p>CL: 7th</p>\n<p>Spell Needed: Vanish</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1400,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Multi-colour powder"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!DK5Vvv8pTegjJgEs",
+  "flags": {}
+}

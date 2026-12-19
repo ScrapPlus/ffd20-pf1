@@ -1,0 +1,72 @@
+{
+  "_id": "ZHVr8GRwz17suWNV",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NeslaF9QYbYUbkeY",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/trick_attack.png",
+  "name": "Sneak Attack Damage",
+  "system": {
+    "actions": [
+      {
+        "_id": "hTRrr3UoGgBFmokr",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(1+(floor(((@classes.ninja.level) - 1) / 3)))d6",
+              "types": [
+                "precision",
+                "Match weapon type"
+              ]
+            }
+          ]
+        },
+        "name": "Attack"
+      },
+      {
+        "_id": "J5HfEwe9mTTYzfUi",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(1+(floor(((@classes.ninja.level) - 1) / 3))+1+(floor((@classes.ninja.level-1) / 4)))d6",
+              "types": [
+                "precision",
+                "Match weapon type"
+              ]
+            }
+          ]
+        },
+        "name": "Shroud in Darkness"
+      }
+    ],
+    "description": {
+      "value": "<h3 id=\"sneak-attack\">Sneak Attack (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>If a ninja can catch an opponent when they are unable to defend themselves effectively from her attack, she can strike a vital spot for extra damage.</p><p>The ninja’s attacks deal extra <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#precision-damage\">precision damage</a> anytime her target would be denied a Dexterity bonus to AC (whether the target actually has a Dexterity bonus or not), or when the ninja flanks her target. This extra damage is 1d6 at 1st level, and increases by 1d6 every three ninja levels thereafter. If she gains the sneak attack ability from another source, the bonuses stack. Ranged attacks can count as sneak attacks only if the target is within 30 feet.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-12",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/#sneak-attack"
+      }
+    ],
+    "subType": "ability"
+  },
+  "type": "attack",
+  "effects": [],
+  "_key": "!items!ZHVr8GRwz17suWNV",
+  "flags": {}
+}

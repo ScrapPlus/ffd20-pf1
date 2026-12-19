@@ -1,0 +1,58 @@
+{
+  "_id": "MqNAo6VDSnnnkHGp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Time to Act",
+  "system": {
+    "actions": [
+      {
+        "_id": "gPGtf8Qxrx4F3W3O",
+        "activation": {
+          "type": "round",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Time to act gives you the time to perform a single skill check. The skill check must be an actual action, you must have at least one rank in the skill; all necessary equipment must be on your person and ready to use. Skill checks that require extensive time (over 1 minute) or bulk materials cannot be used with this spell. The skill check cannot be a reaction to outside actions or the actions of others. During the action, you cannot move from your current position but you can perform any other physical aspects of the skill use. You cannot make use of any spell, supernatural or even extraordinary ability-related skill check. To others you seem to blur and then the action is complete.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/time-to-act/\">Time to Act</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!MqNAo6VDSnnnkHGp",
+  "flags": {}
+}

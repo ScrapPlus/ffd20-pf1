@@ -1,0 +1,67 @@
+{
+  "_id": "GFbRsQzszv1fxz8U",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-musical.svg",
+  "name": "Music of the Spheres",
+  "system": {
+    "actions": [
+      {
+        "_id": "zb6ERgID1GPCPn5p",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "20-ft.-radius spherical emanation, centered on you",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "20-ft.-radius spherical emanation"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>With this song, one can amplify the underlying music of the spheres in the song's area of effect to infuse yourself and all creatures within 20 feet of you, friend and foe alike. All creatures that begin their turn within the area of this song's effect gain fast healing 5, resistance 10 to all elemental types, and a +3 sacred bonus on all saving throws against poison and disease. Any creature that enters the area of effect does not gain the benefits of the music of the spheres until it begins its turn in that area.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/music-of-the-spheres/\">Music of the Spheres</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!GFbRsQzszv1fxz8U",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "heal",
+        "enh"
+      ]
+    }
+  }
+}

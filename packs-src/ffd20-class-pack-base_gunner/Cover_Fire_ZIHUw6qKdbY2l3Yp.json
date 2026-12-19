@@ -1,0 +1,59 @@
+{
+  "_id": "ZIHUw6qKdbY2l3Yp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/12_MCH/spread_shot.png",
+  "name": "Cover Fire",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "PLKBCeJk0eja5gUz",
+        "activation": {
+          "type": "nonaction"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/12_MCH/spread_shot.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>Beginning at 3rd level, the gunner knows not only how to directly engage his enemies, but also how to protect his allies. As an attack action, he may choose to fire a ranged weapon at an opponent within 30 feet to distract that opponent rather than to deal damage. The gunner makes an attack roll against the space a target occupies (AC 10). If successful, the targeted enemy must make a Reflex save (DC 10 + half of the gunner's level + his Dexterity modifier), or be staggered for one round. The gunner still expends ammunition as normal for this attack. If the attack roll would indicate a critical threat and the result would hit the opponent's AC, roll to confirm: if the critical hit is confirmed against the opponent's AC, the attack does normal damage as well. A gunner cannot use cover fire if his opponent or the square he targets would be subject to a miss chance (such as from a concealed target).</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ZIHUw6qKdbY2l3Yp",
+  "flags": {}
+}

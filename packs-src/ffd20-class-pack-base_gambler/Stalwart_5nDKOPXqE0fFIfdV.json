@@ -1,0 +1,40 @@
+{
+  "_id": "5nDKOPXqE0fFIfdV",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Stalwart",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "fort",
+        "text": "If he makes a Fortitude or Will saving throw against an attack that has a reduced effect on a successful save, he instead avoids the effect entirely."
+      },
+      {
+        "target": "will",
+        "text": "If he makes a Fortitude or Will saving throw against an attack that has a reduced effect on a successful save, he instead avoids the effect entirely."
+      }
+    ],
+    "description": {
+      "value": "<p>At 11th level, this ability grants the gambler the ability to alter the likelihood of secondary effects interacting with him. If he makes a Fortitude or Will saving throw against an attack that has a reduced effect on a successful save, he instead avoids the effect entirely. This ability can only be used if the gambler is wearing light armor or no armor. A helpless gambler does not gain the benefit of the stalwart ability.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/#stalwart\">Stalwart</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!5nDKOPXqE0fFIfdV",
+  "flags": {}
+}

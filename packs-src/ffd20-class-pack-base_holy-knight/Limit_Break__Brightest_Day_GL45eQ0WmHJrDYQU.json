@@ -1,0 +1,77 @@
+{
+  "_id": "GL45eQ0WmHJrDYQU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Brightest Day",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "nVkg2Rwk5HM2ztMT",
+        "actionType": "save",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.holyKnight.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "This dispels any concealment granted to any enemies within the area of effect and causes them to be afflicted with the Blind status effect for the duration of the limit break"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "dc": "10+floor(@classes.holyKnight.level/2)+@attributes.cha.mod",
+          "description": "Fortitude save to negate this effect",
+          "type": "fort"
+        },
+        "target": {
+          "value": "Holy knight and her allies within 30 feet"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Holy Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break causes a bright light to erupt around the holy knight and her allies within 30 feet for a duration of 1 round + 1 round per four holy knight levels after 1st. This dispels any concealment granted to any enemies within the area of effect and causes them to be afflicted with the Blind status effect for the duration of the limit break, a Fortitude save (DC 10 + half of the holy knight's level + her Charisma modifier) to negate this effect.</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!GL45eQ0WmHJrDYQU",
+  "flags": {}
+}

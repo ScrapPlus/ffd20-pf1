@@ -1,0 +1,39 @@
+{
+  "_id": "aEukkV7RomqmMudi",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Secure Weaponry",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "ref",
+        "text": "If the effect is a spell, spell-like ability, or supernatural ability which doesn't grant the warrior or his weapon a saving throw, the warrior gains a Reflex save to negate the effect, calculating the DC as if the effect did allow a save."
+      },
+      {
+        "target": "cmd",
+        "text": "if the effect is an extraordinary or non-magical ability that doesn't require the opponent to succeed at a check against the warrior's CMD (such as the fencer's precise strike ability) then the opponent must succeed at a combat maneuver check against the warrior as if attempting a disarm, steal, or sunder combat maneuver, as appropriate for the effect, or the effect is negated."
+      }
+    ],
+    "description": {
+      "value": "<h3>Secure Weaponry (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 8th level, a warrior defensively counters when an opponent uses an effect which would harm his held weapon or cause him to drop it. If the effect is a spell, spell-like ability, or supernatural ability which doesn't grant the warrior or his weapon a saving throw, the warrior gains a Reflex save to negate the effect, calculating the DC as if the effect did allow a save. Otherwise, if the effect is an extraordinary or non-magical ability that doesn't require the opponent to succeed at a check against the warrior's CMD (such as the fencer's precise strike ability) then the opponent must succeed at a combat maneuver check against the warrior as if attempting a disarm, steal, or sunder combat maneuver, as appropriate for the effect, or the effect is negated.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/#secure-weaponry\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!aEukkV7RomqmMudi",
+  "flags": {}
+}

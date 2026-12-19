@@ -1,0 +1,33 @@
+{
+  "_id": "JBh05x8lKVJeA7Tr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Augmentations: Spiked Automaton",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite(s): Engineer 4</p> <p>The engineer covers his Automaton in long wicked spikes. Each time an opponent hits the Automaton with a natural weapon, unarmed strike, or makes a grapple check, the opponent takes 1d4 points of damage plus the Automaton's strength modifier. In addition, the Automaton's slam attack deals an additional +2 damage and deals piercing in addition to bludgeoning damage.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!JBh05x8lKVJeA7Tr",
+  "flags": {}
+}

@@ -1,0 +1,104 @@
+{
+  "_id": "hDLeSHpg6HdT3Q4G",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/misc/ClassPrototype.png",
+  "name": "Mount - Class Abilities",
+  "system": {
+    "bab": "",
+    "changes": [
+      {
+        "_id": "wfdjsdp6",
+        "formula": "floor(@classes.mountClassAbilities.level/3)*2",
+        "target": "nac",
+        "type": "untyped"
+      },
+      {
+        "_id": "zo8oaibq",
+        "formula": "floor(@classes.mountClassAbilities.level/3)",
+        "target": "str",
+        "type": "untyped"
+      },
+      {
+        "_id": "o6epwu3d",
+        "formula": "floor(@classes.mountClassAbilities.level/3)",
+        "target": "dex",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>This should be the level of the Chocobo Knight</p> <p>A chocobo knight gains the service of a loyal and trusty yellow chocobo to carry him into battle. This chocobo functions as a beastmaster's animal companion, using the chocobo knight's level as his effective beastmaster level. A chocobo knight's mount does not gain the shared saves special ability. If a chocobo knight enhances his chocobo mount with <a href=\"https://www.finalfantasyd20.com/equipment/chocobo-food/\">chocobo food</a>, all permanent food buffs carry over in advancements. But if the chocobo knight's chocobo mount dies, all permanent food buffs are lost if he summons a new one.<br />Unlike normal chocobos of its kind, a chocobo's Hit Dice, abilities, skills, and feats advance as the chocobo knight advances in level. If a character receives a companion from more than one source, his effective chocobo knight levels stack for the purposes of determining the statistics and abilities of the companion.</p> <h2>Table: Chocobo Mount Base Statistics</h2> <table> <thead> <tr> <th>Class Level</th> <th>Natural Armor Bonus</th> <th>Str/Dex Bonus</th> <th>Bonus Tricks</th> <th>Special</th> </tr> </thead> <tbody> <tr> <td>1st</td> <td>+0</td> <td>+0</td> <td>1</td> <td>Link, Endurance</td> </tr> <tr> <td>2nd</td> <td>+0</td> <td>+0</td> <td>1</td> <td>&mdash;</td> </tr> <tr> <td>3rd</td> <td>+2</td> <td>+1</td> <td>2</td> <td>Evasion</td> </tr> <tr> <td>4th</td> <td>+2</td> <td>+1</td> <td>2</td> <td>&mdash;</td> </tr> <tr> <td>5th</td> <td>+2</td> <td>+1</td> <td>2</td> <td>Ability score increase</td> </tr> <tr> <td>6th</td> <td>+4</td> <td>+2</td> <td>3</td> <td>Devotion</td> </tr> <tr> <td>7th</td> <td>+4</td> <td>+2</td> <td>3</td> <td>&mdash;</td> </tr> <tr> <td>8th</td> <td>+4</td> <td>+2</td> <td>3</td> <td>Multiattack</td> </tr> <tr> <td>9th</td> <td>+6</td> <td>+3</td> <td>4</td> <td>&mdash;</td> </tr> <tr> <td>10th</td> <td>+6</td> <td>+3</td> <td>4</td> <td>Ability score increase</td> </tr> <tr> <td>11th</td> <td>+6</td> <td>+3</td> <td>4</td> <td>&mdash;</td> </tr> <tr> <td>12th</td> <td>+8</td> <td>+4</td> <td>5</td> <td>&mdash;</td> </tr> <tr> <td>13th</td> <td>+8</td> <td>+4</td> <td>5</td> <td>&mdash;</td> </tr> <tr> <td>14th</td> <td>+8</td> <td>+4</td> <td>5</td> <td>&mdash;</td> </tr> <tr> <td>15th</td> <td>+10</td> <td>+5</td> <td>6</td> <td>Ability score increase, Improved Evasion</td> </tr> <tr> <td>16th</td> <td>+10</td> <td>+5</td> <td>6</td> <td>&mdash;</td> </tr> <tr> <td>17th</td> <td>+10</td> <td>+5</td> <td>6</td> <td>&mdash;</td> </tr> <tr> <td>18th</td> <td>+12</td> <td>+6</td> <td>7</td> <td>Blood Bond</td> </tr> <tr> <td>19th</td> <td>+12</td> <td>+6</td> <td>7</td> <td>&mdash;</td> </tr> <tr> <td>20th</td> <td>+12</td> <td>+6</td> <td>+7</td> <td>&mdash;</td> </tr> </tbody> </table> <p><br />A chocobo knight does not take an armor check penalty on Ride checks while riding his mount. The mount is always considered combat trained, and begins play with Endurance as a bonus feat. A chocobo knight's bond with his mount is strong, with the pair learning to anticipate each other's moods and moves. Should a chocobo knight's mount die, the chocobo knight may find another chocobo to serve him after 1 week of mourning. This new mount does not gain the link, evasion, devotion, improved evasion, or blood bond special abilities until the next time the chocobo knight gains a level.</p> <p>Class Level: The character's chocobo knight level. The chocobo knight's class levels stack with levels of any other classes that are entitled to a companion for the purpose of determining the companion's statistics.</p> <ul> <li>Natural Armor Bonus: The number noted here is an improvement to the chocobo's existing natural armor bonus.</li> <li>Str/Dex Bonus: Add this value to the chocobo's Strength and Dexterity scores.</li> <li>Bonus Tricks: The value given in this column is the total number of \"bonus\" tricks that the animal knows in addition to any that the chocobo knight might choose to teach it (see the Handle Animal skill). These bonus tricks don't require any training time or Handle Animal checks, and they don't count against the normal limit of tricks known by the chocobo. The chocobo knight selects these bonus tricks, and once selected, they can't be changed.</li> <li>Link (Ex): A chocobo knight can handle his companion as a free action, or push it as a move action, even if he doesn't have any ranks in the Handle Animal skill. The chocobo knight gains a +4 competence bonus on all Handle Animal checks made regarding his chocobo.</li> <li>Evasion (Ex): If the chocobo is subjected to an attack that normally allows a Reflex saving throw for half damage, it takes no damage if it makes a successful saving throw.</li> <li>Devotion (Ex): The chocobo gains a +4 morale bonus on Will saves against enfeebling spells and effects.</li> <li>Ability Score Increase (Ex): The chocobo adds +1 to any one of its ability scores.</li> <li>Multiattack: The chocobo gains Multiattack as a bonus feat even though it does not have three or more natural attacks. The chocobo instead gains a second attack with its primary natural weapon, albeit at a -5 penalty.</li> <li>Improved Evasion (Ex): When subjected to an attack that normally allows a Reflex saving throw for half damage, the chocobo takes no damage if it makes a successful saving throw and half damage if the saving throw fails.</li> <li>Blood Bond (Ex): After a chocobo knight has achieved 18th level, the bond between him and his chocobo grows so strong that the chocobo gains a +2 bonus on all attack rolls, checks and saves if it witnesses the chocobo knight being threatened or harmed. This bonus lasts as long as the threat is immediate and apparent.</li> </ul>"
+    },
+    "hd": 0,
+    "hp": 0,
+    "links": {
+      "classAssociations": [
+        {
+          "level": 1,
+          "name": "Endurance",
+          "uuid": "Compendium.pf1.feats.Item.ehqx8txNRGMaNOPt"
+        },
+        {
+          "level": 1,
+          "name": "Link",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.kZv08W7Fz7kymWej"
+        },
+        {
+          "level": 3,
+          "name": "Evasion",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.2U6bGYZsdTipercM"
+        },
+        {
+          "level": 5,
+          "name": "Ability score increase",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.mXaoRZ3hzbQWb7JQ"
+        },
+        {
+          "level": 6,
+          "name": "Devotion",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.yZTwyNyFyMxgX6CR"
+        },
+        {
+          "level": 8,
+          "name": "Multiattack",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.SuHu2zAHKSALi54R"
+        },
+        {
+          "level": 15,
+          "name": "Improved Evasion",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.AzC0T2pAaMv4tvFl"
+        },
+        {
+          "level": 18,
+          "name": "Blood Bond",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.KqwpDmkiwg4JyMkH"
+        }
+      ]
+    },
+    "savingThrows": {
+      "fort": {
+        "value": ""
+      },
+      "ref": {
+        "value": ""
+      },
+      "will": {
+        "value": ""
+      }
+    }
+  },
+  "type": "class",
+  "effects": [],
+  "_key": "!items!hDLeSHpg6HdT3Q4G",
+  "flags": {
+    "ffd20-pf1": {
+      "mp": {
+        "auto": "no"
+      },
+      "parentClass": "Avatar"
+    }
+  }
+}

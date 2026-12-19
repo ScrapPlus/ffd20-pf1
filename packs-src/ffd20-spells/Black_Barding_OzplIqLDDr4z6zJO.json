@@ -1,0 +1,52 @@
+{
+  "_id": "OzplIqLDDr4z6zJO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Black Barding",
+  "system": {
+    "actions": [
+      {
+        "_id": "W2zj7Vv2X9p3KHrg",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] hours"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "special mount touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You create a suit of glowing, black barding for your mount to wear. The armor appears on your mount, fitting perfectly. The black barding you create has no armor check penalty and has no effect on your mount's speed. The exact nature of the barding depends on your caster level.</p> <p> </p> <p>2nd—3rd: Copper chain barding (+4 armor bonus).</p> <p>4th—5th: Silver chain barding (+5).</p> <p>6th—7th: Bronze plate barding (+6).</p> <p>8th—9th: Mythril plate barding (+7).</p> <p>10th+: Adamantine plate barding (+8).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/black-barding/\">Black Barding</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!OzplIqLDDr4z6zJO",
+  "flags": {}
+}

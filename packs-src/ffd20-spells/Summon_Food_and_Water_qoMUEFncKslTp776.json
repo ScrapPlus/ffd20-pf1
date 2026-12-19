@@ -1,0 +1,58 @@
+{
+  "_id": "qoMUEFncKslTp776",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Summon Food and Water",
+  "system": {
+    "actions": [
+      {
+        "_id": "TAirsNAeGO02Pg2w",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "24 hours; see text"
+        },
+        "effect": "food and water to sustain [[3*@cl]] humanoids or [[1*@cl]] horses for 24 hours",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The food that this spell summons is simple fare of your choice-highly nourishing, if rather bland. Food so summoned decays and becomes inedible after 24 hours, although it can be kept fresh for another 24 hours by casting a purify food and drink spell on it. The water summoned by this spell is just like clean rain water, and it doesn't go bad as the food does.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-food-and-water/\">Summon Food and Water</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!qoMUEFncKslTp776",
+  "flags": {}
+}

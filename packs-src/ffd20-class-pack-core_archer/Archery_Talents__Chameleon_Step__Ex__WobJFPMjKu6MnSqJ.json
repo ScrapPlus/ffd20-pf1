@@ -1,0 +1,55 @@
+{
+  "_id": "WobJFPMjKu6MnSqJ",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "aRkG5IzZh9Id8RHf",
+  "img": "icons/svg/card-hand.svg",
+  "name": "Archery Talents: Chameleon Step (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "IWp9TAfXUNP7xDkH",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Archer"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"archery-talents\">Archery Talents (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>As an archer gains experience, he learns a number of talents that aid him against his foes. Starting at 2nd level, an archer gains one archery talent. He gains an additional archery talent for every 2 levels of archer attained after 2nd level. Unless otherwise stated, an archer cannot select an individual talent more than once. Talents marked with an asterisk(*) cannot be combined with other asterisked talents, and each of these talents can only be used once per round each.</p><ul><li>A complete list of archery talents can be found here: <a href=\"http://finalfantasyd20.com/classes/core-classes/archer/archery-talents/\">Archery Talents</a></li></ul><h3>Chameleon Step (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>—</p><p>The archer can move up to twice his speed as a move action. The archer does not take any penalty on Stealth skill checks for movement during this move. This move provokes attacks of opportunity as normal (assuming enemies know he’s there). An archer can use this talent a number of times per day equal to 3 + his Dexterity modifier.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-09",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/archer/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.dex.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!WobJFPMjKu6MnSqJ",
+  "flags": {}
+}

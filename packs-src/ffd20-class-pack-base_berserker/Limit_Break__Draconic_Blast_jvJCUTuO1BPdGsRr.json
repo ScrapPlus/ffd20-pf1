@@ -1,0 +1,55 @@
+{
+  "_id": "jvJCUTuO1BPdGsRr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Draconic Blast",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "u7iiZQIF8jpbKjEb",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/02_General/limit_break.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "limitBreakLunarBay"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Berserker",
+        "Dragoner"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the dragoner to use his breath weapon from his dragon form, regardless if he's in a dragon form or not, and can use this breath weapon even if he has used up his breath weapon usage. The breath weapon deals double its breath weapon damage for this limit break.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!jvJCUTuO1BPdGsRr",
+  "flags": {}
+}

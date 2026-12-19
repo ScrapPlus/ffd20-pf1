@@ -1,0 +1,55 @@
+{
+  "_id": "xAbq39z2W3bXkmYk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Embrace Destiny",
+  "system": {
+    "actions": [
+      {
+        "_id": "mw1Rhd7S49FfNlRO",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Upon completing this spell, roll a single d20 and record the result. At any point during the duration of this spell, you may use that roll for a single ability check, attack roll, initiative check, saving throw, or skill check, using the recorded result in place of a roll. This spell cannot be used to replace a roll that has already been made; the recorded result must be used instead of a roll. Once you have used this recorded result or the duration of the spell ends, the spell's effect ends. You can't have more than one instance of embrace destiny active on you at the same time.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/embrace-destiny/\">Embrace Destiny</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!xAbq39z2W3bXkmYk",
+  "flags": {}
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "i4X3rkHSxCLSJcf4",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Clockwork Timer",
+  "system": {
+    "actions": [
+      {
+        "_id": "vKREmFQHm5lLH4s7",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "see description"
+        },
+        "target": {
+          "value": "one spell"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You delay a spell by up to 1 min./caster level. This delay affects an area or instantaneous spell that you cast immediately after casting clockwork timer.</p> <p> </p> <p>When the time expires, the delayed spell is immediately activated. The spell generates a distinctive ticking sound that can be heard with a DC 15 Perception check within 50 ft. of the spell effect.</p> <p> </p> <p>A successful dispel removes both clockwork timer and the spell it is delaying. A caster who spends 10 min. crafting a clockwork timer and then succeeds on a Spellcraft check (DC 15 + the spell level) makes the timer more resistant to dispel and similar effects, increasing the dispel DC by +4.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/clockwork-timer/\">Clockwork Timer</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!i4X3rkHSxCLSJcf4",
+  "flags": {}
+}

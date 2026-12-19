@@ -1,0 +1,87 @@
+{
+  "_id": "pHmk7jcmq3l3l0ub",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Tonkin",
+  "system": {
+    "changeFlags": {
+      "heavyArmorFullSpeed": true,
+      "mediumArmorFullSpeed": true,
+      "noHeavyEncumbrance": true,
+      "noMediumEncumbrance": true
+    },
+    "changes": [
+      {
+        "_id": "fiagb099",
+        "formula": "2",
+        "target": "dex",
+        "type": "racial"
+      },
+      {
+        "_id": "n4lonq2h",
+        "formula": "2",
+        "target": "wis",
+        "type": "racial"
+      },
+      {
+        "_id": "t2ux8dcw",
+        "formula": "-2",
+        "target": "str",
+        "type": "racial"
+      },
+      {
+        "_id": "nbseoljj",
+        "formula": "20",
+        "operator": "set",
+        "target": "landSpeed",
+        "type": "racial"
+      },
+      {
+        "_id": "vug613jw",
+        "formula": "4",
+        "target": "skill.ste",
+        "type": "racial"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "allSavingThrows",
+        "text": "Fearless: Tonkins receive a +2 racial bonus on saves against fear spells and effects."
+      },
+      {
+        "target": "skill.int",
+        "text": "Murderous Aura: Tonkins let off an aura that makes most quake at the sight of them. Tonkins gain a +4 racial bonus to intimidation checks used to demoralize an opponent."
+      },
+      {
+        "target": "skill.ste",
+        "text": "Swift as Shadows: Tonkins reduce the penalty for using Stealth while moving at full speed by 5, and reduce the Stealth check penalty for sniping by 10."
+      },
+      {
+        "target": "meleeWeapon",
+        "text": "Serrated Wound: When tonkins damage an opponent with a light piercing melee weapon, they deal an extra 1d4 bleed damage. This ability does not stack with other special abilities, attacks, or items that allow them to deal bleed damage."
+      }
+    ],
+    "creatureSubtypes": [
+      "Tonberry",
+      "Base Race"
+    ],
+    "creatureTypes": [
+      "humanoid"
+    ],
+    "description": {
+      "value": "<p>Tonkins are the offshoot race of their tonberry brethren. They are a (mostly) peaceful race, keeping to themselves. Tonkins are small, usually no taller than three feet. They have green skin, round heads with small snouts, yellow eyes and a fish tail. Its unsure what gender they are, as they all look the same. Although mute, they communicate through their limited telepathy.</p> <p><a href=\"https://www.finalfantasyd20.com/races/base-races/tonkin/\">View Tonkin on the FFd20 site</a></p> <h2>Starting Age</h2> <table> <thead> <tr> <td>Adulthood</td> <td>Intuitive</td> <td>Self-Taught</td> <td>Trained</td> </tr> </thead> <tbody> <tr> <td>10 years</td> <td>+1d4 years<br />(13 - 16 years)</td> <td>+2d4 years<br />(13 - 18 years)</td> <td>+3d4 years<br />(14 - 20 years)</td> </tr> </tbody> </table> <ul> <li>Intuitive includes Astrologians, Beastmasters, Gamblers, Geomancers, Illusionists, and Thieves.</li> <li>Self-Taught includes Archers, Bards, Black Mages, Dragoons, Fighters, Gunners, Necromancers, Summoners, and White Mages.</li> <li>Trained includes Blue Mages, Chemists, Clerics, Dark Knights, Engineers, Holy Knights, Knights, Medics, Monks, Red Mages, and Time Mages.</li> </ul> <h2>Aging</h2> <table> <thead> <tr> <td>Middle Age</td> <td>Old</td> <td>Venerable</td> <td>Maximum Age</td> </tr> </thead> <tbody> <tr> <td>70 years</td> <td>106</td> <td>140</td> <td>+4d20<br />(144 - 220 years)</td> </tr> </tbody> </table> <ul> <li>At middle age, -1 to Str, Dex, and Con scores and +1 to Int, Wis and Cha scores.</li> <li>At old age, -2 to Str, Dex and, Con scores and +1 to Int, Wis and Cha scores.</li> <li>At venerable age, -3 to Str, Dex, and Con scores and +1 to Int, Wis and Cha scores.</li> </ul> <h2>Height and Weight</h2> <table> <thead> <tr> <td>Gender</td> <td>Base Height</td> <td>Height Modifier</td> <td>Base Weight</td> <td>Weight Modifier</td> </tr> </thead> <tbody> <tr> <td>Male</td> <td>2 ft. 8 in.</td> <td>+2d6 in.<br />(2 ft. 10 in. - 3 ft. 8 in.)</td> <td>30 lbs.</td> <td>+(2d6x2 lbs.)<br />(34 - 54 lbs.)</td> </tr> <tr> <td>Female</td> <td>2 ft. 6 in.</td> <td>+2d6 in.<br />(2 ft. 8 in. - 3 ft. 6 in.)</td> <td>25 lbs.</td> <td>+(2d6x2 lbs.)<br />(29 - 49 lbs.)</td> </tr> </tbody> </table> <h2>Standard Racial Traits</h2> <ul> <li>Ability Score Racial Traits: Tonkins tend to be very agile and cunning in nature, but their small stature makes them weaker than most races. They gain +2 Dexterity, +2 Wisdom, and -2 Strength.</li> <li>Type: Tonkins are Humanoid creatures with the tonberry subtype.</li> <li>Size: Tonkins are Small creatures and thus gain a +1 size bonus to their AC, a +1 size bonus on attack rolls, a -1 penalty to their Combat Maneuver Bonus and Combat Maneuver Defense, and a +4 size bonus on Stealth checks.</li> <li>Base Speed: Tonkins have a base speed of 20 feet on land. Tonkins' speed are never modified by armor or encumbrance.</li> <li>Languages: Tonkins begin play understanding (but not speaking) (see limited telepathy) Common and Tonberry. Tonkins with high Intelligence scores can choose from the following: Aklo, Auran, Draconic, Goblin, Numish, and Sylvan. See the Linguistics skill page for more information about these languages.</li> </ul> <h3>Defense Racial Traits</h3> <ul> <li>Fearless: Tonkins receive a +2 racial bonus on saves against fear spells and effects.</li> </ul> <h3>Feat and Skill Racial Traits</h3> <ul> <li>Murderous Aura: Tonkins let off an aura that makes most quake at the sight of them. Tonkins gain a +4 racial bonus to intimidation checks used to demoralize an opponent.</li> <li>Sneaky: Tonkins gain a +4 racial bonus on Stealth checks.</li> </ul> <h3>Magical Racial Trait</h3> <ul> <li>Lantern Bearer: Tonkins are immune to light-<wbr />based blindness and dazzle effects, and are treated as one level higher when determining the effects of any light-<wbr />based spells or effects they cast (including spell-<wbr />like and supernatural abilities). If a Tonkin has an Intelligence of 10 or higher, it may use <a href=\"https://www.finalfantasyd20.com/magic/spells/t/torchlight/\">torchlight</a> at will as a spell-<wbr />like ability.</li> <li>Limited Telepathy: Tonkins are able to mentally communicate with any creature within 30 feet with whom they share a language.</li> </ul> <h3>Movement Racial Trait</h3> <ul> <li>Swift as Shadows: Tonkins reduce the penalty for using Stealth while moving at full speed by 5, and reduce the Stealth check penalty for sniping by 10.</li> </ul> <h3>Offense Racial Traits</h3> <ul> <li>Serrated Wound: When tonkins damage an opponent with a light piercing melee weapon, they deal an extra 1d4 bleed damage. This ability does not stack with other special abilities, attacks, or items that allow them to deal bleed damage.</li> </ul> <h3>Senses Racial Traits</h3> <ul> <li>Low-<wbr />Light Vision: Tonkins can see twice as far as humes in conditions of dim light.</li> </ul> <h3>Weakness Racial Traits</h3> <ul> <li>Unable to Cast: Due to their nature of being mutes, tonkins are unable to cast spells normally without either Silent Spell or Telepathic Spellcaster feat.</li> </ul> <h2>Alternate Racial Traits</h2> <p>The following alternate racial traits may be selected in place of one or more of the standard racial traits above. Consult your GM before selecting any of these new options.</p> <ul> <li>Cornered Fury: Whenever a tonkin with this racial trait is reduced to half its hit points or fewer and has no conscious ally within 30 feet, it gains a +2 racial bonus on melee attack rolls and to Armor Class. This racial trait replaces serrated wound.</li> <li>Curiosity: Some tonkins are naturally inquisitive about the world around them. Tonkins with this racial trait gain a +4 bonus on Diplomacy checks to gather information, and Knowledge (history) and Knowledge (local) become class skills for them. If they choose a class that has either of these Knowledge skills as class skills, they gain a +2 racial bonus on those skills instead. This racial trait replaces sneaky and swift as shadows.</li> <li>Dexterous Tail: Tonkins with this trait have a long, flexible tail that can be used to carry objects. They cannot wield weapons with their tails, but they can retrieve small, stowed objects carried on their persons as a swift action. This racial trait replaces swift as shadows.</li> <li>Keen Senses: Some tonkins have a keener sense of smell and sight. They receive a +2 racial bonus on Perception checks. This racial trait replaces swift as shadows.</li> </ul> <h3>Variant Tonkin Heritages</h3> <p>Although many tonkins follow the general model of the tonkin, many more do not. Those of different lineages may evince dramatically different manifestations of their heritage, both in appearance and in ability. Here are 2 different potential heritages for tonkin PCs. If you choose to use a specific bloodline instead of the general rules for creating a tonkin, you should work with your GM to ensure that your character's appearance reflects that bloodline.</p> <ul> <li>Alternate Skill Modifier: While most tonkins have a +4 bonus on Stealth checks, those of the variant heritages listed below gain a modifier to a different skill.</li> </ul> <h2>Table: Variant Tonkin Heritages</h2> <table> <thead> <tr> <th>Heritage</th> <th>Ability Modifiers</th> <th>Alternate Skill Modifier</th> <th>Description</th> </tr> </thead> <tbody> <tr> <td>Palekin</td> <td>+2 INT, +2 DEX, -2 STR</td> <td>Knowledge (Dungeoneering)</td> <td>Rather than the normal tonberry ancestry of their kind, these tonkins are instead descended from paleberries, their heritage betrayed by their white skin and icy blue eyes.</td> </tr> <tr> <td>Tonkin Royalty</td> <td>+2 DEX, +2 CHA, -2 STR</td> <td>Diplomacy</td> <td>These tonkins are descended from tonberry royalty. They usually wear golden crowns to signify their heritage.</td> </tr> </tbody> </table> <h2>Racial Feats</h2> <p>The following feats are available to a tonkin character who meets the prerequisites.</p> <ul> <li><a href=\"https://www.finalfantasyd20.com/feats/racial-feats/advanced-telepathy/\">Advanced Telepathy</a></li> <li><a href=\"https://www.finalfantasyd20.com/feats/racial-feats/gunslinger-combat-goblin-gnath-tarutaru-moogle-mandragora-tonkin-palico\">Gunslinger</a></li> <li><a href=\"https://www.finalfantasyd20.com/feats/racial-feats/improved-tonberry-nobility-tonkin/\">Improved Tonberry Nobility</a></li> <li><a href=\"https://www.finalfantasyd20.com/feats/racial-feats/lantern-fighter-combat-tonkin\">Lantern Fighter</a></li> <li><a href=\"https://www.finalfantasyd20.com/feats/racial-feats/telepathic-spellcaster/\">Telepathic Spellcaster</a></li> <li><a href=\"https://www.finalfantasyd20.com/feats/racial-feats/tonberry-nobility-tonkin/\">Tonberry Nobility</a></li> </ul> <h2>Racial Archetypes</h2> <p>The following racial archetypes are available to tonkins:</p> <ul> <li><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/archetypes/grudge%20holder/\">Grudge Holder</a> (Dark Knight; Tonkin)</li> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/archetypes/knife-master/\">Knife Master</a> (Thief; Tonkin)</li> <li><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/archetypes/lantern-bearer/\">Lantern-Bearer</a> (Astrologian; Tonkin)</li> </ul> <h2>Favored Class Options</h2> <p>The following favored class options are available to all characters of this race who have the listed favored class, and unless otherwise stated, the bonus applies each time you select the favored class reward.</p> <ul> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/archer/\">Archer</a>: Add +1/3 bonus to the archer's Aim bonus for attack and damage rolls.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/\">Astrologian</a>: Add +1/4 to the astrologian's Reflex saving throws versus area effects.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/\">Dark Knight</a>: Add +1 to the dark knight's holy element resistance (maximum +10).</li> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/fighter/\">Fighter</a>: Add +1 to the fighter's CMD when resisting a dirty trick or steal attempt.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/base-classes/medic/\">Medic</a>: The medic gains +1/6 of an additional 1d6 points of surgical precision damage.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/monk/\">Monk</a>: Add +1 to the monk's CMD when resisting a grapple and +1/2 to the number of stunning fists he can attempt per day.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/\">Thief</a>: Add +1/3 on critical hit confirmation rolls made while using sneak attack (maximum bonus of +5). This bonus does not stack with Critical Focus.</li> </ul>"
+    },
+    "languages": [
+      "common",
+      "tonberry"
+    ]
+  },
+  "type": "race",
+  "effects": [],
+  "_key": "!items!pHmk7jcmq3l3l0ub",
+  "flags": {}
+}

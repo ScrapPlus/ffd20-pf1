@@ -1,0 +1,94 @@
+{
+  "_id": "lDAEn1u55f0xTPCY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/gems/pearl-brown-red.webp",
+  "name": "Bomb's Wrath",
+  "system": {
+    "actions": [
+      {
+        "_id": "LJSx6luJNyohwpZB",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackName": "Ranged Touch attack",
+        "damage": {
+          "parts": [
+            {
+              "formula": "15d8",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/gems/pearl-brown-red.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "18",
+          "description": "Reflex partial",
+          "type": "ref"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 15,
+    "description": {
+      "unidentified": "<p>A simple white ribbon.</p>",
+      "value": "<p>Inflicts Firaga (15d8 fire damage; DC 18 Reflex save).</p>\n<p>Aura: strong elemental (fire)</p>\n<p>CL: 15th</p>\n<p>Spell Needed: Firaga</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 3750,
+    "subType": "alchContact",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!lDAEn1u55f0xTPCY",
+  "flags": {}
+}

@@ -1,0 +1,80 @@
+{
+  "_id": "C4SEiioWsVTGpU3E",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith Talent, Adv: Shining Light (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "E7U8GNAEcMOTh3VW",
+        "actionType": "save",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30-foot burst of pure, white light",
+        "damage": {
+          "parts": [
+            {
+              "formula": "floor(@classes.cleric.level/2)d6"
+            }
+          ]
+        },
+        "img": "icons/svg/book.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Evil creatures within this burst blinded for [[1]] round on a failed save.",
+            "Evil dragons, evil outsiders, and evil undead are blinded for [[1d4]] rounds on a failed save.",
+            "Good creatures within this burst are healed [[floor(@classes.cleric.level/2)d6]] and receive the buff Shining Light."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+@abilities.cha.mod+floor(@classes.cleric.level/2)",
+          "description": "Reflex save halves this damage and negates the blindness",
+          "type": "ref"
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p><hr><p>Shining Light (Su)</p><p>Cleric 14</p><p>A cleric can unleash a 30-foot burst of pure, white light as a standard action. evil creatures within this burst take 1d6 points of damage for every two cleric levels and are blinded for 1 round. Evil dragons, evil outsiders, and evil undead are blinded for 1d4 rounds on a failed save. A Reflex save (DC 10 + half the cleric's + his Charisma modifier) halves this damage and negates the blindness. Good creatures within this burst are healed 1d6 points of damage per two cleric levels and receive a +2 sacred bonus on ability checks, attack rolls, saving throws, and skill checks for 1 round. A cleric can use this ability once per day at 14th level plus one additional time per day at 17th and 20th levels.</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_cleric.vv2n6vRtaLU6mH9i]{Faith Talent, Adv: Shining Light}</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "maxFormula": "floor((@classes.cleric.level-11)/3)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!C4SEiioWsVTGpU3E",
+  "flags": {}
+}

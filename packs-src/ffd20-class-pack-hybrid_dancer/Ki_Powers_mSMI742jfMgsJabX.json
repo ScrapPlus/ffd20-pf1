@@ -1,0 +1,33 @@
+{
+  "_id": "mSMI742jfMgsJabX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Ki Powers",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Compendium: Class Pack-Monk must be enabled to use this!</strong></p> <p>At 2nd level and every two levels thereafter, a dancer can select one ki power. These powers allow the dancer to perform amazing feats of mystical power and acrobatic prowess by expending points from her ki pool. Once a ki power is selected, it cannot be changed. Some ki powers require the dancer to be of a specific level or higher before they can be chosen. Unless otherwise noted, a dancer cannot select an individual ki power more than once. The dancer uses her level as her monk level for prerequisites.</p> <p>You should currently have [[floor(@classes.dancer.level/2)]] Ki Powers.</p> <ul> <li>A complete list of dancer ki powers can be found here: <a href=\"https://www.finalfantasyd20.com/classes/core-classes/monk/ki-powers/\">Ki Powers</a></li> </ul> <p><strong>Please refer to the above compendium for individual Ki Powers!</strong></p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Collection"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!mSMI742jfMgsJabX",
+  "flags": {}
+}

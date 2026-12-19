@@ -1,0 +1,51 @@
+{
+  "_id": "GR5tAkatyAifB9OR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/finger/ring-cabochon-curved-gold-green.webp",
+  "name": "Quick Bracer",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "gozxozt9",
+        "formula": "6",
+        "target": "dex",
+        "type": "enh"
+      },
+      {
+        "_id": "buz1479x",
+        "formula": "6",
+        "target": "wis",
+        "type": "enh"
+      }
+    ],
+    "cl": 18,
+    "description": {
+      "value": "<p>This bracer grants a +6 enhancement bonus to Dexterity and Wisdom, and prevents the wearer from being inflicted with Poison and Curse status.</p> <p>Aura: strong enhancing</p> <p>CL: 18th</p> <p>Spell Needed: Mithra's Grace, Moogle's Wisdom, Bar-status</p> <p> </p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 122000,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!GR5tAkatyAifB9OR",
+  "flags": {}
+}

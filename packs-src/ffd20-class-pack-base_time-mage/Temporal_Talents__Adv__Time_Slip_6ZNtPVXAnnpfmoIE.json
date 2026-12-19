@@ -1,0 +1,33 @@
+{
+  "_id": "6ZNtPVXAnnpfmoIE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Temporal Talents, Adv: Time Slip",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite(s): Accelerate temporal talent<br />A master of the fabric of space-time, the time mage learns how to tug some threads while avoiding others. As a free action while casting a chronomancy spell with a duration longer than instantaneous, the time mage can spend two motes to cause 1 object or allied creature per three time mage levels (max. 6 targets) within 90 feet of the time mage to be unaffected for the duration of the spell. Once a target has been excluded, they cannot become affected by that spell, even by leaving the area and returning. If the spell can affect both creatures and objects, creatures and their equipment must be targeted independently. Due to their nature as space-time aberrations, summoned creatures cannot be designated for a Time Slip.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Temporal Talents, Advanced"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!6ZNtPVXAnnpfmoIE",
+  "flags": {}
+}

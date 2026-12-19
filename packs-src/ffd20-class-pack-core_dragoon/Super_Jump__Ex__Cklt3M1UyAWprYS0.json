@@ -1,0 +1,46 @@
+{
+  "_id": "Cklt3M1UyAWprYS0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Super Jump (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "9hwjRnDRFFF4M2cM",
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "description": {
+      "value": "<h3>Super Jump (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 2nd level, the dragoon can empower his jump to send him soaring, emulating the ability to fly. By activating this ability at the start of his jump as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a>, the dragoon lowers the Acrobatics high jump DC multiplier from 4 to 1 for that jump (ex: a high jump of 20 feet would be lowered from an Acrobatics DC of 80 to an Acrobatics DC of 20). Additionally, the dragoon receives a +10 bonus to Acrobatics for that jump. The dragoon suffers no falling damage for the vertical distance he high jumps when using this ability.</p><p>The dragoon can use this ability a number of times per day equal to his dragoon level, and no more than once per round.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "@classes.dragoon.level",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Cklt3M1UyAWprYS0",
+  "flags": {}
+}

@@ -1,0 +1,41 @@
+{
+  "_id": "qKZma8VILJ3MqDF1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/finger/ring-inlay-gold.webp",
+  "name": "Lightning Ring",
+  "system": {
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 4,
+    "description": {
+      "unidentified": "<p>A coppery ring with a etched geometric design in it.</p>",
+      "value": "<p>This ring adds +1d6 points of lightning elemental damage to melee/ranged weapon attacks, including unarmed and natural. Firearms, gunblades, bows, crossbows, and slings bestow the elemental energy upon their ammunition.</p> <p>Aura: moderate elemental (lightning)</p> <p>CL: 4th</p> <p>Spell Needed: Thunder</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 4000,
+    "proficient": true,
+    "slot": "ring",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Copper Ring"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!qKZma8VILJ3MqDF1",
+  "flags": {}
+}

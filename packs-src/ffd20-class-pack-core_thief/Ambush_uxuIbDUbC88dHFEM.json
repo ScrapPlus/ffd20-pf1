@@ -1,0 +1,50 @@
+{
+  "_id": "uxuIbDUbC88dHFEM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Ambush",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Thief"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "69ggycr1",
+        "formula": "max(1,floor((@classes.thief.level)/2)",
+        "target": "skill.per",
+        "type": "untyped"
+      },
+      {
+        "_id": "owmgwxlp",
+        "formula": "max(1,floor((@classes.thief.level)/2)",
+        "target": "skill.dev",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skill.dev",
+        "text": "A thief can use Disable Device to disarm magic traps. A thief who beats a trap's DC by 10 or more with a Disable Device check can study a trap, figure out how it works, and bypass it (with her party) without disarming it."
+      }
+    ],
+    "description": {
+      "value": "<p>At 11th level, a thief becomes fully practiced in the art of ambushing. When she acts in the surprise round, she can take a move action, standard action, and swift action during the surprise round, not just a move or standard action.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!uxuIbDUbC88dHFEM",
+  "flags": {}
+}

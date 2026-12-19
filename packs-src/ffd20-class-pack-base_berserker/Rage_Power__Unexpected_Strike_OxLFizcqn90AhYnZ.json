@@ -1,0 +1,30 @@
+{
+  "_id": "OxLFizcqn90AhYnZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Unexpected Strike",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 8</p> <p> </p> <p>The berserker can make an attack of opportunity against a foe that moves into any square threatened by the berserker, regardless of whether that movement would normally provoke an attack of opportunity. The berserker can use this ability only when there are no other foes in a square threatened by the berserker.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!OxLFizcqn90AhYnZ",
+  "flags": {}
+}

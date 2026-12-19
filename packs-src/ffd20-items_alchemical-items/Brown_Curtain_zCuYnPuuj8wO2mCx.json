@@ -1,0 +1,82 @@
+{
+  "_id": "zCuYnPuuj8wO2mCx",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/cloth/cloth-bolt-grey.webp",
+  "name": "Brown Curtain",
+  "system": {
+    "actions": [
+      {
+        "_id": "sP2D15lPKm29KU2Z",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/cloth/cloth-bolt-grey.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Grants immunity to earth damage for [[1d4]] rounds."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 7,
+    "description": {
+      "unidentified": "<p>A simple brown sheet of fabric</p>",
+      "value": "<p>Grants immunity to earth damage for 1d6 rounds.</p>\n<p>Aura: moderate elemental (earth)</p>\n<p>CL: 7th</p>\n<p>Spell Needed: Protection from Elements</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1400,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Brown fabric"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!zCuYnPuuj8wO2mCx",
+  "flags": {}
+}

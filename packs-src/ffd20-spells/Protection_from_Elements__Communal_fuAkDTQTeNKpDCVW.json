@@ -1,0 +1,64 @@
+{
+  "_id": "fuAkDTQTeNKpDCVW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Protection from Elements, Communal",
+  "system": {
+    "actions": [
+      {
+        "_id": "EWqcFdr9KQCUX23I",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[10*@cl]] minutes or until discharged"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "harmless": true,
+          "type": "fort"
+        },
+        "target": {
+          "value": "creatures touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/p/protection-from-elements/\">Protection from Elements</a>, except you divide the duration in 10-minute intervals among the creatures touched. Once the spell absorbs 12 points of elemental damage per caster level (maximum 120 points) for a subject, the spell's effects end for that subject.</p> <p> </p> <p>This spell grants temporary immunity to the type of element you specify when you cast it (dark, earth, fire, ice, light, lightning, water or wind). When the spell absorbs 12 points per caster level of elemental damage (to a maximum of 120 points at 10th level), it is discharged. This spell overlaps (and does not stack with) elemental resistance. If a character is warded by protection from elements and elemental resistance, the protection spell absorbs damage until its power is exhausted.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/protection-from-elements-communal/\">Protection from Elements, Communal</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/protection-from-elements/\">Protection from Elements</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 5,
+        "Black Mage": 5,
+        "Geomancer": 5,
+        "Red Mage": 5,
+        "White Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!fuAkDTQTeNKpDCVW",
+  "flags": {}
+}

@@ -1,0 +1,47 @@
+{
+  "_id": "9YodgpxmELGOipip",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Unstoppable Strike",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "WCzYwW2xw7DeDDzy",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "description": {
+      "value": "<h3>Unstoppable Strike (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 15th level, a warrior can take a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a> to make one attack with a weapon from his chosen weapon group as a touch attack that ignores damage reduction (or hardness, if attacking an object).</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/#unstoppable-strike\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!9YodgpxmELGOipip",
+  "flags": {}
+}

@@ -1,0 +1,80 @@
+{
+  "_id": "Y9TRyjI8wP5nq21x",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Gale Spikes III",
+  "system": {
+    "actions": [
+      {
+        "_id": "dVb8zPGz36niQzwc",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6",
+              "types": [
+                "wind"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/g/gale-spikes/\">Gale Spikes</a>, except it deals 5d6 points of wind damage instead.</p> <p> </p> <p>An aura of piercing, windy spikes covers the subject touched by this spell. Anytime creatures attacking with natural weapons, unarmed strikes, or</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/gale-spikes-iii/\">Gale Spikes III</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/gale-spikes/\">Gale Spikes</a></p>"
+    },
+    "descriptors": [
+      "Wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Y9TRyjI8wP5nq21x",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "ele"
+      ]
+    }
+  }
+}

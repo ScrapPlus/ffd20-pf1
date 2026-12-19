@@ -1,0 +1,57 @@
+{
+  "_id": "TCZds47dw9buGB01",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gambit: Fortune's Favorite",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "y5MPlT1p25A8Sgec",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "Gambit",
+        "target": {
+          "value": "Self"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>The gambler has learned to rely on his luck to stay alive. He can spend a luck point, as a swift action, and add half his gambler level as a luck bonus on all saving throws he makes until the start of his next turn.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/gambler-gambits/\">All Gambits</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Gambit",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!TCZds47dw9buGB01",
+  "flags": {}
+}

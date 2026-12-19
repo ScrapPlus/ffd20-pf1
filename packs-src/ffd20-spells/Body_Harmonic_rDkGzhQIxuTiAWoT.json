@@ -1,0 +1,71 @@
+{
+  "_id": "rDkGzhQIxuTiAWoT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Body Harmonic",
+  "system": {
+    "actions": [
+      {
+        "_id": "lAdQQ87f92ebcpwI",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d10",
+              "types": [
+                "ability score"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one living creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You cause the targeted creature's body begins to vibrate loudly and painfully in harmony. Each round, the victim takes 1d10 points of damage to one ability score. You must select a different ability score each round, and cannot damage any one ability score more than once every 5 rounds. The creature can attempt a Will saving throw each round to negate that round's effect. While the subject is under the effect of body harmonic, its body whines and hums discordantly. The victim takes a -20 penalty on Stealth checks.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/body-harmonic/\">Body Harmonic</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!rDkGzhQIxuTiAWoT",
+  "flags": {}
+}

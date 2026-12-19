@@ -1,0 +1,58 @@
+{
+  "_id": "NsWB9FyWboq2FlPM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Temporal Reiteration",
+  "system": {
+    "actions": [
+      {
+        "_id": "6rfB9ATAJlYeTpdp",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A temporal fire encompasses your body. Within its time-defying flames, you gain a moment of stasis. The past round does not count as time spent from the duration of ongoing effects on you such as rage, spell duration, and poison. Casting this spell effectively increases their duration for you by 1 round.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/temporal-reiteration/\">Temporal Reiteration</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!NsWB9FyWboq2FlPM",
+  "flags": {}
+}

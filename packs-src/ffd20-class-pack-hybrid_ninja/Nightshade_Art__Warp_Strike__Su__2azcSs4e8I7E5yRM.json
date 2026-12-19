@@ -1,0 +1,56 @@
+{
+  "_id": "2azcSs4e8I7E5yRM",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "kKZdAIjgwBgc1T7T",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/doton.png",
+  "name": "Nightshade Art: Warp Strike (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "uGL1XX197Zi6LMsL",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja - Archetype"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "allSavingThrows",
+        "text": "He always takes minimum damage from heat, cold, hunger/thirst, or fatigue environmental effects and does not suffer the Fatigued status effect when damage is taken from these sources."
+      }
+    ],
+    "description": {
+      "instructions": "<p>Link to Shadow Surge charges</p>",
+      "value": "<h3 id=\"nightshade-art\">Nightshade Art</h3><p>As a nightshade gains experience, she learns a number of techniques and powers that enhance her combat skill. Starting at 3rd level, a nightshade gains one nightshade art. She gains an additional nightshade art for every three levels of ninja attained after 3rd level. A nightshade cannot select a particular art more than once. If a nightshade art calls for a saving throw, the DC is equal to 10 + half of the ninja’s level + her Wisdom modifier. A nightshade can choose from any of the following nightshade arts:</p><hr /><p><em>Warp Strike (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\"><em>Su</em></a><em>):</em> The nightshade can shift her weapon into the Plane of Shadows, distorting the distance between herself and her target. By expending a shadow surge as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, all of her melee weapon attacks or natural attacks made during her turn have their reach increased by 5 feet. At 12th level, the range increases to 10 feet. She may also perform this with a single melee touch attack made on her turn. Alternatively, she can spend her shadow surge as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a> to reduce the penalty on ranged attack rolls due to distance by 2 until the end of her turn. At 12th level, the penalty is reduced by an additional 2.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-17",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/archetypes/nightshade/"
+      }
+    ],
+    "subType": "misc",
+    "uses": {
+      "per": "day"
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!2azcSs4e8I7E5yRM",
+  "flags": {}
+}

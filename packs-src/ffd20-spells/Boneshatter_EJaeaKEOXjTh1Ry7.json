@@ -1,0 +1,78 @@
+{
+  "_id": "EJaeaKEOXjTh1Ry7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Boneshatter",
+  "system": {
+    "actions": [
+      {
+        "_id": "TYDLNqQ0kVc6K7yv",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl,15))d6",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous and [[@cl]] minutes; see text"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude partial — see description",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one corporeal creature or object"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target's bones or exoskeleton shiver and splinter, dealing 1d6 points of shadow damage per caster level (maximum 15d6) to the target, who is also exhausted for 1 minute per caster level from the pain and exertion of the transformation.</p> <p> </p> <p>If the target makes its save, it takes half damage and is fatigued rather than exhausted. Objects made of bone, chitin, or similar material take half again as much (+50%) damage from this spell. This spell has no effect on creatures that lack either skeletons or hard carapaces.</p> <p> </p> <p>If the target belongs to the Skeleton or Skeleton Horror family, then this spell deals non-elemental damage instead of shadow damage, dealing damage to the target as normal.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/boneshatter/\">Boneshatter</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 4,
+        "Necromancer": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!EJaeaKEOXjTh1Ry7",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

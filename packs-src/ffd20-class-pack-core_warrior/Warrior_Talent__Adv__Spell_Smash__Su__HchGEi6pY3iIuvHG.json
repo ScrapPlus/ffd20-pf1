@@ -1,0 +1,49 @@
+{
+  "_id": "HchGEi6pY3iIuvHG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Talent, Adv: Spell Smash (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "unPTO7aH4Rv4j0xZ",
+        "activation": {
+          "type": "special"
+        },
+        "description": "<p>The warrior can attempt to sunder an ongoing spell effect by succeeding at a combat maneuver check. For any effect other than one on a creature, the warrior must make a sunder combat maneuver check against a CMD of 15 plus the effect's caster level. To sunder an effect on a creature, the warrior must succeed at the check listed above or a sunder combat maneuver against the creature's CMD +5 if this is higher, ignoring any miss chance caused by a spell or spell-like ability. If successful, the warrior suppresses the effect for 1 round, or 2 rounds if she exceeded the CMD by 5 to 9. If he exceeds the CMD by 10 or more, the effect is dispelled. The warrior can only use this ability once per minute.</p>",
+        "duration": {
+          "units": "seeText"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/warrior-talents/\">Warrior Talents on FFd20</a> This version updated on 09/23/2023</p><hr><h2>Spell Smash (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h2><h3>Spellbreaker feat</h3><p>The warrior can attempt to sunder an ongoing spell effect by succeeding at a combat maneuver check. For any effect other than one on a creature, the warrior must make a sunder combat maneuver check against a CMD of 15 plus the effect's caster level. To sunder an effect on a creature, the warrior must succeed at the check listed above or a sunder combat maneuver against the creature's CMD +5 if this is higher, ignoring any miss chance caused by a spell or spell-like ability. If successful, the warrior suppresses the effect for 1 round, or 2 rounds if she exceeded the CMD by 5 to 9. If he exceeds the CMD by 10 or more, the effect is dispelled. The warrior can only use this ability once per minute.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Warrior Talent, Adv"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!HchGEi6pY3iIuvHG",
+  "flags": {}
+}

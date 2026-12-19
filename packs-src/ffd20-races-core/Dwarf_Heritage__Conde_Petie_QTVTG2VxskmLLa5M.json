@@ -1,0 +1,43 @@
+{
+  "_id": "QTVTG2VxskmLLa5M",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Dwarf Heritage: Conde Petie",
+  "system": {
+    "changes": [
+      {
+        "_id": "ojqgQvK0",
+        "formula": "2",
+        "target": "con",
+        "type": "racial"
+      },
+      {
+        "_id": "vvZ641CJ",
+        "formula": "2",
+        "target": "wis",
+        "type": "racial"
+      },
+      {
+        "_id": "Z0ok5G9q",
+        "formula": "-2",
+        "target": "str",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<p>Unlike most of their kin, those from Conde Petie hold forests and sunlight sacred, and tend to live above the ground.</p>"
+    },
+    "subType": "racial",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!QTVTG2VxskmLLa5M",
+  "flags": {}
+}

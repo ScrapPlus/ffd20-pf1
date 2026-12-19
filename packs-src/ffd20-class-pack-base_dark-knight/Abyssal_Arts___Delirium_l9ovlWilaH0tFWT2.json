@@ -1,0 +1,31 @@
+{
+  "_id": "l9ovlWilaH0tFWT2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/dark_arts.png",
+  "name": "Abyssal Arts - Delirium",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>As a move action, the dark knight surges power from the abyss, granting himself 1d6 temporary hit points plus an additional 1d6 per four dark knight levels. These temporary hit points disappear when Darkside ends.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/abyssal-arts/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "floor(@classes.darkKnight.level /2) + @abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!l9ovlWilaH0tFWT2",
+  "flags": {}
+}

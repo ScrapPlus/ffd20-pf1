@@ -1,0 +1,76 @@
+{
+  "_id": "t3UXgnTVAPy9q5OX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/races/dna.png",
+  "name": "Animated Doll",
+  "system": {
+    "changes": [
+      {
+        "_id": "pc63xhoy",
+        "formula": "4",
+        "target": "dex",
+        "type": "racial"
+      },
+      {
+        "_id": "mjlf6bnt",
+        "formula": "4",
+        "target": "wis",
+        "type": "racial"
+      },
+      {
+        "_id": "iyqt2u6q",
+        "formula": "6",
+        "target": "cha",
+        "type": "racial"
+      },
+      {
+        "_id": "ze3a99ux",
+        "formula": "-10",
+        "target": "landSpeed",
+        "type": "racial"
+      },
+      {
+        "_id": "1qpqk8ks",
+        "formula": "2",
+        "target": "nac",
+        "type": "racial"
+      },
+      {
+        "_id": "3a4rq7ix",
+        "formula": "floor((@classes.boneCommanderAbilities.level+3)/5)+floor(@classes.boneCommanderAbilities.level/5)",
+        "target": "cha",
+        "type": "base"
+      },
+      {
+        "_id": "e8cp1r65",
+        "formula": "floor((@classes.boneCommanderAbilities.level+3)/5)+floor(@classes.boneCommanderAbilities.level/5)",
+        "target": "dex",
+        "type": "base"
+      },
+      {
+        "_id": "zb3i3dpd",
+        "formula": "floor(@classes.boneCommanderAbilities.level/5)",
+        "target": "wis",
+        "type": "base"
+      }
+    ],
+    "creatureSubtypes": [
+      "Undead"
+    ],
+    "creatureTypes": [
+      "construct"
+    ],
+    "description": {
+      "value": "<p><em>Animated Doll</em></p><h5>STARTING STATISTICS</h5><p><strong>Size:</strong>\n Tiny; </p><p><strong>Speed:</strong>  20\nft.; </p><p><strong>AC: </strong> +2 natural armor; </p><p><strong>Attack:</strong>  1 slam (1d4 + Cha mod of an element); @UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Rdo6qYDkILUQxMcE]{Slam}</p><p><strong>Ability Scores:</strong>  Str 10, Dex 14, Con -, Int 12, Wis 14, Cha 16; </p><p><strong>Primary Ability Scores:</strong>  Charisma, Dexterity; </p><p><strong>Secondary Ability Score:</strong>\n Wisdom; </p><p><strong>Special Qualities:</strong>\n darkvision (60'), hardness 5, construct traits, and undead\ntraits.</p>"
+    },
+    "size": "tiny"
+  },
+  "type": "race",
+  "effects": [],
+  "_key": "!items!t3UXgnTVAPy9q5OX",
+  "flags": {}
+}

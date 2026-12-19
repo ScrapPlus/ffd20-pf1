@@ -1,0 +1,63 @@
+{
+  "_id": "40rR1hRo3JjPMqEl",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NeslaF9QYbYUbkeY",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/enhanced_shukuchi.png",
+  "name": "Shadow Step",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "s5ncyUCWIj8TKu46",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/enhanced_shukuchi.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"shadow-step\">Shadow Step (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 16th level, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a>, the ninja can step into the shadows and appear out of a shadow within 30 feet.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-12",
+        "title": "FFd20",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/#shadow-step"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!40rR1hRo3JjPMqEl",
+  "flags": {}
+}

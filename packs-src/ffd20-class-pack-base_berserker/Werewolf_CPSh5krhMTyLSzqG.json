@@ -1,0 +1,173 @@
+{
+  "_id": "CPSh5krhMTyLSzqG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/classes/Berserker.png",
+  "name": "Werewolf",
+  "system": {
+    "armorProf": [
+      "lgt",
+      "med",
+      "prohibited from wearing metal armor"
+    ],
+    "bab": "high",
+    "classSkills": {
+      "acr": true,
+      "clm": true,
+      "crf": true,
+      "int": true,
+      "kdu": true,
+      "per": true,
+      "rid": true,
+      "sur": true,
+      "swm": true
+    },
+    "description": {
+      "value": "<p>Werewolves usually trace their powers from a distant lycanthrope ancestor, though some gain their powers through totem worship. These warriors tap into the power and skill of the wolf, an animal feared and worshiped by many barbaric tribes. Their connection with this animal comes with a deep respect and kinship at times, though some shifters may turn their back on this fundamental connection. Just like the wolf, these shifters often travel great distances, partly from a keen wanderlust, and partly from unwelcoming treatment by common folk.</p> <p>The werewolf is an archetype of the berserker class.</p> <p>Archetype Main Ability Scores:<br />The werewolf mainly focuses on STR/DEX for martial combat and CON and CHA for his class features.</p> <p>Archetype Feature Replacements:<br />1st - <a href=\"https://www.finalfantasyd20.com/classes/core-classes/beastmaster/#limit-breaks\">Limit Breaks</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/beastmaster/#rage\">Rage</a>, Rage Forms, Fast Movement. 2nd - Uncanny Dodge. 3rd - Danger Sense. 4th - Destructive. 5th - Improved Uncanny Dodge. 8th - Bloodlust. 9th - Silent Threat. 11th - <a href=\"https://www.finalfantasyd20.com/classes/core-classes/beastmaster/#greater-rage\">Greater Rage</a>. 14th - Indomitable Will. 15th - <a href=\"https://www.finalfantasyd20.com/classes/core-classes/beastmaster/#rage-strike\">Rage Strike</a>. 17th - <a href=\"https://www.finalfantasyd20.com/classes/core-classes/beastmaster/#tireless-rage\">Tireless Rage</a>. 19th - Unstoppable. 20th - <a href=\"https://www.finalfantasyd20.com/classes/core-classes/beastmaster/#mighty-rage\">Mighty Rage</a>.</p> <p>Alignment: Any non-lawful</p> <p>Hit Die: d12</p> <p>Starting Wealth: 3d6 &times; 10 gil (average 105 gil.) In addition, each character begins play with an outfit worth 10 gil or less.</p> <p>Class Skills<br />The berserker's class skills (and the key ability for each skill) are Acrobatics (Dex), Climb (Str), Craft (Int), Intimidate (Cha), Knowledge (dungeoneering) (Int), Perception (Wis), Ride (Dex), Survival (Wis), and Swim (Str).</p> <p>Skill Points Per Level: 4 + Int modifier.</p> <h2>Table: Berserker</h2> <table> <thead> <tr> <th>Level</th> <th>Special</th> </tr> </thead> <tbody> <tr> <td>1st</td> <td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/archetypes/werewolf/\">Weapons of the Beast</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/archetypes/werewolf/\">Hybrid Transformation</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#limit-breaks\">Limit Breaks</a></td> </tr> <tr> <td>2nd</td> <td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#rage-powers\">Rage Power</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/archetypes/werewolf/\">Shifting Resistance</a></td> </tr> <tr> <td>3rd</td> <td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/archetypes/werewolf/\">Wolf Transformation</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#confuse\">Confuse Immunity</a> +2</td> </tr> <tr> <td>4th</td> <td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/archetypes/werewolf/\">Blood Feast</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#rage-powers\">Rage Power</a></td> </tr> <tr> <td>5th</td> <td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/archetypes/werewolf/\">Lunar Link</a> +1, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#blood-rush\">Blood Rush</a> +1</td> </tr> <tr> <td>6th</td> <td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#danger-sense\">Danger Sense</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#rage-powers\">Rage Power</a></td> </tr> <tr> <td>7th</td> <td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#damage-reduction\">Damage Reduction</a> 1/&mdash;, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#confuse\">Confuse Immunity</a> +4</td> </tr> <tr> <td>8th</td> <td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/archetypes/werewolf/\">Fast Transformation</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#rage-powers\">Rage Power</a></td> </tr> <tr> <td>9th</td> <td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#danger-sense\">Danger Sense</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/archetypes/werewolf/\">Dire Wolf Shape</a></td> </tr> <tr> <td>10th</td> <td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/archetypes/werewolf/\">Lunar Link</a> +2, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#damage-reduction\">Damage Reduction</a><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#damage-reduction\"> 2/&mdash;, </a><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#rage-powers\">Rage Power</a><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#damage-reduction\">, </a><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#blood-rush\">Blood Rush</a><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#damage-reduction\"> +2<br /></a></td> </tr> <tr> <td>11th</td> <td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/archetypes/werewolf/\">Greater Transformation</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#confuse\">Confuse Immunity</a> +6</td> </tr> <tr> <td>12th</td> <td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#danger-sense\">Danger Sense</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#rage-powers\">Rage Power</a></td> </tr> <tr> <td>13th</td> <td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#damage-reduction\">Damage Reduction</a> 3/&mdash;, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#fearless-killer\">Fearless Killer</a></td> </tr> <tr> <td>14th</td> <td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#rage-powers\">Rage Power</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/archetypes/werewolf/\">Improved Fast Transformation</a></td> </tr> <tr> <td>15th</td> <td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/archetypes/werewolf/\">Lunar Link</a> +3, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#danger-sense\">Danger Sense</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/archetypes/werewolf/\">Werewolf's Fury</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#confuse\">Confuse Immunity</a> +8, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#blood-rush\">Blood Rush</a> +3</td> </tr> <tr> <td>16th</td> <td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#damage-reduction\">Damage Reduction</a> 4/&mdash;, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#rage-powers\">Rage Power</a></td> </tr> <tr> <td>17th</td> <td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#no-escape\">No Escape</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/archetypes/werewolf/\">Tireless Transformation</a></td> </tr> <tr> <td>18th</td> <td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#danger-sense\">Danger Sense</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#rage-powers\">Rage Power</a></td> </tr> <tr> <td>19th</td> <td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#damage-reduction\">Damage Reduction</a> 5/&mdash;, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/archetypes/werewolf/\">Shifting Forms</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#confuse\">Confuse Immunity</a> +10</td> </tr> <tr> <td>20th</td> <td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/archetypes/werewolf/\">Lunar Link</a> +4, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/archetypes/werewolf/\">Mighty Transformation</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#rage-powers\">Rage Power</a>, <a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/#blood-rush\">Blood Rush</a> +4</td> </tr> </tbody> </table> <h2>Favored Class Bonuses</h2> <p>Instead of receiving an additional skill rank or hit point whenever they gain a level in a favored class, some races have the option of choosing from a number of other bonuses, depending upon their favored classes. The following options are available to the listed race who have berserker as their favored class, and unless otherwise stated, the bonus applies each time you select the listed favored class reward.</p> <ul> <li><a href=\"https://www.finalfantasyd20.com/races/base-races/aegyl/\">Aegyl</a>: Add +1 to the berserker's total number of rage rounds per day.</li> <li><a href=\"https://www.finalfantasyd20.com/races/base-races/bangaa/\">Bangaa</a>: Add +1/2 on critical hit confirmation rolls for attacks made with unarmed strikes or natural weapons (maximum bonus of +4). This bonus does not stack with Critical Focus.</li> <li><a href=\"https://www.finalfantasyd20.com/races/base-races/burmecian/\">Burmecian</a>: Add +1 to the berserker's total number of rage rounds per day.</li> <li><a href=\"https://www.finalfantasyd20.com/races/core-races/dwarf/\">Dwarf</a>: Add +1 to the berserker's total number of rage rounds per day.</li> <li><a href=\"https://www.finalfantasyd20.com/races/core-races/elvaan/\">Elvaan</a>: Add +1 to the berserker's base speed. In combat this option has no effect unless the berserker has selected it five times (or another increment of five). This bonus stacks with the berserker's movement increases.</li> <li><a href=\"https://www.finalfantasyd20.com/races/core-races/galka/\">Galka</a>: Add +1 to the berserker's total number of rage rounds per day.</li> <li><a href=\"https://www.finalfantasyd20.com/races/base-races/garif/\">Garif</a>:  Add +1 to the berserker's total number of rage rounds per day.</li> <li><a href=\"https://www.finalfantasyd20.com/races/base-races/gria/\">Gria</a>: Add +1 to the berserker's total number of rage rounds per day.</li> <li><a href=\"https://www.finalfantasyd20.com/races/core-races/half-breed/\">Half-Breed</a>: Add +1/4 to the bonus on Reflex saves and dodge bonus to AC against attacks made by traps.</li> <li><a href=\"https://www.finalfantasyd20.com/races/core-races/hume/\">Hume</a>: Add +1 to the berserker's base speed. In combat this option has no effect unless the berserker has selected it five times (or another increment of five). This bonus stacks with the berserker's movement increases.</li> <li><a href=\"https://www.finalfantasyd20.com/races/base-races/immortal/\">Immortal</a>: Add +1 to the berserker's base speed. In combat this option has no effect unless the berserker has selected it five times (or another increment of five). This bonus stacks with the berserker's movement increases.</li> <li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/ixal/\">Ixal</a>: Add +1 to the berserker's base speed. In combat this option has no effect unless the berserker has selected it five times (or another increment of five). This bonus stacks with the berserker's movement increases.</li> <li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/kojin/\">Kojin</a>: Add +2 temporary hit points while raging in or near the water.</li> <li><a href=\"https://www.finalfantasyd20.com/races/base-races/mandragora/\">Mandragora</a>: Reduce AC penalty when raging by 1/5, to a maximum reduction of 2.</li> <li><a href=\"https://www.finalfantasyd20.com/races/core-races/mithra/\">Mithra</a>: Add +2.5 feet to the distance the berserker can charge or run through rough terrain. This option has no effect unless the berserker has selected it twice possesses increments evenly divisible by 5); a distance of 12.5 feet is effectively the same as a distance of 10 feet, for example.</li> <li><a href=\"https://www.finalfantasyd20.com/races/core-races/moogle/\">Moogle</a>: Add a +1/2 bonus on Diplomacy and Intimidate checks to change a creature's attitude.</li> <li><a href=\"https://www.finalfantasyd20.com/races/base-races/moomba/\">Moomba</a>: Reduce AC penalty when raging by 1/5, to a maximum reduction of 2.</li> <li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/orc/\">Orc</a>: Add +1 to the berserker's total number of rage rounds per day.</li> <li><a href=\"https://www.finalfantasyd20.com/races/base-races/palico/\">Palico</a>: Add +2.5 feet to the distance the beastmaster can charge or run through rough terrain. This option has no effect unless the beastmaster has selected it twice possesses increments evenly divisible by 5); a distance of 12.5 feet is effectively the same as a distance of 10 feet, for example.</li> <li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/quadav/\">Quadav</a>: Reduce AC penalty when raging by 1/5, to a maximum reduction of 2.</li> <li><a href=\"https://www.finalfantasyd20.com/races/base-races/roegadyn/\">Roegadyn</a>: Add +1 to the berserker's total number of rage rounds per day.</li> <li><a href=\"https://www.finalfantasyd20.com/races/base-races/ronso/\">Ronso</a>: Add +1/2 on critical hit confirmation rolls for attacks made with unarmed strikes or natural weapons (maximum bonus of +4). This bonus does not stack with Critical Focus.</li> <li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/sahagin/\">Sahagin</a>: Add +2 temporary hit points while raging in or near the water.</li> <li><a href=\"https://www.finalfantasyd20.com/races/base-races/seeq/\">Seeq</a>: Reduce AC penalty when raging by 1/5, to a maximum reduction of 2.</li> <li><a href=\"https://www.finalfantasyd20.com/races/core-races/tarutaru/\">Tarutaru</a>: Reduce AC penalty when raging by 1/5, to a maximum reduction of 2.</li> <li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/vanu-vanu/\">Vanu Vanu</a>: Add a +1/2 bonus on Diplomacy and Intimidate checks to change a creature's attitude.</li> <li><a href=\"https://www.finalfantasyd20.com/races/base-races/varg/\">Varg</a>: Add +1 to the berserker's total number of rage rounds per day.</li> <li><a href=\"https://www.finalfantasyd20.com/races/base-races/viera/\">Viera</a>: Add +1 to the berserker's base speed. In combat this option has no effect unless the berserker has selected it five times (or another increment of five).</li> </ul>"
+    },
+    "hd": 12,
+    "hp": 12,
+    "links": {
+      "classAssociations": [
+        {
+          "level": 1,
+          "name": "Limit Break: Perfect Transformation",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.jilJxRKrALqMKfl1"
+        },
+        {
+          "level": 1,
+          "name": "Limit Break: Lunar Bay",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.KUtD1YpSd5Q624ez"
+        },
+        {
+          "level": 1,
+          "name": "Hyrbid Transformation",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.uxavJ1b04JgdxylJ"
+        },
+        {
+          "level": 1,
+          "name": "Weapons of the Beast",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.xWOvdglLA3e8OtcT"
+        },
+        {
+          "level": 1,
+          "name": "Limit Break: Second Wind",
+          "uuid": "Compendium.ffd20-pf1.ffd20-traits.Item.6DZK1PHIk1xja2c1"
+        },
+        {
+          "level": 2,
+          "name": "Rage Power",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.THHKtlczUBYARQ99"
+        },
+        {
+          "level": 2,
+          "name": "Shifting Resistance",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.4LC6iIwhT0Vy8Gh2"
+        },
+        {
+          "level": 3,
+          "name": "Confuse Immunity",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.TQpPWrN4kLluUvLY"
+        },
+        {
+          "level": 3,
+          "name": "Wolf Transformation",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.dfUkN7m4iIFzPVl3"
+        },
+        {
+          "level": 4,
+          "name": "Blood Feast",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.ApmwqThDYERyYJc9"
+        },
+        {
+          "level": 5,
+          "name": "Blood Rush",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.qZVowgSth4w3q5ws"
+        },
+        {
+          "level": 5,
+          "name": "Lunar Link",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.tyItbMvWH8AqcnH5"
+        },
+        {
+          "level": 7,
+          "name": "Damage Reduction",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.yrnkQwrqUzUDXyF9"
+        },
+        {
+          "level": 8,
+          "name": "Fast Transformation",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.uW5xl0NyJ7zPOPTH"
+        },
+        {
+          "level": 9,
+          "name": "Dire Wolf Shape",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.2S5txi09b48pKIW6"
+        },
+        {
+          "level": 11,
+          "name": "Greater Transformation",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.Iv5L1QNEKEjHIlJB"
+        },
+        {
+          "level": 13,
+          "name": "Fearless Killer",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.kEk0Gx3wzbVHMJs7"
+        },
+        {
+          "level": 14,
+          "name": "Improved Fast Transformation",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.e7LZNP8xQEs3WiUq"
+        },
+        {
+          "level": 15,
+          "name": "Werewolf's Fury",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.Uk0T656xZ5rcPAxr"
+        },
+        {
+          "level": 17,
+          "name": "No Escape",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.Pa6PrI84AqUr8SSx"
+        },
+        {
+          "level": 17,
+          "name": "Tireless Transformation",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.LyVjwTn5x60OvoGe"
+        },
+        {
+          "level": 19,
+          "name": "Shifting Forms",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.wxxQU6izaANrFe6m"
+        },
+        {
+          "level": 20,
+          "name": "Mighty Transformation",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_berserker.Item.a5KSzWwiWjUYeqPP"
+        }
+      ]
+    },
+    "savingThrows": {
+      "fort": {
+        "value": "high"
+      }
+    },
+    "skillsPerLevel": 4,
+    "tag": "berserker",
+    "weaponProf": [
+      "simple",
+      "Axes and hammers weapon group"
+    ]
+  },
+  "type": "class",
+  "effects": [],
+  "_key": "!items!CPSh5krhMTyLSzqG",
+  "flags": {
+    "ffd20-pf1": {
+      "classType": "baseArc",
+      "parentClass": "Berserker"
+    }
+  }
+}

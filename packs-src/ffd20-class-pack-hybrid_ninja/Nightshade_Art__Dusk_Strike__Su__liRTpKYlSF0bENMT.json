@@ -1,0 +1,52 @@
+{
+  "_id": "liRTpKYlSF0bENMT",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "kKZdAIjgwBgc1T7T",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/doton.png",
+  "name": "Nightshade Art: Dusk Strike (Su)",
+  "system": {
+    "actions": [
+      {
+        "_id": "oRp5EGa3rAGzxbtg",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja - Archetype"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link to Shadow Surge charges</p>",
+      "value": "<h3 id=\"nightshade-art\">Nightshade Art</h3><p>As a nightshade gains experience, she learns a number of techniques and powers that enhance her combat skill. Starting at 3rd level, a nightshade gains one nightshade art. She gains an additional nightshade art for every three levels of ninja attained after 3rd level. A nightshade cannot select a particular art more than once. If a nightshade art calls for a saving throw, the DC is equal to 10 + half of the ninja’s level + her Wisdom modifier. A nightshade can choose from any of the following nightshade arts:</p><hr /><p><em>Dusk Strike (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\"><em>Su</em></a><em>):</em> The nightshade gains the ability to slip her weapon between dimensions, if only for a moment. By expending a shadow surge as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, the nightshade’s melee, ranged, or natural weapon shifts partially into the Plane of Shadow, bypassing a target’s defenses. The next weapon or natural attack the nightshade makes resolves against touch AC, rather than the target’s normal AC. If the nightshade doesn’t make the attack before the start of her next turn, the effect is wasted. <strong>Prerequisite:</strong> Nightshade 9</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-17",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/archetypes/nightshade/"
+      }
+    ],
+    "subType": "misc",
+    "uses": {
+      "per": "day"
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!liRTpKYlSF0bENMT",
+  "flags": {}
+}

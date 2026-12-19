@@ -1,0 +1,51 @@
+{
+  "_id": "kQg0r1kbzhHThDYz",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/spells/explosion-magenta-2.jpg",
+  "name": "Destruction Retribution (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "qoj5uVWvtyeBf6NG",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "special"
+          }
+        },
+        "img": "systems/pf1/icons/spells/explosion-magenta-2.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<h3>Destruction Retribution (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 16th level, when any undead the necromancer summoned is destroyed, it releases a burst of dark energy upon its destruction, dealing 1d6 points of shadow damage plus an additional 1d6 points per 2 Hit Dice to every creature within a 10-foot burst, a Reflex save (DC 10 + half of the undead's Hit Dice + necromancer's Charisma modifier) for half damage.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/#destruction-retribution\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!kQg0r1kbzhHThDYz",
+  "flags": {}
+}

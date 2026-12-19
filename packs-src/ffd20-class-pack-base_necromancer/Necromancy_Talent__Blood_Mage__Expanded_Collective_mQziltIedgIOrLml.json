@@ -1,0 +1,55 @@
+{
+  "_id": "mQziltIedgIOrLml",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent, Blood Mage: Expanded Collective",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "B23II7RMDhUKIaMu",
+        "activation": {
+          "type": "passive",
+          "unchained": {
+            "type": "passive"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer",
+        "Blood Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>The blood mage may add two additional creatures into his collective. This talent can be selected multiple times and it stacks.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!mQziltIedgIOrLml",
+  "flags": {}
+}

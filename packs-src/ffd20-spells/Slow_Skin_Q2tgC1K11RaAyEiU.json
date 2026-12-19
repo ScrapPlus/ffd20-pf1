@@ -1,0 +1,56 @@
+{
+  "_id": "Q2tgC1K11RaAyEiU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Slow Skin",
+  "system": {
+    "actions": [
+      {
+        "_id": "TPdYzSe8Pkc1Y6PW",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 round / level (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell delays the onset of damage. While this spell operates, any damage the caster takes is delayed for a limited number of rounds. The casting level of the spell determines the onset delay.</p> <p>Caster Level Onset Delay<br />13 - 16 2 rounds<br />17 - 20 3 rounds<br />20 + 4 rounds</p> <p>The player should record all damage the character takes in a round as normal but he does not actually remove the hit points until the onset delay has elapsed. Even if the spell is suppressed or dispelled, the damage retains its delay in much the same manner as a fly spell wears off gradually. This spell only affects hit point damage. This spell normally offers no protection against special effects or ability drain, unless the effect would be negated by damage reduction; if so this spell delays the effect until the duration has elapsed. Damage is calculated at the time of the attack or effect. Nothing the character does after that time can change the amount of damage he will take when the onset-delay elapses.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/slow-skin/\">Slow Skin</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Q2tgC1K11RaAyEiU",
+  "flags": {}
+}

@@ -1,0 +1,44 @@
+{
+  "_id": "PtJP2qT8EHtzdvul",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Hume Trait Alt - Practiced Hunter",
+  "system": {
+    "changes": [
+      {
+        "_id": "mukovAv2",
+        "formula": "2",
+        "target": "skill.ste",
+        "type": "racial"
+      },
+      {
+        "_id": "ZOXIFt7B",
+        "formula": "2",
+        "target": "skill.sur",
+        "type": "racial"
+      }
+    ],
+    "classSkills": {
+      "ste": true,
+      "sur": true
+    },
+    "description": {
+      "value": "<h2>Alternate Racial Traits</h2><p>The following alternate racial traits may be selected in place of one or more of the standard racial traits above. Consult your GM before selecting any of these new options.</p><h2>Practiced Hunter: </h2><p>Members of some hume cultures train from youth to find and follow the trails of vital game and at the same time hide the evidence of their own passage. These humes gain a +2 racial bonus on Stealth and Survival checks, and Stealth and Survival are always class skills for them. </p><h5>This racial trait replaces skilled.</h5>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Hume"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!PtJP2qT8EHtzdvul",
+  "flags": {}
+}

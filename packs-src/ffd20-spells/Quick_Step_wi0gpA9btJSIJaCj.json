@@ -1,0 +1,59 @@
+{
+  "_id": "wi0gpA9btJSIJaCj",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "KPnWALo5RSlIEiL7",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Quick Step",
+  "system": {
+    "actions": [
+      {
+        "_id": "kqjVn6W3PPuosg9L",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds(1 round/level) or until discharged"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell creates a subtle and complicated force effect that is most effective when used by a still or slow-moving spellcaster. While you are subject to this spell, you can take two 5-foot steps each round and still cast spells and use spell-like abilities without provoking attacks of opportunity. This spell automatically discharges as soon as you make an attack, cast a harmful spell against another creature, or move more than 5 feet with a single move action. If the action that discharges the spell also provokes attacks of opportunity, that action still provokes attacks of opportunity as normal.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/q/quick-step/\">Link to Spell on FFd20</a> This version updated on 03/28/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Red Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!wi0gpA9btJSIJaCj",
+  "flags": {}
+}

@@ -1,0 +1,248 @@
+{
+  "_id": "5s6E3xroWyR1UQKu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/classes/Chemist.png",
+  "name": "Chemist",
+  "system": {
+    "armorProf": [
+      "lgt"
+    ],
+    "bab": "med",
+    "classSkills": {
+      "apr": true,
+      "crf": true,
+      "dev": true,
+      "fly": true,
+      "hea": true,
+      "kar": true,
+      "kna": true,
+      "per": true,
+      "pro": true,
+      "slt": true,
+      "spl": true,
+      "sur": true,
+      "umd": true
+    },
+    "description": {
+      "value": "<p><em>Whether secreted away in a smoky basement laboratory or gleefully experimenting in a well-respected school of magic, the chemist is often regarded as being just as unstable, unpredictable, and dangerous as the concoctions he brews. While some creators of alchemical items content themselves with sedentary lives as merchants, the true chemist answers a deeper calling. Rather than cast magic like a spellcaster, the chemist captures his own magic potential within liquids and extracts he creates, infusing his chemicals with virulent power to grant him impressive skill with explosives.</em></p><p><strong>Role:</strong> The chemist's reputation is not softened by his exuberance (some would say dangerous recklessness) in perfecting his potion-like creations, infusing these substances with magic siphoned from his aura and using his own body as experimental stock. Nor is it mollified by the chemist's almost gleeful passion for building explosive bombs. These traits, while making him a liability and risk for most civilized organizations and institutions of higher learning, seem to fit quite well with most adventuring groups.</p><p><strong>Alignment:</strong> Any</p><p><strong>Hit Die:</strong> d8</p><p><strong>Starting Wealth:</strong> 3d6 × 10 gil (average 105 gil.) In addition, each character begins play with an outfit worth 10 gil or less.</p><p><strong>Class Skills</strong> <br>The chemist's class skills (and the key ability for each skill) are Appraise (Int), Craft (any) (Int), Disable Device (Dex), Fly (Dex), Heal (Wis), Knowledge (arcana) (Int), Knowledge (nature) (Int), Perception (Wis), Profession (Wis), Sleight of Hand (Dex), Spellcraft (Int), Survival (Wis), Use Magic Device (Cha)</p><p><strong>Skill Points Per Level:</strong> 4 + Int modifier</p><p><em><strong>Class Main Ability Scores: <br></strong></em> The chemist mainly focuses on DEX and INT for martial combat, INT for their class features, and CON for optional class features.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/\">Link to Class on FFd20</a> This version updated on 02/14/2024</p><hr><h2>Table: Chemist</h2><table><thead><tr><th>Level</th><th>Special</th></tr></thead><tbody><tr><td>Type</td><td>—</td></tr><tr><td>1st</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#bomb\">Bomb</a> (1d6), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#alchemy\">Alchemy</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#craft-alchemical-item\">Craft Alchemical Item</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#throw-anything\">Throw Anything</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#limit-breaks\">Limit Breaks</a></td></tr><tr><td>2nd</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#discovery\">Discovery</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#alchemical-touch\">Alchemical Touch</a></td></tr><tr><td>3rd</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#bomb\">Bomb</a> (2d6), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#swift-alchemy\">Swift Alchemy</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#throw-items\">Throw Items</a></td></tr><tr><td>4th</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#discovery\">Discovery</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#alchemical-mixture\">Alchemical Mixture</a> (Tier 1)</td></tr><tr><td>5th</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#bomb\">Bomb</a> (3d6), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#alchemical-manipulation\">Alchemical Manipulation</a> (Desynthesis), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#deft-hands\">Deft Hands</a></td></tr><tr><td>6th</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#discovery\">Discovery</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#alchemical-savant\">Alchemical Savant</a> (2/day)</td></tr><tr><td>7th</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#bomb\">Bomb</a> (4d6), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#alchemical-mixture\">Alchemical Mixture</a> (Tier 2), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#improved-quaff-potion\">Improved Quaff Potion</a></td></tr><tr><td>8th</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#discovery\">Discovery</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#item-lore\">Item Lore</a> (Tier 1)</td></tr><tr><td>9th</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#bomb\">Bomb</a> (5d6), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#alchemical-savant\">Alchemical Savant</a> (3/day), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#alchemical-manipulation\">Alchemical Manipulation</a> (Synthesis)</td></tr><tr><td>10th</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#discovery\">Discovery</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#alchemical-mixture\">Alchemical Mixture</a> (Tier 3), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#chain-reaction\">Chain Reaction</a> (+1 creature)</td></tr><tr><td>11th</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#bomb\">Bomb</a> (6d6), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#auto-potion\">Auto-Potion</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#safeguard\">Safeguard</a></td></tr><tr><td>12th</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#discovery\">Discovery</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#alchemical-savant\">Alchemical Savant</a> (4/day), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#item-lore\">Item Lore</a> (Tier 2)</td></tr><tr><td>13th</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#bomb\">Bomb</a> (7d6), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#alchemical-mixture\">Alchemical Mixture</a> (Tier 4), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#quaff-potion-mastery\">Quaff Potion Mastery</a></td></tr><tr><td>14th</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#discovery\">Discovery</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#chain-reaction\">Chain Reaction</a> (+2 creatures)</td></tr><tr><td>15th</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#bomb\">Bomb</a> (8d6), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#alchemical-savant\">Alchemical Savant</a> (5/day), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#defensive-bombing\">Defensive Bombing</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#distracting-bombs\">Distracting Bombs</a></td></tr><tr><td>16th</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#discovery\">Discovery</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#item-lore\">Item Lore</a> (Tier 3)</td></tr><tr><td>17th</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#bomb\">Bomb</a> (9d6), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#reliable-bombs\">Reliable Bombs</a></td></tr><tr><td>18th</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#discovery\">Discovery</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#chain-reaction\">Chain Reaction</a> (+3 creatures)</td></tr><tr><td>19th</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#bomb\">Bomb</a> (10d6), <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#instant-alchemy\">Instant Alchemy</a></td></tr><tr><td>20th</td><td><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#grand-discovery\">Grand Discovery</a> , <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#item-lore\">Item Lore</a> (Tier 4)</td></tr></tbody></table><h2>Class Features</h2><p>All of the following are class features of the chemist.</p><h3>Weapon and Armor Proficiency</h3><p>Chemists are proficient with all simple weapons, simple firearms, and bombs. Chemists are proficient with light armor, but not with any type of shields.</p><h2>Favored Class Bonuses</h2><p>Instead of receiving an additional skill rank or hit point whenever they gain a level in a favored class, some races have the option of choosing from a number of other bonuses, depending upon their favored classes. The following options are available to the listed race who have chemist as their favored class, and unless otherwise stated, the bonus applies each time you select the listed favored class reward.</p><ul><li><a href=\"https://www.finalfantasyd20.com/races/base-races/al-bhed/\"><strong>Al Bhed</strong></a> <strong>: </strong>Add +1/4 to the chemist's damage rolls with thrown weapons.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/burmecian/\"><strong>Burmecian</strong></a> <strong>:</strong> The chemist gains +1/6 of a new discovery.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/dwarf/\"><strong>Dwarf</strong></a> <strong>:</strong> Add +1 foot to the range increment of the chemist's thrown splash weapons (including the chemist's bombs). This option has no effect unless the chemist has selected it 5 times (or another increment of 5); a range increment of 24 feet is effectively the same as a range increment of 20 feet, for example.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/elvaan/\"><strong>Elvaan</strong></a> <strong>: </strong>Add +1 foot to the range increment of the chemist's thrown splash weapons (including the chemist's bombs). This option has no effect unless the chemist has selected it 5 times (or another increment of 5); a range increment of 24 feet is effectively the same as a range increment of 20 feet, for example.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/galka/\"><strong>Galka</strong></a> <strong>:</strong> Add +1/2 to bomb damage.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/garlean/\"><strong>Garlean</strong></a> <strong>:</strong> Add +1/2 to bomb damage.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/genome/\"><strong>Genome</strong></a> <strong>:</strong> The chemist gains +1/6 of a new discovery.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/gnath/\"><strong>Gnath</strong></a> <strong>:</strong> Add +1/2 to bomb damage.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/goblin/\"><strong>Goblin</strong></a> <strong>:</strong> Add +1/2 to bomb damage.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/half-breed/\"><strong>Half-Breed</strong></a> <strong>:</strong> Add +1 foot to the range increment of the chemist's thrown splash weapons (including the chemist's bombs). This option has no effect unless the chemist has selected it 5 times (or another increment of 5); a range increment of 24 feet is effectively the same as a range increment of 20 feet, for example.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/hume/\"><strong>Hume</strong></a> <strong>:</strong> Add +1/4 to the chemist's damage rolls with thrown weapons.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/immortal/\"><strong>Immortal</strong></a> <strong>:</strong> Add +1/4 to the chemist's damage rolls with thrown weapons.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/kobold/\"><strong>Kobold</strong></a> <strong>:</strong> Add +1/2 to bomb damage.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/mandragora/\"><strong>Mandragora</strong></a> <strong>:</strong> The chemist gains +1/6 of a new discovery.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/matanga/\"><strong>Matanga</strong></a> <strong>:</strong> The chemist gains +1/6 of a new discovery.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/mithra/\"><strong>Mithra</strong></a> <strong>:</strong> The chemist gains +1/6 of a new discovery.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/moogle/\"><strong>Moogle</strong></a> <strong>:</strong> Add +1 foot to the range increment of the chemist's thrown splash weapons (including the chemist's bombs). This option has no effect unless the chemist has selected it 5 times (or another increment of 5); a range increment of 24 feet is effectively the same as a range increment of 20 feet, for example.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/moomba/\"><strong>Moomba</strong></a> : Add +1 foot to the range increment of the chemist's thrown splash weapons (including the chemist's bombs). This option has no effect unless the chemist has selected it 5 times (or another increment of 5); a range increment of 24 feet is effectively the same as a range increment of 20 feet, for example.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/qu/\"><strong>Qu</strong></a> <strong>:</strong> Add +1 foot to the range increment of the chemist's thrown splash weapons (including the chemist's bombs). This option has no effect unless the chemist has selected it 5 times (or another increment of 5); a range increment of 24 feet is effectively the same as a range increment of 20 feet, for example.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/seeq/\"><strong>Seeq</strong></a> <strong>:</strong> Add +1/2 to the chemist's bomb damage.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/shindroid/\"><strong>Shindroid</strong></a><strong> : </strong>Add +1/2 to bomb damage.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/tarutaru/\"><strong>Tarutaru</strong></a> <strong>:</strong> Add +1 foot to the range increment of the chemist's thrown splash weapons (including the chemist's bombs). This option has no effect unless the chemist has selected it 5 times (or another increment of 5); a range increment of 24 feet is effectively the same as a range increment of 20 feet, for example.</li></ul><h2>Archetypes</h2><ul><li>A complete list of chemist archetypes can be found here: <a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/archetypes/\">Chemist Archetypes</a></li></ul>"
+    },
+    "links": {
+      "classAssociations": [
+        {
+          "level": 1,
+          "name": "Limit Break: Second Wind",
+          "uuid": "Compendium.ffd20-pf1.ffd20-traits.Item.6DZK1PHIk1xja2c1"
+        },
+        {
+          "level": 1,
+          "name": "Limit Break: Mega-Item",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.XpjFsPHCWZuJsO1J"
+        },
+        {
+          "level": 1,
+          "name": "Limit Break: Perfect Bomb",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.G0J2tAIyHSn5LOSI"
+        },
+        {
+          "level": 1,
+          "name": "Bomb (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.SgbfccPbETkrzKsX"
+        },
+        {
+          "level": 1,
+          "name": "Bomb (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.9Ec9woHCHT8zRXtg"
+        },
+        {
+          "level": 1,
+          "name": "Alchemy",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.PFH58hxZ47nMwJr4"
+        },
+        {
+          "level": 1,
+          "name": "Craft Alchemical Item (Ex)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.RbZfGA6k2PbSoVnt"
+        },
+        {
+          "level": 1,
+          "name": "Throw Anything (Ex)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.yei50P0xqGMEKXfz"
+        },
+        {
+          "level": 2,
+          "name": "Discoveries (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.ypJ5Kxs0eJjY8FYN"
+        },
+        {
+          "level": 2,
+          "name": "Alchemical Touch (Ex)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.j2Q5YvtLDte43Tsp"
+        },
+        {
+          "level": 3,
+          "name": "Throw Items (Ex)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.poxy1h4xm2rydhj7"
+        },
+        {
+          "level": 3,
+          "name": "Swift Alchemy (Ex)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.5MPlvtVlmYHQJ2Wp"
+        },
+        {
+          "level": 4,
+          "name": "Discoveries (Su) Level 04",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.tRGJH3DGGTZWGtjd"
+        },
+        {
+          "level": 4,
+          "name": "Alchemical Mixture (Ex)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.4sTFwO5uUaasI5zb"
+        },
+        {
+          "level": 5,
+          "name": "Deft Hands (Ex)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.pUj61ZEIQLCm2Kmg"
+        },
+        {
+          "level": 5,
+          "name": "Alchemical Manipulation (Ex): Desynthesis",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.EM4z37D0PXp19Pio"
+        },
+        {
+          "level": 6,
+          "name": "Discoveries (Su) Level 06",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.XOb41Pt4VdZbXCIj"
+        },
+        {
+          "level": 6,
+          "name": "Alchemical Savant (Ex)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.ymnOSDAqPRAAs0Ks"
+        },
+        {
+          "level": 7,
+          "name": "Improved Quaff Potion (Ex)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.k2dQvZRba24FaeZo"
+        },
+        {
+          "level": 7,
+          "name": "Potion Quaffed",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.R8hkdfUPUpTsqaE6"
+        },
+        {
+          "level": 8,
+          "name": "Item Lore (Ex)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.YykAJFRzsR4IKrwf"
+        },
+        {
+          "level": 8,
+          "name": "Discoveries (Su) Level 08",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.4rH7Bnm7MklQuLPd"
+        },
+        {
+          "level": 9,
+          "name": "Alchemical Manipulation (Ex): Synthesis",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.YHLLgawtuGJ3ctAG"
+        },
+        {
+          "level": 10,
+          "name": "Chain Reaction (Ex)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.rDnxguyO3YOgJQMd"
+        },
+        {
+          "level": 10,
+          "name": "Discoveries (Su) Level 10",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.8vUnKUDNDxgoQcVD"
+        },
+        {
+          "level": 11,
+          "name": "Safeguard (Ex)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.3uny4HDEgfe6C9jC"
+        },
+        {
+          "level": 11,
+          "name": "Auto-Potion (Ex)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.yhOtYCmmWWwwOXo7"
+        },
+        {
+          "level": 12,
+          "name": "Discoveries (Su) Level 12",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.QQZyrkdtXGiaQ4Wb"
+        },
+        {
+          "level": 13,
+          "name": "Quaff Potion Mastery (Ex)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.L1qSVR2eqtp3iLaJ"
+        },
+        {
+          "level": 14,
+          "name": "Discoveries (Su) Level 14",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.mULfOLhfrpoUinX1"
+        },
+        {
+          "level": 15,
+          "name": "Distracting Bombs (Ex)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.ikoVreq7vbOlXUue"
+        },
+        {
+          "level": 15,
+          "name": "Defensive Bombing (Ex)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.GfIqIL1JeghyYc6D"
+        },
+        {
+          "level": 16,
+          "name": "Discoveries (Su) Level 16",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.mRLGrtJjtDHMstUA"
+        },
+        {
+          "level": 17,
+          "name": "Reliable Bombs (Ex)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.qKv5BCQJvWeZECaB"
+        },
+        {
+          "level": 18,
+          "name": "Discoveries (Su) Level 18",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.Og44znuo5ZnEXB9i"
+        },
+        {
+          "level": 19,
+          "name": "Instant Alchemy (Ex)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.o9Uv3RCnidoUvson"
+        },
+        {
+          "level": 20,
+          "name": "Grand Discovery (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_chemist.Item.ZZD5EWil2xK4eCtt"
+        }
+      ]
+    },
+    "savingThrows": {
+      "fort": {
+        "value": "high"
+      },
+      "ref": {
+        "value": "high"
+      }
+    },
+    "skillsPerLevel": 4,
+    "weaponProf": [
+      "simple",
+      "simple firearms",
+      "bombs"
+    ]
+  },
+  "type": "class",
+  "effects": [],
+  "_key": "!items!5s6E3xroWyR1UQKu",
+  "flags": {
+    "ffd20-pf1": {
+      "mp": {
+        "auto": "no"
+      },
+      "classType": "base"
+    }
+  }
+}

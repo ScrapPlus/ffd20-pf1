@@ -1,0 +1,63 @@
+{
+  "_id": "8iIh7lOfx2zSNzhQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/01_PLD/TankRollAction/ultimatum.png",
+  "name": "Choco Halo",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "aHB7ki2paqMgJf5C",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/01_PLD/TankRollAction/ultimatum.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "his halo grants Reraise, Float, and Haste status for 1 minute"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "ft",
+          "value": "30"
+        },
+        "tag": "chocoCure",
+        "target": {
+          "value": "Ally"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Cast a halo on its ally. This halo grants Reraise, Float, and Haste status for 1 minute. Blue mage may learn this ability as an 8th level spell (DC 31).</p>"
+    },
+    "showInQuickbar": true,
+    "subType": "racial",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!8iIh7lOfx2zSNzhQ",
+  "flags": {}
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "MOMJdPwgMKRRSAUM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/ice-aura.svg",
+  "name": "Limit Break: Avatar Overdrive",
+  "system": {
+    "changes": [
+      {
+        "_id": "DjrtuE0p",
+        "formula": "@item.level",
+        "target": "attack",
+        "type": "untyped"
+      },
+      {
+        "_id": "bPcgYeDe",
+        "formula": "@item.level",
+        "target": "damage",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>This Limit Break allows the yevonite to increase her avatar's power, healing it 1d6 damage per cleric level and granting it a +1 bonus to attack and damage rolls. This bonus increases by +1 every four cleric levels after 1st.  This limit break is a swift action to activate and lasts for a duration of 1 round plus 1 round per four cleric levels after 1st.</p><p>This limit Break goes on the summon, and level should be set as per the instructions when used, or the yevonite's level plus 3 then divided by 4.</p>"
+    },
+    "level": 1
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!MOMJdPwgMKRRSAUM",
+  "flags": {}
+}

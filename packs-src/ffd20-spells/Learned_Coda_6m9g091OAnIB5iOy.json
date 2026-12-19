@@ -1,0 +1,65 @@
+{
+  "_id": "6m9g091OAnIB5iOy",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "wyj6osq73CzmDKro",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Learned Coda",
+  "system": {
+    "actions": [
+      {
+        "_id": "eZS163fkVqGJUQHS",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30 ft radius",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "allies within 30 ft"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You play a song of knowledge, enhancing your allies' Intelligence to great effect. Each round this song is in effect, allies within 30 feet of the bard gain a +2 morale bonus to Intelligence.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/l/learned-coda/\">Learned Coda</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!6m9g091OAnIB5iOy",
+  "flags": {}
+}

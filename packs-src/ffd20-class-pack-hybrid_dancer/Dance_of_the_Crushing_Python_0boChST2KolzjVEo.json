@@ -1,0 +1,51 @@
+{
+  "_id": "0boChST2KolzjVEo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Dance of the Crushing Python",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "LMopvIeEEq3Za5OP",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>The dancer's speed and mighty unarmed strikes combine to make her a fearsome opponent. She can step into an opponent's reach and confuse it with a series of feints and quick blows, distracting it from other threats. At 13th level, a dancer, while performing a battle dance, can rain a series of hammering blows upon a foe. She must use the Acrobatics skill to enter her opponent's space without provoking an attack of opportunity. If she succeeds, she may then attack her opponent while in its space. If the dancer's attack hits, her opponent takes a -2 penalty to AC and it cannot make attacks of opportunity until the start of the dancer's next action. After the dancer completes her attack, she enters a square of her choice adjacent to the target.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Offense"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!0boChST2KolzjVEo",
+  "flags": {}
+}

@@ -1,0 +1,59 @@
+{
+  "_id": "LtuE6R3F4iKRJfor",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Minor Summoning",
+  "system": {
+    "actions": [
+      {
+        "_id": "3TOpijCQY6SI2sdn",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] hours (D)"
+        },
+        "effect": "unattended, non-magical object of nonliving plant matter, up to [[1*@cl]] cu. ft.",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "0"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You summon a non-magical, unattended object of nonliving vegetable matter. The volume of the item summoned cannot exceed 1 cubic foot per caster level. You must succeed on an appropriate Craft skill check to make a complex item. </p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/minor-summoning/\">Minor Summoning</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!LtuE6R3F4iKRJfor",
+  "flags": {}
+}

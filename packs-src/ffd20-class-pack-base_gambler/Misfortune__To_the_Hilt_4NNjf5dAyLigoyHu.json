@@ -1,0 +1,60 @@
+{
+  "_id": "4NNjf5dAyLigoyHu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Misfortune: To the Hilt",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "GRe8i4g8CheGxYAi",
+        "actionType": "save",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "max(1,[[@abilites.cha.mod]])"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor(@classes.gambler.level/2)+@abilities.cha.mod",
+          "description": "Negates",
+          "type": "fort"
+        },
+        "tag": "Misfortune"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending a luck point, the target of this misfortune finds his movements buffeted by unseen forces, and even glancing blows dig deeply. For the duration of the effect, weapons deal damage to the target as if the attacker had the Improved Critical feat. A successful Fortitude save negates this effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/archetypes/lady-luck/\">Lady Luck features</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Misfortune",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!4NNjf5dAyLigoyHu",
+  "flags": {}
+}

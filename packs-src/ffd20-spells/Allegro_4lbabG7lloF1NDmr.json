@@ -1,0 +1,53 @@
+{
+  "_id": "4lbabG7lloF1NDmr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Allegro",
+  "system": {
+    "actions": [
+      {
+        "_id": "FqHOnacVR3mSiQZa",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This song allows you to act more swiftly while maintaining a bardic performance. You must already be maintaining a bardic performance before you can perform allegro. You gain the benefits of the spell haste for as long as you maintain that bardic performance. If you cease maintaining the bardic performance or it is interrupted, this song's duration ends. As an immediate action while you are maintaining a bardic performance, you can dismiss allegro to reroll a Reflex save or Dexterity-based skill check. You must choose to reroll before the result of the original roll is known. You must take the result of the reroll, even if it's worse than the original roll. Allegro dispels and is dispelled by slow.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/allegro/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!4lbabG7lloF1NDmr",
+  "flags": {}
+}

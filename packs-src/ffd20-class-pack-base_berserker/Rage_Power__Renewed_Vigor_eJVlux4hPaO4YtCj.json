@@ -1,0 +1,30 @@
+{
+  "_id": "eJVlux4hPaO4YtCj",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Renewed Vigor",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 4</p> <p> </p> <p>By spending two rounds of rage as a standard action, the berserker heals 1d8 points of damage + his Constitution modifier. For every four levels the berserker has beyond 4th, the amount healed increases by 1d8 (to a maximum of 5d8 at 20th level).</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!eJVlux4hPaO4YtCj",
+  "flags": {}
+}

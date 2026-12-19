@@ -1,0 +1,33 @@
+{
+  "_id": "x3DMfupQvQHcolGO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Temporal Talents: Spell Sage",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>When the time mage attempts a Use Magic Device check to cast a spell from materia, he gains a +4 competence bonus to the check.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Temporal Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!x3DMfupQvQHcolGO",
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "2DmRWvDKKW92EVdk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gunnery Talents",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>As a gunner gains experience, he learns a number of talents that aid his marksmanship skills. Starting at 2nd level, a gunner gains one gunnery talent. He gains an additional gunnery talent for every two levels of gunner attained after 2nd level. A gunner must meet the prerequisite of the talent selected and unless specified otherwise, each talent can only be selected once.</p> <p> </p> <p><strong>Items in this pool have the tag \"Gunnery Talent\"</strong></p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Pool"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!2DmRWvDKKW92EVdk",
+  "flags": {}
+}

@@ -1,0 +1,69 @@
+{
+  "_id": "HOrcr5Gvg0lIOyZ5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Elemental Resistance",
+  "system": {
+    "actions": [
+      {
+        "_id": "91GMfwPtZrMbnfVj",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[10*@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "harmless": true,
+          "type": "fort"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell grants a creature limited protection from damage of whichever one of eight elemental types you select: dark, earth, fire, ice, light, lightning, water, or wind. The subject gains elemental resistance 10 against the elemental type chosen, meaning that each time the creature is subjected to such damage (whether from a natural or magical source), that damage is reduced by 10 points before being applied to the creature's hit points. The value of the elemental resistance granted increases to 20 points at 7th level and to a maximum of 30 points at 11th level. The spell protects the recipient's equipment as well. Elemental resistance absorbs only damage. The subject could still suffer unfortunate side effects. Elemental resistance overlaps (and does not stack with) protection from elements. If a character is warded by protection from elements and elemental resistance, the protection spell absorbs damage until its power is exhausted.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/elemental-resistance/\">Elemental Resistance</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 2,
+        "Black Mage": 2,
+        "Geomancer": 2,
+        "Paladin": 2,
+        "Red Mage": 2,
+        "White Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!HOrcr5Gvg0lIOyZ5",
+  "flags": {}
+}

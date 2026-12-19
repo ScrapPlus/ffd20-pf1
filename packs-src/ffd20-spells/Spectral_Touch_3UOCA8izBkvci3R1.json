@@ -1,0 +1,60 @@
+{
+  "_id": "3UOCA8izBkvci3R1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Spectral Touch",
+  "system": {
+    "actions": [
+      {
+        "_id": "Sy0CWTmkQvbHKMGI",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds (D); see text"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "[[@cl]] creatures"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A touch from your hand, which crackles with black energy, weakens the life force of living creatures. Each melee touch attack you successfully make during the spell's duration channels negative energy that bestows one negative level on the target and grants you 5 temporary hit points. This spell cannot give you more temporary hit points than your normal starting hit points (your hit point total cannot exceed two times your normal starting hit points). Both the negative level and the temporary hit points last for up to 1 hour. You can use this attack once per round for a number of rounds equal to your caster level. Any charges of the spell not used by the time the duration expires are lost. An undead creature you touch instead gains 5 temporary hit points and you lose a like amount (no save). Temporary hit points gained in this way last for up to 1 hour.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/spectral-touch/\">Spectral Touch</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 6
+      }
+    },
+    "level": 6,
+    "school": "nec",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!3UOCA8izBkvci3R1",
+  "flags": {}
+}

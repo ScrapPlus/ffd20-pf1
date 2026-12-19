@@ -1,0 +1,76 @@
+{
+  "_id": "nSlHpIZ9S0xhNJYq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "wyj6osq73CzmDKro",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Leniency",
+  "system": {
+    "actions": [
+      {
+        "_id": "1if83dyQ9t9saqt6",
+        "actionType": "heal",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "min(10,@cl)+@ablMod",
+              "types": [
+                "hit points"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "notes": {
+          "effect": [
+            "x2 if on self"
+          ]
+        },
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will half",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell heals a single ally with a burst of blessed restoration. It heals one ally within range equal to your caster level (maximum 10) plus your Charisma modifier. If used on yourself, it heals twice as much. </p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/l/leniency/\">Link to Spell on FFd20</a> This version updated on 03/24/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Paladin": 2
+      }
+    },
+    "level": 2,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!nSlHpIZ9S0xhNJYq",
+  "flags": {}
+}

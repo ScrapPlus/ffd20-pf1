@@ -1,0 +1,64 @@
+{
+  "_id": "Pz1dmXTMk6GGt3T2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "icons/svg/sword.svg",
+  "name": "Hell Slash",
+  "system": {
+    "actions": [
+      {
+        "_id": "olDlTMXr5Xg35Bdp",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 round/level or until discharged"
+        },
+        "img": "icons/svg/sword.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "type": "fort"
+        },
+        "target": {
+          "value": "slashing weapon touched"
+        },
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the dark energy from an elite skeleton to imbue his weapon. The caster must have a slashing weapon to use this spell. The next time this weapon strikes a creature, it discharges the dark elemental energy. The spell deals an additional 1d6 points of shadow damage against the target of the attack. In addition, the target of this attack must make a Fortitude save or suffer 1d4 Strength damage. The weapon loses this property if its wielder drops it or otherwise loses contact with it.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "learnedAt": null,
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Pz1dmXTMk6GGt3T2",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "drk"
+      ]
+    }
+  }
+}

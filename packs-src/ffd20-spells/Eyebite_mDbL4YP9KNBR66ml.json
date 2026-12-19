@@ -1,0 +1,60 @@
+{
+  "_id": "mDbL4YP9KNBR66ml",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Eyebite",
+  "system": {
+    "actions": [
+      {
+        "_id": "hzfpxCDvUMkM3Sxz",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one living creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Each round, you can target a single living creature, striking it with waves of power. Depending on the target's HD, this attack has as many as three effects. You must spend a swift action each round after the first to target a foe.</p> <table> <tbody> <tr> <th>HD</th> <th>Spell Effect</th> </tr> <tr> <td>10 or more</td> <td>Sickened</td> </tr> <tr> <td>5-9</td> <td>Panicked, Sickened</td> </tr> <tr> <td>4 or less</td> <td>Comatose, panicked, sickened</td> </tr> </tbody> </table> <p>The effects are cumulative and concurrent.</p> <ul> <li>Sickened: Sudden pain and fever sweeps over the subject's body. A creature affected by this spell remains sickened for 10 minutes per caster level.</li> <li>Panicked: The subject becomes panicked for 1d4 rounds. Even after the panic ends, the creature remains shaken for 10 minutes per caster level, and it automatically becomes panicked again if it comes within sight of you during that time. This is a fear effect.</li> <li>Comatose: The subject falls into a catatonic coma for 10 minutes per caster level. During this time, it cannot be awakened by any means short of dispelling the effect. This is not a sleep effect, and thus elves are not immune to it.</li> </ul> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/eyebite/\">Eyebite</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 6
+      }
+    },
+    "level": 6,
+    "school": "nec",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!mDbL4YP9KNBR66ml",
+  "flags": {}
+}

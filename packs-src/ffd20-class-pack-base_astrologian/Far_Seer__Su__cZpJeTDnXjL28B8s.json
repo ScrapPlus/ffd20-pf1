@@ -1,0 +1,33 @@
+{
+  "_id": "cZpJeTDnXjL28B8s",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Far Seer (Su)",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 13th level, an astrologian learns a method of divination that is especially suited for divining and understanding the future, but not for directly harming opponents. For the purpose of determining what level spell she expends when spending MP, the astrologian treats the spell level of spells that predict the future (such as augury and divination) as one spell level lower (minimum spell level 1st).</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Spell"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!cZpJeTDnXjL28B8s",
+  "flags": {}
+}

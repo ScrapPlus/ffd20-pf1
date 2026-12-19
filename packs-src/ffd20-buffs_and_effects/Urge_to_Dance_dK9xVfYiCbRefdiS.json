@@ -1,0 +1,41 @@
+{
+  "_id": "dK9xVfYiCbRefdiS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/downgrade.svg",
+  "name": "Urge to Dance",
+  "system": {
+    "changes": [
+      {
+        "_id": "a5UhL8Nu",
+        "formula": "-4",
+        "target": "ac",
+        "type": "untyped"
+      },
+      {
+        "_id": "B9D6QWl2",
+        "formula": "-10",
+        "target": "ref",
+        "type": "untyped"
+      },
+      {
+        "_id": "T5gnspVK",
+        "formula": "0",
+        "operator": "set",
+        "target": "sac",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>The subject feels an undeniable urge to dance and begins doing so, complete with foot shuffling and tapping. The spell effect makes it impossible for the subject to do anything other than caper and prance in place. The effect imposes a -4 penalty to Armor Class and a -10 penalty on Reflex saves, and it negates any Armor Class bonus granted by a shield the target holds. The dancing subject provokes attacks of opportunity each round on its turn. A successful Will save reduces the duration of this effect to 1 round.</p><hr><p>@UUID[Compendium.ffd20-pf1.ffd20-spells.Egjf1f8H7y1DHYA3]{Urge to Dance}</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!dK9xVfYiCbRefdiS",
+  "flags": {}
+}

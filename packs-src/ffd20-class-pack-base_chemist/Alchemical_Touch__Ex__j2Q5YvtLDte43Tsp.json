@@ -1,0 +1,51 @@
+{
+  "_id": "j2Q5YvtLDte43Tsp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Alchemical Touch (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "URjv4iC7ze3SRHWX",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Chemist"
+      ]
+    },
+    "description": {
+      "value": "<h3>Alchemical Touch (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 2nd level, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, the chemist can infuse a held <a href=\"https://www.finalfantasyd20.com/magical-items/alchemical-items/\">alchemical item</a> to apply its effects on <a href=\"https://www.finalfantasyd20.com/magical-items/alchemical-items/#contact\">contact</a> that would normally only affect a creature if it were ingested or inhaled. This effect is bestowed on the item for 1 round, and only affects creatures other than the chemist himself.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#alchemical-touch\">Link to Ability on FFd20 </a>This version updated on 02/15/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!j2Q5YvtLDte43Tsp",
+  "flags": {}
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "NwUWpNM00sdxLk9y",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Delayed Spell",
+  "system": {
+    "description": {
+      "value": "<p>You can set a spell to trigger on a delay.</p> <h5>BENEFIT</h5> <p>A delayed spell can be activated as a standard action anytime within 1 minute per spell level of being cast. Only spells that target one or more squares or grid intersections can be affected by Delayed Spell, and the target (as well as any other variables determined at the time of casting) cannot be changed once the delayed spell is cast. You can have as many delayed spells as you wish at any given time, but only one spell can be triggered in a single standard action. Though a delayed spell does not manifest until it is triggered, it emits a magical aura as normal and can be identified with Knowledge (arcana) as a spell effect in place.</p> <p>MP Increase: +1 (a delayed spell costs 1 additional MP more than the actual MP cost of the spell.)</p> <p><a href=\"https://www.finalfantasyd20.com/feats/metamagic-feats/delayed-spell/\">Delayed Spell</a></p>"
+    },
+    "tags": [
+      "Metamagic"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!NwUWpNM00sdxLk9y",
+  "flags": {}
+}

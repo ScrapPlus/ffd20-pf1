@@ -1,0 +1,61 @@
+{
+  "_id": "DTeACu3zIvh8ikVa",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NUfIn4LDYA5Nya0d",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Warp",
+  "system": {
+    "actions": [
+      {
+        "_id": "2ktQNAkoc98r8Nly",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature/2 levels"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell teleports up to one creature per two caster levels to their <a href=\"https://www.finalfantasyd20.com/magic/spells/b/bind/\">Bind</a> point.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/warp/\">Warp</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 8,
+        "Black Mage": 8,
+        "White Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "nel",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!DTeACu3zIvh8ikVa",
+  "flags": {}
+}

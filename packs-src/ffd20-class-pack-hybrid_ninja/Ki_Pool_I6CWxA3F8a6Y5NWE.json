@@ -1,0 +1,77 @@
+{
+  "_id": "I6CWxA3F8a6Y5NWE",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NeslaF9QYbYUbkeY",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/ninjutsu.png",
+  "name": "Ki Pool",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "IaAijglLLBZktsrd",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Extra attack(when making a full attack)"
+      },
+      {
+        "_id": "jL174wy2dqqFNu00",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Increase speed by 20 feet"
+      },
+      {
+        "_id": "1PXwLQYNcUinI7lB",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "name": "+4 insight bonus on Stealth checks for 1 round"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link Ki Pools together</p>",
+      "value": "<h3 id=\"ki-pool\">Ki Pool (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 2nd level, a ninja gains a pool of ki points, supernatural energy she can use to accomplish amazing feats. The number of points in the ninja’s ki pool is equal to half her ninja level + her Wisdom modifier. As long as she has at least 1 point in her ki pool, she treats any Acrobatics skill check made to jump as if she had a running start. At 10th level, she also reduces the DC of Acrobatics skill checks made to jump by half (although she still cannot move farther than her speed allows).</p><p>By spending 1 point from her ki pool, a ninja can make one additional attack at her highest attack bonus, but she can do so only when making a full attack. In addition, she can spend 1 point to increase her speed by 20 feet for 1 round. Finally, a ninja can spend 1 point from her ki pool to give herself a +4 insight bonus on Stealth checks for 1 round. Each of these powers is activated as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>. A ninja can gain additional powers that consume points from her ki pool by selecting ki powers.</p><p>The ki pool is replenished each morning after 8 hours of rest or meditation; these hours do not need to be consecutive. If the ninja possesses levels in another class that grants points to a ki pool, ninja levels stack with the levels of that class to determine the total number of ki points in the combined pool, but only one ability score modifier is added to the total. The choice of which score to use is made when the second class ability is gained, and once made, the choice is set. The ninja can now use ki points from this pool to power the abilities of every class she possesses that grants a ki pool.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-12",
+        "title": "FFd20",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/#ki-pool"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor((@classes.ninja.level)/2)+@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!I6CWxA3F8a6Y5NWE",
+  "flags": {}
+}

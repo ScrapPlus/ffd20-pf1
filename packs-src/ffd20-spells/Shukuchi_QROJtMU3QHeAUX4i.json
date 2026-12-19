@@ -1,0 +1,58 @@
+{
+  "_id": "QROJtMU3QHeAUX4i",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/shukuchi.png",
+  "name": "Shukuchi",
+  "system": {
+    "actions": [
+      {
+        "_id": "tWS5MR4bGuYSwDDm",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/shukuchi.png",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "[[(max(((floor(@cl/2))*5),5))]]"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You instantly teleport to a distance of 5 feet per two ninja levels. The destination must be an unoccupied space within line of sight. The square you cast this ninjutsu from becomes filled with smoke as if by a smoke stick when this ninjutsu is cast.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/shukuchi/\">Shukuchi</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Ninja": 3
+      }
+    },
+    "level": 3,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!QROJtMU3QHeAUX4i",
+  "flags": {}
+}

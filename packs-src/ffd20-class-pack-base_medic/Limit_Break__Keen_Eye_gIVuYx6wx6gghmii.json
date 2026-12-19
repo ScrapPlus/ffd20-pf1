@@ -1,0 +1,62 @@
+{
+  "_id": "gIVuYx6wx6gghmii",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Keen Eye",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "nVkg2Rwk5HM2ztMT",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.medic.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Medic"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the medic to make precise strikes to deal vital damage to her opponents. For a duration of 1 round + 1 round per four medic levels after 1st, the medic deals an extra + 1d6 points of damage on any successful attacks with an additional + 1d6 per four medic levels after 1st. In addition, any surgical precision extra damage does not require her opponent to be denied a Dexterity bonus to AC to deal this extra damage while this limit break is in effect.</p><p>This limit break requires only a swift action.</p><hr><p>Bonus damage:[[(floor(((@classes.medic.level) +3)/4))]]d6</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!gIVuYx6wx6gghmii",
+  "flags": {}
+}

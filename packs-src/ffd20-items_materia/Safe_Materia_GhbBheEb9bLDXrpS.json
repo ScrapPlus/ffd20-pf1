@@ -1,0 +1,53 @@
+{
+  "_id": "GhbBheEb9bLDXrpS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/gems/materia-purple.PNG",
+  "name": "Safe Materia",
+  "system": {
+    "changes": [
+      {
+        "_id": "o03xjwux",
+        "formula": "1",
+        "target": "allSavingThrows",
+        "type": "resist"
+      }
+    ],
+    "cl": 5,
+    "description": {
+      "value": "<p>Type independent; Rarity common<br />Price (Materia Level) 1,000 gil (L1); 9,000 gil (L2); 25,000 gil (L3)<br />Attachable Slot armor or shield<br />Aura faint enhancing; Caster Level 5th<br />Activation &mdash;</p> <p>When affixed to a shield or armor currently being worn, this materia provides the user a resistance bonus to all saving throws.</p> <h5>BONUS</h5> <ul> <li>Level 1: This grants the user a +1 resistance bonus to all saving throws.</li> <li>Level 2: This grants the user a +3 resistance bonus to all saving throws.</li> <li>Level 3: This grants the user a +5 resistance bonus to all saving throws.</li> </ul>"
+    },
+    "equipmentSubtype": "ability",
+    "hp": {
+      "base": 10
+    },
+    "price": 1000,
+    "proficient": true,
+    "slot": "armorShield",
+    "sources": [
+      {
+        "date": "2025-03-13",
+        "pages": "https://www.finalfantasyd20.com/magical-items/materia/independent-materia/ability-boost-materia/",
+        "title": "FFd20 Website"
+      }
+    ],
+    "subType": "materia",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!GhbBheEb9bLDXrpS",
+  "flags": {
+    "ffd20-pf1": {
+      "materia": true,
+      "materiaType": "ability",
+      "materiaSlot": "armorShield"
+    }
+  }
+}

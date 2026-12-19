@@ -1,0 +1,67 @@
+{
+  "_id": "Cs8Pypw5axd0GiJv",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Stopga",
+  "system": {
+    "actions": [
+      {
+        "_id": "j53NibxcSarrJ0rM",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 round/2 levels (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature/2 levels (no two of which may be more than 30 feet apart)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions as <a href=\"https://www.finalfantasyd20.com/magic/spells/s/stop/\">Stop</a> except it affects multiple creatures within the area of effect.</p> <p> </p> <p>The target of this spell receives the Stop status effect. The victim is unable to move and act (is helpless) for the duration of the spell or until cured.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/stopga/\">Stopga</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/stop/\">Stop</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Cs8Pypw5axd0GiJv",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "crn",
+        "enf"
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "p1dfygscu7BN7pui",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Gadget: Razor Saw, Improved",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite(s): Engineer 10, Razor Saw gadget trick</p> <p>This version of the steam saw features improved torque in the motor and an adamantine-edged blade, letting it cut through any material except adamantine as easily as it cuts through wood. If used as a weapon, it counts as an adamantine weapon for sundering or penetrating damage reduction.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!p1dfygscu7BN7pui",
+  "flags": {}
+}

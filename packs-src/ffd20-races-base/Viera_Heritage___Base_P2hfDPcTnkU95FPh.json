@@ -1,0 +1,57 @@
+{
+  "_id": "P2hfDPcTnkU95FPh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Viera Heritage - Base",
+  "system": {
+    "changes": [
+      {
+        "_id": "zWoRQwut",
+        "formula": "2",
+        "target": "dex",
+        "type": "racial"
+      },
+      {
+        "_id": "1wT7k62P",
+        "formula": "2",
+        "target": "wis",
+        "type": "racial"
+      },
+      {
+        "_id": "MfPMczJe",
+        "formula": "2",
+        "target": "con",
+        "type": "racial"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skill.kna",
+        "text": "+[[2]] racial bonus on Knowledge (nature) checks made in a forest environment."
+      },
+      {
+        "target": "skill.sur",
+        "text": "+[[2]] racial bonus on Survival checks made in a forest environment."
+      }
+    ],
+    "description": {
+      "value": "<h2>Ability Score Racial Traits</h2><p>Viera are agile and insightful, but are also rather fragile. They gain +2 Dexterity, +2 Wisdom, and -2 Constitution.</p><h2>Skill bonus</h2><p>Viera cling to their fey past, learning all they can of the forest and its ways. Viera gain a +2 racial bonus on Knowledge (nature) and Survival checks made in a forest environment.</p><h2>Description</h2><p>The viera are a forest dwelling race with rabbit-like features, including long ears and supple limbs. Due to their long feet, viera wear stilettos most of the time. They have light-colored hair, though those who choose to live among humes often color their hair in shades of brown or black. Their ears grant them a heightened sense of hearing, and they also have a keen sense of smell. They are sensitive to magic auras (called mist) and have a strong connection to other worlds, making them apt summoners. The viera race is predominately female, with one out of every ten viera being male.</p>"
+    },
+    "languages": [
+      "common",
+      "vieran"
+    ],
+    "subType": "racial",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!P2hfDPcTnkU95FPh",
+  "flags": {}
+}

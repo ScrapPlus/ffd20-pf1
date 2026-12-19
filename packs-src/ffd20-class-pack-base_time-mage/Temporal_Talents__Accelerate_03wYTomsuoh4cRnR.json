@@ -1,0 +1,33 @@
+{
+  "_id": "03wYTomsuoh4cRnR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Temporal Talents: Accelerate",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>When casting a chronomancy spell, the time mage can spend a mote of time to apply the effects of haste to one creature within 30 feet until the end of the time mage's next turn.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Temporal Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!03wYTomsuoh4cRnR",
+  "flags": {}
+}

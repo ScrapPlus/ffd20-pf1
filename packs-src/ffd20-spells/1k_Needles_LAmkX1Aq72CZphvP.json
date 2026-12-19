@@ -1,0 +1,82 @@
+{
+  "_id": "LAmkX1Aq72CZphvP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "wlE2G6JcfTLnLapk",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-summon.svg",
+  "name": "1k Needles",
+  "system": {
+    "actions": [
+      {
+        "_id": "if8MHJrC5BDX4ZbJ",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "min(10,@cl)d4",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "effect": "sprays sharp needles in a 15-ft.-cone",
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-summon.svg",
+        "measureTemplate": {
+          "color": "#0fbd32",
+          "size": "15",
+          "type": "cone"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "15"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Cactuar, a desert dwelling cactus-like creature that sprays sharp needles in a 15-ft.-cone, dealing 1d4 points of non-elemental damage per level (maximum of 10d4).</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 2
+      }
+    },
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2025-03-24",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/t/1k-needles/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!LAmkX1Aq72CZphvP",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "nel",
+        "sum"
+      ]
+    }
+  }
+}

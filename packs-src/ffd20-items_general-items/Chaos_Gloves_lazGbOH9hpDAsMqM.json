@@ -1,0 +1,41 @@
+{
+  "_id": "lazGbOH9hpDAsMqM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/hand/glove-simple-leather-purple.webp",
+  "name": "Chaos Gloves",
+  "system": {
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 12,
+    "description": {
+      "unidentified": "<p>Gloves that seem to be made of mixed materals.</p>",
+      "value": "<p>These gloves grant your melee/ranged attacks a chance to inflict Confuse status (Will DC 16) for 1d4 rounds. Firearms, gunblades, bows, crossbows, and slings bestow the enfeebling energy upon their ammunition.</p> <p>Aura: moderate enfeebling</p> <p>CL: 12th</p> <p>Spell Needed: Confusion</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 78000,
+    "proficient": true,
+    "slot": "hands",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Gloves"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!lazGbOH9hpDAsMqM",
+  "flags": {}
+}

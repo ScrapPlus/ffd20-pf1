@@ -1,0 +1,74 @@
+{
+  "_id": "Rbvc361ssXBhf5qM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Blood of the Dragon (Ex) - Dragon Sight (Su)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "mfsdOzNsdqpteqfS",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      {
+        "_id": "wvOgDW8rJTs3maWa",
+        "activation": {
+          "type": "free"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "extend",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "description": {
+      "value": "<h2><em>Dragon Sight (Su)</em>: </h2><p>At 11th level, by spending 1 point of dragon blood as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, the dragoon can utilize his dragon blood to greatly enhance his perceptive abilities for 1 minute. While in effect, the dragoon's irises glow a fiery crimson, with him being able to see through normal and magical darkness, see the exact locations of creatures or objects under blur or displacement effects, and see invisible creatures or objects normally for up to 120 feet (as if the <a href=\"https://www.finalfantasyd20.com/magic/spells/t/true-seeing/\"><em>true seeing</em></a><em> </em>spell). Additionally, the dragoon gains a Perception bonus equal to his level. The dragoon may extend the duration of this ability as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a> by spending an additional point of dragon blood.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p><hr><p>Programming note</p><p>Link this to Blood of the Dragon (Ex) - Lancet (Ex) under Links&gt;charges to ensure proper Blood of the Dragon daily use.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Rbvc361ssXBhf5qM",
+  "flags": {}
+}

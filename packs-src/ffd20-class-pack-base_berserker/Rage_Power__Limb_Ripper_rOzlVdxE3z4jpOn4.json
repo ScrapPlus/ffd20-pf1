@@ -1,0 +1,30 @@
+{
+  "_id": "rOzlVdxE3z4jpOn4",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Limb Ripper",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 12, Crippling Blow rage power</p> <p> </p> <p>When a target is struck by the berserker's crippling blow rage power, the berserker can attempt to tear off one of the target's limbs (including arms, legs, wings, tail, or tentacles) with a sunder combat maneuver against the target's CMD. If the sunder combat maneuver succeeds, one of the target's limbs chosen by the berserker is broken. Any attacks made using that limb take a -2 penalty on attack and damage rolls. A broken limb used for locomotion decreases the target's speed by half and the creature cannot run or charge. Only legs or tail can be targeted with this rage power if the target is more than one size category larger than the berserker; however, arms or wings can be targeted if the berserker readies an action to use this ability when attacked by such appendages. A broken limb regenerate, heal, or succeeding on Heal checks to provide long-term care on at least three consecutive days. In addition, if the berserker exceeds the target DC by 10 or more, the target must make a Fortitude save (DC 10 + half of the berserker's level + his Strength modifier). If this save fails, the limb is not merely broken but severed entirely. The target can no longer use the limb and takes 1d6 bleed damage per round. A severed limb can be restored with regenerate.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!rOzlVdxE3z4jpOn4",
+  "flags": {}
+}

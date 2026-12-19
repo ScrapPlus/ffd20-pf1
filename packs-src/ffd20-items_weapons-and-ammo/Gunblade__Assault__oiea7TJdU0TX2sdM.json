@@ -1,0 +1,86 @@
+{
+  "_id": "oiea7TJdU0TX2sdM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/swords/sword-guard-flanged.webp",
+  "name": "Gunblade (Assault)",
+  "system": {
+    "actions": [
+      {
+        "_id": "oSlDFYHBw6KxewBn",
+        "ability": {
+          "attack": "str",
+          "critRange": 19,
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 6, @size)",
+              "types": [
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/swords/sword-guard-flanged.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        },
+        "tag": "gunbladeStandard"
+      }
+    ],
+    "description": {
+      "unidentified": "<p>A strange chunk of metal with engravings.</p>",
+      "value": "<p>This gunblade is a short sword with a small trigger mechanism at the hilt, but less unwieldy as the standard gunblade. Its bullets pack more of a punch and fires at range. Though whats remarkable about this gunblade is that it can form switch into an Assault Rifle. This functions as a normal Assault Rifle except the damage and critical threat range remain the same as the gunblade's and can be fired with one hand even with automatic fire. The melee attack cannot be used while the gunblade is in the assault rifle form. Those who are proficient with Gunblade (Assault) are also proficient with Assault Rifles but not vice versa. However, ones who have proficient with Assault Rifles can use the Assault Rifle form normally. This weapon is a combination of sword and assault rifle, requiring a swift action to reload.</p>"
+    },
+    "hardness": 8,
+    "hp": {
+      "base": 10
+    },
+    "price": 900,
+    "proficient": true,
+    "showInQuickbar": false,
+    "unidentified": {
+      "name": "Technological device"
+    },
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "",
+    "weight": {
+      "value": 9
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!oiea7TJdU0TX2sdM",
+  "flags": {}
+}

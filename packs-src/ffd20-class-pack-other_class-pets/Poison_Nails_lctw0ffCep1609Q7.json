@@ -1,0 +1,74 @@
+{
+  "_id": "lctw0ffCep1609Q7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Poison Nails",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "EmkyVdwfXQFMMpub",
+        "ability": {
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "2d4"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        },
+        "save": {
+          "dc": "0",
+          "description": "Fortitude Negates",
+          "type": "fort"
+        },
+        "tag": "poisonNails"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Avatar"
+      ]
+    },
+    "description": {
+      "value": "<p>At 8th level, every 1d4+1 rounds as a standard action, Carbuncle attacks his enemy with its poisoned claw. If successful, the creature must make a Fortitude save (DC 10 + half of the summoner's level + Carbuncle's Charisma modifier) or be inflicted with Poison status effect for 2d4 rounds, dealing 1d6+Carbuncle's charisma modifier points of non-elemental damage each round.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Attack",
+      "Avatar"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!lctw0ffCep1609Q7",
+  "flags": {}
+}

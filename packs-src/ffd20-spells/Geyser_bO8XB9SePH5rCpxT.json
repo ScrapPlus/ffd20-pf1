@@ -1,0 +1,72 @@
+{
+  "_id": "bO8XB9SePH5rCpxT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Geyser",
+  "system": {
+    "actions": [
+      {
+        "_id": "t1YSkyhN2TtBAM65",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6",
+              "types": [
+                "water"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "concentration + [[1*@cl]] rounds"
+        },
+        "effect": "spout of boiling water filling a 5 ft. square and spraying upward 10 ft./2 levels",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Reflex partial — see description",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You cause a column of boiling water to spring forth from any horizontal surface, knocking over creatures directly over it and exposing nearby creatures to searing droplets as its spray falls back to the ground. Any creature entering the geyser, or occupying the square it appears in, must make a Reflex Saving Throw to avoid being hurled into the air and then tossed to the ground. If the creature fails its Saving Throw, it takes 3d6 points of water damage from the boiling water and also takes falling damage based upon the height of the geyser (e.g., if the geyser is 50 feet tall, the creature takes 5d6 falling damage), landing prone in a random square adjacent to the geyser. A successful Saving Throw halves the damage and negates the falling damage, and the creature is moved to the closest square adjacent to the geyser (Large-sized or larger creatures are moved enough so that they are not on top of the geyser but still adjacent to it). This movement does not provoke attacks of opportunity and does not count toward the creature's normal movement.</p> <p>In addition, the geyser sprays boiling water in a hemispherical emanation around its square. The radius of this emanation is equal to one-half the geyser's height (e.g., a 50-foot geyser has a 25-foot-radius emanation). Any creature within this area, including yourself, takes 1d6 points of water damage each round as droplets of boiling water cascade on them. You can choose to make a smaller geyser than your level permits if an obstruction prevents it from reaching its full height, or if you simply want to create a spread of boiling rain that's smaller than what would be created by a full-height geyser spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/geyser/\">Geyser</a></p>"
+    },
+    "descriptors": [
+      "water"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 5,
+        "Druid": 4,
+        "Geomancer": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!bO8XB9SePH5rCpxT",
+  "flags": {}
+}

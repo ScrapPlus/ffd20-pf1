@@ -1,0 +1,110 @@
+{
+  "_id": "mxfhwF8tGj06L0qB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Elemental Torrent",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "nVkg2Rwk5HM2ztMT",
+        "actionType": "save",
+        "activation": {
+          "type": "swift"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(floor(((@classes.geomancer.level) +3)/4)*2)d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "measureTemplate": {
+          "size": "15",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "save": {
+          "dc": "10+floor(@classes.geomancer.level/2)+@attributes.cha.mod",
+          "type": "ref"
+        },
+        "target": {
+          "value": "an area within 60 ft"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      },
+      {
+        "_id": "z7hClQOuwCghdJ9I",
+        "actionType": "save",
+        "activation": {
+          "type": "special"
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.geomancer.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Failed reflex save",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor(@classes.geomancer.level/2)+@attributes.cha.mod",
+          "description": "Fortitude save for each status effect or be inflicted with Blind, Confuse, Curse, Petrify, Silence, and Slow",
+          "type": "fort"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Geomancer"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break produces a vertical column of random elements roaring downward upon an area within 60 ft. The area of effect is cylindrical (15-ft.-radius., 40-ft.-high). Enemies within the area of effect take 2d6 points of non-elemental damage + an additional 2d6 per four geomancer levels after 1st, a Reflex save (DC 10 + half of the geomancer's level + her Wisdom modifier) reduces the damage by half. Those who fail the Reflex must make a Fortitude save for each status effect (DC 10 + half of the geomancer's level + her Wisdom modifier) or be inflicted with Blind, Confuse, Curse, Petrify, Silence, and Slow status for 1 round + 1 round per four geomancer levels after 1st.</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!mxfhwF8tGj06L0qB",
+  "flags": {}
+}

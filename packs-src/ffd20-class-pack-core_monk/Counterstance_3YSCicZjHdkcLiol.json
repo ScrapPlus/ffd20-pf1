@@ -1,0 +1,46 @@
+{
+  "_id": "3YSCicZjHdkcLiol",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "zIWonj1m6jgjcs35",
+  "img": "icons/svg/book.svg",
+  "name": "Counterstance",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "KvNrgbopIwz88GBP",
+        "activation": {
+          "type": "immediate",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "description": {
+      "value": "<h3>Counterstance (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 5th level, a monk gains the ability to retaliate against those who strike him.</p><p>As an <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#immediate\">immediate action</a>, the monk can adopt a counterstance, allowing him to make an immediate counterattack with a –4 penalty against an enemy within reach who has just attacked him using an action involving an attack roll. This counterattack occurs after the enemy’s attacks have been resolved. The counterstance remains active until the start of the monk’s next turn, but it ends prematurely if the monk is knocked prone, rendered helpless, or moves after activating the stance. The monk must be able to see the incoming attacks to use this ability.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/"
+      }
+    ],
+    "subType": "classFeat"
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!3YSCicZjHdkcLiol",
+  "flags": {}
+}

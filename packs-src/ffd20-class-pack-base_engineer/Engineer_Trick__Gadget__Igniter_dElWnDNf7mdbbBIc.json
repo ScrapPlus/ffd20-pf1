@@ -1,0 +1,33 @@
+{
+  "_id": "dElWnDNf7mdbbBIc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Gadget: Igniter",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>This small handheld gadget looks like a miniature alchemical sprayer. In place of the hose is a small nozzle sprouting from the top of the tanks. For the device to function, one tank must contain a flask of oil that takes a full-round action to refuel. When activated, the igniter acts as a tindertwig. The device functions for 15 minutes before needing to be refueled and pumped again, which takes a minute operating a small pump on the device. As a standard action, the engineer can expend all remaining fuel in the igniter to launch a 30-foot cone of flame in any direction. This flame ignites any combustible material in its area and deals 4d6 fire damage with a Reflex save to avoid catching on fire. To be used in this way, the igniter must be at least half full of fuel. The igniter has a hardness 2, 7 hit points, and it weighs 1/4th of a pound.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!dElWnDNf7mdbbBIc",
+  "flags": {}
+}

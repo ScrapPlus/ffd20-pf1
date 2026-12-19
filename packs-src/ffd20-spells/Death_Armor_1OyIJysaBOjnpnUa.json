@@ -1,0 +1,56 @@
+{
+  "_id": "1OyIJysaBOjnpnUa",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Death Armor",
+  "system": {
+    "actions": [
+      {
+        "_id": "JI3HQ5lu7SPXyvC2",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You smear yourself with white paste, drawing a skull on your bare flesh. Immediately, a wreath of black flames crackles to life around you. The black flames created by this spell injure creatures that contact them. Any creature striking you with its body or handheld weapons takes 1d4 points of shadow damage +1 point per two caster levels (maximum +10). If the creature has spell resistance, it applies to the damage. Weapons with reach, such as long spears, do not endanger their users in this way.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/death-armor/\">Death Armor</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 2
+      }
+    },
+    "level": 2,
+    "school": "nec",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!1OyIJysaBOjnpnUa",
+  "flags": {}
+}

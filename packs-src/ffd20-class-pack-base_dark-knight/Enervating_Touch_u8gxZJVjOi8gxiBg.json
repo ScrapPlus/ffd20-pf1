@@ -1,0 +1,56 @@
+{
+  "_id": "u8gxZJVjOi8gxiBg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/blood_price.png",
+  "name": "Enervating Touch",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "LyPh2Mb2eD7otDPR",
+        "actionType": "save",
+        "activation": {
+          "type": "special"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/blood_price.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor((@classes.darkKnight.level)/2)+@abilities.cha.mod",
+          "description": "Fortitude save to negate this effect",
+          "type": "fort"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 16th level, when the dark knight damages a creature with his harm touch, he can suppress the vital force of his target for 1 round per dark knight level. While affected, when the target regains hit points, it regains only half the number of hit points it would otherwise receive, and it can't gain temporary hit points. The target can attempt a Fortitude save (DC 10 + half the dark knight's level + his Charisma modifier) to negate this effect.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!u8gxZJVjOi8gxiBg",
+  "flags": {}
+}

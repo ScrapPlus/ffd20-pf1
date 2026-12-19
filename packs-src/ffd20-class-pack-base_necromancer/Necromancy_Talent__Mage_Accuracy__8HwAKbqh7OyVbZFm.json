@@ -1,0 +1,56 @@
+{
+  "_id": "8HwAKbqh7OyVbZFm",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent: Mage Accuracy*",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "Dnxh2ZmXap2jjJeZ",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p>When the necromancer casts a spell with an area, as a free action he may exclude a single target that would normally be affected. The necromancer must be able to see the target to exclude it. He may do this a number of times per day equal to 3 + his Charisma modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!8HwAKbqh7OyVbZFm",
+  "flags": {}
+}

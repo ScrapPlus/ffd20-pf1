@@ -1,0 +1,66 @@
+{
+  "_id": "ibxiwoBMOBMne70J",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Fan Dance",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "uD8s8Nouy2NUxTpQ",
+        "activation": {
+          "type": "full"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "ft",
+          "value": "30"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 10th level, once per day, as a full-round action, a dancer can perform the fan dance which grants damage reduction 10/- to all allies within 30 feet for 1 round. At 15th level, the dancer can use this ability an additional time and the damage reduction increases by 5. At 20th level, the dancer can use this ability an additional time and the damage reduction increases by 5.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor((@classes.dancer.level - 5)/5)",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ibxiwoBMOBMne70J",
+  "flags": {}
+}

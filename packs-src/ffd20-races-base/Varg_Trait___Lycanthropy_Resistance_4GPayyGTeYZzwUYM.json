@@ -1,0 +1,50 @@
+{
+  "_id": "4GPayyGTeYZzwUYM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Varg Trait - Lycanthropy Resistance",
+  "system": {
+    "actions": [
+      {
+        "_id": "gVl0u61VKTohZGYF",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "effect",
+        "text": "Varg's natural attacks count as silver for the purpose of bypassing damage reduction"
+      }
+    ],
+    "description": {
+      "value": "<h3>Defense Racial Traits</h3><ul><li>Lycanthropy Resistance: Vargs are immune to the curse of lycanthropy. Varg's natural attacks count as silver for the purpose of bypassing damage reduction, and a varg may spend a standard action and touch a lycanthrope to give that lycanthrope an insight bonus equal to the half the varg's level plus his Wisdom modifier (minimum +1) to the target's check to change back to human form.</li></ul>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Varg"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!4GPayyGTeYZzwUYM",
+  "flags": {}
+}

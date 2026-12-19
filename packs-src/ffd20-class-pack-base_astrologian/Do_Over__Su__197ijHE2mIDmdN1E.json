@@ -1,0 +1,63 @@
+{
+  "_id": "197ijHE2mIDmdN1E",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Do-Over (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "BUzg7eMZHJkYFHBQ",
+        "activation": {
+          "type": "immediate"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal"
+        },
+        "target": {
+          "value": "Previous Attack roll, Skill Check, or Saving throw"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 7th level, the astrologian may immediately reroll a failed skill check, saving throw or attack roll. She must accept the second roll regardless of its value. She can use this ability a number of times per day equal to 3 + her Wisdom modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Rolls"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@classes.astrologian.level+3",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!197ijHE2mIDmdN1E",
+  "flags": {}
+}

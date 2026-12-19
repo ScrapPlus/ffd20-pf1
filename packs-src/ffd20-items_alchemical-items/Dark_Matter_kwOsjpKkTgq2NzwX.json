@@ -1,0 +1,93 @@
+{
+  "_id": "kwOsjpKkTgq2NzwX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/gems/gem-faceted-round-black.webp",
+  "name": "Dark Matter",
+  "system": {
+    "actions": [
+      {
+        "_id": "tmszA9RXv2w2FhmA",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack",
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6+10",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/gems/gem-faceted-round-black.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "17",
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "drk"
+    },
+    "cl": 10,
+    "description": {
+      "unidentified": "<p>Chunk of black stone</p>",
+      "value": "<p>Inflicts Dark III (5d6+10 shadow damage; DC 17 Fortitude partial save).</p> <p>Aura: moderate dark</p> <p>CL: 10th</p> <p>Spell Needed: Dark III</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1500,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Black Stone"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!kwOsjpKkTgq2NzwX",
+  "flags": {}
+}

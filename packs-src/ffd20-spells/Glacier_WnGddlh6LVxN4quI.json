@@ -1,0 +1,79 @@
+{
+  "_id": "WnGddlh6LVxN4quI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Glacier",
+  "system": {
+    "actions": [
+      {
+        "_id": "kRtPIgkxyv4Eyaa1",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d6",
+              "types": [
+                "ice"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Fortitude half — see description",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A cloud of mist coalesces around the targeted creature, before instantly freezing dealing 1d6 points of ice damage per caster level (maximum 15d6) and inflicting the Frozen status effect for 1d6 rounds. A successful Fortitude save reduces the damage by half and negates the status effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/glacier/\">Glacier</a></p>"
+    },
+    "descriptors": [
+      "Ice"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!WnGddlh6LVxN4quI",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

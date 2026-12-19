@@ -1,0 +1,33 @@
+{
+  "_id": "jpvwKg4Tia78sMJK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Jugular Rip",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>At 3rd level, when the gunbreaker confirms a critical hit with a melee attack with a gun arm, he infuses an amount of magicked ammo in his gun arm up to the maximum he can infuse with his magicked ammo ability.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Equipment"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!jpvwKg4Tia78sMJK",
+  "flags": {}
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "KONslz0PxP6KSZZG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Body Bludgeon",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 10</p> <p> </p> <p>While raging, if the berserker pins an opponent that is smaller than him, he can then use that opponent as a two-handed improvised weapon that deals 1d8 points of bludgeoning damage, assuming the opponent is sized Small. Larger or smaller creatures used as a bludgeon deal damage based on their size using this base damage. A Tiny-sized creature deals 1d6 points of damage, a Medium-sized creature deals 1d10 points of damage, and so on. The berserker can make a single attack using the pinned opponent as part of the action he uses to maintain the grapple, using his highest attack bonus. Whenever the berserker hits using the pinned opponent as a weapon, he deals damage to his target normally, and the grappled opponent used as a bludgeon also takes the same damage he dealt to the target. If the pinned opponent is unable to resist being pinned for any reason, the berserker can use that opponent as an improvised weapon without grappling or pinning the opponent, until the creature is reduced to 0 or fewer hit points, at which point the creature becomes useless as an improvised weapon.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!KONslz0PxP6KSZZG",
+  "flags": {}
+}

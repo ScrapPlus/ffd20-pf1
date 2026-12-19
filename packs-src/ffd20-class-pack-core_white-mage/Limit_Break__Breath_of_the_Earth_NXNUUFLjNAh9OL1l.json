@@ -1,0 +1,64 @@
+{
+  "_id": "NXNUUFLjNAh9OL1l",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "v98zhxJunCbPnEPi",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Breath of the Earth",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "nVkg2Rwk5HM2ztMT",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.beastmaster.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>",
+      "value": "<p>This Limit Break causes the earth to rupture partially and releases a warm wind encompassing white mage and her allies within 30 feet, curing any negative status effects each round (from 1st-7th level, cures 3rd level or lower status effects, 8th-15th level, cures 6th level or lower status effects, 16th-20th level, cures any status effects). This Limit Break lasts for a duration of 1 round + 1 round per four white mage levels after 1st.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!NXNUUFLjNAh9OL1l",
+  "flags": {}
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "vgulEsSd77WP2OYe",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Jury-Rig",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, the engineer gains Field Repair as a bonus feat, even if he does not meet the feat's prerequisites. In addition, the engineer can make temporary repairs to broken technology on the fly. Jury-rigging a broken object (including a vehicle's driving devices or engines) has a Craft DC equal to the Disable Device DC to disable a device of the same complexity, and requires the same amount of time; the Craft skill for this check must be relevant to the object being jury-rigged. If the check is successful, the object is relieved of the broken condition for up to 5 minutes. If a jury-rigged object takes any damage, it regains the broken condition. A jury-rigged object cannot benefit from this ability again until it has been repaired.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Feat",
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!vgulEsSd77WP2OYe",
+  "flags": {}
+}

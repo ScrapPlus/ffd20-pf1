@@ -1,0 +1,61 @@
+{
+  "_id": "VKXLUjv1mdwzqQj8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Grab",
+  "system": {
+    "actions": [
+      {
+        "_id": "P6UuR7tgGpMBk5RI",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "concentration"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one non-magical, unattended object weighing up to 5 lbs."
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You point your finger at an object and can lift it and move it at will from a distance. As a move action, you can propel the object as far as 15 feet in any direction, though the spell ends if the distance between you and the object ever exceeds the spell's range.</p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/grab/\">Grab</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 0,
+        "Time Mage": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!VKXLUjv1mdwzqQj8",
+  "flags": {}
+}

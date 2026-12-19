@@ -1,0 +1,73 @@
+{
+  "_id": "Ns66MLaGGUt9jQrr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Ruinra",
+  "system": {
+    "actions": [
+      {
+        "_id": "9di4al21uah8a1ee",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6+5",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "see description",
+          "type": "ref"
+        },
+        "target": {
+          "value": "up to five creatures, no two of which can be more than 30 ft. apart"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You create powerful missiles of magical force, each of which darts from your fingertips and unerringly strikes its target, dealing 2d6+5 points of non-elemental damage. The missile then explodes in a burst of force that deals half this amount of damage to all creatures adjacent to the primary target who can make a Reflex save for half damage.</p> <p>The missile strikes unerringly, even if the target is in melee or has anything less than total cover or concealment. A caster cannot single out specific parts of a creature. The spell can target and damage unattended objects.</p> <p>You gain one missile for every four caster levels, two at 8th level, three at 12th, four at 16th, and five missiles at 20th level. You can make more than one missile strike a single target, if desired. However, you must designate targets before rolling for spell resistance or damage.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/ruinra/\">Ruinra</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "nel",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Ns66MLaGGUt9jQrr",
+  "flags": {}
+}

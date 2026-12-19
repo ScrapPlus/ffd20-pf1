@@ -1,0 +1,81 @@
+{
+  "_id": "y4IaMpcDpqTCwymF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/tools/cooking/pot-camping-iron-black.webp",
+  "name": "Combat Wok",
+  "system": {
+    "actions": [
+      {
+        "_id": "GYRGgsMnXBqLcl5F",
+        "ability": {
+          "attack": "str",
+          "critRange": 19,
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 6, @size)",
+              "types": [
+                "bludgeoning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/tools/cooking/pot-camping-iron-black.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A single dose of cooking oil added to this cast iron wok as a swift action and a DC 15 Profession (Chef) check will light a wok on fire until the start of your next turn. This adds an additional 1d4 fire damage to the attack.</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 12,
+    "proficient": true,
+    "showInQuickbar": false,
+    "subType": "chef",
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "1h",
+    "weight": {
+      "value": 8
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!y4IaMpcDpqTCwymF",
+  "flags": {}
+}

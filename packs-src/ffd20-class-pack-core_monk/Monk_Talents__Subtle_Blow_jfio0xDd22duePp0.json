@@ -1,0 +1,52 @@
+{
+  "_id": "jfio0xDd22duePp0",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "KETWsLMYQKam5tqP",
+  "img": "icons/svg/book.svg",
+  "name": "Monk Talents: Subtle Blow",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "p8XhpubMlmpcaOqV",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use",
+        "range": {
+          "units": "spec"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "description": {
+      "value": "<h3>Monk Talents (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a> or <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>As the monk gains experience, he learns a number of talents that aid him and confound his foes. Starting at 2nd level, the monk gains one monk talent. He gains an additional monk talent for every 2 levels of monk attained after 2nd level. Unless specified otherwise, the monk cannot select an individual talent more than once.</p><ul><li>A complete list of monk talents can be found here: <a href=\"http://finalfantasyd20.com/classes/core-classes/monk/monk-talents/\">Monk Talents</a></li></ul><hr /><p>Subtle Blow (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</p><p>—</p><p>Strike at a creature in a subtle, unexpected way, throwing them off kilter. You may declare your next attack on your turn to be a Subtle Blow as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>. If the attack hits, you deal weapon dice damage to them and your opponent loses their <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a> on their next turn. A creature can only be affected by a Subtle Blow once per day.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/monk-talents/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Talents"
+    ]
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!jfio0xDd22duePp0",
+  "flags": {}
+}

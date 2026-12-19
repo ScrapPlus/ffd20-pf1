@@ -1,0 +1,34 @@
+{
+  "_id": "S7xPuf2XhoPeTwkk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/conditions/dazzled.png",
+  "name": "Dazzled",
+  "system": {
+    "changes": [
+      {
+        "_id": "Tq6z8xTA",
+        "formula": "-1",
+        "target": "attack",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skill.per",
+        "text": "Characters that are inflicted with this status effect suffer -1 penalty on Perception checks to see."
+      }
+    ],
+    "description": {
+      "value": "<p>A bright flash of light causes the character to be slightly dizzy. Characters that are inflicted with this status effect suffer -1 penalty on attack rolls and Perception checks to see.</p><p>Dark spells and effects remove this status effect.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!S7xPuf2XhoPeTwkk",
+  "flags": {}
+}

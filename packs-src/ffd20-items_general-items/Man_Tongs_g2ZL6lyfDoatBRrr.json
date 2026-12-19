@@ -1,0 +1,84 @@
+{
+  "_id": "g2ZL6lyfDoatBRrr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/tools/smithing/pincers.webp",
+  "name": "Man Tongs",
+  "system": {
+    "actions": [
+      {
+        "_id": "rbzQ7Y8vfiIy1j9g",
+        "ability": {
+          "attack": "str",
+          "critMult": 3,
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 4, @size)",
+              "types": [
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/tools/smithing/pincers.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Used as an offhand weapon and used to snatch other weapons these sturdy tongs sport razor sharp teeth at the tips of the weapon to help inflict maximum carnage.</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 10,
+    "proficient": true,
+    "properties": {
+      "dis": true,
+      "grp": true
+    },
+    "showInQuickbar": false,
+    "subType": "chef",
+    "uses": {
+      "value": 0
+    },
+    "weight": {
+      "value": 2
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!g2ZL6lyfDoatBRrr",
+  "flags": {}
+}

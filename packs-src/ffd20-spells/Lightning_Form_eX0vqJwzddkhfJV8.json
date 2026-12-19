@@ -1,0 +1,67 @@
+{
+  "_id": "eX0vqJwzddkhfJV8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "wyj6osq73CzmDKro",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Lightning Form",
+  "system": {
+    "actions": [
+      {
+        "_id": "xkARZ2cKCU9udEUi",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You may transform into lightning as a standard action and instantly travel in a straight line to a distance of up to 120 feet, rematerializing in the new location as a free action. This movement does not provoke attacks of opportunity. Creatures in this line take 10d6 points of lightning damage and are staggered for 1 round (a successful Reflex save halves the damage and negates the staggered condition, spell resistance applies). Objects in your path are damaged as well, with combustible objects being set ablaze and metals with low melting points melted. If your path is interrupted by a barrier or otherwise deflected, you materialize short of your final destination in the nearest open space; targets in the line to that point take damage as normal. You are immune to the lightning element while this spell lasts.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/l/lightning-form/\">Lightning Form</a></p>"
+    },
+    "descriptors": [
+      "Lightning"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 9,
+        "Geomancer": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!eX0vqJwzddkhfJV8",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "ele"
+      ]
+    }
+  }
+}

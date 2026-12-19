@@ -1,0 +1,41 @@
+{
+  "_id": "sbEmAcdbJ03le5RL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/hand/glove-cuffed-leather-purple.webp",
+  "name": "Venom Gloves",
+  "system": {
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 4,
+    "description": {
+      "unidentified": "<p>Gloves with points on the fingers that look like claws.</p>",
+      "value": "<p>These gloves grant your melee/ranged attacks a chance to inflict Poison status (Fortitude DC 14) for 1d4 rounds. Firearms, gunblades, bows, crossbows, and slings bestow the enfeebling energy upon their ammunition.</p> <p>Aura: faint enfeebling</p> <p>CL: 4th</p> <p>Spell Needed: Poison</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 8000,
+    "proficient": true,
+    "slot": "hands",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Clawed gloves"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!sbEmAcdbJ03le5RL",
+  "flags": {}
+}

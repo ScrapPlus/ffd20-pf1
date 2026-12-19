@@ -1,0 +1,49 @@
+{
+  "_id": "PDoqv6vFRJFCMuTS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/wrist/bracelet-embossed-steel.webp",
+  "name": "Rune Armlet",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "r2zet3xz",
+        "formula": "20",
+        "target": "mmp",
+        "type": "untyped"
+      }
+    ],
+    "cl": 16,
+    "description": {
+      "unidentified": "<p>A dark metal armlet with patterns in the surface.</p>",
+      "value": "<p>This armlet grants a +20 MP to the wearer's maximum MP pool.</p>\n<p>Aura: strong enhancing</p>\n<p>CL: 16th</p>\n<p>Spell Needed: Restora</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 100000,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Dark metal armlet"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!PDoqv6vFRJFCMuTS",
+  "flags": {}
+}

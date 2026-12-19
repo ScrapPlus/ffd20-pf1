@@ -1,0 +1,33 @@
+{
+  "_id": "IyVpsjRlgMa8pdF0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Master Mechanic",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 14th level, the engineer becomes fully experienced in the art of quick repairs and mechanical tinkering, even under pressure. The engineer can always take 10 on his jury-rig check or when using Disable Device, even when under adverse conditions. In addition, the engineer can make repairs or disable a device with masterful speed. He can make repairs on an object or vehicle in half the normal amount of time (repairing double the normal amount of damage per day of work). Furthermore, Simple devices can be disabled as a standard action, Tricky can be disabled in 1d2 rounds, and Difficult and Extreme devices can be disabled in 1d4+1 rounds.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!IyVpsjRlgMa8pdF0",
+  "flags": {}
+}

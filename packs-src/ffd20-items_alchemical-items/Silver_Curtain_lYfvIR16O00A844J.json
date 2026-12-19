@@ -1,0 +1,82 @@
+{
+  "_id": "lYfvIR16O00A844J",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/cloth-silver.png",
+  "name": "Silver Curtain",
+  "system": {
+    "actions": [
+      {
+        "_id": "bx7U7IrUcMnK1KLk",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/cloth-silver.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Grants immunity to holy damage for [[1d4]] rounds."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "lit"
+    },
+    "cl": 7,
+    "description": {
+      "unidentified": "<p>A simple silver sheet of fabric</p>",
+      "value": "<p>Grants immunity to holy damage for 1d4 rounds.</p>\n<p>Aura: moderate light</p>\n<p>CL: 7th</p>\n<p>Spell Needed: Protection from Elements</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1400,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Silver fabric"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!lYfvIR16O00A844J",
+  "flags": {}
+}

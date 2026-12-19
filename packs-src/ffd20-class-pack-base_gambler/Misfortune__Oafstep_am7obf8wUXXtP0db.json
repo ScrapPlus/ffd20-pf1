@@ -1,0 +1,56 @@
+{
+  "_id": "am7obf8wUXXtP0db",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Misfortune: Oafstep",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "ESSHrKGZa1aI1bRF",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "See Text"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "Misfortune"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending a luck point, the lady luck causes a single foe to suddenly lose his footing. Choose a target. They are subjected to a trip combat maneuver by the lady luck. Use the lady luck's level in place of her BAB and Charisma bonus instead of Strength bonus.<br /><br /></p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/archetypes/lady-luck/\">Lady Luck features</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Misfortune",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!am7obf8wUXXtP0db",
+  "flags": {}
+}

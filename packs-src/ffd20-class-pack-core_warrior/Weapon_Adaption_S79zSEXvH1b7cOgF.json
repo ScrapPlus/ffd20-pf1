@@ -1,0 +1,35 @@
+{
+  "_id": "S79zSEXvH1b7cOgF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Weapon Adaption",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "attack",
+        "text": "reduces the non-proficiency penalty by [[floor((@classes.warrior.level+1)/8)]](min 0 still not proficient)"
+      }
+    ],
+    "description": {
+      "value": "<h3>Weapon Adaption (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 7th level, when a warrior wields a weapon he isn't proficient with, he reduces the non-proficiency penalty by 2 (to a minimum of 0). At 15th level, he instead reduces the penalty by 4. Even if this reduces the penalty to 0, the warrior doesn't count as being proficient with these weapons.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/#weapon-adaption\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!S79zSEXvH1b7cOgF",
+  "flags": {}
+}

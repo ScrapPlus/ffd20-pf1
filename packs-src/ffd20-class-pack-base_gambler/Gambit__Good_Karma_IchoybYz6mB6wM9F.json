@@ -1,0 +1,53 @@
+{
+  "_id": "IchoybYz6mB6wM9F",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gambit: Good Karma",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "3N8McAlYYpZ6x8Z3",
+        "activation": {
+          "type": "immediate"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "Gambit",
+        "target": {
+          "value": "Adjacent Ally"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>The gambler can use his luck to aid an ally&mdash;at the risk of his own neck. He can spend a luck point, as an immediate action, to redirect an attack made against an adjacent ally so that it is made against him instead. He must be within reach of the attacker (if a melee attack) or within range of the attack (if a ranged attack) in order to use this ability. The attack roll result remains the same, but it is against the gambler's AC, rather than that of his ally. If the redirected attack hits the gambler, he takes an extra 50% damage from it.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/gambler-gambits/\">All Gambits</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Gambit",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!IchoybYz6mB6wM9F",
+  "flags": {}
+}

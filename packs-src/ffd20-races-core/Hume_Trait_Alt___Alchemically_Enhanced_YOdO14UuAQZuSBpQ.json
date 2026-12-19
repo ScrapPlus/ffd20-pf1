@@ -1,0 +1,46 @@
+{
+  "_id": "YOdO14UuAQZuSBpQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Hume Trait Alt - Alchemically Enhanced",
+  "system": {
+    "changes": [
+      {
+        "_id": "mukovAv2",
+        "formula": "-2",
+        "target": "str",
+        "type": "racial"
+      },
+      {
+        "_id": "dBur9XNJ",
+        "formula": "3",
+        "target": "str",
+        "type": "racial"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "fort",
+        "text": "-[[2]] penalty on Fortitude saving throws against poison"
+      }
+    ],
+    "description": {
+      "value": "<h2>Alternate Racial Traits</h2><p>The following alternate racial traits may be selected in place of one or more of the standard racial traits above. Consult your GM before selecting any of these new options.</p><h2>Alchemically Enhanced:</h2><p>Some humes use alchemical or scientific enhancements to push their bodies beyond the limits of nature. However, doing so comes at a significant price. A hume with this trait gains a +3 racial bonus to Constitution, Dexterity, or Strength. However, the character's biology is now more susceptible to chemicals, causing her to take a -2 penalty on Fortitude saving throws against poison.</p><h5>This racial trait replaces the +2 bonus to any one ability score and the bonus feat racial trait.</h5><hr><p>Programming note</p><p>On changes adjust the bonus ability score that is listed as -2 to match the one you are getting from your heritage(default is STR).<br>Change the 3 to match the new bonus. This is to allow all heritages to benefit from this.</p>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Hume"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!YOdO14UuAQZuSBpQ",
+  "flags": {}
+}

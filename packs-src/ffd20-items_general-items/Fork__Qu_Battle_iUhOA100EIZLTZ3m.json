@@ -1,0 +1,86 @@
+{
+  "_id": "iUhOA100EIZLTZ3m",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/tools/cooking/fork-steel-grey.webp",
+  "name": "Fork, Qu Battle",
+  "system": {
+    "actions": [
+      {
+        "_id": "nx1rH81J877eGCXj",
+        "ability": {
+          "attack": "str",
+          "critMult": 3,
+          "damage": "str",
+          "damageMult": 1.5
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 10, @size)",
+              "types": [
+                "piercing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/tools/cooking/fork-steel-grey.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "reach"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A qu battle fork has reach. You can strike opponents 10 feet away with it, but you can't use it against an adjacent foe. If you use a ready action to set a qu battle fork against a charge, you deal double damage on a successful hit against a charging character. A qu treats a qu battle fork as a martial weapon.</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 125,
+    "proficient": true,
+    "properties": {
+      "brc": true,
+      "dis": true,
+      "rch": true
+    },
+    "showInQuickbar": false,
+    "subType": "exotic",
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "2h",
+    "weight": {
+      "value": 12
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!iUhOA100EIZLTZ3m",
+  "flags": {}
+}

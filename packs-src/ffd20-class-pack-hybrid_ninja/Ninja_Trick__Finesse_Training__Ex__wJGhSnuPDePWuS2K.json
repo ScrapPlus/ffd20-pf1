@@ -1,0 +1,57 @@
+{
+  "_id": "wJGhSnuPDePWuS2K",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ImDh3G8COWIp3KOB",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/09_NIN/shukuchi.png",
+  "name": "Ninja Trick: Finesse Training (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "Gg1VJyhj",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "instructions": "<p>Most Tricks need some manual adjustment. Check changes and details before making any adjustments.</p>",
+      "value": "<p>Starting at 2nd level, a ninja gains one ninja trick. She gains one additional ninja trick for every 2 levels attained after 2nd. Unless otherwise noted, a ninja cannot select an individual ninja trick more than once. Talents marked with an asterisk add effects to a ninja's sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the attack roll is made.</p><hr /><h3>Finesse Training (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>—</p><p>A ninja with this trick gains Weapon Finesse as a bonus feat. In addition, starting at 3rd level, she can select any one type of weapon that can be used with Weapon Finesse (such as rapiers or daggers). Once this choice is made, it cannot be changed. Whenever she makes a successful melee attack with the selected weapon, she adds her Dexterity modifier instead of her Strength modifier to the damage roll. If any effect would prevent the ninja from adding her Strength modifier to the damage roll, she does not add her Dexterity modifier. The ninja can select a second weapon at 11th level and a third at 19th level.</p>"
+    },
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.pf1.feats.Item.vWiTqHC4Y3Xn1Pme"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "date": "2025-06-18",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/ninja-tricks/"
+      }
+    ],
+    "subType": "misc",
+    "tags": [
+      "Ninja Trick"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wJGhSnuPDePWuS2K",
+  "flags": {}
+}

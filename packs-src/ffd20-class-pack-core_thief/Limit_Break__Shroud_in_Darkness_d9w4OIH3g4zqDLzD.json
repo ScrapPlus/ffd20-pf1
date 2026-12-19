@@ -1,0 +1,62 @@
+{
+  "_id": "d9w4OIH3g4zqDLzD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Shroud in Darkness",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "nVkg2Rwk5HM2ztMT",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.thief.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Thief"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break makes the thief invisible for a duration of 1 round + 1 round per four thief levels after 1st. While invisible, the thief can make attacks as normal and remain invisible. The thief also receives a + 1d6 sneak attack bonus + an additional 1d6 per four thief levels after 1st while under this Limit Break.</p><p>This limit break requires only a swift action.</p><hr><p>Sneak Attack bonus: +[[(floor(((@classes.thief.level) +3)/4))]]d6</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!d9w4OIH3g4zqDLzD",
+  "flags": {}
+}

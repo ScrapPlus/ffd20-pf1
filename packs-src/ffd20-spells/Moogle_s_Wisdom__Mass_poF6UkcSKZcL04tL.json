@@ -1,0 +1,63 @@
+{
+  "_id": "poF6UkcSKZcL04tL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Moogle's Wisdom, Mass",
+  "system": {
+    "actions": [
+      {
+        "_id": "lD1lwudSLBtbk8MY",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "[[1*@cl]] creatures, within 30 ft. of each other"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/m/moogles-wisdom/\">Moogle's Wisdom</a>, except that it affects multiple creatures.</p> <p> </p> <p>The affected creature becomes wiser. The spell grants a +6 enhancement bonus to Wisdom, adding the usual benefit to Wisdom-related skills. White mages (and other Wisdom-based spellcasters) who receive Moogle's wisdom do not gain any additional bonus spells for the increased Wisdom, but the save DCs for their spells increase.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/moogles-wisdom-mass/\">Moogle's Wisdom, Mass</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/moogles-wisdom/\">Moogle's Wisdom</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 6,
+        "Red Mage": 6,
+        "White Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!poF6UkcSKZcL04tL",
+  "flags": {}
+}

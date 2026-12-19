@@ -1,0 +1,30 @@
+{
+  "_id": "UBrWqZ6eJ1mUa7SK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Flesh Wound",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 10</p> <p> </p> <p>By spending three rounds of rage, the berserker can avoid serious harm from an attack. He attempts a Fortitude save with a DC equal to the damage that would be dealt by the attack. If he succeeds, he takes no damage from the attack. If he fails, he takes half damage from the attack and the damage is nonlethal. The berserker must elect to use this ability after the attack roll is made, but before the damage is rolled.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!UBrWqZ6eJ1mUa7SK",
+  "flags": {}
+}

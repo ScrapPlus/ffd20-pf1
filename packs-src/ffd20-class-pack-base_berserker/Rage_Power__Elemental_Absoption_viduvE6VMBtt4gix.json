@@ -1,0 +1,30 @@
+{
+  "_id": "viduvE6VMBtt4gix",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Elemental Absoption",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 12, Elemental Resistance rage power</p> <p> </p> <p>By spending two rounds of rage, the berserker can absorb the element from a single attack that deals damage of the element type he resists with the elemental resistance rage power. He takes no damage from the attack and doesn't attempt a saving throw. Instead, he increases the temporary hit points from his rage by an amount equal to half the damage he would have taken (ignoring his elemental resistance). If the berserker is at least 16th level, once before his rage ends, he can unleash the stored energy as a breath weapon in either a 60-foot line or a 30-foot cone. The breath weapon deals an amount of damage equal to the full amount the berserker would have taken from the absorbed effect. Creatures affected by the breath weapon can attempt a Reflex save for half damage (DC = 10 + half of the berserker's level + his Constitution modifier). He retains the temporary hit points from this ability even if he unleashes this breath weapon.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!viduvE6VMBtt4gix",
+  "flags": {}
+}

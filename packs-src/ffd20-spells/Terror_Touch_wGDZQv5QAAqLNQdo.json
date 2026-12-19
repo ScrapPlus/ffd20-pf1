@@ -1,0 +1,66 @@
+{
+  "_id": "wGDZQv5QAAqLNQdo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Terror Touch",
+  "system": {
+    "actions": [
+      {
+        "_id": "qVvr2PhtOUPjiVLq",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1d4]] rounds or 1 round - see description"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will partial (see description)",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates shadow elemental reaches out with terror towards an opponent. The affected creature becomes frightened. A frightened creature flees from the source of its fear as best it can. If unable to flee, it may fight. A frightened creature takes a -2 penalty on all attack rolls, saving throws, skill checks, and ability checks. A frightened creature can use special abilities, including spells, to flee; indeed, the creature must use such means if they are the only way to escape. If the subject succeeds on a Will save, it is shaken for 1 round.</p> <hr /> <p>Learned From Minor Shadow Elemental and Shadow Elemental</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/terror-touch/\">Terror Touch</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 1
+      }
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!wGDZQv5QAAqLNQdo",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

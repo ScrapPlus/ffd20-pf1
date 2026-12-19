@@ -1,0 +1,75 @@
+{
+  "_id": "e00oHUrLKl9xDQCK",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "d4z3WxTIKTrLhXN2",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Avatar Mastery",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "kJKpNj8xzCOW3Hfs",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "limitBreakAvatarMastery",
+        "target": {
+          "value": "Avatar"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Summoner"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link this Limit Break to <span style=\"text-decoration: underline;\"><strong><span style=\"text-decoration: underline;\">Limit Break: Second Wind</span></strong></span> under in links&gt;charges</p>",
+      "value": "<p>This Limit Break allows the summoner to summon an avatar or heal his avatar to full health.</p>"
+    },
+    "showInQuickbar": true,
+    "sources": [
+      {
+        "date": "2026-04-20",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break",
+      "Avatar"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!e00oHUrLKl9xDQCK",
+  "flags": {}
+}

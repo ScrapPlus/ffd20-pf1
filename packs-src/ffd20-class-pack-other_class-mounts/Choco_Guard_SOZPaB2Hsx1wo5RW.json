@@ -1,0 +1,63 @@
+{
+  "_id": "SOZPaB2Hsx1wo5RW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/01_PLD/aegis_boon.png",
+  "name": "Choco Guard",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "xmEeDqdAGLxD8xGy",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1d6"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/01_PLD/aegis_boon.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Grants Protect and Shell status for [1d6] rounds"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "ft",
+          "value": "30"
+        },
+        "tag": "chocoCure",
+        "target": {
+          "value": "itself or an ally"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Creates a magical guard around a creature, granting Protect and Shell status for 1d6 rounds. Blue mages may learn this ability as a 2nd level spell (Knowledge: Arcana DC 19).</p>"
+    },
+    "showInQuickbar": true,
+    "subType": "racial",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!SOZPaB2Hsx1wo5RW",
+  "flags": {}
+}

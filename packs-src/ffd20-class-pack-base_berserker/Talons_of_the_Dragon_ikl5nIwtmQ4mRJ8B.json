@@ -1,0 +1,64 @@
+{
+  "_id": "ikl5nIwtmQ4mRJ8B",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Talons of the Dragon",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "J3Qu9Z4Whji0ZMuO",
+        "ability": {
+          "attack": "str"
+        },
+        "activation": {
+          "type": "free"
+        },
+        "damage": {
+          "parts": [
+            {}
+          ]
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoner"
+      ]
+    },
+    "description": {
+      "value": "<p>Starting at 1st level, the dragoner  can grow claws as a free action. These claws are treated as natural weapons, allowing him to make two claw attacks as a full attack action using his full base attack bonus. Each of these attacks deals 1d4 points of damage plus his Strength modifier (1d3 if he is Small). At 5th level, these claws are considered magic weapons for the purpose of overcoming DR. At 7th level, the damage increases by one step to 1d6 points of damage (1d4 if he is Small). At 11th level, these claws deal an additional 1d6 points of damage of his elemental type on a successful hit. The type of damage dealt is determined by the dragoner's dragon type. The dragoner can use his claws for a number of rounds per day equal to 3 + his berserker level + his Constitution modifier. These rounds do not need to be consecutive.</p> <p>This ability replaces fast movement.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Weapon"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.con.mod+[[@classes.berserker.level]]",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ikl5nIwtmQ4mRJ8B",
+  "flags": {}
+}

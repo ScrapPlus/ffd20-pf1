@@ -1,0 +1,57 @@
+{
+  "_id": "XUyvOEdPeJmV6wZG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/royal_road.png",
+  "name": "Royal Road (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "1QyaCJttWK5iceTi",
+        "activation": {
+          "type": "free"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/royal_road.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "target": {
+          "value": "One card the Astrologian has pulled."
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, the astrologian's understanding of fortunetelling has grown considerably, allowing her to augment her tarot cards further. After she uses the Draw ability, she may use a free action to convert that card into an empowerment for a future reading. This empowerment affects the next card that the astrologian uses to empower an ally, from either the Draw ability or Spread ability.</p> <p> </p> <ul> <li>If the Balance or the Bole card is drawn, the effects are doubled.</li> <li>If the Arrow or the Shield card is drawn, the duration is doubled.</li> <li>If the Ewer or the Spire card is drawn, all allies within a 20-ft.-radius of the astrologian receive the effects</li> </ul>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Card"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "0",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!XUyvOEdPeJmV6wZG",
+  "flags": {}
+}

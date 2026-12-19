@@ -1,0 +1,43 @@
+{
+  "_id": "EG54nROeJYM0sSCX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Bard-Song-Debuff.png",
+  "name": "Dirge of Discord",
+  "system": {
+    "changes": [
+      {
+        "_id": "30v6yx7f",
+        "formula": "-4",
+        "target": "attack",
+        "type": "untyped"
+      },
+      {
+        "_id": "ywwfld9a",
+        "formula": "-4",
+        "target": "dex",
+        "type": "untyped"
+      },
+      {
+        "_id": "99z2nlzg",
+        "formula": "-(@attributes.speed.land.total / 2)",
+        "target": "landSpeed",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>-4 on attack rolls and Dexterity, and reduce speed by 50%.</p>"
+    },
+    "level": null,
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!EG54nROeJYM0sSCX",
+  "flags": {}
+}

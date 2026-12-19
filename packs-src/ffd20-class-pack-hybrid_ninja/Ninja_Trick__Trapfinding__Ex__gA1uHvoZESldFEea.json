@@ -1,0 +1,60 @@
+{
+  "_id": "gA1uHvoZESldFEea",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ImDh3G8COWIp3KOB",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/09_NIN/shukuchi.png",
+  "name": "Ninja Trick: Trapfinding (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "llMgMOzy",
+        "formula": "max(1,floor(@classes.ninja.level/2))",
+        "target": "skill.dev",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skill.per",
+        "text": "A ninja adds [[max(1,floor(@classes.ninja.level/2))]] to Perception skill checks made to locate traps."
+      },
+      {
+        "target": "skill.dev",
+        "text": "A ninja can use Disable Device to disarm magic traps. A magic trap generally has a DC of 25 + the level of the spell used to create it. A ninja who beats a trap’s DC by 10 or more with a Disable Device check can study a trap, figure out how it works, and bypass it (with her party) without disarming it."
+      }
+    ],
+    "description": {
+      "instructions": "<p>Most Tricks need some manual adjustment. Check changes and details before making any adjustments.</p>",
+      "value": "<p>Starting at 2nd level, a ninja gains one ninja trick. She gains one additional ninja trick for every 2 levels attained after 2nd. Unless otherwise noted, a ninja cannot select an individual ninja trick more than once. Talents marked with an asterisk add effects to a ninja's sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the attack roll is made.</p><hr /><h3>Trapfinding (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>—</p><p>A ninja adds half her level to Perception skill checks made to locate traps and to Disable Device skill checks (minimum +1). A ninja can use Disable Device to disarm magic traps. A magic trap generally has a DC of 25 + the level of the spell used to create it. A ninja who beats a trap’s DC by 10 or more with a Disable Device check can study a trap, figure out how it works, and bypass it (with her party) without disarming it.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-18",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/ninja-tricks/"
+      }
+    ],
+    "subType": "misc",
+    "tags": [
+      "Ninja Trick"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!gA1uHvoZESldFEea",
+  "flags": {}
+}

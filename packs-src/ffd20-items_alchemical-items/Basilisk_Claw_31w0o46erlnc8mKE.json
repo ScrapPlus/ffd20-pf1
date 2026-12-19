@@ -1,0 +1,88 @@
+{
+  "_id": "31w0o46erlnc8mKE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/claws/claw-bird-pink.webp",
+  "name": "Basilisk Claw",
+  "system": {
+    "actions": [
+      {
+        "_id": "zl5itrD3JQ7UR530",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/claws/claw-bird-pink.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Inflicts Petrify status for [[1d6]] rounds"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "16",
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 7,
+    "description": {
+      "unidentified": "<p>A bird claw</p>",
+      "value": "<p>Inflicts Petrify status for 1d6 rounds (DC 16 Fortitude save).</p>\n<p>Aura: moderate enfeebling</p>\n<p>CL: 7th</p>\n<p>Spell Needed: Statue</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1400,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Bird Claw"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!31w0o46erlnc8mKE",
+  "flags": {}
+}

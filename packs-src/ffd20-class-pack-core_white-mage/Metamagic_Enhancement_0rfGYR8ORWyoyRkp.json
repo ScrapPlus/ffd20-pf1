@@ -1,0 +1,54 @@
+{
+  "_id": "0rfGYR8ORWyoyRkp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "v98zhxJunCbPnEPi",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Metamagic Enhancement",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "JE5Magjrh5J35qcn",
+        "activation": {
+          "type": "move"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "metamagicEnhancement"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>A white mage is a master at manipulating magical forces. At 5th level, as a move action, she reduces the cost of any metamagic feat known by one MP less than standard. For example, a 5th level white mage casts a spell with the Empower feat for 1 extra MP cost higher than the original spell. The metamagic enhancement can only be applied to one enhancement per spell. This ability does not affect the Heighten Spell feat. At 11th level and 17th level, the adjusted MP cost is reduced one additional MP. The adjusted enhancement can never reduce the base spell below its original level. A white mage may use this ability up to 3 times per day.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 3
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!0rfGYR8ORWyoyRkp",
+  "flags": {}
+}

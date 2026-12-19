@@ -1,0 +1,62 @@
+{
+  "_id": "qMFawgqTsnfj4vUS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Dirge of Discord",
+  "system": {
+    "actions": [
+      {
+        "_id": "vfjXCZto9i5nQcuk",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "20-ft.-radius spread",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Creatures affected by this song take a -4 penalty on attack rolls and Dexterity, a 50% reduction in their speed (to a minimum of 5 feet), and must make a Concentration check to cast any spell (DC equal to this spell's DC + the level of the spell being cast).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dirge-of-discord/\">Dirge of Discord</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!qMFawgqTsnfj4vUS",
+  "flags": {}
+}

@@ -1,0 +1,47 @@
+{
+  "_id": "nC13ueToM3DQ2Qub",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fPCyDvZI1CYRysvq",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Defense Teachings (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Influencer"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "hEkYy2Ji",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "instructions": "<p>Make sure to take one of the two feats</p>",
+      "value": "<h3 id=\"defense-teachings\"><strong>Defense Teachings (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>)</strong></h3><p>At 3rd level, the influencer is able to pay for knightly services, teaching how to better protect himself about the cities as well as outside outfits limits. The influencer can choose to gain either @UUID[Compendium.pf1.feats.Item.n250dFlbykAIAg5Z]{Weapon Focus} or @UUID[Compendium.ffd20-pf1.ffd20-feats.Item.1l3NlU6B7OER3S9n]{Armor Focus} as a bonus feat.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-20",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/npc-classes/influencer/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!nC13ueToM3DQ2Qub",
+  "flags": {}
+}

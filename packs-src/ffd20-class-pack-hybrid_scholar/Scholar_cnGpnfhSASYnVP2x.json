@@ -1,0 +1,323 @@
+{
+  "_id": "cnGpnfhSASYnVP2x",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/classes/Scholar.png",
+  "name": "Scholar",
+  "system": {
+    "classSkills": {
+      "apr": true,
+      "crf": true,
+      "fly": true,
+      "kar": true,
+      "kdu": true,
+      "ken": true,
+      "kge": true,
+      "khi": true,
+      "klo": true,
+      "kna": true,
+      "kno": true,
+      "kpl": true,
+      "kre": true,
+      "lin": true,
+      "pro": true,
+      "spl": true,
+      "knowledge.technology": true
+    },
+    "description": {
+      "value": "<p><em>These military tacticians often served as high-ranking officers in allied forces across the lands and seas. Extensive knowledge of ancient martial theory granted them the ability to wield dual schools of magic, between which they would alternate depending on the situation at hand. If a situation requires an unusual approach, they have no trouble developing and creating alterations to both their plans... and their magics.</em></p><p><strong>Role:</strong> Scholars are military tacticians often served as high-ranking officers in allied forces across Vana'diel. Extensive knowledge of ancient martial theory granted them the ability to wield dual schools of magic, between which they would alternate depending on the situation at hand.</p><p><strong>Alignment:</strong> Any</p><p><strong>Hit Die:</strong> d6</p><p><strong>Parent Classes:</strong> Black Mage and White Mage.</p><p><strong>Starting Wealth:</strong> 2d6 * 10 gil (average 70 gil.) In addition, each character begins play with an outfit worth 10 gil or less.</p><p><strong>Class Skills</strong><br />The scholar's class skills (and the key ability for each skill) are Appraise (Int), Craft (Int), Fly (Dex), Knowledge (all) (Int), Linguistics (Int), Profession (Wis), and Spellcraft (Int).</p><p><strong>Skill Points Per Level:</strong> 4 + Int modifier</p><p><em><strong>Class Main Ability Scores:<br /></strong></em>The scholar mainly focuses on DEX for combat and INT and WIS for their class features and spells.</p><h2 id=\"table-scholar\" class=\"tablepress-table-name tablepress-table-name-id-93\">Table: Scholar</h2><table id=\"tablepress-93\" class=\"tablepress tablepress-id-93 class-magic\" aria-labelledby=\"tablepress-93-name\"><thead><tr class=\"row-1\"><th class=\"column-1\">Level</th><th class=\"column-6\">Special</th><th class=\"column-7\">MP</th><th class=\"column-8\">Spell Level</th></tr></thead><tbody><tr class=\"row-3\"><td class=\"column-1\">1st</td><td class=\"column-6\"><a>Spell Proficiency</a>, <a>Cantrips</a>, <a>Grimoire</a>, <a>Arcane Hypothesis</a>, <a>Light Arts/Dark Arts</a>, <a>Limit Breaks</a></td><td class=\"column-7\">2</td><td class=\"column-8\">1st</td></tr><tr class=\"row-4\"><td class=\"column-1\">2nd</td><td class=\"column-6\"><a>Arcane Reservoir</a>, <a>Scholar Exploit</a></td><td class=\"column-7\">3</td><td class=\"column-8\">1st</td></tr><tr class=\"row-5\"><td class=\"column-1\">3rd</td><td class=\"column-6\"><a>Light Arts: Penury</a> (3/day), <a>Dark Arts: Parsimony</a> (3/day)</td><td class=\"column-7\">4</td><td class=\"column-8\">1st</td></tr><tr class=\"row-6\"><td class=\"column-1\">4th</td><td class=\"column-6\"><a>Scholar Exploit</a>, <a>Dismiss</a></td><td class=\"column-7\">5</td><td class=\"column-8\">2nd</td></tr><tr class=\"row-7\"><td class=\"column-1\">5th</td><td class=\"column-6\"><a>Clear Mind</a> I, <a>Consume MP</a></td><td class=\"column-7\">6</td><td class=\"column-8\">2nd</td></tr><tr class=\"row-8\"><td class=\"column-1\">6th</td><td class=\"column-6\"><a>Scholar Exploit</a>, <a>Refined Knowledge</a></td><td class=\"column-7\">8</td><td class=\"column-8\">2nd</td></tr><tr class=\"row-9\"><td class=\"column-1\">7th</td><td class=\"column-6\"><a>Light Arts: Accession</a> (3/day), <a>Dark Arts: Manifestation</a> (3/day)</td><td class=\"column-7\">10</td><td class=\"column-8\">3rd</td></tr><tr class=\"row-10\"><td class=\"column-1\">8th</td><td class=\"column-6\"><a>Scholar Exploit</a>, <a>Lore Master</a></td><td class=\"column-7\">13</td><td class=\"column-8\">3rd</td></tr><tr class=\"row-11\"><td class=\"column-1\">9th</td><td class=\"column-6\"><a>Eldritch Surge</a>, <a>Call It Out</a></td><td class=\"column-7\">16</td><td class=\"column-8\">3rd</td></tr><tr class=\"row-12\"><td class=\"column-1\">10th</td><td class=\"column-6\"><a>Clear Mind</a> II, <a>Scholar Exploit</a>, <a>Sublimation</a> (3/day)</td><td class=\"column-7\">20</td><td class=\"column-8\">4th</td></tr><tr class=\"row-13\"><td class=\"column-1\">11th</td><td class=\"column-6\"><a>Light Arts: Celerity</a> (3/day), <a>Dark Arts: Alacrity</a> (3/day)</td><td class=\"column-7\">24</td><td class=\"column-8\">4th</td></tr><tr class=\"row-14\"><td class=\"column-1\">12th</td><td class=\"column-6\"><a>Advanced Scholar Exploit</a>, <a>Spell Bender</a></td><td class=\"column-7\">29</td><td class=\"column-8\">4th</td></tr><tr class=\"row-15\"><td class=\"column-1\">13th</td><td class=\"column-6\"><a>Improved Surge</a>, <a>Spellwarp</a></td><td class=\"column-7\">34</td><td class=\"column-8\">5th</td></tr><tr class=\"row-16\"><td class=\"column-1\">14th</td><td class=\"column-6\"><a>Advanced Scholar Exploit</a>, <a>Enhance Cantrip</a></td><td class=\"column-7\">39</td><td class=\"column-8\">5th</td></tr><tr class=\"row-17\"><td class=\"column-1\">15th</td><td class=\"column-6\"><a>Clear Mind</a> III, <a>Light Arts: Rapture</a> (3/day), <a>Dark Arts: Ebullience</a> (3/day)</td><td class=\"column-7\">45</td><td class=\"column-8\">5th</td></tr><tr class=\"row-18\"><td class=\"column-1\">16th</td><td class=\"column-6\"><a>Advanced Scholar Exploit</a>, <a>Advance Tutorial</a></td><td class=\"column-7\">51</td><td class=\"column-8\">6th</td></tr><tr class=\"row-19\"><td class=\"column-1\">17th</td><td class=\"column-6\"><a>Greater Surge</a>, <a>Bottomless Well</a></td><td class=\"column-7\">57</td><td class=\"column-8\">6th</td></tr><tr class=\"row-20\"><td class=\"column-1\">18th</td><td class=\"column-6\"><a>Advanced Scholar Exploit</a>, <a>Arcane Apotheosis</a></td><td class=\"column-7\">64</td><td class=\"column-8\">6th</td></tr><tr class=\"row-21\"><td class=\"column-1\">19th</td><td class=\"column-6\"><a>Deep Reservoir</a>, <a>Magical Supremacy</a></td><td class=\"column-7\">71</td><td class=\"column-8\">6th</td></tr><tr class=\"row-22\"><td class=\"column-1\">20th</td><td class=\"column-6\"><a>Clear Mind</a> IV, <a>Advanced Scholar Exploit</a>, <a>Sagacity</a></td><td class=\"column-7\">79</td><td class=\"column-8\">6th</td></tr></tbody></table><h2 id=\"class-features\">Class Features</h2><p>All of the following are class features of the scholar.</p><h3 id=\"weapon-and-armor-proficiency\">Weapon and Armor Proficiency</h3><p>Scholars are proficient with the dagger, sling, power rod, power staff, and quarterstaff, but not with any type of armor or shield. Heavier armor interferes with a scholar's movements, which can cause her spells with somatic components to fail.</p><h3 id=\"limit-breaks\">Limit Breaks (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 1st level, the scholar receives the Limit Breaks (From Dusk Til Dawn and Tabula Rasa).</p><p><em>From Dusk Til Dawn (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\"><em>Su</em></a><em>):</em> This Limit Break allows the scholar to use any White Mage Limit Break while under Light Arts and any Black Mage Limit Break while under Dark Arts. If a limit break has a duration, it lasts for 1 round + 1 round per four scholar levels after 1st. Action required for this limit break is copied from the limit break the scholar has chosen.</p><p><em>Tabula Rasa (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\"><em>Su</em></a><em>):</em> This Limit Break allows the scholar to use both Light Arts and Dark Arts with all the bonuses but without penalties for a duration of 1 round + 1 round per four scholar levels after 1st. This limit break requires only a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>.</p><h2 id=\"favored-class-bonuses\">Favored Class Bonuses</h2><p>Instead of receiving an additional skill rank or hit point whenever they gain a level in a favored class, some races have the option of choosing from a number of other bonuses, depending upon their favored classes. The following options are available to the listed race who have scholar as their favored class, and unless otherwise stated, the bonus applies each time you select the listed favored class reward.</p><ul><li><a href=\"https://www.finalfantasyd20.com/races/core-races/dwarf/\"><strong>Dwarf</strong></a><strong>:</strong> Add +1/4 to the scholar's effective class level when determining the effects of the arcane barrier and arcane grimoire scholar exploits.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/elvaan/\"><strong>Elvaan</strong></a><strong>:</strong> Increase total number of points in the scholar's arcane reservoir by 1.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/galka/\"><strong>Galka</strong></a><strong>:</strong> Gain a +1 bonus on concentration checks made due to taking damage while casting spells.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/guado/\"><strong>Guado</strong></a><strong>:</strong> The scholar gains +1/6th of a scholar exploit.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/half-breed/\"><strong>Half-Breed</strong></a><strong>:</strong> When casting scholar enfeebling spells, add 1/3 to the effective caster level, but only for the purpose of determining duration.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/hume/\"><strong>Hume</strong></a><strong>:</strong> Add one spell from the black mage or white mage spell lists to the scholar's known spells. The spell must be at least 1 spell level below the highest level the scholar can cast.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/kindred/\"><strong>Kindred</strong></a><strong>:</strong> Increase total number of points in the scholar's arcane reservoir by 1.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/kojin/\"><strong>Kojin</strong></a><strong>:</strong> Add 1 spell from the black mage or white mage spell lists to the scholar's known spells. This spell must be at least 1 spell level below the highest level the scholar can cast.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/lambkin/\"><strong>Lambkin</strong></a><strong>:</strong> Increase total number of points in the scholar's arcane reservoir by 1.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/mithra/\"><strong>Mithra</strong></a><strong>:</strong> Add +2.5 feet to the distance the scholar can move when using the dimensional slide exploit, up to a maximum of 1.5 times the usual distance she could move at her given level. This option has no effect unless the scholar has selected it twice (or another increment of two); a distance of 12.5 feet is effectively the same as a distance of 10 feet, for example.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/moogle/\"><strong>Moogle</strong></a><strong>:</strong> Gain 1/6 of a new scholar exploit.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/nu-mou/\"><strong>Nu Mou</strong></a><strong>:</strong> Increase total number of points in the scholar's arcane reservoir by 1.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/sylph/\"><strong>Sylph</strong></a><strong>:</strong> Increase total number of points in the scholar's arcane reservoir by 1.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/tarutaru/\"><strong>Tarutaru</strong></a><strong>:</strong> Add 1/6 to the number of points the scholar gains in her arcane reservoir each day.</li></ul><h2 id=\"archetypes\">Archetypes</h2><ul><li>A complete list of scholar archetypes can be found here: <a href=\"http://finalfantasyd20.com/classes/hybrid-classes/scholar/archetypes/\">Scholar Archetypes</a></li></ul>"
+    },
+    "hd": 6,
+    "hp": 6,
+    "links": {
+      "classAssociations": [
+        {
+          "level": 1,
+          "name": "Limit Break: Second Wind",
+          "uuid": "Compendium.ffd20-pf1.ffd20-traits.Item.6DZK1PHIk1xja2c1"
+        },
+        {
+          "level": 1,
+          "name": "Limit Break: From Dusk Til Dawn",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.a3OQd6bcrPzFYqCw"
+        },
+        {
+          "level": 1,
+          "name": "Limit Break: Tabula Rasa",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.V417RgcF4wS2XDzo"
+        },
+        {
+          "level": 1,
+          "name": "Spells",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.NYQOFUYqBEpX0KOZ"
+        },
+        {
+          "level": 1,
+          "name": "Spell Proficiency",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.D7RYYt2S2nFTELvJ"
+        },
+        {
+          "level": 1,
+          "name": "Grimoire",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.hd1INBIcrxUrEcNo"
+        },
+        {
+          "level": 1,
+          "name": "Grimoire",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.UsZQq2WxQ01S9RcC"
+        },
+        {
+          "level": 1,
+          "name": "Arcane Hypothesis",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.buJdQjD143r4Y0yl"
+        },
+        {
+          "level": 1,
+          "name": "Light Arts/Dark Arts",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.YfKqmQsFikzYYZHM"
+        },
+        {
+          "level": 1,
+          "name": "Dark Arts",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.YpcA1zA2OrCpn2hf"
+        },
+        {
+          "level": 1,
+          "name": "Light Arts",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.33ZwJZTSe5AQxt2r"
+        },
+        {
+          "level": 2,
+          "name": "Scholar Exploits lvl 02",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.hqwAbfrtXdE3Bky6"
+        },
+        {
+          "level": 2,
+          "name": "Arcane Reservoir",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.M8GBXHA0vvyNHC5b"
+        },
+        {
+          "level": 3,
+          "name": "Light Arts: Penury",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.hcYMAIXBHwiaOjp1"
+        },
+        {
+          "level": 3,
+          "name": "Dark Arts: Parsimony",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.AIwwunyjV3ogUSnK"
+        },
+        {
+          "level": 4,
+          "name": "Scholar Exploits lvl 04",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.jmvjFTYlRAnY0pXs"
+        },
+        {
+          "level": 4,
+          "name": "Dismiss",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.p7vb5hv5y0IO93FF"
+        },
+        {
+          "level": 5,
+          "name": "Consume MP",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.4z7VQVYANPVMU3n3"
+        },
+        {
+          "level": 5,
+          "name": "Refined Knowledge",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.Dfkc7GceYy6XFV7M"
+        },
+        {
+          "level": 5,
+          "name": "Clear Mind",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.GV1B7rr16bNISgOm"
+        },
+        {
+          "level": 6,
+          "name": "Scholar Exploits lvl 06",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.TVHP8DJ55pCFBxJu"
+        },
+        {
+          "level": 7,
+          "name": "Light Arts: Accession",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.DwkG7FhAuAMBspuo"
+        },
+        {
+          "level": 7,
+          "name": "Dark Arts: Manifestation",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.nKFXBZmtdPu9erGv"
+        },
+        {
+          "level": 8,
+          "name": "Scholar Exploits lvl 08",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.XkgnyO1sq4MjGfbH"
+        },
+        {
+          "level": 8,
+          "name": "Lore Master",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.3OhuIAICNk7D9db2"
+        },
+        {
+          "level": 9,
+          "name": "Eldritch Surge",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.pMqktOrZXOmCk3eJ"
+        },
+        {
+          "level": 9,
+          "name": "Call It Out",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.lAxlomLxOxLw2cfY"
+        },
+        {
+          "level": 9,
+          "name": "Call It Out",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.7GDjKUQWJ8eaIwsp"
+        },
+        {
+          "level": 10,
+          "name": "Sublimation",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.478SbxQaizMwrlG1"
+        },
+        {
+          "level": 11,
+          "name": "Scholar Exploits lvl 10",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.Ocmw9oNbfpZ9IlO7"
+        },
+        {
+          "level": 11,
+          "name": "Light Arts: Celerity",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.QZ9GRpkL5LFk1uF4"
+        },
+        {
+          "level": 11,
+          "name": "Dark Arts: Alacrity",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.rVq0MBA0nFjzGFw0"
+        },
+        {
+          "level": 12,
+          "name": "Scholar Exploits lvl 12",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.RmI7UW8SZPFQaRad"
+        },
+        {
+          "level": 12,
+          "name": "Spell Bender",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.Ks6zCXJXqPqXZHaW"
+        },
+        {
+          "level": 13,
+          "name": "Spellwarp",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.jHsQhMdkrqkWLWnZ"
+        },
+        {
+          "level": 13,
+          "name": "Improved Surge",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.uyYzHGSjKjsxSn3W"
+        },
+        {
+          "level": 14,
+          "name": "Scholar Exploits lvl 14",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.IJna6rarXa6jEIAr"
+        },
+        {
+          "level": 14,
+          "name": "Enhance Cantrip",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.camlbJuvUrhhBbJf"
+        },
+        {
+          "level": 15,
+          "name": "Light Arts: Rapture",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.i5B96KWR14k7Ql4D"
+        },
+        {
+          "level": 15,
+          "name": "Dark Arts: Ebullience",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.uHUzK5SB4oYUVhqB"
+        },
+        {
+          "level": 16,
+          "name": "Scholar Exploits lvl 16",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.FqSeKwVs5t3KaqBg"
+        },
+        {
+          "level": 16,
+          "name": "Advance Tutorial",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.wKpJDYl5rj2GPYRX"
+        },
+        {
+          "level": 17,
+          "name": "Greater Surge",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.W3OZGu0BdVbwUh2y"
+        },
+        {
+          "level": 17,
+          "name": "Bottomless Well",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.ZERFPBGxAJSfP1Br"
+        },
+        {
+          "level": 18,
+          "name": "Scholar Exploits lvl 18",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.UFB2QDbjqMaFMAj4"
+        },
+        {
+          "level": 18,
+          "name": "Arcane Apotheosis",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.BDAgBNgzEQ5eEVfB"
+        },
+        {
+          "level": 19,
+          "name": "Magical Supremacy",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.Rym5IEXGos6zkS90"
+        },
+        {
+          "level": 19,
+          "name": "Deep Reservoir",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.keKKdNqMzTL4ZTz4"
+        },
+        {
+          "level": 20,
+          "name": "Scholar Exploits lvl 20",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.2xmbnzYZMdUQbTWW"
+        },
+        {
+          "level": 20,
+          "name": "Sagacity",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-hybrid_scholar.Item.Zd77o46RtH3aBzEt"
+        }
+      ]
+    },
+    "savingThrows": {
+      "will": {
+        "value": "high"
+      }
+    },
+    "skillsPerLevel": 4,
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "weaponProf": [
+      "Dagger",
+      "Sling",
+      "Power Rod",
+      "Power Staff",
+      "Quarterstaff"
+    ]
+  },
+  "type": "class",
+  "effects": [],
+  "_key": "!items!cnGpnfhSASYnVP2x",
+  "flags": {
+    "ffd20-pf1": {
+      "mp": {
+        "progression": "pacman",
+        "castingStat": "intAndWis"
+      },
+      "classType": "hybrid",
+      "parentClass": "Scholar"
+    }
+  }
+}

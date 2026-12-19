@@ -1,0 +1,71 @@
+{
+  "_id": "hsYqjxAX5FCld743",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Living Dead",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "W5pevhaNCo3NwwVB",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1 + (floor(([[@classes.darkKnight.level]] -1) / 4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "Self"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the dark knight's darkness to consume him and become one with him, not allowing his death to pass. The dark knight may not be dropped below 0 HP unless subject to a critical hit, and is immune to the effects of nonlethal damage and being staggered. Even then the attack may only drop him to -1, at this point the dark knight is treated as having the Diehard feat, for as long as Living Dead lasts and cannot be hurt again unless subject to another critical attack, therefore finally killing him if the attack would deal enough damage to do so. If the dark knight is not at 0 HP or above when the effect ends, he falls unconscious immediately and must now try to stabilize. This limit break requires a swift action to activate and has a duration of 1 round + 1 round for every four dark knight levels after 1st. During this Limit Break, only damage by enemies is prevented, not by an ability or spell that would drop him to 0 or below 0 hit points.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!hsYqjxAX5FCld743",
+  "flags": {}
+}

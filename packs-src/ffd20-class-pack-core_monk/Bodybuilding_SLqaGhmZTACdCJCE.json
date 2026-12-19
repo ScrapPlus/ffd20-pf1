@@ -1,0 +1,42 @@
+{
+  "_id": "SLqaGhmZTACdCJCE",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "zIWonj1m6jgjcs35",
+  "img": "icons/svg/book.svg",
+  "name": "Bodybuilding",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "w42MzHI6",
+        "formula": "@classes.monk.level*@abilities.con.mod",
+        "target": "mhp",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<h3>Bodybuilding (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 1st level, the monk rigorously trains his body in fitness and enduring physical pain, allowing him to shrug off blows that would normally prove fatal to others. He gains an extra amount of maximum hit points equal to his monk level multiplied by his Constitution bonus (ex: a 5th level monk with a +4 Constitution modifier would have +20 to his maximum hit points as a result of this ability).</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/"
+      }
+    ],
+    "subType": "classFeat"
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!SLqaGhmZTACdCJCE",
+  "flags": {}
+}

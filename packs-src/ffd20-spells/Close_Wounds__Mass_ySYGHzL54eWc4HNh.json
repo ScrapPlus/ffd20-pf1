@@ -1,0 +1,73 @@
+{
+  "_id": "ySYGHzL54eWc4HNh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Close Wounds, Mass",
+  "system": {
+    "actions": [
+      {
+        "_id": "y5JhbLzjXa5qSn4M",
+        "actionType": "heal",
+        "activation": {
+          "type": "immediate",
+          "unchained": {
+            "type": "reaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "4d4 + min(20, @cl)",
+              "types": [
+                "hit points"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will half (— see description)",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "[[1*@cl]] creatures, no two of which can be more than 30 ft. apart"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell cures 4d4 points of damage +1 point per caster level (maximum +20) from a number of creatures within range. If you cast this spell immediately after subjects take damage, it effectively prevents the damage. Used against an undead creature, close wounds deals damage instead of curing the creature (which takes half damage if it makes a Will saving throw).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/close-wounds-mass/\">Close Wounds, Mass</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ySYGHzL54eWc4HNh",
+  "flags": {}
+}

@@ -1,0 +1,59 @@
+{
+  "_id": "dFgG3BSdL8XDEn01",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Guard",
+  "system": {
+    "actions": [
+      {
+        "_id": "OU75XfXR5E40Rj7u",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] hours (D) or until discharged"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell creates an aura of magical energy that grants you a +4 deflection bonus to AC and a +4 resistance bonus on all saves. As an immediate action, you can discharge Guard to gain a +10 deflection bonus to AC or a +10 resistance bonus on saves for 1 round.</p> <p><a title=\"Guard\" href=\"https://www.finalfantasyd20.com/magic/spells/g/guard/\" target=\"_blank\">Guard</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Red Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!dFgG3BSdL8XDEn01",
+  "flags": {}
+}

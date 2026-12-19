@@ -1,0 +1,33 @@
+{
+  "_id": "vutjyuVQl8sWw7MX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Bardic Performance: Frightening Tune",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>A bard of 14th level or higher can use his performance to cause fear in his enemies. To be affected, an enemy must be able to hear the bard perform and be within 30 feet. Each enemy within range receives a Will save (DC 10 + half of the bard's level + his Charisma modifier) to negate the effect. If the save succeeds, the creature is immune to this ability for 24 hours. If the save fails, the target becomes frightened and flees for as long as the target can hear the bard's performance. Frightening tune relies on audible components. This is a <a href=\"https://www.finalfantasyd20.com/magic/#fear\">fear</a> effect.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Bardic Performance"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!vutjyuVQl8sWw7MX",
+  "flags": {}
+}

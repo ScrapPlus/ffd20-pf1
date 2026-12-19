@@ -1,0 +1,82 @@
+{
+  "_id": "YYRQc12PNItZNULy",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "wyj6osq73CzmDKro",
+  "img": "icons/svg/fire.svg",
+  "name": "Lava Blast",
+  "system": {
+    "actions": [
+      {
+        "_id": "Ad6tflVQfhmOqg5H",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "16d6",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; 1 round/level"
+        },
+        "img": "icons/svg/fire.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "target": {
+          "value": "ray"
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the Brijidine Azata's blast of lava that shoots out from the caster's fingertips. The caster makes a ranged touch attack to hit, and if the ray hits, it deals 16d6 points of fire damage and the target must make a Fortitude save or be inflicted with Burning and Entangled status effects.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "learnedAt": null,
+    "level": 7,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "fire"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!YYRQc12PNItZNULy",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

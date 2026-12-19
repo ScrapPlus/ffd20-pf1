@@ -1,0 +1,33 @@
+{
+  "_id": "XUvjS3M8P3GWxEte",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent: Defile",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisites</strong>: Necromancer 6, Harm Touch class feature</p> <hr /> <p>The necromancer gains one defile from the dark knight's 3rd-level defile list. At 12th level, the necromancer gains one defile from the dark knight's 6th-level defile list. At 18th level, the necromancer gains one defile from the dark knight's 9th-level defile list. The necromancer uses his necromancer level as his dark knight level.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!XUvjS3M8P3GWxEte",
+  "flags": {}
+}

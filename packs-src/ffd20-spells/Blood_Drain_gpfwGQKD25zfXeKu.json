@@ -1,0 +1,79 @@
+{
+  "_id": "gpfwGQKD25zfXeKu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Blood Drain",
+  "system": {
+    "actions": [
+      {
+        "_id": "Iq4YF1da92LDnhO6",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d8",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates a vampire bat by siphoning blood from a target within 30 feet. The target must make a Fortitude save or take 1d8 points of shadow damage and the caster is healed for that much.</p> <hr /> <p><strong>Learned From</strong> Bat Family, Human Trap, Pale Bunny, Minor Shadow Elemental, Shadow Elemental, and Blood Sucker</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blood-drain\">Blood Drain</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 1
+      }
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!gpfwGQKD25zfXeKu",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

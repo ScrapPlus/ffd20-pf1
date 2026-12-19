@@ -1,0 +1,52 @@
+{
+  "_id": "baLx0Rg4ZoitDSvj",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Commander's Shout",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "3dqLX1gkHcstCEyD",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "commandersShout"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 3rd level, a chocobo knight can let out a mighty shout, allowing an ally affected by his commander's aura to take additional actions. As an immediate action, a chocobo knight can spend 4 rounds of his commander's aura to grant an ally an additional move action on that ally's turn. A creature can only benefit from this ability once per day even if a different chocobo knight uses it on them. A creature must be able to hear the chocobo knight to gain any benefit from this ability</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!baLx0Rg4ZoitDSvj",
+  "flags": {}
+}

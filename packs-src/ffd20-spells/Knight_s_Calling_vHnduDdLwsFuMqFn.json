@@ -1,0 +1,75 @@
+{
+  "_id": "vHnduDdLwsFuMqFn",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Y08JxOinv0UTbZSi",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Knight's Calling",
+  "system": {
+    "actions": [
+      {
+        "_id": "QvOYb6lY5GqJiPqI",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You compel an enemy to come and fight you. On its turn, the target moves its speed toward you, avoiding any other dangers along its path (including any movement that would provoke attacks of opportunity). The target may do nothing but move on its turn. If the target ends its move adjacent to you, you can make an attack of opportunity against the target.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/k/knights-calling/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p>"
+    },
+    "descriptors": [
+      "mindAffecting"
+    ],
+    "learnedAt": {
+      "class": {
+        "Paladin": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "complulsion"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!vHnduDdLwsFuMqFn",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enflit"
+      ]
+    }
+  }
+}

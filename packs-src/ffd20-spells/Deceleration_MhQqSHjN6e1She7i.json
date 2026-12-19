@@ -1,0 +1,62 @@
+{
+  "_id": "MhQqSHjN6e1She7i",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Deceleration",
+  "system": {
+    "actions": [
+      {
+        "_id": "EPQ1T9TaQ8iX0Iat",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Reflex negates"
+        },
+        "target": {
+          "value": "one medium or smaller creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You warp space around an individual, hindering the subject's ability to move. The subject's speed (in any movement mode it possesses) is halved. A subsequent casting of deceleration on the subject does not further decrease its speed.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/deceleration/\">Deceleration</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!MhQqSHjN6e1She7i",
+  "flags": {}
+}

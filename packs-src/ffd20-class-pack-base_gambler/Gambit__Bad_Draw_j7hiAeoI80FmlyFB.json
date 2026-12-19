@@ -1,0 +1,54 @@
+{
+  "_id": "j7hiAeoI80FmlyFB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gambit: Bad Draw",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "R2nnBbQJCuF1VHjq",
+        "activation": {
+          "type": "immediate"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "tag": "Gambit"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>The gambler can cause other enemies within range of 30 feet to feel rather lack of fate in the air. By spending a luck point from his pool, as an immediate action, he can cause an opposing enemy target to roll twice on an action and have to take the worse of the two rolls. If the enemy rolls a natural 1 on either roll, the gambler regains his spent luck point.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/gambler-gambits/\">All Gambits</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Gambit",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!j7hiAeoI80FmlyFB",
+  "flags": {}
+}

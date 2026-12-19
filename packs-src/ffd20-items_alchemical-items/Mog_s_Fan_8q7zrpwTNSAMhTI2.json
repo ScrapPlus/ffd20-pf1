@@ -1,0 +1,83 @@
+{
+  "_id": "8q7zrpwTNSAMhTI2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/treasure/trinket-totem-bone-green.webp",
+  "name": "Mog's Fan",
+  "system": {
+    "actions": [
+      {
+        "_id": "g7BEEtmEIEpIkBSk",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/treasure/trinket-totem-bone-green.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Cures Fascinated status."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 7,
+    "description": {
+      "unidentified": "<p>A strange little fan</p>",
+      "value": "<p>Cures Fascinated status.</p>\n<p>Aura: moderate healing</p>\n<p>CL: 7th</p>\n<p>Spell Needed: Esuna</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 700,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Strange fan"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!8q7zrpwTNSAMhTI2",
+  "flags": {}
+}

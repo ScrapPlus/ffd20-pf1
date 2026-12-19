@@ -1,0 +1,54 @@
+{
+  "_id": "nHOyJP95XrSn3O8b",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Techniques - Sea Wolf",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "75f2gYuWQbxgaLGv",
+        "activation": {
+          "type": "swift"
+        },
+        "description": "<p>The warrior delays and suppresses his fatigue or exhaustion for 1 round.</p>",
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Delay Fatigue (Ex)",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "description": {
+      "value": "<h3><strong>Warrior Techniques (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>)</strong></h3><p>At 3rd level, the warrior learns the use of many varying techniques both in and out of combat that aid his ability to win almost any fight. The warrior gains a stamina pool that has a number of points equal to half his warrior level + his Constitution modifier (minimum 1). The pool refreshes once per day when the warrior rests for a full 8 hours.</p><p>By spending 1 stamina point as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, the warrior can do one of the following:</p><ul><li><strong>Delay Fatigue (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>):</strong> The warrior delays and suppresses his fatigue or exhaustion for 1 round.</li></ul><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/#warrior-techniques\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/archetypes/sea-wolf/#armored-pirate\">Link to Changes on FFd20</a></p><hr><p>Programming note</p><p>Other abilities that use the Stamina pool should link to this under links&gt;charges.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "@abilities.con.mod+floor(@classes.warrior.level/2)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!nHOyJP95XrSn3O8b",
+  "flags": {}
+}

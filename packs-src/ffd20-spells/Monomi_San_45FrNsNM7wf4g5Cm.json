@@ -1,0 +1,65 @@
+{
+  "_id": "45FrNsNM7wf4g5Cm",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Monomi-San",
+  "system": {
+    "actions": [
+      {
+        "_id": "0y0H6VWAeiBnDjpp",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "30-ft.-radius centered on you",
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This ninjutsu suppresses any sound made by the ninja and allies within 30 feet. The ninja cannot be heard from outside sources during this ninjutsu's effect. This includes attacking, moving, and speaking. This doesn't hinder the ninja or allies from casting ninjutsus that require verbal components. The ninja and allies that are affected by the same cast of this ninjutsu can hear each other normally. This lasts for the duration of the ninjutsu.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/monomi-san/\">Monomi-San</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Ninja": 3
+      }
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!45FrNsNM7wf4g5Cm",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "ill",
+        "enh"
+      ]
+    }
+  }
+}

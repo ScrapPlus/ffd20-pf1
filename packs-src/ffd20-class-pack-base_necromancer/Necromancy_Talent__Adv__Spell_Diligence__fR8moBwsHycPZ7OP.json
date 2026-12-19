@@ -1,0 +1,56 @@
+{
+  "_id": "fR8moBwsHycPZ7OP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent, Adv: Spell Diligence*",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "qMHfWEfIG2Z416B2",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p>As a swift action, the necromancer may focus all his attention on casting a single spell. Only spells with a casting time of 1 standard action and a range of personal or touch may be cast in this way. The necromancer adds his level to any concentration check made to cast a spell when using spell diligence. The necromancer may use this ability a number of times per day equal to 3 + his Charisma modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!fR8moBwsHycPZ7OP",
+  "flags": {}
+}

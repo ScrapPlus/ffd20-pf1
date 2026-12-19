@@ -1,0 +1,51 @@
+{
+  "_id": "3dUXxbnvdWJvXSOG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/jewelry/jewelry_68.png",
+  "name": "Charm Bracelet",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "2a3ab1z5",
+        "formula": "2",
+        "target": "con",
+        "type": "enh"
+      },
+      {
+        "_id": "r15qnnjx",
+        "formula": "2",
+        "target": "cha",
+        "type": "enh"
+      }
+    ],
+    "cl": 12,
+    "description": {
+      "value": "<p>This bracelet grants a +2 enhancement bonus to Charisma and Constitution.</p> <p>Aura: moderate enhancing</p> <p>CL: 12th</p> <p>Spell Needed: Lesser Elvaan's Splendor, Lesser Dwarf's Endurance</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 10000,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!3dUXxbnvdWJvXSOG",
+  "flags": {}
+}

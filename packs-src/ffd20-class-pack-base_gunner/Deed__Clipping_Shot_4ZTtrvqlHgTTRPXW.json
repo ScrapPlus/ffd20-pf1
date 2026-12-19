@@ -1,0 +1,33 @@
+{
+  "_id": "4ZTtrvqlHgTTRPXW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Deed: Clipping Shot",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 11th level, when the gunner misses with a firearm attack, he can spend 1 grit point to deal half the damage that attack would have dealt if it were a hit (roll damage normally). He can decide to use this deed and spend the grit point after making the attack. This deed has no effect if the attack used the dead shot deed. The cost of using this deed cannot be reduced with the <a href=\"https://www.d20pfsrd.com/feats/general-feats/signature-deed-grit/\">Signature Deed</a> feat or any similar effect.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Deed"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!4ZTtrvqlHgTTRPXW",
+  "flags": {}
+}

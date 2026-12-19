@@ -1,0 +1,66 @@
+{
+  "_id": "84f5gbPIbAjElKGs",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Chocobo Kick",
+  "system": {
+    "actions": [
+      {
+        "_id": "Od7pUsCLtCoGEm8a",
+        "ability": {
+          "damage": "cha",
+          "damageMult": 1
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(5,@cl))d4"
+            }
+          ]
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Chocobo, a large yellow bird-like creature who appears and kicks an enemy in the chest. The target takes 1d4 points of non-elemental damage per level (maximum 5d4) + caster's Charisma modifier and must make a Fortitude save or fall prone.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/chocobo-kick/\">Chocobo Kick</a></p>"
+    },
+    "descriptors": [
+      "Non-Elemental"
+    ],
+    "learnedAt": {
+      "class": {
+        "Summoner": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!84f5gbPIbAjElKGs",
+  "flags": {}
+}

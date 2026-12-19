@@ -1,0 +1,33 @@
+{
+  "_id": "H4A4JogE6FkvHKTu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Flanking Fire",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>Beginning of 4th level, gunners are able to maneuver to their foes' sides and backs, and take advantage of the way this exposes these foes to attack. A gunner's ranged attacks count as melee attacks for the purposes of determining and awarding flanking bonuses. Both the gunner and the ally he is flanking with gain the flanking bonus.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!H4A4JogE6FkvHKTu",
+  "flags": {}
+}

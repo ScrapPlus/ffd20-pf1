@@ -1,0 +1,116 @@
+{
+  "_id": "zSPYPodL6T3nWgIp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith Talent, Adv: Perform Miracle (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "eQNGumLKyL6yf1Ze",
+        "activation": {
+          "type": "standard"
+        },
+        "description": "<p>A duplicated spell allows saving throws and spell resistance as normal, but the save DCs are calculated as if it were a 7th-level spell. When a cleric uses this ability to duplicate a spell with a material component that costs more than 100 gil, he must provide that component.</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Duplicate any cleric spell of 6th level or lower",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      {
+        "_id": "gG4Zv39nPu5z9JDN",
+        "activation": {
+          "type": "standard"
+        },
+        "description": "<p>A duplicated spell allows saving throws and spell resistance as normal, but the save DCs are calculated as if it were a 7th-level spell. When a cleric uses this ability to duplicate a spell with a material component that costs more than 100 gil, he must provide that component.</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Duplicate any other spell of 5th level or lower",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      {
+        "_id": "IjmGMEjeIymcCUn8",
+        "activation": {
+          "type": "standard"
+        },
+        "description": "<p>Potentially undo the harmful effects of certain spells, such as feeblemind or insanity. To attempt to undo such a spell, the cleric must make a caster level check using his cleric level against a DC of 11 + the caster level of the targeted effect. On a success, the cleric counters the spell or effect. On a failure, the cleric does not counter the spell or effect, though he can try again after 24 hours.</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Potentially undo the harmful effects of certain spells",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      {
+        "_id": "gFtj8GDNarSlgyy9",
+        "activation": {
+          "type": "standard"
+        },
+        "description": "<p>Make a request of his chosen deity in line with the above effects. Doing so requires a sacrifice of 10,000 gil in powdered diamond or another appropriate precious material based on the teachings of the deity's faith. Examples of potential effects include returning a fallen ally to life and full health, teleporting the cleric and his allies to a location with no chance of error, or protecting a town from a wildfire. In any event, a request that is out of line with the deity's nature is refused.</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Make a request of his chosen deity",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p><hr><p>Perform Miracle (Su)</p><p>Cleric 20</p><p>The cleric at the pinnacle of his abilities can create effects that are nothing short of miraculous. Once per day, the cleric can do one of the following things.</p><p>• Duplicate any cleric spell of 6th level or lower.</p><p>• Duplicate any other spell of 5th level or lower.</p><p>• Potentially undo the harmful effects of certain spells, such as feeblemind or insanity. To attempt to undo such a spell, the cleric must make a caster level check using his cleric level against a DC of 11 + the caster level of the targeted effect. On a success, the cleric counters the spell or effect. On a failure, the cleric does not counter the spell or effect, though he can try again after 24 hours.</p><p>• Make a request of his chosen deity in line with the above effects. Doing so requires a sacrifice of 10,000 gil in powdered diamond or another appropriate precious material based on the teachings of the deity's faith. Examples of potential effects include returning a fallen ally to life and full health, teleporting the cleric and his allies to a location with no chance of error, or protecting a town from a wildfire. In any event, a request that is out of line with the deity's nature is refused.</p><p>A duplicated spell allows saving throws and spell resistance as normal, but the save DCs are calculated as if it were a 7th-level spell. When a cleric uses this ability to duplicate a spell with a material component that costs more than 100 gil, he must provide that component.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "maxFormula": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!zSPYPodL6T3nWgIp",
+  "flags": {}
+}

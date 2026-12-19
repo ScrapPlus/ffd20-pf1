@@ -1,0 +1,32 @@
+{
+  "_id": "7mOEQ7nUiNBj5pBC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Maw of the Dragon",
+  "system": {
+    "associations": {
+      "classes": [
+        "Dragoner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 2nd level, whenever the dragoner grows claws, he also gains a bite attack. This is a primary natural attack that deals 1d6 points of damage (1d4 if the dragoner is Small), plus 1-1/2 times the dragoner's Strength modifier. Upon reaching 6th level, this bite also deals 1d6 points of elemental damage. The type of damage dealt is determined by the dragoner's dragon type.</p> <p>This ability replaces uncanny dodge.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Attack"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!7mOEQ7nUiNBj5pBC",
+  "flags": {}
+}

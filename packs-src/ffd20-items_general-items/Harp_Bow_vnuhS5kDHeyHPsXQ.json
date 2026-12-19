@@ -1,0 +1,86 @@
+{
+  "_id": "vnuhS5kDHeyHPsXQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/tools/instruments/harp-yellow-teal.webp",
+  "name": "Harp-Bow",
+  "system": {
+    "actions": [
+      {
+        "_id": "Tn6cfhR6QAZJZQCa",
+        "ability": {
+          "attack": "dex",
+          "critMult": 3,
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "rwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 6, @size)",
+              "types": [
+                "piercing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "enh": {
+          "value": 0
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/tools/instruments/harp-yellow-teal.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "70"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This combination of an instrument and shortbow is hard to use by most musicians and hunters, but in the hands of a Bard it can be dangerous as both. While the weapon is called a Harp-Bow some people may change the instrument for a similar string one, like a Violin. While using the Harp-Bow the wielder may choose to play a song, or fire an arrow as if by a shortbow. However, due to the combination of tools you take a -2 to performance and attack rolls with this instrument weapon. A masterwork version will reduce both of these to -1, while magical enhancements made to the bow increase that to a bonus, with a +5 enhancement this would give +3 to performance rolls made with the Harp-Bow.</p>"
+    },
+    "enh": -2,
+    "hp": {
+      "base": 10
+    },
+    "price": 345,
+    "proficient": true,
+    "showInQuickbar": false,
+    "subType": "exotic",
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "ranged",
+    "weight": {
+      "value": 8
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!vnuhS5kDHeyHPsXQ",
+  "flags": {}
+}

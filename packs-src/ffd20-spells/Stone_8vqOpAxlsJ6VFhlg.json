@@ -1,0 +1,80 @@
+{
+  "_id": "8vqOpAxlsJ6VFhlg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Stone",
+  "system": {
+    "actions": [
+      {
+        "_id": "XhwY2yAajeOu2DCQ",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6 + @ablMod + min(5, @cl)",
+              "types": [
+                "earth"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; 1d4 rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude partial (object) — see description",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You direct a boulder at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of earth damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +5) and inflicts the Weighted status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/stone/\">Stone</a></p>"
+    },
+    "descriptors": [
+      "earth"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 1,
+        "Red Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!8vqOpAxlsJ6VFhlg",
+  "flags": {}
+}

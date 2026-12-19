@@ -1,0 +1,76 @@
+{
+  "_id": "x5QUeGCfHSdt2vHl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Drench",
+  "system": {
+    "actions": [
+      {
+        "_id": "cT8DOWtpcEI2U0Zh",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Reflex negates (object)",
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature or object of size Large or smaller"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A sudden downpour soaks the target creature or object, inflicting the Drench status effect. The rain follows the subject up to the range of the spell, soaking the target with water. If the target is on fire, the flames are automatically extinguished. Fires smaller than campfires (such as lanterns and torches) are automatically extinguished by this spell.</p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/drench/\">Drench</a></p>"
+    },
+    "descriptors": [
+      "water"
+    ],
+    "learnedAt": {
+      "class": {
+        "Geomancer": 0,
+        "Summoner": 0,
+        "White Mage": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!x5QUeGCfHSdt2vHl",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "ele"
+      ]
+    }
+  }
+}

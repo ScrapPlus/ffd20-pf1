@@ -1,0 +1,481 @@
+{
+  "_id": "FXjwR6RIAZlPOk9Y",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Mount-Minion/02_Minion/wayward_hatchling.png",
+  "items": [
+    {
+      "_id": "jojPYddVzWLt4JtG",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/blue_29.jpg",
+      "name": "Animal",
+      "system": {
+        "bab": "med",
+        "classSkills": {
+          "acr": true,
+          "clm": true,
+          "fly": true,
+          "per": true,
+          "ste": true,
+          "swm": true
+        },
+        "description": {
+          "value": "<p>An animal is a living, nonhuman creature, usually a vertebrate with no magical abilities and no innate capacity for language or culture. Animals usually have additional information on how they can serve as companions.</p> <h2>Features</h2> <p>An animal has the following features (unless otherwise noted).</p> <ul> <li>d8 Hit Die.</li> <li>Base attack bonus equal to 3/4 total Hit Dice (medium progression).</li> <li>Good <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> and <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Reflex\">Reflex</a> saves.</li> <li>Skill points equal to 2 + <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Int</a> modifier (minimum 1) per Hit Die. The following are class skills for animals: <a href=\"https://www.d20pfsrd.com/skills/acrobatics\">Acrobatics</a>, <a href=\"https://www.d20pfsrd.com/skills/climb\">Climb</a>, <a href=\"https://www.d20pfsrd.com/skills/fly\">Fly</a>, <a href=\"https://www.d20pfsrd.com/skills/perception\">Perception</a>, <a href=\"https://www.d20pfsrd.com/skills/stealth\">Stealth</a>, and <a href=\"https://www.d20pfsrd.com/skills/swim\">Swim</a>.</li> </ul> <h2>Traits</h2> <p>An animal possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li><a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> score of 1 or 2 (no creature with an <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> score of 3 or higher can be an animal).</li> <li><a href=\"https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Low-Light-Vision\">Low-light vision</a>.</li> <li>Alignment: Always neutral.</li> <li>Treasure: None.</li> <li>Proficient with its natural weapons only. A non-combative herbivore treats its natural weapons as secondary attacks. Such attacks are made with a -5 penalty on the creature's attack rolls, and the animal receives only 1/2 its <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Strength-Str-\">Strength</a> modifier as a damage adjustment.</li> <li>Proficient with no armor unless trained for war. (See <a href=\"https://www.d20pfsrd.com/extras/pathfinder-faq#TOC-War-Trained-11-25-09-\">FAQ</a>s and <a href=\"https://www.d20pfsrd.com/skills/handle-animal\">Handle Animal Skill</a>.)</li> <li>Animals breathe, eat, and sleep.</li> </ul>"
+        },
+        "hp": 0,
+        "savingThrows": {
+          "fort": {
+            "value": "high"
+          },
+          "ref": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 2,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!FXjwR6RIAZlPOk9Y.jojPYddVzWLt4JtG",
+      "flags": {
+        "ffd20-pf1": {
+          "mp": {
+            "auto": "no"
+          }
+        }
+      }
+    },
+    {
+      "_id": "jPgRJySBTjd32bFZ",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "New Racial Trait",
+      "system": {
+        "changes": [
+          {
+            "_id": "sg7kn13h",
+            "formula": "3",
+            "target": "skill.per",
+            "type": "racial"
+          }
+        ],
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!FXjwR6RIAZlPOk9Y.jPgRJySBTjd32bFZ",
+      "flags": {}
+    },
+    {
+      "_id": "uGMv4nl9iXRtoW3u",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-beak.jpg",
+      "name": "Bite",
+      "system": {
+        "actions": [
+          {
+            "_id": "JCpyAoAhF43f3Etx",
+            "ability": {
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "attackBonus": "1",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d3"
+                }
+              ]
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-beak.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!FXjwR6RIAZlPOk9Y.uGMv4nl9iXRtoW3u",
+      "flags": {}
+    },
+    {
+      "_id": "e1t6GcGJ8J7S643N",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/weapon-focus.jpg",
+      "name": "Weapon Focus - Bite",
+      "system": {
+        "description": {
+          "value": "                <i>Choose one type of weapon. You can also choose unarmed strike or grapple (or ray, if you are a spellcaster) as your weapon for the purposes of this feat.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Proficiency with selected weapon, base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain a +1 bonus on all attack rolls you make using the selected weapon.</p></p>\n            <br />\n                <p><b>Special</b></p>\n                <p><p> You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new type of weapon.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Weapon",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!FXjwR6RIAZlPOk9Y.e1t6GcGJ8J7S643N",
+      "flags": {}
+    }
+  ],
+  "name": "Chocobo - Chick",
+  "prototypeToken": {
+    "disposition": 0,
+    "sight": {
+      "enabled": true
+    },
+    "texture": {
+      "scaleX": 0.8,
+      "scaleY": 0.8,
+      "src": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Mount-Minion/02_Minion/wayward_hatchling.png"
+    }
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 6
+      },
+      "con": {
+        "value": 14
+      },
+      "dex": {
+        "value": 11
+      },
+      "int": {
+        "value": 2
+      },
+      "str": {
+        "value": 7
+      },
+      "wis": {
+        "value": 9
+      }
+    },
+    "attributes": {
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Primary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "secondary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared"
+          },
+          "tertiary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          }
+        }
+      }
+    },
+    "details": {
+      "biography": {
+        "value": "<p>A little bird-like creature who a pleasant temperament and adorable cuteness.</p>"
+      },
+      "cr": {
+        "base": 0.25
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "senses": {
+        "ll": {
+          "enabled": true
+        }
+      },
+      "size": "sm"
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!FXjwR6RIAZlPOk9Y",
+  "flags": {}
+}

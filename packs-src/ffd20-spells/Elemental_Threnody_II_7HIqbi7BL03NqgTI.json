@@ -1,0 +1,75 @@
+{
+  "_id": "7HIqbi7BL03NqgTI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Elemental Threnody II",
+  "system": {
+    "actions": [
+      {
+        "_id": "k5RTuoWUj3QpKgLZ",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30 ft radius",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "enemies within 30 ft of you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This song functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/e/elemental-threnody/\">Elemental Threnody</a>, except it causes enemies to suffer a -4 penalty to Saving Throws against Elemental (of the chosen type) spells and effects as well as reduces elemental (of the chosen type) resistance by -10.</p> <p> </p> <p>You play an elemental song, crippling your enemies by lowering their resistance to elemental spells and effects. The bard chooses an element type: dark, earth, fire, ice, light, lightning, water, or wind. Each round this song is in effect, enemies within 30 feet of the bard suffer a -2 penalty to Saving Throws against Elemental (of the chosen type) spells and effects as well as reduces elemental (of the chosen type) resistance by -5.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/elemental-threnody-ii/\">Elemental Threnody II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/elemental-threnody/\">Elemental Threnody</a></p>"
+    },
+    "descriptors": [
+      "All"
+    ],
+    "learnedAt": {
+      "class": {
+        "Bard": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!7HIqbi7BL03NqgTI",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

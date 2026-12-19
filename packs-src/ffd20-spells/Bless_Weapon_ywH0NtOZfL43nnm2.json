@@ -1,0 +1,63 @@
+{
+  "_id": "ywH0NtOZfL43nnm2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Bless Weapon",
+  "system": {
+    "actions": [
+      {
+        "_id": "COpdpA7PW0HX93D8",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "weapon touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This transmutation makes a weapon strike true against evil foes. The weapon is treated as having a +1 enhancement bonus for the purpose of bypassing the DR of evil creatures or striking evil incorporeal creatures (though the spell doesn't grant an actual enhancement bonus). The weapon also becomes good-aligned, which means it can bypass the DR of certain creatures. (This effect overrides and suppresses any other alignment the weapon might have.) Individual arrows or bolts can be transmuted, but affected projectile weapons (such as bows) don't confer the benefit to the projectiles they shoot. In addition, all critical hit rolls against evil foes are automatically successful, so every threat is a critical hit. This last effect does not apply to any weapon that already has a magical effect related to critical hits, such as a keen weapon or a vorpal sword.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/bless-weapon/\">Bless Weapon</a></p>"
+    },
+    "descriptors": [
+      "light"
+    ],
+    "learnedAt": {
+      "class": {
+        "Paladin": 1,
+        "White Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ywH0NtOZfL43nnm2",
+  "flags": {}
+}

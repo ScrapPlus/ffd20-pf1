@@ -1,0 +1,62 @@
+{
+  "_id": "ewMqAC9Vu4qo9We8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Battle Hymn",
+  "system": {
+    "actions": [
+      {
+        "_id": "b8HkWqAUvdAzJBKq",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30 ft radius",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "all allies within 30 ft"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You wave your hand as if a conductor and hum an uplifting tune under your breath. As the energy of the song releases, you hear the air around you fill with the song you are humming, as if performed by a small troupe.<br />This song brings forth a stirring martial tune that inspires all creatures within the area who are friendly to you. These creatures can reroll one Will save that they have just made each round for the duration of the song. The reroll must be made before the DM declares whether the roll results in success or failure, and the result of the second roll must be used, even if it is a lower result.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/battle-hymn/\">Battle Hymn</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ewMqAC9Vu4qo9We8",
+  "flags": {}
+}

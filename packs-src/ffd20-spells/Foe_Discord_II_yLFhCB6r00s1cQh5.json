@@ -1,0 +1,74 @@
+{
+  "_id": "yLFhCB6r00s1cQh5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Foe Discord II",
+  "system": {
+    "actions": [
+      {
+        "_id": "Tt0XHokpePIdy66M",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30 ft radius",
+        "damage": {
+          "parts": [
+            {
+              "formula": "4d6 + @ablMod",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Fortitude half (object)",
+          "type": "fort"
+        },
+        "target": {
+          "value": "enemies within 30 ft"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This song functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/f/foe-discord/\">Foe Discord</a>, except it deals 4d6 + Charisma modifier points of non-elemental damage.</p> <p> </p> <p>You play a song of destruction, damaging those within 30 feet with non-elemental damage. Each round this song is in effect, enemies within 30 feet of the bard suffer 2d6 + Charisma modifier points of non-elemental damage. You may only have 1 Foe Requiem/Discord song in effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/foe-discord-ii/\">Foe Discord II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/foe-discord/\">Foe Discord</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "nel",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!yLFhCB6r00s1cQh5",
+  "flags": {}
+}

@@ -1,0 +1,74 @@
+{
+  "_id": "knThGEfNQZXPqu5Y",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Ruby Sparkle",
+  "system": {
+    "actions": [
+      {
+        "_id": "MhHZMTCNc2PKUwoN",
+        "ability": {
+          "attack": "cha",
+          "damage": "cha",
+          "damageMult": 1
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackBonus": "@abilities.dex.mod",
+        "attackName": "Ruby Sparkle",
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6 + 4"
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "ft",
+          "value": "30"
+        },
+        "tag": "rubySparkle",
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>At 2nd level, every 1d4+1 rounds as a standard action, Carbuncle can emit light from the ruby in his forehead. He may make a ranged touch attack against a single target within 30 feet. The target takes 1d6+4+Carbuncle's charisma modifier points of non-elemental damage.</p>"
+    },
+    "proficient": true,
+    "subType": "ability",
+    "uses": {
+      "autoDeductChargesCost": "0",
+      "value": 0
+    }
+  },
+  "type": "attack",
+  "effects": [],
+  "_key": "!items!knThGEfNQZXPqu5Y",
+  "flags": {}
+}

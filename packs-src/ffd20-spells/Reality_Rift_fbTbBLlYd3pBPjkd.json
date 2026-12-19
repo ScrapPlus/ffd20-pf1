@@ -1,0 +1,67 @@
+{
+  "_id": "fbTbBLlYd3pBPjkd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Reality Rift",
+  "system": {
+    "actions": [
+      {
+        "_id": "ArV3dT7glvkfa9Zj",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 round/ 3 levels"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You cast a creature outside of time and space, temporarily negating its existence. If it fails its save, it is inflicted with the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#banished\">Banished</a> status effect, it and all items it is carrying disappear into nothingness, ceasing to exist. At the end of this spell's duration, that creature reappears where it was. If another creature or object is occupying the space it reappears in, then the target is shunted off to the nearest open space and takes 1d6 points of damage per 5 ft. it traveled. Once a creature has been affected by or saved against this effect it is immune to it for 24 hours.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/reality-rift/\">Reality Rift</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "teleportation"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!fbTbBLlYd3pBPjkd",
+  "flags": {}
+}

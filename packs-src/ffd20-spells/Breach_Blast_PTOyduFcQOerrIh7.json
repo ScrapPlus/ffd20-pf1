@@ -1,0 +1,75 @@
+{
+  "_id": "PTOyduFcQOerrIh7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Breach Blast",
+  "system": {
+    "actions": [
+      {
+        "_id": "UsDXxcnHgvefq1cD",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "area": "60-ft.-line",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "60",
+          "type": "ray"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "save": {
+          "description": "Reflex half — see description"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Bismarck, the whale-like creature from the watery depths who blasts a line of water at your enemies. Enemies in the area of effect take 1d6 points of water damage per level (maximum 10d6) and inflicts the Drenched status effect, a successful Reflex save for half damage and negates the status effect.</p> <p><a title=\"Breach Blast\" href=\"https://www.finalfantasyd20.com/magic/spells/b/breach-blast/\" target=\"_blank\">Breach Blast</a></p>"
+    },
+    "descriptors": [
+      "water"
+    ],
+    "learnedAt": {
+      "class": {
+        "Summoner": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!PTOyduFcQOerrIh7",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "ele"
+      ]
+    }
+  }
+}

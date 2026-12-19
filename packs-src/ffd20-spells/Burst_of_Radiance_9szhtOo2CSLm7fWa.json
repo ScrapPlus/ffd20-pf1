@@ -1,0 +1,74 @@
+{
+  "_id": "9szhtOo2CSLm7fWa",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/spells/needles-sky-3.jpg",
+  "name": "Burst of Radiance",
+  "system": {
+    "actions": [
+      {
+        "_id": "fqG7MDrRF3kM0TVS",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "10-ft.-radius burst",
+        "duration": {
+          "units": "inst"
+        },
+        "effect": "burst of light",
+        "img": "systems/pf1/icons/spells/needles-sky-3.jpg",
+        "measureTemplate": {
+          "size": "10",
+          "type": "circle"
+        },
+        "name": "Use",
+        "notes": {
+          "effect": [
+            "are Blinded for [[1d4]] rounds, or Dazzled for [[1d4]] rounds if they succeed at a Reflex save"
+          ]
+        },
+        "save": {
+          "description": "Reflex partial",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell fills the area with a brilliant flash of shimmering light. Creatures in the area are <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#Blinded\">Blinded</a> for 1d4 rounds, or <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#dazzled\">Dazzled</a> for 1d4 rounds if they succeed at a Reflex save. Evil creatures in the area of the burst take 1d4 points of holy damage per caster level (max 5d4), whether they succeed at the Reflex save or not.</p> <p>Blinded: The creature cannot see. It takes a -2 penalty to Armor Class, loses its Dexterity bonus to AC (if any), and takes a -4 penalty on most Strength- and Dexterity-based skill checks and on opposed Perception skill checks. All checks and activities that rely on vision (such as reading and Perception checks based on sight) automatically fail. All opponents are considered to have total concealment (50% miss chance) against the blinded character. Blind creatures must make a DC 10 Acrobatics skill check to move faster than half speed. Creatures that fail this check fall prone. Characters who remain blinded for a long time grow accustomed to these drawbacks and can overcome some of them.</p> <p>Dazzled: A bright flash of light causes the character to be slightly dizzy. Characters that are inflicted with this status effect suffer -1 penalty on attack rolls and Perception checks to see. Dark spells and effects remove this status effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/burst-of-radiance/\">Burst of Radiance</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!9szhtOo2CSLm7fWa",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enflit"
+      ]
+    }
+  }
+}

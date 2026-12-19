@@ -1,0 +1,62 @@
+{
+  "_id": "TbRtFoYk8dsZdXdU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Shell III",
+  "system": {
+    "actions": [
+      {
+        "_id": "cZoQKZCHeBGtPy0K",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "3 rounds + [[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The subject of this spell is protected by a shield that helps protect against magical attacks. The target gains a +6 resistance bonus to Saving Throws versus spells, spell-like abilities, and supernatural abilities for the duration of the spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/shell-iii/\">Shell III</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 5,
+        "Red Mage": 5,
+        "White Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!TbRtFoYk8dsZdXdU",
+  "flags": {}
+}

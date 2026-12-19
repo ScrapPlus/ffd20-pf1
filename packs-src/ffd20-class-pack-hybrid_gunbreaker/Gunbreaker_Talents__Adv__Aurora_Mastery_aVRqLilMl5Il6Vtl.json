@@ -1,0 +1,33 @@
+{
+  "_id": "aVRqLilMl5Il6Vtl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gunbreaker Talents, Adv: Aurora Mastery",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites: Extra Aurora gunbreaker talent</p> <p>The gunbreaker gains an additional use of Aurora per day and can use it as a free action</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunbreaker Talents, Advanced"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!aVRqLilMl5Il6Vtl",
+  "flags": {}
+}

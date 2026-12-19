@@ -1,0 +1,30 @@
+{
+  "_id": "pVji7jEngZClodmU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Hunting Pack",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>When the berserker enters a rage, he may select one willing creature to form a hunting pack with. Whenever at least two members of the same pack threaten the same target, that target is considered flanked by all members of the pack. This rage power may be taken more than once; each time, the berserker may select another willing creature to join the pack.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!pVji7jEngZClodmU",
+  "flags": {}
+}

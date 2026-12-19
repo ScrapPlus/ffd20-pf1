@@ -1,0 +1,81 @@
+{
+  "_id": "prxW2rvKj83cqICI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/potions/unique-1.jpg",
+  "name": "Echo Screen",
+  "system": {
+    "actions": [
+      {
+        "_id": "Uqf0bGMkj43Oa9Px",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/items/potions/unique-1.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Cures Silence status."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "echoScreen",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 3,
+    "description": {
+      "unidentified": "<p>A small vial designed to be broken.</p>",
+      "value": "<p>Cures Silence status.</p>\n<p>Usage: inhaled</p>\n<p>Aura: faint healing</p>\n<p>CL: 3rd</p>\n<p>Spell Needed: Vox</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 300,
+    "subType": "alchInhaled",
+    "unidentified": {
+      "name": "Small Potion"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!prxW2rvKj83cqICI",
+  "flags": {}
+}

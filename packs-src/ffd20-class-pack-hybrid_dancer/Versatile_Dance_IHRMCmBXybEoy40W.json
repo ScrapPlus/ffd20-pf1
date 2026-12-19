@@ -1,0 +1,50 @@
+{
+  "_id": "IHRMCmBXybEoy40W",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Versatile Dance",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "vl31ohtw",
+        "formula": "floor(@classes.Dancer.level/2)",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skill.prf",
+        "text": "The dancer gains +[[floor(@classes.Dancer.level/2)]] on Perform(Dance)"
+      },
+      {
+        "target": "skill.acr",
+        "text": "The dancer can use their Perform(Dance) skill in place of her bonus for Acrobatics."
+      }
+    ],
+    "description": {
+      "value": "<p>At 2nd level, a dancer gains a bonus equal to half her level on Perform (dance) checks. She can use her bonus for her Perform (dance) skill in place of her bonus for Acrobatics.</p> <p><strong>When building your character, please ensure they have Perform (Dance) and under Changes, set the blank fields to Perform (Dance).</strong></p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Passive"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!IHRMCmBXybEoy40W",
+  "flags": {}
+}

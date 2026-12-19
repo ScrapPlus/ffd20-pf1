@@ -1,0 +1,33 @@
+{
+  "_id": "6VXvA4L8HnQ7px4R",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Augmentations: Core Reactor",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite: Engineer 4</p> <p>The engineer optimizes the power output of the automaton's core, letting it use the excess power to increase its abilities in other ways. It gains a number of charges equal to the engineer's Intelligence modifier + half of his engineer level (minimum 1). These charges return automatically if not used for 8 consecutive hours. As a swift action, the engineer can command the automaton to use a swift action and expend a charge from its core reactor to gain one of the following benefits: one extra natural attack at its highest base attack bonus, a +4 dodge bonus to armor class, or increase its damage reduction by 2/&mdash;. This ability lasts until the start of the engineer's next turn.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!6VXvA4L8HnQ7px4R",
+  "flags": {}
+}

@@ -1,0 +1,68 @@
+{
+  "_id": "w88CJHpSnaKYEtAv",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Enspellra",
+  "system": {
+    "actions": [
+      {
+        "_id": "N7sitdYPLFqHY6ye",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds or until discharged"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "[[1*@cl]] creatures, within 30 ft. of each other"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/e/enspell/\"><em>Enspell</em></a>, except that it affects multiple creatures.</p> <p><a title=\"Enspellra\" href=\"https://www.finalfantasyd20.com/magic/spells/e/enspellra/\" target=\"_blank\">Enspellra</a></p>"
+    },
+    "descriptors": [
+      "All"
+    ],
+    "learnedAt": {
+      "class": {
+        "Red Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!w88CJHpSnaKYEtAv",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "ele"
+      ]
+    }
+  }
+}

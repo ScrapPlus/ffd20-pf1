@@ -1,0 +1,70 @@
+{
+  "_id": "EAgOYtqbbyZ1Y1Er",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Evaporate",
+  "system": {
+    "actions": [
+      {
+        "_id": "E4psjwdBgwwpD89M",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 20))d6",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Fortitude half",
+          "type": "fort"
+        },
+        "target": {
+          "value": "living creatures, no two of which can be more than 60 ft. apart"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell evaporates moisture from the body of each subject living creature, causing flesh to wither and crack and crumble to dust. This deals 1d6 points of shadow damage per caster level (maximum 20d6). This spell is especially devastating to water elementals and plant creatures, which instead take 1d8 points of shadow damage per caster level (maximum 20d8).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/evaporate/\">Evaporate</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 8,
+        "Necromancer": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "drk",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!EAgOYtqbbyZ1Y1Er",
+  "flags": {}
+}

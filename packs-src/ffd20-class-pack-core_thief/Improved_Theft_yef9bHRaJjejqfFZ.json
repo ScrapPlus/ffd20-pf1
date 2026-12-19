@@ -1,0 +1,44 @@
+{
+  "_id": "yef9bHRaJjejqfFZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Improved Theft",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Thief"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "xhbknj1t",
+        "formula": "floor(([@classes.thief.level]-1)/4)*2",
+        "target": "skill.slt",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "cmb",
+        "text": "++[[floor(([@classes.thief.level]-1)/4)*2]] competence bonus on Steal combat maneuvers competence bonus on Steal combat maneuvers"
+      }
+    ],
+    "description": {
+      "value": "<p>At 5th level, a thief gains a +2 competence bonus on Steal combat maneuvers and any Sleight of Hand skill checks. She gains an additional +2 bonus for every four levels after 5th.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!yef9bHRaJjejqfFZ",
+  "flags": {}
+}

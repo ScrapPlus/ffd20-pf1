@@ -1,0 +1,62 @@
+{
+  "_id": "XpjFsPHCWZuJsO1J",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Mega-Item (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "nVkg2Rwk5HM2ztMT",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.chemist.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "One alchemical item"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Chemist"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows a chemist to transform alchemical items into very potent versions. For a duration of 1 round + 1 round per four chemist levels after 1st, the first alchemical item used by a chemist during each round has all its variable, numeric effects maximized.</p><p>This limit break requires only a swift action.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#limit-breaks\">Link to Ability on FFd20 </a>This version updated on 02/15/2024</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!XpjFsPHCWZuJsO1J",
+  "flags": {}
+}

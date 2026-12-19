@@ -1,0 +1,66 @@
+{
+  "_id": "rZ5qaqW4AokGSBjZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Pistol Whip Medium Two-handed firearm",
+  "system": {
+    "actions": [
+      {
+        "_id": "OOHAfvQqinN4F6A9",
+        "ability": {
+          "attack": "dex",
+          "damage": "dex",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d8",
+              "types": [
+                "bludgeoning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "touch",
+          "units": "melee"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Granted by the Deed: Pistol-Whip</p>"
+    },
+    "proficient": true,
+    "subType": "weapon",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "attack",
+  "effects": [],
+  "_key": "!items!rZ5qaqW4AokGSBjZ",
+  "flags": {}
+}

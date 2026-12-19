@@ -1,0 +1,42 @@
+{
+  "_id": "qKL79bDqjd4FcSdi",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Veldt Runner",
+  "system": {
+    "changes": [
+      {
+        "_id": "9lRmYg3w",
+        "formula": "1",
+        "target": "skill.kna",
+        "type": "trait"
+      },
+      {
+        "_id": "d87Ln6lZ",
+        "formula": "1",
+        "target": "skill.sur",
+        "type": "trait"
+      }
+    ],
+    "classSkills": {
+      "kna": true,
+      "sur": true
+    },
+    "description": {
+      "value": "<p>You've known the wilds since you were young, it was always a necessity in life to know them.</p><h1>BENEFIT</h1><p>You gain a +1 trait bonus on all Knowledge (Nature) and Survival checks. They are treated as class skills for you.</p><hr><p><a href=\"https://www.finalfantasyd20.com/traits/regional-traits/veldt-runner/\">Link to Trait on FFd20</a> This version updated on 09/12/2023</p>"
+    },
+    "subType": "trait",
+    "traitType": "region",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!qKL79bDqjd4FcSdi",
+  "flags": {}
+}

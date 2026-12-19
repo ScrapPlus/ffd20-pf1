@@ -1,0 +1,75 @@
+{
+  "_id": "yXOESbyVdT8L4xhI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Suiton-Ichi",
+  "system": {
+    "actions": [
+      {
+        "_id": "4NC8IEohtDkrodIZ",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6 + @ablMod + (min(@cl, 5))",
+              "types": [
+                "water"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1d4]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude partial (see text)",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You direct a blast of water at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of water damage + your casting modifier (Wisdom) + 1 point per ninja level (maximum +5) and grants weakness to lightning elemental damage to the target on a failed Fortitude save. This weakness lasts for 1d4 rounds. If the creature has immunity and/or resistance to the element that this ninjutsu grants weakness to, it loses its immunity and resistance instead and is not weak to the element. If it's already weak, it instead takes 2x damage instead of 1.5.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/suiton-ichi/\">Suiton-Ichi</a></p>"
+    },
+    "descriptors": [
+      "water"
+    ],
+    "learnedAt": {
+      "class": {
+        "Ninja": 1
+      }
+    },
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!yXOESbyVdT8L4xhI",
+  "flags": {}
+}

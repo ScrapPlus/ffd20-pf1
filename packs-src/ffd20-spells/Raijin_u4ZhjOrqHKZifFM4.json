@@ -1,0 +1,82 @@
+{
+  "_id": "u4ZhjOrqHKZifFM4",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Raijin",
+  "system": {
+    "actions": [
+      {
+        "_id": "lzf5cp9VaTiVO4rh",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "10 feet square, 100 feet high column above",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d6",
+              "types": [
+                "half lightning/half wind"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous [[1d4]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "10",
+          "type": "rect"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth a column of roaring lightning that slices through the air, hitting all in its path before slamming the ground, dealing 1d6 half lightning/half wind damage per ninja level (maximum of 15d6) to all in a 10 feet square and 100 feet high column above the radius. Those affected are also inflicted with Slow for 1d4 rounds. A Reflex save can half this damage and negate the Slow effect.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/raijin\">Raijin</a></p>"
+    },
+    "descriptors": [
+      "lightning/wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Ninja": 6
+      }
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!u4ZhjOrqHKZifFM4",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

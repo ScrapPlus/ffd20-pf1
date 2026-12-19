@@ -1,0 +1,57 @@
+{
+  "_id": "rlz81aHSODTbNMDg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Summon Monster V",
+  "system": {
+    "actions": [
+      {
+        "_id": "87pRYoiekfDmKq6L",
+        "activation": {
+          "type": "round",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "effect": "one summoned creature",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        }
+      }
+    ],
+    "description": {
+      "value": "<h2>Table: Summon Monster V</h2> <table> <thead> <tr> <th>Creature</th> <th>Subtype(s)</th> </tr> </thead> <tbody> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/outsiders/greater-demon-family/demon/\">Demon</a></td> <td>(Chaotic, Demon, Evil, Extraplanar)</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/outsiders/elemental-family/\">Elemental (Large)</a></td> <td>(Elemental, Extraplanar)</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/outsiders/magician-family/magician/\">Magician</a></td> <td>(Daemon, Extraplanar)</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/outsiders/imp-family/ereshkigal/\">Ereshkigal</a></td> <td>(Devil, Evil, Extraplanar, Lawful)</td> </tr> </tbody> </table> <p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-monster-i/\">Summon Monster I</a>, except that you can summon one creature from the 5th-level list with a CR rating of 6 or lower, 1d3 creatures of the same kind from the <a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-monster-iv\">4th-level list</a>, or 1d4+1 creatures of the same kind from the <a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-monster-iii\">3rd-level</a> or lower lists.</p> <p><a title=\"Summon Monster V\" href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-monster-v/\" target=\"_blank\">Summon Monster V</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!rlz81aHSODTbNMDg",
+  "flags": {}
+}

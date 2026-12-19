@@ -1,0 +1,70 @@
+{
+  "_id": "dWZba4vvlQq5jVaB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Counter Rockets",
+  "system": {
+    "actions": [
+      {
+        "_id": "HhSvhy5SDDimcEj5",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "effect": "Haste",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will Negates"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Cerberus, a monstrous three-headed dog bestows Haste status upon an ally. The target of this spell receives the Haste status effect. The subject receives a +1 bonus to Attack rolls, +1 bonus to Reflex saves, +30 foot movement, and an extra attack if the subject uses a full-attack option.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/counter-rockets/\">Counter Rockets</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!dWZba4vvlQq5jVaB",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "enh"
+      ]
+    }
+  }
+}

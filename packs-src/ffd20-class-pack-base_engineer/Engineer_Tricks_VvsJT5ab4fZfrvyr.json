@@ -1,0 +1,32 @@
+{
+  "_id": "VvsJT5ab4fZfrvyr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Tricks",
+  "system": {
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 2nd level, and every 2 levels thereafter, an engineer learns a technical innovation called an engineer trick. These engineer tricks come in three forms: augmentations, gadgets, or techniques. Unless otherwise noted, an engineer cannot select an individual engineer trick more than once. Some engineer tricks can only be received if the engineer has met certain prerequisites first, such as learning other engineer tricks. The DC of any saving throw called for by an engineer trick is equal to 10 + half of the engineer's level + his Intelligence modifier.</p> <ul> <li>Augmentations are engineer tricks that enhance or otherwise add on to an Automaton.</li> <li>Gadgets are tangible items that engineers can craft. Generally, they are only usable a certain number of times per day and some require the engineer to provide some form of fuel. Only the engineer knows the peculiarities of their function, preventing others from using them. Unless otherwise noted, they are all Tiny items with AC 10 (when not being held); hardness 5 and 10 HP. If a gadget is lost or destroyed the engineer may spend 100 gil and 8 hours of work in order to rebuild it.</li> <li>Techniques are tricks that the engineer has learned that are not tied to any single item, however many require an item to be used in conjunction with them.</li> </ul> <ul> <li>A complete list of engineer tricks can be found here: <a href=\"https://www.finalfantasyd20.com/classes/base-classes/engineer/engineer-tricks/\">Engineer Tricks</a></li> </ul>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer Tricks"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!VvsJT5ab4fZfrvyr",
+  "flags": {}
+}

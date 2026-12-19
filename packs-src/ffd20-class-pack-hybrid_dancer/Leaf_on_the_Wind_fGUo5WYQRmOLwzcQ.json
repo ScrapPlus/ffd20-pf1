@@ -1,0 +1,52 @@
+{
+  "_id": "fGUo5WYQRmOLwzcQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Leaf on the Wind",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "kpnpZNHJf4LtYpbH",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 14th level, a dancer can use her battle dance to evade attacks with unearthly grace and to shake off the effects of her wounds. Unlike other battle dances, leaf on the wind requires a standard action each round to start or maintain the performance. Each round it is maintained, including the first, the dancer gains a +6 dodge bonus to Armor Class and on Reflex saves. If wounded, she heals 1 hit point of damage per dancer level.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support",
+      "Buff"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!fGUo5WYQRmOLwzcQ",
+  "flags": {}
+}

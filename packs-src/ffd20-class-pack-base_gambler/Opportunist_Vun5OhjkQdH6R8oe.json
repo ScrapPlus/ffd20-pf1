@@ -1,0 +1,48 @@
+{
+  "_id": "Vun5OhjkQdH6R8oe",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Opportunist",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "GufGmiXjdKI8U96H",
+        "activation": {
+          "type": "free"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>At 10th level, once per round, a gambler can make a melee attack of opportunity against an opponent who has just been struck for damage in melee by another creature. This attack counts as the gambler's attack of opportunity for that round. Even a gambler with the Combat Reflexes feat cannot use the opportunist ability more than once per round. The gambler must be threatening his opponent to use this ability.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/#opportunist\">Opportunist</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Vun5OhjkQdH6R8oe",
+  "flags": {}
+}

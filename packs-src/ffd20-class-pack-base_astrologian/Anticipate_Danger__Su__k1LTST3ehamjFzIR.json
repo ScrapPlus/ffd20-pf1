@@ -1,0 +1,47 @@
+{
+  "_id": "k1LTST3ehamjFzIR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Anticipate Danger (Su)",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "qcypv23o",
+        "formula": "1+floor((@classes.astrologian.level -2)/4)*2",
+        "target": "skill.per",
+        "type": "enh"
+      },
+      {
+        "_id": "3wqrai3c",
+        "formula": "1+floor((@classes.astrologian.level -2)/4)*2",
+        "target": "ac",
+        "type": "dodge"
+      }
+    ],
+    "description": {
+      "value": "<p>At 2nd level, the astrologian's knowledge of the future allows her to anticipate danger. She gains a +1 bonus to Perception checks and a +1 dodge bonus to AC. Theses bonuses increase by +2 at 6th level and every four astrologian levels thereafter.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Passive"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!k1LTST3ehamjFzIR",
+  "flags": {}
+}

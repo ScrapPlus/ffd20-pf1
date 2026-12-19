@@ -1,0 +1,78 @@
+{
+  "_id": "X9TM5rfB0wt5AqVr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Congeal Water",
+  "system": {
+    "actions": [
+      {
+        "_id": "RhtXkUZyUq667QKI",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1d4]] minutes."
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "notes": {
+          "effect": [
+            "Target must hold their breath or risk drowning.  Can use a full-round action to gain +2 vs the reflex save."
+          ]
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Reflex negates",
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the undine's ability to surround a creature in a thin layer of magically viscous water. A target that fails the Reflex save becomes entangled and must hold its breath or risk drowning. The target or an adjacent creature can spend a full-round action on its turn scraping off the clinging fluid, allowing a new Reflex save with a +2 bonus; otherwise, the effect lasts for 1d4 minutes.</p> <hr /> <p><strong>Learned From</strong> Leanan family and Water Elemental family.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/congeal-water\">Congeal Water</a></p>"
+    },
+    "descriptors": [
+      "water"
+    ],
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 1
+      }
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!X9TM5rfB0wt5AqVr",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "ACh15t5wkXKTbyE6",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Gadget: Crossbow Turret, Greater",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite(s): Engineer 8, Improved Crossbow Turret gadget trick</p> <p>The engineer can now build three crossbow turrets. Each turret can be deployed as a standard action and increases their magazine capacity to 40 bolts and their operational time to two minutes. Finally, each crossbow turret has 60 hit points.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ACh15t5wkXKTbyE6",
+  "flags": {}
+}

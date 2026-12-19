@@ -1,0 +1,80 @@
+{
+  "_id": "He5XXoqqJLTA9Yi1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Healing Ruby",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "xpu38MkIPPEFfW1q",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d8 + 5"
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Fast Healing 2"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "tag": "healingRuby",
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Avatar"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, Carbuncle heals an ally, causing its ruby to shine. One ally within 30 feet is healed for 2d8+5 damage and receives Fast Healing 2 for 1 round per summoner level. This consumes 2 MP from the summoner. Blue mages may learn this ability as a 2nd level spell (Knowledge: Planes DC 19).</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Healing",
+      "Avatar"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "0",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!He5XXoqqJLTA9Yi1",
+  "flags": {}
+}

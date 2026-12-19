@@ -1,0 +1,65 @@
+{
+  "_id": "qEyOCBAws0NiyyRv",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Ray of Exhaustion",
+  "system": {
+    "actions": [
+      {
+        "_id": "hY9jdP5sD76baRGG",
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] minutes"
+        },
+        "effect": "ray",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude partial — see description",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A black ray projects from your pointing finger. You must succeed on a ranged touch attack with the ray to strike a target. The subject is immediately exhausted for the spell's duration. A successful Fortitude save means the creature is only fatigued. A character that is already fatigued instead becomes exhausted. This spell has no effect on a creature that is already exhausted. Unlike normal exhaustion or fatigue, the effect ends as soon as the spell's duration expires.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/ray-of-exhaustion/\">Ray of Exhaustion</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 3
+      }
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!qEyOCBAws0NiyyRv",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

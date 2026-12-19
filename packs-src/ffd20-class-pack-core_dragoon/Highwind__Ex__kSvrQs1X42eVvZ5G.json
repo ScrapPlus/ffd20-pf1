@@ -1,0 +1,45 @@
+{
+  "_id": "kSvrQs1X42eVvZ5G",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Highwind (Ex)",
+  "system": {
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "changeFlags": {
+      "mediumArmorFullSpeed": true
+    },
+    "changes": [
+      {
+        "_id": "5R289XoC",
+        "formula": "floor(((@classes.dragoon.level)+3)/4)",
+        "target": "mDexA",
+        "type": "untyped"
+      },
+      {
+        "_id": "1KCJojVs",
+        "formula": "0-floor(((@classes.dragoon.level)+3)/4)",
+        "target": "acpA",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<h3>Highwind (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 20th level, the azure dragoon has mastered Geirskogul and his dragon's power, becoming completely attuned to the dragon. The azure dragoon may concentrate Geirskogul into piercing shots from his polearm, making a ranged touch attack against any enemy within 30-feet, if successful, they take Geirskogul damage. If the azure dragoon confirms a critical hit with this attack, the target is stunned for 1d4 rounds. A Fortitude save (DC 20 + the azure dragoon's Strength modifier) reduces this to staggered for 1d4 rounds.</p><p>This ability replaces master dragoon.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#armor-training\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p><hr><p>Programming note</p><p></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!kSvrQs1X42eVvZ5G",
+  "flags": {}
+}

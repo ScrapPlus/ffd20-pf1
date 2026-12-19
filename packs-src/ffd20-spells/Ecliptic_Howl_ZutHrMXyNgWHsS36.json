@@ -1,0 +1,66 @@
+{
+  "_id": "ZutHrMXyNgWHsS36",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "icons/svg/combat.svg",
+  "name": "Ecliptic Howl",
+  "system": {
+    "actions": [
+      {
+        "_id": "ArKgsVg0Zb4lyqhH",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30 foot radius",
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d4",
+              "types": [
+                "rounds"
+              ]
+            }
+          ]
+        },
+        "effect": "All allies in range get a +3 morale bonus to Attack rolls and a +3 dodge bonus to Armor Class for 2d4 rounds.",
+        "img": "icons/svg/combat.svg",
+        "measureTemplate": {
+          "color": "#bd0505",
+          "size": "30 ft",
+          "type": "circle"
+        },
+        "name": "Use",
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates Fenrir's ability to grant nearby allies a magical evasion and accuracy boost. All allies get a +3 morale bonus to Attack rolls and a +3 dodge bonus to Armor Class for 2d4 rounds.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "descriptors": [
+      "mindAffecting"
+    ],
+    "learnedAt": null,
+    "level": 3,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "charm"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ZutHrMXyNgWHsS36",
+  "flags": {}
+}

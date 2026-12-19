@@ -1,0 +1,63 @@
+{
+  "_id": "DTuIQSMkTUdHXCoy",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Bwi8Z5hE1k3UOalu",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+  "name": "Unicorn Purification",
+  "system": {
+    "actions": [
+      {
+        "_id": "qpgzIrsg3sL7s0Oq",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates Kirin's holy light. This spell functions like Basuna.</p><hr /><p><strong>Learned From</strong> Kirin</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/u/unicorn-purification/\">Link to Spell on FFd20</a> This version updated on 03/30/2023</p><hr /><p>Basuna relieves any single magical status effect, caused by any spell, spell-like ability, supernatural ability, or spell-like effect from an item. Basuna only relieves one status effect per cast. The caster can select which status they are removing from their target upon the time of casting.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 9
+      }
+    },
+    "level": 9,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!DTuIQSMkTUdHXCoy",
+  "flags": {
+    "ffd20-pf1": {
+      "srInfo": "harmless"
+    }
+  }
+}

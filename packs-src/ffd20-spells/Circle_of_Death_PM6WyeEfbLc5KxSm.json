@@ -1,0 +1,67 @@
+{
+  "_id": "PM6WyeEfbLc5KxSm",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/conditions/doom.png",
+  "name": "Circle of Death",
+  "system": {
+    "actions": [
+      {
+        "_id": "jsIqKjqOZ6aVWvm8",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "40-ft.-radius burst",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/conditions/doom.png",
+        "measureTemplate": {
+          "size": "40",
+          "type": "circle"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "[[(min(@cl,20))d4]] living creatures within a 40-ft.-radius burst"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell snuffs out the life force of living creatures, killing them instantly. The spell slays 1d4 HD worth of living creatures per caster level (maximum 20d4). Creatures with the fewest HD are affected first; among creatures with equal HD, those who are closest to the burst's point of origin are affected first. No creature of 9 or more HD can be affected, and HD that is not sufficient to affect a creature is wasted.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/circle-of-death/\">Circle of Death</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 6
+      }
+    },
+    "level": 6,
+    "school": "drk",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "death"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!PM6WyeEfbLc5KxSm",
+  "flags": {}
+}

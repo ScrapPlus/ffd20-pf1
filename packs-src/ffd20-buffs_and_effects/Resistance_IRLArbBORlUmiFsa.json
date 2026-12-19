@@ -1,0 +1,28 @@
+{
+  "_id": "IRLArbBORlUmiFsa",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Resistance",
+  "system": {
+    "changes": [
+      {
+        "_id": "mhrtv59f",
+        "formula": "1",
+        "target": "allSavingThrows",
+        "type": "resist"
+      }
+    ],
+    "description": {
+      "value": "<p>You imbue the subject with magical energy that protects it from harm, granting it a +1 resistance bonus on saves.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/resistance/\">Resistance</a></p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!IRLArbBORlUmiFsa",
+  "flags": {}
+}

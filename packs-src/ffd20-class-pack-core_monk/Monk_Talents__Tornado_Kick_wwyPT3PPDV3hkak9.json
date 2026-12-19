@@ -1,0 +1,65 @@
+{
+  "_id": "wwyPT3PPDV3hkak9",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "KETWsLMYQKam5tqP",
+  "img": "icons/svg/book.svg",
+  "name": "Monk Talents: Tornado Kick",
+  "system": {
+    "actions": [
+      {
+        "_id": "rlDqlkIdh3Hcjbnu",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Declare first"
+      },
+      {
+        "_id": "gb7DgENnrDegHr1r",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "then resolve",
+        "uses": {
+          "autoDeductChargesCost": "@resources.greasedLightning.value"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link this to <em>Greased Lightning</em> under <strong>Links&gt;Charges</strong></p>",
+      "value": "<h3>Monk Talents (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a> or <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>As the monk gains experience, he learns a number of talents that aid him and confound his foes. Starting at 2nd level, the monk gains one monk talent. He gains an additional monk talent for every 2 levels of monk attained after 2nd level. Unless specified otherwise, the monk cannot select an individual talent more than once.</p><ul><li>A complete list of monk talents can be found here: <a href=\"http://finalfantasyd20.com/classes/core-classes/monk/monk-talents/\">Monk Talents</a></li></ul><hr /><p>Tornado Kick (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</p><p>Greased Lightning class feature</p><p>Flourish a flying spin kick, assaulting your target with a powerful torrent of wind. You may declare your next unarmed strike on your turn to be a Tornado Kick as a free action, dealing an additional 1d6 wind damage per Greased Lightning stack to your target on a successful hit. All stacks of Greased Lightning are expended once this attack is resolved (even if you miss).</p><p>Bonus damage is [[@resources.greasedLightning.value]]d6 of wind damage</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/monk-talents/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Talents"
+    ],
+    "uses": {
+      "per": "charges"
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wwyPT3PPDV3hkak9",
+  "flags": {}
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "84LNlX909ecmQ5lP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/ice-aura.svg",
+  "name": "Faith Talent, Adv: Bless Army (Su)",
+  "system": {
+    "changes": [
+      {
+        "_id": "3n2paJaj",
+        "formula": "1",
+        "target": "attack",
+        "type": "sacred"
+      },
+      {
+        "_id": "M5AXThGk",
+        "formula": "1",
+        "target": "ac",
+        "type": "sacred"
+      }
+    ],
+    "description": {
+      "value": "<p>A cleric can raise his holy symbol high and give a blessing to the army he is leading. The cleric's army gains a +1 bonus to the army's attack rolls and AC. This is a sacred bonus if the cleric is good-aligned and it is a profane bonus if the cleric is evil-aligned. Using this ability requires the cleric to expend two uses of her channel energy ability. This bonus lasts for 1 battle, and it must be performed during the first round of the battle.</p><hr><p>Change the bonus type on the changes page to profane if needed.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!84LNlX909ecmQ5lP",
+  "flags": {}
+}

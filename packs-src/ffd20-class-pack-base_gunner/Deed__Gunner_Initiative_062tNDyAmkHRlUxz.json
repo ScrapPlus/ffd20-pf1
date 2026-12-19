@@ -1,0 +1,41 @@
+{
+  "_id": "062tNDyAmkHRlUxz",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Deed: Gunner Initiative",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "b9snrb1q",
+        "formula": "2",
+        "target": "init",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>At 3rd level, as long as the gunner has at least 1 grit point, he gains the following benefits. First, he gains a +2 bonus on initiative checks. Furthermore, if he has the Quick Draw feat, his hands are free and unrestrained, and the firearm is not hidden, he can draw a single firearm as part of the initiative check.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Deed"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!062tNDyAmkHRlUxz",
+  "flags": {}
+}

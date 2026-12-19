@@ -1,0 +1,57 @@
+{
+  "_id": "6qLnvvWar4pwqNkk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith Talent, Adv: Voice of the Faithful (Su)",
+  "system": {
+    "actions": [
+      {
+        "_id": "p6MrNO7N92Q0LqPV",
+        "activation": {
+          "type": "special"
+        },
+        "duration": {
+          "units": "hour",
+          "value": "1"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "target": {
+          "value": "Self"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p><hr><p>Voice of the Faithful (Su)</p><p>Faith class feature</p><p>The cleric expends a faith point to be able to speak to and understand any creature with a language for 1 hour.</p><hr><p>Link under Faith in Links&gt;Charges</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!6qLnvvWar4pwqNkk",
+  "flags": {}
+}

@@ -1,0 +1,53 @@
+{
+  "_id": "prCUShRJDN23mvqV",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Defensive Roll",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "GQ1TFrY4NDOqAlno",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>Starting at 10th level, once per day, a dancer can attempt to avoid a lethal blow. This functions as the thief's advanced talent of the same name.</p> <p> </p> <p>Defensive Roll (Ex)</p> <p>The User can roll with a potentially lethal blow to take less damage from it than she otherwise would. When she would be reduced to 0 or fewer hit points by damage in combat (from a weapon or other blow, not a spell or special ability), the usercan attempt to roll with the damage. To use this ability, the user must attempt a Reflex saving throw (DC = damage dealt). If she succeeds, the thief takes only half damage from the blow; if she fails, she takes full damage. She must be aware of the attack and able to react to it in order to execute her defensive roll; if she is denied her Dexterity bonus to AC, she can't use this ability. Since such damage would not normally allow a character to attempt a Reflex save for half damage, the thief's evasion ability does not apply to the defensive roll.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Defensive"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!prCUShRJDN23mvqV",
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "Vi5jbb2wgeOqFVp7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gunbreaker Talents: Swift Infuse",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>The gunbreaker can infuse magicked ammo in his gun arm even quicker. If his reload speed is a move action, it becomes a swift action. If a swift action, he can infuse once per turn as a free action.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunbreaker Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Vi5jbb2wgeOqFVp7",
+  "flags": {}
+}

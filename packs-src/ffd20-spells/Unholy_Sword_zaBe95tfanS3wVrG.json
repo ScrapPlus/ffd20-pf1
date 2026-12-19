@@ -1,0 +1,62 @@
+{
+  "_id": "zaBe95tfanS3wVrG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Bwi8Z5hE1k3UOalu",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Unholy Sword",
+  "system": {
+    "actions": [
+      {
+        "_id": "fJh3vc6YhkWbVfEK",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds(1 round/level)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "melee weapon touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell allows you to channel the powers of evil into your sword, or any other melee weapon you choose. The weapon acts as a +5 unholy weapon (+5 enhancement bonus on attack and damage rolls, extra 2d6 damage against good opponents). The spell is automatically canceled 1 round after the weapon leaves your hand. You cannot have more than one unholy sword at a time.</p><p>If this spell is cast on a magic weapon, the powers of the spell supersede any that the weapon normally has, rendering the normal enhancement bonus and powers of the weapon inoperative for the duration of the spell. This spell is not cumulative with any spells that modify the weapon in any way. This spell does not work on artifacts. A masterwork weapon's bonus to attack does not stack with this spell's enhancement bonus to attack.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/u/unholy-sword/\">Link to Spell on FFd20</a> This version updated on 03/30/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 4
+      }
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!zaBe95tfanS3wVrG",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "drk"
+      ]
+    }
+  }
+}

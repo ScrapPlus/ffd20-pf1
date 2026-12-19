@@ -1,0 +1,86 @@
+{
+  "_id": "TSTjko34sjUFyeRk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/tools/cooking/soup-ladle.webp",
+  "name": "Ladle of Pain",
+  "system": {
+    "actions": [
+      {
+        "_id": "MDjLA5yq6rtc7uxR",
+        "ability": {
+          "attack": "str",
+          "critMult": 3,
+          "damage": "str",
+          "damageMult": 1.5
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 8, @size)",
+              "types": [
+                "bludgeoning",
+                "piercing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/tools/cooking/soup-ladle.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "reach"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A way oversized ladle with a bottom covered in spikes.</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 22,
+    "proficient": true,
+    "properties": {
+      "rch": true,
+      "trp": true
+    },
+    "showInQuickbar": false,
+    "subType": "chef",
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "2h",
+    "weight": {
+      "value": 7
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!TSTjko34sjUFyeRk",
+  "flags": {}
+}

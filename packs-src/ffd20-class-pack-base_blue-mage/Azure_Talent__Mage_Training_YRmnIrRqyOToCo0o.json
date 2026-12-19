@@ -1,0 +1,32 @@
+{
+  "_id": "YRmnIrRqyOToCo0o",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Azure Talent: Mage Training",
+  "system": {
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>The blue mage may select an item creation or metamagic feat. The blue mage must still meet all prerequisites for a bonus feat, including caster level minimums. This talent may be taken more than once. Each time, a different feat must be selected.</p> <p>Link to Azure Talents on FFd20</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Azure Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!YRmnIrRqyOToCo0o",
+  "flags": {}
+}

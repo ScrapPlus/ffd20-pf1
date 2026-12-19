@@ -1,0 +1,56 @@
+{
+  "_id": "3sy71P8d4GN6sWXi",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Summon Equipment I",
+  "system": {
+    "actions": [
+      {
+        "_id": "P7r6I9auryo9FHys",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 hour (D)"
+        },
+        "effect": "one magical +1 suit of armor, shield, or weapon",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell summons a magical +1 suit of armor, shield, or weapon. The summoned item lasts for an hour. The item disappears and the spell ends if the item is farther than 100 feet from the summoner. The item summoned by this spell appears without any ammunition, cannot be any form of artillery or siege weapon nor can it be bigger than your size.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-equipment-i/\">Summon Equipment I</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!3sy71P8d4GN6sWXi",
+  "flags": {}
+}

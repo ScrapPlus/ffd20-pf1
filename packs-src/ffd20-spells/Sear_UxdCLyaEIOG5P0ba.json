@@ -1,0 +1,82 @@
+{
+  "_id": "UxdCLyaEIOG5P0ba",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "icons/svg/fire.svg",
+  "name": "Sear",
+  "system": {
+    "actions": [
+      {
+        "_id": "a3GV6JTQu7yxn6u2",
+        "actionType": "save",
+        "activation": {
+          "type": "swift"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/fire.svg",
+        "measureTemplate": {
+          "size": "15",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "50"
+        },
+        "save": {
+          "description": "Fortitude negates — see description",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the Ifrit's ability to cause a foe to be inflicted with a blazing aura, causing creatures around it to burn. The target must make a successful Fortitude save, or fire erupts around it in a 15-ft.-radius burst, dealing 5d6 points of fire damage to creatures within the area of effect and are inflicted with the Burning status. A successful Reflex halves the damage and negates the status effect.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "learnedAt": null,
+    "level": 7,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "fire"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!UxdCLyaEIOG5P0ba",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

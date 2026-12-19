@@ -1,0 +1,66 @@
+{
+  "_id": "0jWGDYT3reEQ9Hk6",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Suffocation, Mass",
+  "system": {
+    "actions": [
+      {
+        "_id": "3PizRudVbP18TJIn",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "target": {
+          "value": "[[(floor(@cl/2))]] living creatures (no two of which may be more than 30 feet apart)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions as <a href=\"https://www.finalfantasyd20.com/magic/spells/s/suffocation/\">Suffocation</a> except as noted above. Note that the duration of this spell is much longer, forcing those suffering from the effect to make far more Fortitude saves to stave off eventual suffocation.</p> <hr /> <p>This spell extracts the air from the target's lungs, causing swift suffocation. The target can attempt to resist this spell's effects with a Fortitude save, if he succeeds, he is merely staggered for 1 round as he gasps for breath. If the target fails, he immediately begins to suffocate. On the target's next turn, he falls unconscious and is reduced to 0 hit points. One round later, the target drops to -1 hit points and is dying. One round after that, the target dies. Each round, the target can delay that round's effects from occurring by making a successful Fortitude save, but the spell continues for 3 rounds, and each time a target fails his Fortitude save, he moves one step further along the track to suffocation. This spell only affects living creatures that must breathe. It is impossible to defeat the effects of this spell by simply holding one's breath, if the victim fails the initial Saving Throw, the air in his lungs is extracted.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/suffocation-mass/\">Suffocation, Mass</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/suffocation/\">Suffocation</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 9
+      }
+    },
+    "level": 9,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!0jWGDYT3reEQ9Hk6",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enfdrkele"
+      ]
+    }
+  }
+}

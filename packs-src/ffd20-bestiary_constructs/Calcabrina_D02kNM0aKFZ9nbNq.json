@@ -1,0 +1,777 @@
+{
+  "_id": "D02kNM0aKFZ9nbNq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/bestiary/Calcabrina.webp",
+  "items": [
+    {
+      "_id": "zCbHROjpu1Yf10ma",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.racial-hd.Item.H8FbMUps5Z0gQdvV",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/mech_7.jpg",
+      "name": "Construct",
+      "system": {
+        "bab": "high",
+        "description": {
+          "value": "<p>A construct is an animated object or artificially created creature.</p> <h2>Features</h2> <p>A construct has the following features.</p> <ul> <li>d10 Hit Die.</li> <li>Base attack bonus equal to total Hit Dice (fast progression).</li> <li>No good saving throws.</li> <li>Skill points equal to 2 + Int modifier (minimum 1) per Hit Die. However, most constructs are mindless and gain no skill points or feats. Constructs do not have any class skills, regardless of their <em>Intelligence</em> scores.</li> <li>Construct Size Bonus Hit Points Fine — Diminutive — Tiny — Small 10 Medium 20 Large 30 Huge 40 Gargantuan 60 Colossal 80</li> </ul> <h2>Traits</h2> <p>A construct possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li>No Constitution score. Any DCs or other statistics that rely on a Constitution score treat a construct as having a score of 10 (no bonus or penalty).</li> <li>Low-light vision.</li> <li>Darkvision 60 feet.</li> <li>Immunity to all mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms).</li> <li>Immunity to disease, death effects, necromancy effects, paralysis, poison, sleep effects, and stunning.</li> <li>Cannot heal damage on its own, but often can be repaired via exposure to a certain kind of effect (see the creature's description for details) or through the use of the <em>Craft Construct</em> feat. Constructs can also be healed through spells such as <em>make whole</em>. A construct with the fast healing special quality still benefits from that quality.</li> <li>Not subject to <em>ability damage</em>, <em>ability drain</em>, fatigue, exhaustion, energy drain, or nonlethal damage.</li> <li>Immunity to any effect that requires a <em>Fortitude</em> save (unless the effect also works on objects, or is harmless).</li> <li>Not at risk of death from massive damage. Immediately destroyed when reduced to 0 hit points or less.</li> <li>A construct cannot be raised or resurrected.</li> <li>A construct is hard to destroy, and gains bonus hit points based on size, as shown on the following table.</li> </ul> <ul> <li>Proficient with its natural weapons only, unless generally humanoid in form, in which case proficient with any weapon mentioned in its entry.</li> <li>Proficient with no armor.</li> <li>Constructs do not breathe, eat, or sleep.</li> </ul> <h2>Construct Size Bonus Hit Points</h2> <table> <tbody> <tr> <td>Fine</td> <td>10</td> </tr> <tr> <td>Diminutive</td> <td>10</td> </tr> <tr> <td>Tiny</td> <td>10</td> </tr> <tr> <td>Small</td> <td>10</td> </tr> <tr> <td>Medium</td> <td>20</td> </tr> <tr> <td>Large</td> <td>30</td> </tr> <tr> <td>Huge</td> <td>40</td> </tr> <tr> <td>Gargantuan</td> <td>60</td> </tr> <tr> <td>Colossal</td> <td>80</td> </tr> </tbody> </table>"
+        },
+        "hd": 12,
+        "hp": 78,
+        "level": 12,
+        "savingThrows": {
+          "fort": {
+            "value": "high"
+          },
+          "ref": {
+            "value": "high"
+          },
+          "will": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 2,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!D02kNM0aKFZ9nbNq.zCbHROjpu1Yf10ma",
+      "flags": {}
+    },
+    {
+      "_id": "2fa17IULx9DNuNZ9",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.Zeq6RWYv5otvg8q7",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/cleave.jpg",
+      "name": "Cleave",
+      "system": {
+        "contextNotes": [
+          {
+            "target": "attack",
+            "text": "Cleave: if you hit, you deal damage normally and can make an additional attack (using your full base attack bonus) against a foe that is adjacent to the first and also within reach."
+          },
+          {
+            "target": "ac",
+            "text": "Cleave: [[-2]] penalty until your next turn."
+          }
+        ],
+        "description": {
+          "value": "<em>You can strike two adjacent foes with a single swing.</em><p><b>Prerequisites</b><br>Str 13, Power Attack, base attack bonus +1.<p><b>Benefits</b><br>As a standard action, you can make a single attack at your full base attack bonus against a foe within reach. If you hit, you deal damage normally and can make an additional attack (using your full base attack bonus) against a foe that is adjacent to the first and also within reach. You can only make one additional attack per round with this feat. When you use this feat, you take a -2 penalty to your Armor Class until your next turn.<p><b>Combat Trick</b><br>When using the Cleave or Great Cleave feat, you can spend 4 stamina points to negate the -2 penalty to Armor Class until your next turn."
+        },
+        "tag": "feat_cleave",
+        "tags": [
+          "PFS",
+          "Combat"
+        ],
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!D02kNM0aKFZ9nbNq.2fa17IULx9DNuNZ9",
+      "flags": {}
+    },
+    {
+      "_id": "bpYCPkXdYD8HwDcg",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.6HSMdwX1VS6nZ6Zf",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/great-cleave.jpg",
+      "name": "Great Cleave",
+      "system": {
+        "description": {
+          "value": "<i>You can strike many adjacent foes with a single blow.</i> <p><b>Prerequisites</b></p> <p>Str 13, Cleave, Power Attack, base attack bonus +4.</p> <p><b>Benefits</b></p> <p>As a standard action, you can make a single attack at your full base attack bonus against a foe within reach. If you hit, you deal damage normally and can make an additional attack (using your full base attack bonus) against a foe that is adjacent to the previous foe and also within reach. If you hit, you can continue to make attacks against foes adjacent to the previous foe, so long as they are within your reach. You cannot attack an individual foe more than once during this attack action. When you use this feat, you take a -2 penalty to your Armor Class until your next turn.</p>"
+        },
+        "tag": "feat_greatCleave",
+        "tags": [
+          "Combat",
+          "Offensive"
+        ],
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!D02kNM0aKFZ9nbNq.bpYCPkXdYD8HwDcg",
+      "flags": {}
+    },
+    {
+      "_id": "qjWYm6MhbWokfxoY",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.Uuiu3p982omhMEPj",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/improved-initiative.jpg",
+      "name": "Improved Initiative",
+      "system": {
+        "changes": [
+          {
+            "_id": "ign7okhi",
+            "formula": "4",
+            "target": "init",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "<i>Your quick reflexes allow you to react rapidly to danger.</i>\n<p><b>Benefits</b></p>\n<p>You get a +4 bonus on initiative checks.</p>"
+        },
+        "tag": "feat_improvedInitiative",
+        "tags": [
+          "Combat"
+        ],
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!D02kNM0aKFZ9nbNq.qjWYm6MhbWokfxoY",
+      "flags": {}
+    },
+    {
+      "_id": "BmtT7b8Pv2NbHBNx",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.FUW5mIXHNBBIQ1Sq",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/power-attack.jpg",
+      "name": "Power Attack",
+      "system": {
+        "description": {
+          "value": "<i>You can make exceptionally deadly melee attacks by sacrificing accuracy for strength.</i> <p><b>Prerequisites</b></p> <p>Str 13, base attack bonus +1.</p> <p><b>Benefits</b></p> <p>You can choose to take a -1 penalty on all melee attack rolls and combat maneuver checks to gain a +2 bonus on all melee damage rolls. This bonus to damage is increased by half (+50%) if you are making an attack with a two-handed weapon, a one handed weapon using two hands, or a primary natural weapon that adds 1-1/2 times your Strength modifier on damage rolls. This bonus to damage is halved (-50%) if you are making an attack with an off-hand weapon or secondary natural weapon. When your base attack bonus reaches +4, and every 4 points thereafter, the penalty increases by -1 and the bonus to damage increases by +2. You must choose to use this feat before making an attack roll, and its effects last until your next turn. The bonus damage does not apply to touch attacks or effects that do not deal hit point damage.</p>"
+        },
+        "tag": "feat_powerAttack",
+        "tags": [
+          "Combat",
+          "Offensive"
+        ],
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!D02kNM0aKFZ9nbNq.BmtT7b8Pv2NbHBNx",
+      "flags": {}
+    },
+    {
+      "_id": "qHzakhmKfJeS0s0W",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.26k1Gi7t5BoqxhIj",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/vital-strike.jpg",
+      "name": "Vital Strike",
+      "system": {
+        "description": {
+          "value": "<i>You make a single attack that deals significantly more damage than normal.</i> <p><b>Prerequisites</b></p> <p>Base attack bonus +6.</p> <p><b>Benefits</b></p> <p>When you use the attack action, you can make one attack at your highest base attack bonus that deals additional damage. Roll the weapon's damage dice for the attack twice and add the results together before adding bonuses from Strength, weapon abilities (such as <i>flaming</i>), precision based damage, and other damage bonuses. These extra weapon damage dice are not multiplied on a critical hit, but are added to the total.</p>"
+        },
+        "tag": "feat_vitalStrike",
+        "tags": [
+          "Combat",
+          "Offensive"
+        ],
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!D02kNM0aKFZ9nbNq.qHzakhmKfJeS0s0W",
+      "flags": {}
+    },
+    {
+      "_id": "xehOhZOrGF7Ixio6",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.8snLqsJN4LLL00Nq",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/toughness.jpg",
+      "name": "Toughness",
+      "system": {
+        "changes": [
+          {
+            "_id": "bl5pemy2",
+            "formula": "max(3, @attributes.hd.total)",
+            "target": "mhp",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "<i>You have enhanced physical stamina.</i> <p><b>Benefits</b></p> <p>You gain +3 hit points. For every Hit Die you possess beyond 3, you gain an additional +1 hit point. If you have more than 3 Hit Dice, you gain +1 hit points whenever you gain a Hit Die (such as when you gain a level).</p>"
+        },
+        "tag": "feat_toughness",
+        "tags": [
+          "General",
+          "Defensive"
+        ],
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!D02kNM0aKFZ9nbNq.xehOhZOrGF7Ixio6",
+      "flags": {}
+    },
+    {
+      "_id": "ECMuZpA8Wdsk6oA0",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/skills/melee/strike-axe-blood-red.webp",
+      "name": "All-Consuming Swing",
+      "system": {
+        "description": {
+          "value": "<p><em>You deliver unchecked destruction when you stand against multiple foes, sometimes to your own detriment.</em></p><p><strong>Prerequisite(s)</strong>: <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Strength-Str-\">Str</a> 13, <a href=\"https://www.d20pfsrd.com/feats/combat-feats/power-attack-combat\">Power Attack</a>, <a href=\"https://www.d20pfsrd.com/feats/combat-feats/cleave-combat\">Cleave</a>, <a href=\"https://www.d20pfsrd.com/feats/combat-feats/vital-strike-combat\">Vital Strike</a>, <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Attack-Bonus\">base attack bonus</a> +8.</p><p><strong>Benefit(s) </strong>: Whenever you use <a href=\"https://www.d20pfsrd.com/feats/combat-feats/cleave-combat\">Cleave </a>or <a href=\"https://www.d20pfsrd.com/feats/combat-feats/all-consuming-swing-combat/great-cleave-combat\">Great Cleave </a>, you can apply the additional damage you would gain from <a href=\"https://www.d20pfsrd.com/feats/combat-feats/vital-strike-combat\">Vital Strike </a>, <a href=\"https://www.d20pfsrd.com/feats/combat-feats/all-consuming-swing-combat/improved-vital-strike-combat\">Improved Vital Strike </a>, or <a href=\"https://www.d20pfsrd.com/feats/combat-feats/all-consuming-swing-combat/greater-vital-strike-combat\">Greater Vital Strike </a>to the initial target of your attack. When you do so, the strain on your body causes you to take an amount of damage equal to the extra damage dealt by your <a href=\"https://www.d20pfsrd.com/feats/combat-feats/vital-strike-combat\">Vital Strike </a>feat. This self-inflicted damage is not reduced by <a href=\"https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Damage-Reduction\">damage reduction </a>.</p>"
+        },
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!D02kNM0aKFZ9nbNq.ECMuZpA8Wdsk6oA0",
+      "flags": {}
+    },
+    {
+      "_id": "yRxZ5OtRr0aY0pLL",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/02_General/limit_break.png",
+      "name": "Limit Break: 7 Nights of Calcabrina (Su)",
+      "system": {
+        "actions": [
+          {
+            "_id": "bLrLpc4Y65kBRJrA",
+            "activation": {
+              "type": "swift"
+            },
+            "duration": {
+              "units": "round",
+              "value": "1+floor(@attributes.hd.total/4)"
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/02_General/limit_break.png",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            }
+          }
+        ],
+        "description": {
+          "value": "<h3>7 Nights of Calcabrina (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>This Burst Mode brings forth Calcabrina's inner focus and extra help when she reaches 50% health [136 HP]. For a number of rounds equal to 1 + 1 round for every four HD, Calcabrina can use Beatdown while using Brace and can summon twice as much help from Dollhouse. This limit break requires only a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a> to activate.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!D02kNM0aKFZ9nbNq.yRxZ5OtRr0aY0pLL",
+      "flags": {}
+    },
+    {
+      "_id": "rcvGnYaPTJxBDjRC",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/book.svg",
+      "name": "Beatdown (Ex)",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<h3>Beatdown (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Whenever struck by a melee attack, as an attack of opportunity, Calcabrina will return one slam strike at (+20) 3d8+20 points of damage. This cannot be used during Brace.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!D02kNM0aKFZ9nbNq.rcvGnYaPTJxBDjRC",
+      "flags": {}
+    },
+    {
+      "_id": "PHCdyKSFAELxrt1j",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/skills/melee/shield-block-bash-yellow.webp",
+      "name": "Brace (Ex)",
+      "system": {
+        "abilityType": "ex",
+        "actions": [
+          {
+            "_id": "adaPv3MiUnvC8HyN",
+            "activation": {
+              "type": "swift"
+            },
+            "description": "<p>Reuse in [[1d4+1]]</p>",
+            "duration": {
+              "units": "round",
+              "value": "1"
+            },
+            "img": "icons/svg/book.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "target": {
+              "value": "Self"
+            }
+          }
+        ],
+        "description": {
+          "value": "<h3>Brace (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Once every 1d4+1 rounds, Calcabrina can brace herself to take less damage while she is in that state. As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, Calcabrina becomes <strong>Strong</strong> against Physical until the end of her next round however she cannot do anything else besides that.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!D02kNM0aKFZ9nbNq.PHCdyKSFAELxrt1j",
+      "flags": {}
+    },
+    {
+      "_id": "sccUoWDKIvrZkoz8",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/castle.svg",
+      "name": "Dollhouse (Su)",
+      "system": {
+        "abilityType": "su",
+        "actions": [
+          {
+            "_id": "mZrCowHG0LxstufF",
+            "activation": {
+              "type": "swift"
+            },
+            "img": "icons/svg/castle.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            }
+          }
+        ],
+        "description": {
+          "value": "<h3>Dollhouse (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>Once every 25% health reduced from her total as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, Calcabrina can summon 1 Brina and Calca to help her in the fight.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!D02kNM0aKFZ9nbNq.sccUoWDKIvrZkoz8",
+      "flags": {}
+    },
+    {
+      "_id": "4tp83WaTyNZpktfJ",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/book.svg",
+      "name": "Knockout (Ex)",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<h3>Knockout (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Once every 1d3+1 rounds, Calcabrina will bring down the hammer, slamming with both of her fists at once. As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, Calcabrina can hit at (+15) 4d8+20 points of bludgeoning damage.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!D02kNM0aKFZ9nbNq.4tp83WaTyNZpktfJ",
+      "flags": {}
+    },
+    {
+      "_id": "AUQqfA2GFyFg7UYF",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/book.svg",
+      "name": "Living-like (Ex)",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<h3>Living-like (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Calcabrina gains the benefit of extra hit points from Charisma instead of size due to being a construct which means she can also be healed by normal means. She also gains feats and skills due to having an Intelligence. Her saves are also consider Good unlike most constructs.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!D02kNM0aKFZ9nbNq.AUQqfA2GFyFg7UYF",
+      "flags": {}
+    },
+    {
+      "_id": "Y6rnNKonA6cJDHEC",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/explosion.svg",
+      "name": "Beatdown (Ex)",
+      "system": {
+        "actions": [
+          {
+            "_id": "lFT1JuBw0cwrqXkd",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 2
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "aoo"
+            },
+            "attackName": "Slam",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "3d8",
+                  "types": [
+                    "bludgeoning"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "icons/svg/explosion.svg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Whenever struck by a melee attack, as an attack of opportunity, Calcabrina will return one slam strike at (+20) 3d8+20 points of damage. This cannot be used during Brace.</p>"
+        },
+        "proficient": true,
+        "subType": "racialAbility",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!D02kNM0aKFZ9nbNq.Y6rnNKonA6cJDHEC",
+      "flags": {}
+    },
+    {
+      "_id": "577dLHH2uoIPo6qd",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/explosion.svg",
+      "name": "2 Slams",
+      "system": {
+        "actions": [
+          {
+            "_id": "TtOmv0qHpF44ETCZ",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "attackName": "Slam 1",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "2d8",
+                  "types": [
+                    "bludgeoning"
+                  ]
+                }
+              ]
+            },
+            "extraAttacks": {
+              "formula": {
+                "count": "0"
+              },
+              "manual": [
+                {
+                  "name": "Slam 2"
+                }
+              ],
+              "type": "custom"
+            },
+            "img": "icons/svg/explosion.svg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "range": {
+              "units": "melee"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!D02kNM0aKFZ9nbNq.577dLHH2uoIPo6qd",
+      "flags": {}
+    },
+    {
+      "_id": "iu64dvxZfTZh18Da",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/explosion.svg",
+      "name": "Knockout (Ex)",
+      "system": {
+        "actions": [
+          {
+            "_id": "6Q7PeSHvzDhiQ084",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 2
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackBonus": "-5",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "4d8",
+                  "types": [
+                    "bludgeoning"
+                  ]
+                }
+              ]
+            },
+            "description": "<p>Reusable in [[1d3+1]]</p>",
+            "extraAttacks": {
+              "formula": {
+                "count": "0"
+              },
+              "type": "custom"
+            },
+            "img": "icons/svg/explosion.svg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "range": {
+              "units": "melee"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Once every 1d3+1 rounds, Calcabrina will bring down the hammer, slamming with both of her fists at once. As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, Calcabrina can hit at (+15) 4d8+20 points of bludgeoning damage.</p>"
+        },
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!D02kNM0aKFZ9nbNq.iu64dvxZfTZh18Da",
+      "flags": {}
+    }
+  ],
+  "name": "Calcabrina",
+  "prototypeToken": {
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/bestiary/Calcabrina.webp"
+    }
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 30
+      },
+      "con": {
+        "value": null
+      },
+      "dex": {
+        "value": 18
+      },
+      "int": {
+        "value": 20
+      },
+      "str": {
+        "value": 30
+      },
+      "wis": {
+        "value": 20
+      }
+    },
+    "attributes": {
+      "hpAbility": "cha",
+      "naturalAC": 12,
+      "quadruped": false,
+      "speed": {
+        "land": {
+          "base": 50
+        }
+      }
+    },
+    "details": {
+      "biography": {
+        "value": "<h1><a href=\"https://www.finalfantasyd20.com/bestiary/bosses/calcabrina-family/calcabrina/\">Calcabrina</a></h1><p>The combined power of multiple Calca and Brina dolls that fight you as a huge deformed doll with great strength.</p><h3>Calcabrina (CR 10)</h3><p>XP 9,600<br>N Huge Construct (Boss)<br>Init +8; Senses Darkvision 60 ft., low-light vision; Perception +17</p><h5>DEFENSE</h5><p>AC 24, touch 12, flat-footed 20\n (+12 natural, +4 Dex, -2 size)<br>hp 210 [273] (12d12+132)<br>Fort\n+8, Ref +12, Will +13<br>Defensive Abilities Hardness 5, Living-like; Immune construct traits, blind, curse, mind-affecting, petrification, sap, silence; Resist fire 15, ice 15, wind 15, earth 15, lightning 15, water 15;</p><h5>TACTICS</h5><p>During Combat The Calcabrina will generally use Knockout as often as she can. She will use Brace with Knockout so she can get as much damage output as possible before shielding up. When below 50%, Calcabrina will combine Brace with Beatdown if possible.</p><h5>OFFENSE</h5><p>Speed 50 ft.<br>Melee 2 slams +20 (2d8+10)<br>Space 15 ft.; Reach 15 ft.<br>Special Abilities Brace, Dollhouse<br>Special Attacks Knockout<br>Burst Mode 7 Nights of Calcabrina</p><h5>STATISTICS</h5><p>Str 30, Dex 18, Con -, Int 20, Wis 20 Cha 30<br>Base Atk +12; CMB +24; CMD 38<br>Feats All-Consuming Swing, Cleave, Great Cleave, Improved Initiative, Power Attack, Vital Strike, Toughness<br>Skills Acrobatics +16, Climb +22, Intimidate +22, Knowledge (Engineering) +17, Perception +17, Sense Motive +12, Stealth +8<br>SU Beatdown</p><h5>SPECIAL ABILITIES</h5><h3>7 Nights of Calcabrina (Su)</h3><p>This Burst Mode brings forth Calcabrina's inner focus and extra help when she reaches 50% health [136 HP]. For a number of rounds equal to 1 + 1 round for every four HD, Calcabrina can use Beatdown while using Brace and can summon twice as much help from Dollhouse. This limit break requires only a swift action to activate.</p><h3>Beatdown (Ex)</h3><p>Whenever struck by a melee attack, as an attack of opportunity, Calcabrina will return one slam strike at (+20) 3d8+20 points of damage. This cannot be used during Brace.</p><h3>Brace (Ex)</h3><p>Once every 1d4+1 rounds, Calcabrina can brace herself to take less damage while she is in that state. As a swift action, Calcabrina becomes Strong against Physical until the end of her next round however she cannot do anything else besides that.</p><h3>Dollhouse (Su)</h3><p>Once every 25% health reduced from her total as a swift action, Calcabrina can summon 1 Brina and Calca to help her in the fight.</p><h3>Knockout (Ex)</h3><p>Once every 1d3+1 rounds, Calcabrina will bring down the hammer, slamming with both of her fists at once. As a standard action, Calcabrina can hit at (+15) 4d8+20 points of bludgeoning damage.</p><h3>Living-like (Ex)</h3><p>Calcabrina gains the benefit of extra hit points from Charisma instead of size due to being a construct which means she can also be healed by normal means. She also gains feats and skills due to having an Intelligence. Her saves are also consider Good unlike most constructs.</p>"
+      },
+      "cr": {
+        "base": 10
+      }
+    },
+    "skills": {
+      "acr": {
+        "rank": 12
+      },
+      "clm": {
+        "rank": 12
+      },
+      "int": {
+        "rank": 12
+      },
+      "ken": {
+        "rank": 12
+      },
+      "per": {
+        "rank": 12
+      },
+      "sen": {
+        "rank": 7
+      },
+      "ste": {
+        "rank": 12
+      }
+    },
+    "traits": {
+      "ci": [
+        "blind",
+        "cursed",
+        "petrified",
+        "sapped",
+        "silenced",
+        "mind-affecting"
+      ],
+      "dr": {
+        "custom": "Hardness 5"
+      },
+      "eres": {
+        "value": [
+          {
+            "amount": 15,
+            "operator": true,
+            "types": [
+              "fire",
+              ""
+            ]
+          },
+          {
+            "amount": 15,
+            "operator": true,
+            "types": [
+              "ice",
+              ""
+            ]
+          },
+          {
+            "amount": 15,
+            "operator": true,
+            "types": [
+              "wind",
+              ""
+            ]
+          },
+          {
+            "amount": 15,
+            "operator": true,
+            "types": [
+              "earth",
+              ""
+            ]
+          },
+          {
+            "amount": 15,
+            "operator": true,
+            "types": [
+              "lightning",
+              ""
+            ]
+          },
+          {
+            "amount": 15,
+            "operator": true,
+            "types": [
+              "water",
+              ""
+            ]
+          }
+        ]
+      },
+      "senses": {
+        "dv": {
+          "value": 60
+        },
+        "ll": {
+          "enabled": true
+        }
+      },
+      "size": "huge"
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!D02kNM0aKFZ9nbNq",
+  "flags": {}
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "cpVMETqr2IjGWlkU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent, Adv: Fearsome Necromancy*",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "K7hrXEl8wkIKahLV",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "special"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p>When the necromancer forces any foe to save against a necromancy spell, he causes the creature to be shaken for 1d4 rounds, regardless of the result of the save. This mind-affecting fear ability does not stack with any other fear effect (it can't make a foe worse than shaken).</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!cpVMETqr2IjGWlkU",
+  "flags": {}
+}

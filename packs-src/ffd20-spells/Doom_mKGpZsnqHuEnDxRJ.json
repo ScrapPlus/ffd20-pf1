@@ -1,0 +1,64 @@
+{
+  "_id": "mKGpZsnqHuEnDxRJ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Doom",
+  "system": {
+    "actions": [
+      {
+        "_id": "Zy11fhj2dvKVRTVg",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "2d4 rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You summon the wrath of the Grim Reaper upon your foe. The victim of this spell is inflicted with the Doom status and has 2d4 rounds to be cured before his life is snuffed out.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/doom/\">Doom</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 8,
+        "Necromancer": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "drk",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "Death"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!mKGpZsnqHuEnDxRJ",
+  "flags": {}
+}

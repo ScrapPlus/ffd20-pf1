@@ -1,0 +1,33 @@
+{
+  "_id": "xQeJTqyD9znhci1m",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Gadget: Air Compressor",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite(s): Engineer 10</p> <p>This small air compressor can be used to upgrade any pressurized air powered gadget the engineer has built (which takes 8 hours of uninterrupted work). The compressor is started as a swift action and recharges at a rate of 1 charge of the gadget it is affixed to per round. It uses half a pint of oil per minute. Once the tank of the attached gadget is full, the compressor automatically shuts down. The compressor weighs 10 pounds, has a hardness of 5, and 15 hit points.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!xQeJTqyD9znhci1m",
+  "flags": {}
+}

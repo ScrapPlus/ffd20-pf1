@@ -1,0 +1,59 @@
+{
+  "_id": "7DmqzXFN4mDkba5m",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Deed: Sure Shot",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "ihRTpPKOev4nkts8",
+        "activation": {
+          "type": "special"
+        },
+        "area": "none",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, when the gunner hits a target that is not making a scatter shot, he can spend 1 grit point to deal 1d6 points of extra damage on a hit. If he misses with the attack, he grazes the target, dealing half the extra damage anyway. He must choose to spend the grit point before he makes the attack roll. This is precision damage and is not multiplied if the attack is a critical hit. This precision damage increases to 2d6 at 5th level, to 3d6 at 10th level, to 4d6 at 15th level, and to 5d6 at 20th level. This precision damage stacks with sneak attack and other forms of precision damage.</p> <p> </p> <p>Bonus damage: [[floor(@classes.gunner.level / 5) + 1]]d6</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Deed"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!7DmqzXFN4mDkba5m",
+  "flags": {}
+}

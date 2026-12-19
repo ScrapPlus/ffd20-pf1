@@ -1,0 +1,38 @@
+{
+  "_id": "mJUSLPKO7xeWj3s3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/unleash.png",
+  "name": "Last Resort Buff",
+  "system": {
+    "changes": [
+      {
+        "_id": "zhPeejWI",
+        "formula": "6",
+        "target": "str",
+        "type": "morale"
+      },
+      {
+        "_id": "CypIlEN2",
+        "formula": "-4",
+        "target": "aac",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>At 9th level, a dark knight reaches for the dark power within himself to imbue himself with greater strength at a cost of defense. While under Last Resort, he gains a +6 morale bonus to Strength and, if he makes a full attack action, gains a single extra attack each round at his highest bonus. (This latter effect is not cumulative with haste or other effects that grant additional attacks.) However, he also takes a -4 penalty to Armor Class. Using this ability requires a swift action and consumes two uses of the dark knight's harm touch ability. The effects last for 3 rounds plus a number of rounds equal to his Charisma bonus (if any).</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "3+@abilities.cha.mod"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!mJUSLPKO7xeWj3s3",
+  "flags": {}
+}

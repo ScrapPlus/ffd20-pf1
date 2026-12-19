@@ -1,0 +1,59 @@
+{
+  "_id": "ZzHmVkgbu35AzPuK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Saving Finale",
+  "system": {
+    "actions": [
+      {
+        "_id": "l5DfHaCRhcVAlxE8",
+        "activation": {
+          "type": "immediate"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one living creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You must have a bardic performance in effect to perform this song. With a flourish, you can immediately end your bardic performance when a creature within range affected by your bardic performance fails a Saving Throw, allowing the subject to immediately reroll the failed Saving Throw.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/saving-finale/\">Saving Finale</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ZzHmVkgbu35AzPuK",
+  "flags": {}
+}

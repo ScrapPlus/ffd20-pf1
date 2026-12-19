@@ -1,0 +1,46 @@
+{
+  "_id": "5mFKdXWXbYUbfzl4",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fPCyDvZI1CYRysvq",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Library Retreat (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Studious Meister"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "o18j07FQ",
+        "target": "bonusSkillRanks",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "instructions": "<p>Wording unclear</p>",
+      "value": "<h3 id=\"library-retreat\"><strong>Library Retreat (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>)</strong></h3><p>The studious meister is adept at using libraries to gain new knowledge as well as being his perfect hobby. The studious meister can make any Knowledge checks as if he was trained. Whenever he selects this class as his favored class bonus, he always gains +1 skill point.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-20",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/npc-classes/studious-meister/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!5mFKdXWXbYUbfzl4",
+  "flags": {}
+}

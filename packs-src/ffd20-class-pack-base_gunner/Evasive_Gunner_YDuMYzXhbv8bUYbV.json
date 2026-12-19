@@ -1,0 +1,41 @@
+{
+  "_id": "YDuMYzXhbv8bUYbV",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Evasive Gunner",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "9udmss9z",
+        "formula": "floor((@classes.gunner.level - 9)/4) * 2",
+        "target": "ac",
+        "type": "dodge"
+      }
+    ],
+    "description": {
+      "value": "<p>At 13th level, a gunner gains a +2 dodge bonus to AC against ranged attacks. This bonus increases to +4 at 17th level.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Passive"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!YDuMYzXhbv8bUYbV",
+  "flags": {}
+}

@@ -1,0 +1,55 @@
+{
+  "_id": "G4VOPu9SKN0cY939",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: The Unmovable Force",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "WA3z0qw9mnJVicVt",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1+floor(([[@classes.berserker.level]]-1) / 4)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/02_General/limit_break.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "limitBreakLunarBay"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the berserker to go on the defensive. For a duration of 1 round + 1 round per four berserker levels after 1st, the berserker gains a damage reduction of 2/- and an elemental resistance to all elements of 2. This bonus increases by 2 per four berserker levels after 1st. In addition, while under this limit break, the berserker gains a +2 morale bonus to his CMD versus trip, bull rush, and reposition combat maneuvers, with an additional +2 morale bonus per four berserker levels after 1st.</p><p>This limit break requires only a swift action.</p><hr><p>DR:[[(floor(((@classes.berserker.level) +3)/4)*2)]]/-</p><p>Elemental resistance:[[(floor(((@classes.berserker.level) +3)/4)*2)]]</p><p>CMD bonus: [[(floor(((@classes.berserker.level) +3)/4)*2)]]</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!G4VOPu9SKN0cY939",
+  "flags": {}
+}

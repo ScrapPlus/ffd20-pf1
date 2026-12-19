@@ -1,0 +1,46 @@
+{
+  "_id": "HNpWSIN1lhubnYKq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mod: Huge Bore",
+  "system": {
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "z7gvwyub",
+        "formula": "4",
+        "target": "wdamage",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "rangedWeapon",
+        "text": "Attack is -2 after the first roll."
+      }
+    ],
+    "description": {
+      "value": "<p><strong>Cost:</strong> 7,000 gil</p> <p><strong>Prerequisite:</strong> Gunner 13th</p> <p>Shots from this firearm gain a +4 bonus on firearm damage rolls but attacks after the first take a -2 penalty on attack rolls. This cannot be used with Large Bore or Cannon Bore.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunsmith Modification"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!HNpWSIN1lhubnYKq",
+  "flags": {}
+}

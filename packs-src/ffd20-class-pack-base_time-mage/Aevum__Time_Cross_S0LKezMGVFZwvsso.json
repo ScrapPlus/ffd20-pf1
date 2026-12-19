@@ -1,0 +1,69 @@
+{
+  "_id": "S0LKezMGVFZwvsso",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Aevum: Time Cross",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "EraIL39SedK6edW3",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "minute",
+          "value": "[[@classes.timeMage.level]]"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "ft",
+          "value": "100+10*[[@classes.timeMage.level]]"
+        },
+        "tag": "aevumTimeCross"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>The time mage can focus his timeline-<wbr />stealing powers on a target, and steal from it a moment of success. He spends an aevum to make a ranged touch attack against any target he can see within 100 ft. + 10 ft./time mage level. If the time mage misses with this ranged attack he can try again (with each new attempt being its own standard action) for up to one minute per level. Once a target is hit, as an immediate reaction, the time mage can force the target to re-<wbr />roll a single attack roll, damage roll, skill check, or saving throw he is aware of that occurs while the time cross is active (a time period equal to one minute per time mage level). The target must take the result of the second roll. After the target re-<wbr />rolls once, the ability is discharged regardless of the outcome of the re-<wbr />roll.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Attack"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!S0LKezMGVFZwvsso",
+  "flags": {}
+}

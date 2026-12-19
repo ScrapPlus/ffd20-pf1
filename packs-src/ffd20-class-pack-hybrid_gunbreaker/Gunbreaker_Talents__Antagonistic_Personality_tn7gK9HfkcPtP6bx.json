@@ -1,0 +1,33 @@
+{
+  "_id": "tn7gK9HfkcPtP6bx",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gunbreaker Talents: Antagonistic Personality",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>Requires: Threat Control gunbreaker talent or Antagonize feat </p> <p>This talent allows the gunbreaker to more quickly gain the attention of his foes. The gunbreaker may use the Antagonize feat as a move action instead of a standard action.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunbreaker Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!tn7gK9HfkcPtP6bx",
+  "flags": {}
+}

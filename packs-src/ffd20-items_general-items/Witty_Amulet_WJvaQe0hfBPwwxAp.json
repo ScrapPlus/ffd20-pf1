@@ -1,0 +1,55 @@
+{
+  "_id": "WJvaQe0hfBPwwxAp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/neck/amulet-moth-gold-green.webp",
+  "name": "Witty Amulet",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "vrsxmajz",
+        "formula": "4",
+        "target": "cha",
+        "type": "enh"
+      },
+      {
+        "_id": "et83riia",
+        "formula": "4",
+        "target": "con",
+        "type": "enh"
+      }
+    ],
+    "cl": 12,
+    "description": {
+      "unidentified": "<p>A elegant amulet on a gold chain.</p>",
+      "value": "<p>This amulet grants a +4 enhancement bonus to Charisma and Constitution, and prevents the wearer from being inflicted with Curse status.</p> <p>Aura Moderate enhancing</p> <p>CL 12</p> <p>Spells Needed: Lesser Elvaan's Splendor, Lesser Dwarf's Endurance</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 56000,
+    "proficient": true,
+    "slot": "neck",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Amulet on a chain"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!WJvaQe0hfBPwwxAp",
+  "flags": {}
+}

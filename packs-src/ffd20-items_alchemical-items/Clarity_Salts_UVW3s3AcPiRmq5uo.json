@@ -1,0 +1,87 @@
+{
+  "_id": "UVW3s3AcPiRmq5uo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/gems/powder-raw-white.webp",
+  "name": "Clarity Salts",
+  "system": {
+    "actions": [
+      {
+        "_id": "yzt3XeRYt8ZeMWlO",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackName": "Ranged Touch attack",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/gems/powder-raw-white.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Cures Confusion status."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 13,
+    "description": {
+      "unidentified": "<p>Handful of Salt</p>",
+      "value": "<p>Cures Confusion status.</p>\n<p>Aura: strong healing</p>\n<p>CL: 13th</p>\n<p>Spell Needed: Esuna, Greater</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 2275,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Salt"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!UVW3s3AcPiRmq5uo",
+  "flags": {}
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "Bn8Gm0xbTaa7M0V0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Deed: Stunning Shot",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "shzlbypgBHANCZUX",
+        "actionType": "save",
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10 + floor(@classes.gunner.level /2) + @abilities.wis.mod",
+          "description": "Negate Stun",
+          "type": "fort"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 19th level, when a gunner hits a creature, he can spend 2 grit points to stun the creature for 1 round. The creature must make a Fortitude saving throw (DC 10 + half of the gunner's level + his Wisdom modifier). If the creature fails, it is stunned for 1 round. Creatures that are immune to critical hits are also immune to this effect.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Deed"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Bn8Gm0xbTaa7M0V0",
+  "flags": {}
+}

@@ -1,0 +1,67 @@
+{
+  "_id": "Pr3C7TfIzmSw5g6r",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Frog",
+  "system": {
+    "actions": [
+      {
+        "_id": "hj3WUPOkGPfe7po2",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 round/2 levels (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Fortitude negates, Will partial",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target of this spell receives the Frog status effect. The victim is polymorphed into a frog temporarily, unable to cast spells or attack, but can defend itself. If the spell succeeds, the subject must also make a Will save. If this second save fails, the creature loses its extraordinary, supernatural, and spell-like abilities, loses its ability to cast spells (if it had the ability), and gains the alignment, special abilities, and Intelligence, Wisdom, and Charisma scores of a frog in place of its own. It still retains its class and level (or HD), as well as all benefits deriving therefrom (such as base attack bonus, base save bonuses, and hit points). It retains any class features (other than spellcasting) that aren't extraordinary, supernatural, or spell-like abilities.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/frog/\">Frog</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "polymorph"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Pr3C7TfIzmSw5g6r",
+  "flags": {}
+}

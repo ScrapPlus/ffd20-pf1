@@ -1,0 +1,40 @@
+{
+  "_id": "bHTBIiR2ustWOvVp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/cloth/cloth-bolt-gold-red.webp",
+  "name": "Chasuble of Power, Lesser",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "description": {
+      "unidentified": "<p>This long, embroidered strip of scarlet cloth is covered with arcane sigils and mystic designs.</p>",
+      "value": "<p>DESCRIPTION</p> <p>This long, embroidered strip of scarlet cloth is covered with arcane sigils and mystic designs.</p> <p> </p> <p>EFFECTS</p> <p>Worn over the neck (occupying space on the body as an amulet), a chasuble of power adds an extra die of damage (lesser) to any ranged touch attack supernatural ability that deals 1d6 or 1d8 (and multiples thereof like 2d6) points of damage the wearer has.</p> <p> </p> <p>Price 8,000 gil (lesser), 18,000 gil (greater); Slot neck; CL 8th (lesser), 15th (greater); Weight 1 lb; Aura moderate enhancing</p> <p>Cost 4,000 gil (lesser), 9,000 gil (greater); Feats Craft Wondrous Item; Spells Temper</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 8000,
+    "proficient": true,
+    "slot": "neck",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Strip of red cloth"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!bHTBIiR2ustWOvVp",
+  "flags": {}
+}

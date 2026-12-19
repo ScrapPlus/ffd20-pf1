@@ -1,0 +1,58 @@
+{
+  "_id": "jo17YJlHX6UZxjEU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gun Arm Techniques: Rough Divide",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "Yy0SjArTveetjRTN",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "gunArmTechniquesRoughDivide"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites: Divide gun arm technique, Gunbreaker 12</p> <p>As a standard action, the gunbreaker can leap forward at blinding speed, bringing his blade up with an upward strike that send rifts into the ground and upward onto his target. He can move up to his movement speed without provoking attacks of opportunity and makes a single melee attack against a target within reach. If successful, he deals triple melee weapon damage with his gun arm and plus double his gun arm's firearm damage to the target. The target must make a Fortitude save (DC 10 + half of the gunbreaker's level + his Wisdom modifier) or be Stunned for 1 round.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gun Arm Techniques"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!jo17YJlHX6UZxjEU",
+  "flags": {}
+}

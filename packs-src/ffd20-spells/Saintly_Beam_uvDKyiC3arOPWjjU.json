@@ -1,0 +1,58 @@
+{
+  "_id": "uvDKyiC3arOPWjjU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Saintly Beam",
+  "system": {
+    "actions": [
+      {
+        "_id": "rnLh5Z0OwEYyv0J4",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30-ft.-radius spread",
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; 1d8 rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Fortitude half — see below",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Beams of holy energy blast your opponents in a 30-ft.-radius blast. The targets take 1d10 points of holy damage per caster level (maximum 20d10) and is inflicted with the Dazzled status effect for 1d8 rounds. A successful Fortitude save reduces this damage by half and prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/saintly-beam/\">Saintly Beam</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "lit",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!uvDKyiC3arOPWjjU",
+  "flags": {}
+}

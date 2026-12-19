@@ -1,0 +1,90 @@
+{
+  "_id": "ZrASFgVWzEOdgsPc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Frost Fall",
+  "system": {
+    "actions": [
+      {
+        "_id": "NGJ4FX9FLHK2Jmtr",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "5-foot radius burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6",
+              "types": [
+                "ice"
+              ]
+            },
+            {
+              "formula": "1d6",
+              "types": [
+                "ice"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 round/2 levels"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude partial",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The area of this spell is covered in chilling frost, dealing 2d6 points of ice damage to all creatures within it. Creatures that the spell initially damages must succeed at a Fortitude save or become staggered for 1 round. The area remains chilled for the spell's duration. Any creature that starts your turn within the spell's area takes 1d6 points of ice damage (Fortitude saving throw for half) but does not become staggered even on a failed saving throw.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/frost-fall/\">Frost Fall</a></p>"
+    },
+    "descriptors": [
+      "Ice"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 2,
+        "Geomancer": 2,
+        "Red Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ZrASFgVWzEOdgsPc",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

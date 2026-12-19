@@ -1,0 +1,33 @@
+{
+  "_id": "A6590rMd4HwnWmkd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Durable Materials",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 8th level, the engineer learns how to build for durability and toughness. Any item crafted by the engineer receives a bonus to hit points equal to the level of the engineer at the time of its creation.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Crafting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!A6590rMd4HwnWmkd",
+  "flags": {}
+}

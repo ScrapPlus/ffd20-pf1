@@ -1,0 +1,61 @@
+{
+  "_id": "Te3LYhJJSaof4Att",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Enchanting Etude",
+  "system": {
+    "actions": [
+      {
+        "_id": "sV9jaD9cQDUZpDKs",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one ally"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You play a song of wit and charm, enhancing one ally's Charisma to great effect. Each round this song is in effect, the target gains a +2 morale bonus to Charisma.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/enchanting-etude/\">Enchanting Etude</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Te3LYhJJSaof4Att",
+  "flags": {}
+}

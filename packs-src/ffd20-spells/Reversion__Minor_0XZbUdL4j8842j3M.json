@@ -1,0 +1,72 @@
+{
+  "_id": "0XZbUdL4j8842j3M",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Reversion, Minor",
+  "system": {
+    "actions": [
+      {
+        "_id": "GBQlgpPtdfu9QHfx",
+        "actionType": "heal",
+        "activation": {
+          "cost": 10,
+          "type": "minute",
+          "unchained": {
+            "cost": 10,
+            "type": "minute"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d8 + min(5, @cl)",
+              "types": [
+                "hit points"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "hour",
+          "value": "24"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "self"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You create an imperfect replica of yourself within the time stream at the time the spell is cast. You must currently have a number of hit points equal to or greater than half your maximum hit points to cast the spell. If at any time during the duration of the spell you are brought below half your maximum hit points, you can end this spell as an immediate action to absorb strength from your replica and immediately regain a number of hit points equal to 1d8 plus 1 point per caster level (maximum +5).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/reversion-minor/\">Reversion, Minor</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!0XZbUdL4j8842j3M",
+  "flags": {}
+}

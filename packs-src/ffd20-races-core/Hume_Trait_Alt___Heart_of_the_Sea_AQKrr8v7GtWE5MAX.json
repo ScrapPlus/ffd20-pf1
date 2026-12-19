@@ -1,0 +1,50 @@
+{
+  "_id": "AQKrr8v7GtWE5MAX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Hume Trait Alt - Heart of the Sea",
+  "system": {
+    "changes": [
+      {
+        "_id": "mukovAv2",
+        "formula": "2",
+        "target": "skill.pro",
+        "type": "racial"
+      },
+      {
+        "_id": "icywSfhE",
+        "formula": "2",
+        "target": "skill.swm",
+        "type": "racial"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "fort",
+        "text": "They can hold their breath twice as long as normal"
+      },
+      {
+        "target": "concentration",
+        "text": "+[[4]] racial bonus on concentration checks when attempting to cast spells underwater"
+      }
+    ],
+    "description": {
+      "value": "<h2>Alternate Racial Traits</h2><p>The following alternate racial traits may be selected in place of one or more of the standard racial traits above. Consult your GM before selecting any of these new options.</p><h2>Heart of the Sea: </h2><p>Humes born near the sea are always drawn to it. They gain a +2 racial bonus on Profession (sailor) and Swim checks, and these are always class skills for them. They can hold their breath twice as long as normal, and spellcasters gain a +4 racial bonus on concentration checks when attempting to cast spells underwater.</p><h5>This racial trait replaces skilled.</h5><hr><p>Programming note</p><p>Add Profession (sailor) before changing profession in changes tab</p>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Hume"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!AQKrr8v7GtWE5MAX",
+  "flags": {}
+}

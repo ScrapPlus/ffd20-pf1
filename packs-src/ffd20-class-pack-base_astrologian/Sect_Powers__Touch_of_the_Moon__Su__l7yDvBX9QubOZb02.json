@@ -1,0 +1,40 @@
+{
+  "_id": "l7yDvBX9QubOZb02",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Sect Powers: Touch of the Moon (Su)",
+  "system": {
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "spellEffect",
+        "text": "Imbued with Touch of the Moon.  DC:[[10+(floor(@classes.astrologian.level/2))+@abilities.wis.mod]]"
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/sect-powers/\">Sect Powers</a></p> <p>Touch of the Moon (Su) </p> <p>At 14th level, while under the Nocturnal Sect, the exact effects of this power depends on whether she casts damage or healing spells. If she casts damage spells, these spells carry with them the taint of madness. Subjects who take damage from her damage spells are also subject to confusion, as the spell, except the duration of this effect is a number of rounds equal to the level of the damage spell. The Will save DC against this effect is 10 + half of the astrologian's level + her Wisdom modifier. Alternatively, if she casts healing spells, these spells are potentially more effective but entirely in the target's mind. Whenever she casts a healing spell, she can cast it as though it were enhanced with the Empower Spell metamagic feat by expending 2 extra MP, except these hit points are temporary. This does not increase the level of the spell. Hit points healed this way expire after a number of minutes equal to half her astrologian level.</p> <p> </p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Sect Power",
+      "Nocturnal",
+      "Metamagic"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!l7yDvBX9QubOZb02",
+  "flags": {}
+}

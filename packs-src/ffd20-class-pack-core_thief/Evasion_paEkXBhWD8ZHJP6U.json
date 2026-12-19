@@ -1,0 +1,36 @@
+{
+  "_id": "paEkXBhWD8ZHJP6U",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Evasion",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Thief"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "ref",
+        "text": "If she makes a successful Reflex saving throw against an attack that normally deals half damage on a successful save, she instead takes no damage."
+      }
+    ],
+    "description": {
+      "value": "<p>At 2nd level, a thief can avoid even magical and unusual attacks with great agility. If she makes a successful Reflex saving throw against an attack that normally deals half damage on a successful save, she instead takes no damage. Evasion can be used only if the thief is wearing light armor, or no armor. A helpless thief (such as one who is unconscious or paralyzed) does not gain the benefit of evasion.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!paEkXBhWD8ZHJP6U",
+  "flags": {}
+}

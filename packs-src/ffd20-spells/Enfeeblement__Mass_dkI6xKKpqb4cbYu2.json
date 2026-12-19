@@ -1,0 +1,65 @@
+{
+  "_id": "dkI6xKKpqb4cbYu2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Enfeeblement, Mass",
+  "system": {
+    "actions": [
+      {
+        "_id": "VP7Ln3vk7fuvAEKk",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one or more humanoid creatures, no two of which can be more than 30 ft. apart"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/e/enfeeblement\">enfeeblement</a>, except as noted above.</p> <p> </p> <p>A coruscating blast springs from your hand. The subject takes a penalty to Strength equal to 1d6 + 1 per two caster levels (maximum 1d6+5). The subject's Strength score cannot drop below 1. This penalty does not stack with itself. Apply the highest penalty instead.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/enfeeblement-mass/\">Enfeeblement, Mass</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/enfeeblement/\">Enfeeblement</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 3,
+        "Necromancer": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!dkI6xKKpqb4cbYu2",
+  "flags": {}
+}

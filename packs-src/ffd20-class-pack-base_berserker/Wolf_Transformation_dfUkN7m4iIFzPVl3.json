@@ -1,0 +1,31 @@
+{
+  "_id": "dfUkN7m4iIFzPVl3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Wolf Transformation",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Berserker",
+        "Werewolf"
+      ]
+    },
+    "description": {
+      "value": "<p>At 3rd level, a werewolf can take on wolf form. Wolf transformation works like hybrid transformation except spending a round of transformation grants the werewolf the ability to be in wolf transformation for one minute (a fraction of a minute rounds up to one round). In addition to the benefits of hybrid form, in wolf form the werewolf has a speed of 50 feet and gains the trip creature ability. A werewolf loses her ability to speak while in wolf form. All items the werewolf carries meld into her body in this form. When in wolf transformation, the werewolf cannot use rage powers. The werewolf cannot use wolf transformation when wearing heavy armor or carrying a heavy load. A werewolf is fatigued after the transformation for a number of rounds equal to 2 times the number of minutes spent in the transformation.</p> <p>This ability replaces danger sense.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!dfUkN7m4iIFzPVl3",
+  "flags": {}
+}

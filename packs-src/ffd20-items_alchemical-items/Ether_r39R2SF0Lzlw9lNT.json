@@ -1,0 +1,81 @@
+{
+  "_id": "r39R2SF0Lzlw9lNT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/potions/minor-blue.jpg",
+  "name": "Ether",
+  "system": {
+    "actions": [
+      {
+        "_id": "HJUhOV4GG4u4vTcx",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/items/potions/minor-blue.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Restores [[1d6+1]] MP"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "personal",
+          "value": "10"
+        },
+        "tag": "ether",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 7,
+    "description": {
+      "unidentified": "<p>A vial of blue-colored energy drink</p>",
+      "value": "<p>Price 1,050 gil; Slot -; CL 7th; Weight 0.1 lb; Aura moderate healing</p> <h5>DESCRIPTION</h5> <p>A vial of blue-colored energy drink infused with magical powers, able to slightly refresh the mind and slightly calm the spirit.</p> <h5>EFFECTS</h5> <p>Once imbibed, the user restores 1d6+1 magic points. </p> <h5>CONSTRUCTION REQUIREMENTS</h5> <p>Cost 525 gil; Feats <a href=\"https://www.finalfantasyd20.com/feats/item-creation-feats/craft-alchemical-item/\">Craft Alchemical Item</a>; Spells <a href=\"https://www.finalfantasyd20.com/magic/spells/c/cure-iii/\">Cure III</a></p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1050,
+    "subType": "alchIngested",
+    "unidentified": {
+      "name": "Unknown potion"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!r39R2SF0Lzlw9lNT",
+  "flags": {}
+}

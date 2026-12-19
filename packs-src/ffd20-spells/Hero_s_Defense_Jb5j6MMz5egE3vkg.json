@@ -1,0 +1,65 @@
+{
+  "_id": "Jb5j6MMz5egE3vkg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Hero's Defense",
+  "system": {
+    "actions": [
+      {
+        "_id": "mkdiTayeOhvTmGsu",
+        "actionType": "heal",
+        "activation": {
+          "type": "immediate",
+          "unchained": {
+            "type": "reaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6",
+              "types": [
+                "hit points"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The instant before you are reduced to 0 or fewer hit points, you can expend a use of your lay on hands ability to heal yourself as if you had used lay on hands, plus an additional 1d6 hit points. If this healing brings your hit point total above 0 hit points, you do not fall, and may continue to act. If you have no more uses of lay on hands this spell has no effect.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/heros-defense/\">Hero's Defense</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Paladin": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Jb5j6MMz5egE3vkg",
+  "flags": {}
+}

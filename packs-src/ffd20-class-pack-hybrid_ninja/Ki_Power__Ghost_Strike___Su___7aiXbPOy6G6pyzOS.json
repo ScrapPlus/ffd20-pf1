@@ -1,0 +1,55 @@
+{
+  "_id": "7aiXbPOy6G6pyzOS",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "VZ1cUspPMdlqQLgG",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/chi.png",
+  "name": "Ki Power: Ghost Strike ( Su )",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "fDg0bfkf5dcCFZCx",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "name": "Use",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "description": {
+      "instructions": "<p>All ki powers need to be linked under <strong>Ki Pool</strong> Links &gt; Charges</p>",
+      "value": "<p>As a ninja continues her training, she learns ki powers that allow her to confuse her foes and grant her supernatural abilities. Starting at 3rd level and every other level thereafter, a ninja learns a new ki power from the list below. Some ki powers have prerequisites. Unless otherwise noted, a ninja cannot select an individual ki power more than once.</p><hr /><h3>Ghost Strike ( <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su </a>)</h3><p>Ghost Step ki power</p><p>As a swift action, a ninja with this ki power can strike incorporeal and ethereal creatures as if they were corporeal. She also can use this ability to strike foes on the Material Plane normally while ethereal. It affects the next attack made by the ninja, as long as that attack is made before the end of her next turn. Each use of this ability uses up 1 ki point.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-26",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/ki-powers/"
+      }
+    ],
+    "subType": "misc",
+    "tags": [
+      "Ninja Ki Power"
+    ],
+    "uses": {
+      "per": "day"
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!7aiXbPOy6G6pyzOS",
+  "flags": {}
+}

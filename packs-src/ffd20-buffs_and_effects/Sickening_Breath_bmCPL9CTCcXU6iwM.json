@@ -1,0 +1,34 @@
+{
+  "_id": "bmCPL9CTCcXU6iwM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Sickening Breath",
+  "system": {
+    "changes": [
+      {
+        "_id": "9gvda814",
+        "formula": "-2",
+        "target": "attack",
+        "type": "untyped"
+      },
+      {
+        "_id": "szjg4hys",
+        "formula": "-2",
+        "target": "skills",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the foul breath of a zombie. Creatures within the area of effect must make a Fortitude save or suffer a -2 penalty to Attack rolls and skill checks for 1d4 rounds.</p> <p>Learned From Wild Onion, Dark Fang, Marlboro Family, and Zombie Family</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!bmCPL9CTCcXU6iwM",
+  "flags": {}
+}

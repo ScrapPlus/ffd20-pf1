@@ -1,0 +1,65 @@
+{
+  "_id": "StRZGXeeybpc1qa9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Cursed.png",
+  "name": "Bestow Curse, Greater",
+  "system": {
+    "actions": [
+      {
+        "_id": "10WAxXlI3UKcw0IM",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "perm"
+        },
+        "img": "modules/ffd20-pf1/assets/Status-Icons/Cursed.png",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>As <a href=\"https://www.finalfantasyd20.com/magic/spells/b/bestow-curse/\">bestow curse</a> except with the following changes:</p> <p>Choose one of the following:</p> <ul> <li>-12 penalty to an ability score, or -6 penalty to two ability scores (to a minimum ability score of 1).</li> <li>-8 penalty on attack rolls, saves, ability checks, and skill checks.</li> <li>Each turn, the target has a 25% chance to act normally; otherwise, it takes no actions.</li> </ul> <p>You may also invent your own curse, but it should be no more powerful than those described above.</p> <p>The curse bestowed by this spell cannot be dispelled, but it can be removed with a <a href=\"https://www.finalfantasyd20.com/magic/spells/b/basuna\">Basuna</a> spell.</p> <p>The DC to remove the curse with dispel increases by 5.</p> <hr /> <p>You place a curse on the subject. Choose one of the following.</p> <ul> <li>-6 decrease to an ability score (minimum 1).</li> <li>-4 penalty on attack rolls, saves, ability checks, and skill checks.</li> <li>Each turn, the target has a 50% chance to act normally; otherwise, it takes no action.</li> </ul> <p>You may also invent your own curse, but it should be no more powerful than those described above.</p> <p>The curse bestowed by this spell cannot be dispelled, but it can be removed with a <a href=\"https://www.finalfantasyd20.com/magic/spells/e/esuna-greater\">Greater Esuna</a> or <a href=\"https://www.finalfantasyd20.com/magic/spells/b/basuna\">Basuna</a> spell.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/bestow-curse-greater/\">Bestow Curse, Greater</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/bestow-curse/\">Bestow Curse</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 8
+      }
+    },
+    "level": 8,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!StRZGXeeybpc1qa9",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "necenf"
+      ]
+    }
+  }
+}

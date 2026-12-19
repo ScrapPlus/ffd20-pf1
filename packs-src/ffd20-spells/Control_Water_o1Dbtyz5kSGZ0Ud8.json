@@ -1,0 +1,60 @@
+{
+  "_id": "o1Dbtyz5kSGZ0Ud8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Control Water",
+  "system": {
+    "actions": [
+      {
+        "_id": "zR6hIsOPYeGpolSO",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "water in a volume of [[10*@cl]] ft. by [[10*@cl]] ft. by [[2*@cl]] ft. (S)",
+        "duration": {
+          "units": "spec",
+          "value": "[[10*@cl]] minutes (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "long"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell has two different applications, both of which control water in different ways. The first version of this spell causes water in the area to swiftly evaporate or to sink into the ground below, lowering the water's depth. The second version causes the water to surge and rise, increasing its overall depth and possibly flooding nearby areas.</p> <p>Lower Water: This causes water or similar liquid to reduce its depth by as much as 2 feet per caster level (to a minimum depth of 1 inch). The water is lowered within a squarish depression whose sides are up to caster level x 10 feet long. In extremely large and deep bodies of water, such as a deep ocean, the spell creates a whirlpool that sweeps ships and similar craft downward, putting them at risk and rendering them unable to leave by normal movement for the duration of the spell. When cast on water elementals and other water-based creatures, this spell acts as a slow spell (Will negates). The spell has no effect on other creatures.</p> <p>Raise Water: This causes water or similar liquid to rise in height, just as the lower water version causes it to lower. Boats raised in this way slide down the sides of the hump that the spell creates. If the area affected by the spell includes riverbanks, a beach, or other land nearby, the water can spill over onto dry land.</p> <p>With either version of this spell, you may reduce one horizontal dimension by half and double the other horizontal dimension to change the overall area of effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/control-water/\">Control Water</a></p>"
+    },
+    "descriptors": [
+      "water"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 6,
+        "Druid": 4,
+        "Geomancer": 4,
+        "White Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!o1Dbtyz5kSGZ0Ud8",
+  "flags": {}
+}

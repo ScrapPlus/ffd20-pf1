@@ -1,0 +1,56 @@
+{
+  "_id": "HPund8OlrC2qJnMM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent, Adv: Mage Focus",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "KgIzTb8QDX6ikIsC",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p>When the necromancer casts a spell with an area, as a free action he may choose to focus the entire might of the spell on a single target. The spell's save DC is increased by +2, but only one target is affected by the spell. He may do this a number of times per day equal to 3 + his Charisma modifier on a single target within that area.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!HPund8OlrC2qJnMM",
+  "flags": {}
+}

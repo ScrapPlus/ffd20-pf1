@@ -1,0 +1,54 @@
+{
+  "_id": "779OlFN787RSC3yD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent: Channel Energy",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "HVDIIpjTegJTlO3Y",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "special"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite:</strong> Necromancer 4, Worship Evil Deity, Must be Evil-Aligned</p> <hr /> <p>The necromancer gains the ability to channel energy (dark) as a cleric, using his necromancer level as his cleric level. </p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!779OlFN787RSC3yD",
+  "flags": {}
+}

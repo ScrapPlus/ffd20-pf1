@@ -1,0 +1,31 @@
+{
+  "_id": "tyItbMvWH8AqcnH5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Lunar Link",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker",
+        "Werewolf"
+      ]
+    },
+    "description": {
+      "value": "<p>At 5th level, the werewolf gains a +1 insight bonus on Perception, Stealth, and Survival checks while under direct moon light and during the entire day of the full moon, including the two days before and after the full moon (during this phase, the werewolf gains the bonus during night and day, regardless of being under moonlight). This bonus increases by +1 every four berserker levels beyond 5th.</p> <p>This ability replaces improved uncanny dodge.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!tyItbMvWH8AqcnH5",
+  "flags": {}
+}

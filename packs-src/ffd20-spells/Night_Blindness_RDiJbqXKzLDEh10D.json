@@ -1,0 +1,63 @@
+{
+  "_id": "RDiJbqXKzLDEh10D",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "AZbG8xzdXweuBESU",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Night Blindness",
+  "system": {
+    "actions": [
+      {
+        "_id": "JRfGJI4h3ziQ7eoC",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] days (D)(1 day/level)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one living creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Your target's vision becomes impaired as if the light level were one step lower, treating bright light as normal light, normal light as dim light, and dim light as darkness. In addition, the subject gains no benefit from darkvision, low-light vision, or the see in darkness ability.</p><p>The subject gains a +4 bonus on saving throws to resist the blind or dazzled condition caused by bright light (such as flare). Blindna dispels night blindness.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/n/night-blindness/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p>"
+    },
+    "descriptors": [
+      "curse"
+    ],
+    "learnedAt": {
+      "class": {
+        "Necromancer": 1
+      }
+    },
+    "school": "nec",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!RDiJbqXKzLDEh10D",
+  "flags": {}
+}

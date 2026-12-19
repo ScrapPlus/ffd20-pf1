@@ -1,0 +1,64 @@
+{
+  "_id": "u0v86aJUJ1kszC9q",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Protectra IV",
+  "system": {
+    "actions": [
+      {
+        "_id": "W39N1WJrkEGLkHzX",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "20-ft.-radius burst",
+        "duration": {
+          "units": "spec",
+          "value": "3 rounds + [[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/p/protectra/\">Protectra</a>, except the targets gain a +8 deflection bonus to Armor Class for the duration of the spell.</p> <p> </p> <p>Allies within the area of effect are protected by a shield that helps deflect physical attacks. The targets gain a +2 deflection bonus to Armor Class for the duration of the spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/protectra-iv/\">Protectra IV</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/protectra/\">Protectra</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 9,
+        "White Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!u0v86aJUJ1kszC9q",
+  "flags": {}
+}

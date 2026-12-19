@@ -1,0 +1,30 @@
+{
+  "_id": "mhQiXuBWLlfo9vOT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Ferocious Hunting Pack",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 12, Hunting Pack, Improved Hunting Pack rage powers</p> <p> </p> <p>The berserker may spend 2 rounds of rage per round. If he does so, all members of the pack gain the benefits of his rage. Pack members also share the benefits of rage powers that are constant in effect, but gain no benefit from rage powers that require actions to activate, even if they are free actions.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!mhQiXuBWLlfo9vOT",
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "spGtNhuddeayZkXX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gunbreaker Talents, Adv: Improved Uncanny Dodge",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites: Uncanny Dodge class feature or gunbreaker talent</p> <p>The gunbreaker can no longer be flanked. This defense denies an enemy the ability to gain a bonus on attack rolls by flanking him, unless the attacker has at least four more character levels than the gunbreaker does.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunbreaker Talents, Advanced"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!spGtNhuddeayZkXX",
+  "flags": {}
+}

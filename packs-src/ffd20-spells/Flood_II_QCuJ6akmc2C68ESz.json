@@ -1,0 +1,79 @@
+{
+  "_id": "QCuJ6akmc2C68ESz",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Flood II",
+  "system": {
+    "actions": [
+      {
+        "_id": "J2d0uzJOOb2qqrbZ",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 20))d8",
+              "types": [
+                "water"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Fortitude half — see description",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/f/flood/\">Flood</a>, except it deals 1d8 points of water damage per caster level (maximum 20d8) and inflicts the Drenched status effect for 2d4 rounds.</p> <p> </p> <p>A torrent of water rages towards the targeted creature, engulfing the target dealing 1d6 points of water damage per caster level (maximum 15d6) and inflicting the Drenched status effect for 1d6 rounds. A successful Fortitude save reduces the damage by half and negates the status effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/flood-ii/\">Flood II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/flood/\">Flood</a></p>"
+    },
+    "descriptors": [
+      "water"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!QCuJ6akmc2C68ESz",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

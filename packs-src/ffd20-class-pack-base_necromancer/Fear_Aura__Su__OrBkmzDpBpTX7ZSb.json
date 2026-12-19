@@ -1,0 +1,61 @@
+{
+  "_id": "OrBkmzDpBpTX7ZSb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Fear Aura (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "7ZYZd4UmsYkUoLZp",
+        "actionType": "save",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "measureTemplate": {
+          "size": "10+(floor(@classes.necromancer.level/15)*10)",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor(@classes.necormancer.level/2)+@abilites.cha.mod",
+          "description": "Save or become shaken for [[@abilites.cha.mod]]",
+          "type": "will"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<h3>Fear Aura (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>Beginning at 5th level, a necromancer radiates a 10-foot-radius fear aura as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action </a>. Enemies in the area must succeed on a Will save (DC 10 + half of his necromancer's level + his Charisma modifier) or become shaken for a number of rounds equal to the necromancer's Charisma modifier. A creature that successfully saves cannot be affected by that necromancer's fear aura for 24 hours. Starting at 15th level, the fear aura's radius increases to 20 feet.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/#fear-aura\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!OrBkmzDpBpTX7ZSb",
+  "flags": {}
+}

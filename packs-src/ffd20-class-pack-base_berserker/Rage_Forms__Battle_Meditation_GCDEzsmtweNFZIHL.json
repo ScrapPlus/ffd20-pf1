@@ -1,0 +1,30 @@
+{
+  "_id": "GCDEzsmtweNFZIHL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Forms: Battle Meditation",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Battle Meditation (Ex): While in a rage, a berserker gains a +2 bonus on attack rolls and a +2 dodge bonus to AC. This AC bonus does not negate the AC penalty from raging.</p> <p>Greater Battle Meditation (Ex): At 11th level, a berserker's bonus on attack rolls and AC while raging increases to +3.</p> <p>Mighty Battle Meditation (Ex): At 20th level, a berserker's bonus on attack rolls and AC while raging increases to +4.</p> <p>Close Quarters Rage (Ex): While in a rage, a berserker gains a +2 bonus on ranged attack and damage rolls, but only against targets within the first range increment of his attack. Against a target within 10 feet, the berserker's critical multiplier for damage increases by 1 (a &times;2 multiplier becomes &times;3, a &times;3 multiplier becomes &times;4, and a &times;4 multiplier becomes &times;5). This critical multiplier increase does not stack with other effects which increase critical multipliers. While raging, the berserker doubles his attack penalty due to range increments.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!GCDEzsmtweNFZIHL",
+  "flags": {}
+}

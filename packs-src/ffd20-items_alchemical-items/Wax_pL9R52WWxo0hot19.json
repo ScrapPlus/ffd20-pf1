@@ -1,0 +1,83 @@
+{
+  "_id": "pL9R52WWxo0hot19",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/materials/slime-white.webp",
+  "name": "Wax",
+  "system": {
+    "actions": [
+      {
+        "_id": "1nyZBbIw6gFBsTdv",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/materials/slime-white.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Cures Imperil status"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 7,
+    "description": {
+      "unidentified": "<p>A lump of wax</p>",
+      "value": "<p>Cures Imperil status</p>\n<p>Aura: moderate healing</p>\n<p>CL: 7th</p>\n<p>Spell Needed: Esuna</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 500,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Lump of wax"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!pL9R52WWxo0hot19",
+  "flags": {}
+}

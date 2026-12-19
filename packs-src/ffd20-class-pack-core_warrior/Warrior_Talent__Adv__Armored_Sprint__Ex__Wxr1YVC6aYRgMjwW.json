@@ -1,0 +1,35 @@
+{
+  "_id": "Wxr1YVC6aYRgMjwW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Talent, Adv: Armored Sprint (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "changes": [
+      {
+        "_id": "IxyrvjCz",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/warrior-talents/\">Warrior Talents on FFd20</a> This version updated on 09/23/2023</p><hr><h2>Armored Sprint (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h2><h3>—</h3><p>The warrior gains Run as a bonus feat. If the warrior is proficient with heavy armor, he treats heavy armor as if it were one category lighter for the purpose of determining how fast he can move while running in armor.</p><p>@UUID[Compendium.pf1.feats.Item.bXeW4kLCErPBFpNB]{Run}</p><hr><p>Programming note</p><p>This talent is programmed to give a free feat so the math is still covered, but the lightening of any armor needs to be done on the armor its self.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Warrior Talent, Adv"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Wxr1YVC6aYRgMjwW",
+  "flags": {}
+}

@@ -1,0 +1,62 @@
+{
+  "_id": "Dhw7O33DvChqbuug",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Putrefy Food and Drink",
+  "system": {
+    "actions": [
+      {
+        "_id": "w7cF8u7jGP6MmK1I",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "description": "Will negates (object)",
+          "type": "will"
+        },
+        "target": {
+          "value": "[[@cl]] cu. ft. of contaminated food and water or one potion; see text"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell causes otherwise edible food to rot and spoil instantly, and water and other liquids to become brackish and undrinkable. Holy water and similar food and drink of significance are spoiled by putrefy food and drink, but the spell has no effect on creatures of any type, nor upon unholy water. Water weighs about 8 pounds per gallon. One cubic foot of water contains roughly 8 gallons and weighs about 60 pounds.</p> <hr /> <p>Although potions and elixirs are unaffected by the normal use of the spell, you can instead choose to target a single such object with this spell, destroying it if it fails a Saving Throw.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/putrefy-food-and-drink/\">Putrefy Food and Drink</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 0
+      }
+    },
+    "level": 0,
+    "school": "drk",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Dhw7O33DvChqbuug",
+  "flags": {}
+}

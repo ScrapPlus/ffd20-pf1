@@ -1,0 +1,57 @@
+{
+  "_id": "OFI3UqSDrfyrHs2r",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Spellbane",
+  "system": {
+    "actions": [
+      {
+        "_id": "IVp7pK80tVVTGNza",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "10-ft.-radius emanation, centered on you",
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] hours (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "10",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell creates an area within which spells selected by you simply do not function.</p> <p>Select one spell per five caster levels at the time of casting. The spells selected cannot be changed after the spell is cast. This spell otherwise functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/a/antimagic-field/\">antimagic field</a>, except its emanation only prevents the functioning of the selected spells. Only the exact spells mentioned are affected—a spellbane set to prevent the casting of summon nature's ally II would not prevent castings of summon nature's ally I or summon nature's ally III. If you move into an area where a previously cast spell you have selected as a banned spell is in effect, that spell is affected as if by antimagic field. If the spell affects a summoned creature that has spell resistance, you must make a caster level check against the creature's spell resistance to make it wink out.</p> <p>This spell can even negate an antimagic field or another instance of this spell. Multiple spellbane effects can overlap. Their effects stack, preventing the functioning of every spell targeted by any of the multiple spellbane emanations. Spell effects created by artifacts or deities cannot be suppressed by this spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/spellbane/\">Spellbane</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!OFI3UqSDrfyrHs2r",
+  "flags": {}
+}

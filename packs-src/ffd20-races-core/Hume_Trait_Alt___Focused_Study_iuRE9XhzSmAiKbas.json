@@ -1,0 +1,34 @@
+{
+  "_id": "iuRE9XhzSmAiKbas",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Hume Trait Alt - Focused Study",
+  "system": {
+    "changes": [
+      {
+        "_id": "mukovAv2",
+        "formula": "1+floor(@attributes.hd.total/8)",
+        "target": "bonusFeats",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<h2>Alternate Racial Traits</h2><p>The following alternate racial traits may be selected in place of one or more of the standard racial traits above. Consult your GM before selecting any of these new options.</p><h2>Focused Study:</h2><p>All humes are skillful, but some, rather than being generalists, tend to specialize in a handful of skills. At 1st, 8th, and 16th level, such humes gain Skill Focus in a skill of their choice as a bonus feat.</p><h5>This racial trait replaces the bonus feat trait.</h5><hr><p>Programming note</p><p>Remember to take Skill Focus rather then some other feat.</p>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Hume"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!iuRE9XhzSmAiKbas",
+  "flags": {}
+}

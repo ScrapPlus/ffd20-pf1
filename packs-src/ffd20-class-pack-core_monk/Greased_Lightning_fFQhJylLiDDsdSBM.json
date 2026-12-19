@@ -1,0 +1,79 @@
+{
+  "_id": "fFQhJylLiDDsdSBM",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "zIWonj1m6jgjcs35",
+  "img": "icons/svg/book.svg",
+  "name": "Greased Lightning",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "xvyPTRkHRFYfBUuz",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Gain Stack",
+        "uses": {
+          "autoDeductChargesCost": "-1"
+        }
+      },
+      {
+        "_id": "YZwtQ8HluJ9hSC6D",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Lose Stack"
+      },
+      {
+        "_id": "AKSv93PV26Ol6ZqW",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Set Stacks to 0",
+        "uses": {
+          "autoDeductChargesCost": "@item.uses.value"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Activate as needed and reset to 0 at the end of fights</p><p>Link any abilities that use Greased Lighting under Links&gt;Charges</p>",
+      "value": "<h3>Greased Lightning (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 7th level, for each two consecutive melee attacks the monk lands during his turn, he gains a stack of Greased Lightning, up to a maximum of 3 stacks. For each stack of Greased Lightning he has, he gains a +1 insight bonus to attack. All stacks of Greased Lightning are lost 1 minute after the latest one was gained, or if he is knocked prone or is otherwise rendered helpless.</p><p>At 10th level and every three levels thereafter, the maximum stacks he can hold increases by 1, to a maximum of 7 at 19th level.</p><p>Max Stacks: [[floor((@classes.monk.level+2)/3)]]</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "floor((@classes.monk.level+2)/3)",
+      "per": "hour",
+      "rechargeFormula": "-@item.uses.value",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!fFQhJylLiDDsdSBM",
+  "flags": {}
+}

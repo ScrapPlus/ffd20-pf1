@@ -1,0 +1,53 @@
+{
+  "_id": "jnLtF9BxTHfBu6On",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Azure Talent, Adv: Spell Diligence*",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "J5vvZMQq1my6asZJ",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>As a swift action, the blue mage may focus all her attention on casting a single spell. Only spells with a casting time of 1 standard action and a range of personal or touch may be cast in this way. The blue mage adds her level to any concentration check made to cast a spell when using spell diligence. The blue mage may use this ability a number of times per day equal to 3 + her Intelligence modifier.</p> <p>Link to Azure Talents on FFd20</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Azure Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.int.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!jnLtF9BxTHfBu6On",
+  "flags": {}
+}

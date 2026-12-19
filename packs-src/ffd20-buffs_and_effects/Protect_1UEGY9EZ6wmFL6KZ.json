@@ -1,0 +1,31 @@
+{
+  "_id": "1UEGY9EZ6wmFL6KZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Protect.png",
+  "name": "Protect",
+  "system": {
+    "changes": [
+      {
+        "_id": "7bc2sqqz",
+        "formula": "min(10,max(2,(2 * [[@item.level]])))",
+        "target": "ac",
+        "type": "deflection"
+      }
+    ],
+    "description": {
+      "value": "<p>Set level to level of the spell used (1-5)</p> <p>+2/4/6/8/10 deflection bonus to AC while in range of the casting Bard.</p>"
+    },
+    "level": null,
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!1UEGY9EZ6wmFL6KZ",
+  "flags": {}
+}

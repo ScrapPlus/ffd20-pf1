@@ -1,0 +1,47 @@
+{
+  "_id": "B9QPOT3fpapuzm1I",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "OnjSNS9JSXu5ghly",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-JobIcons/03_DPS/Class/Archer.png",
+  "name": "Improved Evasion (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Archer"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "ref",
+        "text": "The archer still takes no damage on a successful Reflex saving throw against attacks, he henceforth takes only half damage on a failed save. A helpless archer does not gain the benefit of improved evasion."
+      }
+    ],
+    "description": {
+      "value": "<h3 id=\"improved-evasion\">Improved Evasion (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 11th level, the archer’s evasion ability improves. This works like <em>evasion</em>, except that while the archer still takes no damage on a successful Reflex saving throw against attacks, he henceforth takes only half damage on a failed save. A helpless archer does not gain the benefit of improved evasion.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-09",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/archer/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Evasion"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!B9QPOT3fpapuzm1I",
+  "flags": {}
+}

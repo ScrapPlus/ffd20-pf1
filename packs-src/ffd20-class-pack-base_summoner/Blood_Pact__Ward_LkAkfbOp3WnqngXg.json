@@ -1,0 +1,69 @@
+{
+  "_id": "LkAkfbOp3WnqngXg",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "d4z3WxTIKTrLhXN2",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/enhanced_dreadwyrm_trance.png",
+  "name": "Blood Pact: Ward",
+  "system": {
+    "changes": [
+      {
+        "_id": "zzvpGT9M",
+        "formula": "2",
+        "target": "ac",
+        "type": "dodge"
+      },
+      {
+        "_id": "0Yvu2HuT",
+        "formula": "2",
+        "target": "allSavingThrows",
+        "type": "resist"
+      },
+      {
+        "_id": "DnIOgZBg",
+        "formula": "-2",
+        "target": "attack",
+        "type": "untyped"
+      },
+      {
+        "_id": "zuMq065f",
+        "formula": "-2",
+        "target": "damage",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "damage reduction of 2/-"
+      },
+      {
+        "target": "skills",
+        "text": "While in ward, an avatar cannot use any Charisma-, Dexterity-, or Intelligence-based skills (except Acrobatics, Fly, Intimidate, and Ride) or any ability that requires patience or concentration."
+      }
+    ],
+    "description": {
+      "value": "<p>Ward: While in ward, an avatar gains a +2 dodge bonus to its AC, +2 resistance bonus to all saving throws, and a damage reduction of 2/-. In addition, it takes a –2 penalty to Attack and Damage rolls. While in ward, an avatar cannot use any Charisma-, Dexterity-, or Intelligence-based skills (except Acrobatics, Fly, Intimidate, and Ride) or any ability that requires patience or concentration.</p>"
+    },
+    "duration": {
+      "end": "turnEnd",
+      "units": "minute",
+      "value": "1"
+    },
+    "sources": [
+      {
+        "date": "2026-04-20",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/"
+      }
+    ],
+    "subType": "feat"
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!LkAkfbOp3WnqngXg",
+  "flags": {}
+}

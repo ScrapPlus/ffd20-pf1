@@ -1,0 +1,78 @@
+{
+  "_id": "SIXTe1qwAzf8QHzp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Polar Midnight",
+  "system": {
+    "actions": [
+      {
+        "_id": "0G03HRDSRIId4TVn",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30-ft. spread",
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6",
+              "types": [
+                "ice"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude partial",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You plunge an area into the brutal chill of the arctic night. Illumination conditions are dropped by two steps (though only to darkness, not supernatural darkness), and all creatures in the area take 5d6 points of ice damage and 1d6 points of Dexterity damage per round. A successful Fortitude save each round negates the Dexterity damage but not the ice damage. Any creature that doesn't move on its turn becomes encased in a sheath of ice equivalent to <a href=\"https://www.finalfantasyd20.com/magic/spells/w/wall-of-ice\">wall of ice</a>, is helpless, and cannot breathe. Corpses in the area for longer than 1 round are transmuted into solid ice; reviving the icy corpse requires full-life. As a move action, you may move the area of effect up to 10 feet in any direction.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/polar-midnight/\">Polar Midnight</a></p>"
+    },
+    "descriptors": [
+      "Ice"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 9,
+        "Necromancer": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!SIXTe1qwAzf8QHzp",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enfdrkele"
+      ]
+    }
+  }
+}

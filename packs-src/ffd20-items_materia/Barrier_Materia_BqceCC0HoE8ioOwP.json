@@ -1,0 +1,45 @@
+{
+  "_id": "BqceCC0HoE8ioOwP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/gems/materia-blue.PNG",
+  "name": "Barrier Materia",
+  "system": {
+    "cl": 12,
+    "description": {
+      "value": "<p>Type support; Rarity rare<br />Price (Materia Level) 15,000 gil (L1); 25,000 gil (L2); 40,000 gil (L3)<br />Attachable Slot weapon or armor<br />Aura strong enhancing; Caster Level 12th<br />Activation &mdash;</p> <p>This materia provides the user the ability to bypass damage reduction with a weapon or gain a damage reduction. When attuned with the Use Magic Device skill, the user can cast greater Defensive spells.</p> <h5>ARMOR BONUSES</h5> <ul> <li>Level 1: This grants the user a damage reduction of 1/&mdash;.</li> <li>Level 2: This grants the user a damage reduction of 3/&mdash;.</li> <li>Level 3: This grants the user a damage reduction of 5/&mdash;.</li> </ul> <h5>WEAPON BONUSES</h5> <ul> <li>Level 1: This bypasses 2 points of damage reduction using this weapon.</li> <li>Level 2: This bypasses 5 points of damage reduction using this weapon.</li> <li>Level 3: This bypasses 10 points of damage reduction using this weapon.</li> </ul> <h5>SPELLS</h5> <ul> <li>Level 1: <a href=\"https://www.finalfantasyd20.com/magic/spells/b/barrier/\">Barrier</a></li> <li>Level 2: <a href=\"https://www.finalfantasyd20.com/magic/spells/r/reflect/\">Reflect</a></li> <li>Level 3: <a href=\"https://www.finalfantasyd20.com/magic/spells/s/stoneskin/\">Stoneskin</a></li> </ul>"
+    },
+    "equipmentSubtype": "ability",
+    "hp": {
+      "base": 10
+    },
+    "price": 7500,
+    "proficient": true,
+    "slot": "weaponarmor",
+    "sources": [
+      {
+        "date": "2025-03-13",
+        "pages": "https://www.finalfantasyd20.com/magical-items/materia/independent-materia/ability-boost-materia/",
+        "title": "FFd20 Website"
+      }
+    ],
+    "subType": "materia",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!BqceCC0HoE8ioOwP",
+  "flags": {
+    "ffd20-pf1": {
+      "materia": true,
+      "materiaType": "ability",
+      "materiaSlot": "weaponarmor"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "_id": "xQjmFvBHVgi6FIXD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Magic Weapon",
+  "system": {
+    "actions": [
+      {
+        "_id": "RlnQoUrDRxeS4KRv",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates (object)",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "weapon touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Magic weapon gives a weapon a +1 enhancement bonus on attack and damage rolls. An enhancement bonus does not stack with a masterwork weapon's +1 bonus on attack rolls. You can't cast this spell on a natural weapon, such as an unarmed strike.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/magic-weapon/\">Magic Weapon</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 1,
+        "Paladin": 1,
+        "Red Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!xQjmFvBHVgi6FIXD",
+  "flags": {}
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "6P0756pINWoRsHSW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/skills/yellow_17.jpg",
+  "name": "Heroism",
+  "system": {
+    "changes": [
+      {
+        "_id": "nueem2us",
+        "formula": "min(4,max(2,(2 * [[@item.level]])))",
+        "target": "attack",
+        "type": "morale"
+      },
+      {
+        "_id": "qmgiyv88",
+        "formula": "min(4,max(2,(2 * [[@item.level]])))",
+        "target": "allSavingThrows",
+        "type": "morale"
+      },
+      {
+        "_id": "zstphu4j",
+        "formula": "min(4,max(2,(2 * [[@item.level]])))",
+        "target": "skills",
+        "type": "morale"
+      }
+    ],
+    "description": {
+      "value": "<p>Buff Levels</p> <hr /> <p>1 - Heroism</p> <p>2 - Heroism, Greater</p> <hr /> <p>Heroism</p> <p>You gain a +2 <a href=\"https://www.d20pfsrd.com/basics-ability-scores/glossary#TOC-Morale-Bonus\">morale bonus</a> on attack rolls, saves, and skill checks.</p> <hr /> <p>Heroism, Greater</p> <p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/h/heroism/\">heroism</a>, except the creature gains a +4 <a href=\"https://www.d20pfsrd.com/basics-ability-scores/glossary#TOC-Morale-Bonus\">morale bonus</a> on attack rolls, saves, and skill checks, immunity to fear effects, and <a href=\"https://www.d20pfsrd.com/gamemastering/combat/#TOC-Temporary-Hit-Points\">temporary hit points</a> equal to your caster level (maximum 20).</p> <p>This spell imbues a single creature with great bravery and morale in battle. The target gains a +2 <a href=\"https://www.d20pfsrd.com/basics-ability-scores/glossary#TOC-Morale-Bonus\">morale bonus</a> on attack rolls, saves, and skill checks.</p>"
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!6P0756pINWoRsHSW",
+  "flags": {}
+}

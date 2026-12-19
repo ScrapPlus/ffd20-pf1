@@ -1,0 +1,53 @@
+{
+  "_id": "cJ5rQscqbTUa4gvu",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "d4z3WxTIKTrLhXN2",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/devotion.png",
+  "name": "Life Bond",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "E154sV8wuN2C0HZL",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Summoner"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"life-bond\">Life Bond (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 13th level, a summoner's life becomes linked to his avatar's. As long as the avatar has 1 or more hit points, the summoner is protected from harm. Damage in excess of that which would reduce the summoner to fewer than 0 hit points is instead transferred to the avatar. This damage is transferred 1 point at a time, meaning that as soon as the avatar is reduced to a number of negative hit points equal to its Constitution score, all excess damage remains with the summoner. Effects that cause death but not damage are unaffected by this ability. This ability does not affect spells like <em>Statue</em>, <em>Doom</em>, <em>Death</em> or other spells that do not cause actual damage.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-20",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Avatar"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!cJ5rQscqbTUa4gvu",
+  "flags": {}
+}

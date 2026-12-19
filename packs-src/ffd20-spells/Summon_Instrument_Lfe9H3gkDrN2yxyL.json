@@ -1,0 +1,47 @@
+{
+  "_id": "Lfe9H3gkDrN2yxyL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Summon Instrument",
+  "system": {
+    "actions": [
+      {
+        "_id": "mG4d2zXRR5XgjeH0",
+        "activation": {
+          "type": "standard"
+        },
+        "effect": "one summoned handheld musical instrument",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use"
+      }
+    ],
+    "description": {
+      "value": "<p>This song summons one handheld musical instrument of your choice. This instrument appears in your hands or at your feet (your choice). The instrument is typical for its type. Only one instrument appears per performing, and it will play only for you. You can't summon an instrument too large to be held in two hands. The summoned instrument disappears at the end of this song.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-instrument/\">Summon Instrument</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Lfe9H3gkDrN2yxyL",
+  "flags": {}
+}

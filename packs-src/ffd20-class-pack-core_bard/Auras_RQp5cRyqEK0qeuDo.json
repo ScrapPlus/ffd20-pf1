@@ -1,0 +1,30 @@
+{
+  "_id": "RQp5cRyqEK0qeuDo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Auras",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>The bard exerts an effect on allies in his vicinity. He can learn to produce different effects, or auras, over the course of his career. The bard may project one minor aura and (starting at 4th level) one major aura at a time. Projecting an aura is a swift action. The aura remains in effect until the bard uses a free action to dismiss it or activates another aura of the same kind (major or minor). A bard can have an aura active continually; thus, an aura can be in effect at the start of a combat encounter even before the bard takes his first turn. Activating an aura involves haranguing, ordering, directing, encouraging, cajoling, or calming allies. A bard sizes up the enemy, allies, and the terrain, then gives allies the direction that they can use to do their best. Unless otherwise noted, a bard's aura affects all allies within 15 feet (including himself) who can hear the bard, if an ally leaves the aura they immediately lose the effects.</p> <p>Auras are <a href=\"https://www.finalfantasyd20.com/magic/#language-dependent\">language-dependent</a> and <a href=\"https://www.finalfantasyd20.com/magic/#mind-affecting\">mind-affecting</a>, an ally must have an Intelligence score of 3 or higher and be able to understand the bard's language to gain the bonus. A bard's aura is dismissed if he is dazed, unconscious, stunned, paralyzed, or otherwise unable to be heard or understood by his allies.</p> <p> </p> <p>A bard begins play knowing one minor aura of his choice. As his bard level increases, he gains access to new auras, as indicated on Table 3-4: The Bard. All bonuses granted by a bard's auras are morale bonuses that do not stack with each other. The bards gain uses of his auras per day equal to 3 + his bard level, minor auras take 1 use whereas major auras take 2 uses.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!RQp5cRyqEK0qeuDo",
+  "flags": {}
+}

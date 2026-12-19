@@ -1,0 +1,67 @@
+{
+  "_id": "PmYg9m4VGzE18mfz",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Sect Powers: Bereft of the Moon (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "xJkIm5ztOJCi1Fzz",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "measureTemplate": {
+          "color": "#333771",
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/sect-powers/\">Sect Powers</a></p> <p>Bereft of the Moon (Su) </p> <p>At 20th level, while under the Nocturnal Sect, the astrologian can emit a 30-foot darkness aura for 1 minute. This acts like a darkness spell except it grants the astrologian and all allies total concealment and are able to see within the aura. Spells and spell-like abilities with the light descriptor are automatically dispelled if brought inside this aura. She may use this ability a number of times per day equal to her Wisdom modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Sect Power",
+      "Nocturnal"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!PmYg9m4VGzE18mfz",
+  "flags": {}
+}

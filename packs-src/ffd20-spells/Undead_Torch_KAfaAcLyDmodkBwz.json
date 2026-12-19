@@ -1,0 +1,76 @@
+{
+  "_id": "KAfaAcLyDmodkBwz",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Bwi8Z5hE1k3UOalu",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Undead Torch",
+  "system": {
+    "actions": [
+      {
+        "_id": "7M6y0sDNON3NK4p3",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6",
+              "types": [
+                "untyped",
+                "damage vs living"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds(1 round/level)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "[[@cl]] corporeal undead, no two of which are more than 30 ft. apart(1 undead/level)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You make a dark incantation. The undead bursts into blue flames that do not burn. The subject creature deals an extra 2d6 points of damage on melee attacks against living creatures. If an attacked creature has spell resistance, the resistance is checked the first time the undead subject attacks it. If your caster level check fails, the creature is unaffected by that casting of the undead torch. If the undead creature is destroyed, the undead torch continues to burn at the location of its destruction until the duration ends, and living creatures that pass through that area take 2d6 points of damage. If the undead creature assumes a nonphysical state (such as a vampire assuming gaseous form), the spell disperses harmlessly.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/u/undead-torch/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 4
+      }
+    },
+    "level": 4,
+    "school": "nec",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!KAfaAcLyDmodkBwz",
+  "flags": {
+    "ffd20-pf1": {
+      "srInfo": "harmless"
+    }
+  }
+}

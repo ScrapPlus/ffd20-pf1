@@ -1,0 +1,57 @@
+{
+  "_id": "cNKS3SQQGOnrO6f7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Auric Beauty",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "vVpw9trRDbRDi1vi",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1+(floor(([[@classes.bard.level]]-1) / 4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/02_General/limit_break.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "limitBreakAuricBeauty"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break causes the bard to enhance his auras beyond their normal power. For a duration of 1 round + 1 round per four bard levels after 1st, the bard's auras have their radius increases by 15 feet (this is also doubled with <a href=\"https://www.finalfantasyd20.com/feats/class-feats/improved-aura/\">Improved Aura</a>) as well as allow the bard to project an additional minor or major aura at the same time as his current active auras, this additional aura does not count against his daily uses. The bard can maintain an additional minor or major aura at a time at 10th level and then at 20th level. This limit break requires only a swift action.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!cNKS3SQQGOnrO6f7",
+  "flags": {}
+}

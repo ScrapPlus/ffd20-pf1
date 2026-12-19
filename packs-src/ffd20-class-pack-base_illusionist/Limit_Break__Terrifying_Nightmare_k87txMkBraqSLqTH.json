@@ -1,0 +1,82 @@
+{
+  "_id": "k87txMkBraqSLqTH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Terrifying Nightmare",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "nVkg2Rwk5HM2ztMT",
+        "actionType": "save",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(floor(((@classes.illusionist.level) +3)/4)*2)d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.illusionist.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "dc": "10+floor(@classes.illusionist.level/2)+@attributes.cha.mod",
+          "description": "Will save take half damage and are afflicted with the Shaken status instead of Frightened for the duration",
+          "type": "will"
+        },
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Illusionist"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break causes the illusionist's enemies to be plagued with phantom assailants, causing them to run in fear. Enemies within a 30-ft.-radius of the illusionist must make a Will save (DC 10 + half of the illusionist's level + his Charisma modifier) or take 2d6 points of non-elemental damage plus an additional 2d6 points of non-elemental damage per four illusionist levels after 1st and be afflicted with the Frightened status for a duration of 1 round + 1 round per four illusionist levels after 1st. </p><p>Those who make a successful Will save take half damage and are afflicted with the Shaken status for the duration of the limit break instead.</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!k87txMkBraqSLqTH",
+  "flags": {}
+}

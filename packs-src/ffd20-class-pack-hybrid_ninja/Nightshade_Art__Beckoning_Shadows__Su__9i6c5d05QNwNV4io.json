@@ -1,0 +1,199 @@
+{
+  "_id": "9i6c5d05QNwNV4io",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "kKZdAIjgwBgc1T7T",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/doton.png",
+  "name": "Nightshade Art: Beckoning Shadows (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "4LJKeQIbOn3Lgjjg",
+        "actionType": "save",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Shadow Shift 10 feet",
+        "range": {
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "10+@abilities.wis.mod+floor(@classes.ninja.level/2)",
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "a single creature within 50 feet"
+        },
+        "uses": {
+          "autoDeductChargesCost": "3"
+        }
+      },
+      {
+        "_id": "C53zmqD8Gg58HXaa",
+        "actionType": "save",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Shadow Shift 20 feet",
+        "range": {
+          "units": "ft",
+          "value": "20"
+        },
+        "save": {
+          "dc": "10+@abilities.wis.mod+floor(@classes.ninja.level/2)",
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "a single creature within 50 feet"
+        },
+        "uses": {
+          "autoDeductChargesCost": "6"
+        }
+      },
+      {
+        "_id": "jka7rgAoCmVYPFi6",
+        "actionType": "save",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Shadow Shift 30 feet",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "dc": "10+@abilities.wis.mod+floor(@classes.ninja.level/2)",
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "a single creature within 50 feet"
+        },
+        "uses": {
+          "autoDeductChargesCost": "9"
+        }
+      },
+      {
+        "_id": "XNNUCx8Wha5Ws7hb",
+        "actionType": "save",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Shadow Shift 40 feet",
+        "range": {
+          "units": "ft",
+          "value": "40"
+        },
+        "save": {
+          "dc": "10+@abilities.wis.mod+floor(@classes.ninja.level/2)",
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "a single creature within 50 feet"
+        },
+        "uses": {
+          "autoDeductChargesCost": "12"
+        }
+      },
+      {
+        "_id": "Q9QeKJbJPata0R1X",
+        "actionType": "save",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Shadow Shift 50 feet",
+        "range": {
+          "units": "ft",
+          "value": "50"
+        },
+        "save": {
+          "dc": "10+@abilities.wis.mod+floor(@classes.ninja.level/2)",
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "a single creature within 50 feet"
+        },
+        "uses": {
+          "autoDeductChargesCost": "15"
+        }
+      },
+      {
+        "_id": "4zJt8TPyMvfF7Lpf",
+        "actionType": "save",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "description": "<p>Make sure to adjust charges remaining based on how far traveled, this does NOT subtract any from the pool. 3 point per 10 feet.</p>",
+        "name": "Shadow Shift 60+ feet",
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "save": {
+          "dc": "10+@abilities.wis.mod+floor(@classes.ninja.level/2)",
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "a single creature within 50 feet"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja - Archetype"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link to Shadow Shift under charges</p>",
+      "value": "<h3 id=\"nightshade-art\">Nightshade Art</h3><p>As a nightshade gains experience, she learns a number of techniques and powers that enhance her combat skill. Starting at 3rd level, a nightshade gains one nightshade art. She gains an additional nightshade art for every three levels of ninja attained after 3rd level. A nightshade cannot select a particular art more than once. If a nightshade art calls for a saving throw, the DC is equal to 10 + half of the ninja’s level + her Wisdom modifier. A nightshade can choose from any of the following nightshade arts:</p><hr /><p><em>Beckoning Shadows (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\"><em>Su</em></a><em>): </em>The nightshade gains the ability to forcibly shadow shift another creature. As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, the nightshade can target a single creature within 50 feet and teleport it in any direction to another location within 30 feet she can see, following the same limitations as her shadow shift ability. The destination must be on solid ground, and the teleportation cannot end in a space that is by nature hazardous to the creature the nightshade is teleporting. A successful Will save by the target negates the effect. The distance the nightshade teleports a creature with beckoning shadows counts triple against her total daily distance she can teleport with her shadow shift ability. <strong>Prerequisite:</strong> Nightshade 15</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-17",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/archetypes/nightshade/"
+      }
+    ],
+    "subType": "misc",
+    "uses": {
+      "maxFormula": "3*@classes.ninja.level",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!9i6c5d05QNwNV4io",
+  "flags": {}
+}

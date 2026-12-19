@@ -1,0 +1,53 @@
+{
+  "_id": "igGzvygsW1BMueeR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Tugging Strands (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "ZZLzQeSiSrbIFmM9",
+        "activation": {
+          "type": "immediate"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 12th level, the astrologian can force a creature within line of sight to reroll any one roll that it has just made before the result of the roll is revealed, as an immediate action. The result of the reroll must be taken, even if it is worse than the original roll. She can use this ability once per day at 12th level, and one additional time per day for every four astrologian levels beyond 12th.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Rolls"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor((@classes.astrologian.level-8)/4)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!igGzvygsW1BMueeR",
+  "flags": {}
+}

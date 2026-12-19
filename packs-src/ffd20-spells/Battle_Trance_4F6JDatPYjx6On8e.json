@@ -1,0 +1,74 @@
+{
+  "_id": "4F6JDatPYjx6On8e",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Battle Trance",
+  "system": {
+    "actions": [
+      {
+        "_id": "umkqbCMI5cK7B30m",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6 + min(@cl, 10)",
+              "types": [
+                "temporary hit points"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] minutes (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You are transformed into a single-minded force of destruction. You gain the ferocity monster special ability, a number of temporary hit points equal to 1d6 + your caster level (maximum +10), and a +4 morale bonus on saving throws against mind-affecting effects. You cannot use the withdraw action or willingly move away from a creature that has attacked you.</p> <p> </p> <p>When you use this spell, you immediately take 4 points of Intelligence damage. You must make a DC 20 concentration check to cast spells, and all other concentration checks to cast spells have a -5 penalty.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/battle-trance/\">Battle Trance</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!4F6JDatPYjx6On8e",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "drk"
+      ]
+    }
+  }
+}

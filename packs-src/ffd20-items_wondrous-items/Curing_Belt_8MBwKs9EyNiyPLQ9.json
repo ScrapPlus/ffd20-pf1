@@ -1,0 +1,88 @@
+{
+  "_id": "8MBwKs9EyNiyPLQ9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/waist/belt-thick-bossed.webp",
+  "name": "Curing Belt",
+  "system": {
+    "actions": [
+      {
+        "_id": "5pBf61rI2RS4j60F",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6+3",
+              "types": [
+                "healing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/equipment/waist/belt-thick-bossed.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "dc": "11",
+          "description": "will half",
+          "type": "will"
+        },
+        "tag": "glassBelt",
+        "target": {
+          "value": "single target"
+        }
+      }
+    ],
+    "description": {
+      "unidentified": "<p>This white-lined brown belt has 3 symbols studded onto the front, symbolising Althena, Alexander, and Phoenix.</p>",
+      "value": "<p>Price 900 gil; Slot Belt; CL 3rd; Weight 1 lbs; Aura faint healing</p> <h5>DESCRIPTION</h5> <p>This white-lined brown belt has 3 symbols studded onto the front, symbolising Althena, Alexander, and Phoenix.</p> <h5>EFFECTS</h5> <p>3 times per day, the belt allows the wearer to cast Cure of CL3, affecting a single target within 30ft to heal them for 1d6+3, or dealing damage to undead, Will (DC 11) for half.</p> <h5>CONSTRUCTION REQUIREMENTS</h5> <p>Cost 450 gil; Feats <a href=\"https://www.d20pfsrd.com/feats/item-creation-feats/craft-wondrous-item-item-creation/\">Craft Wondrous Item</a>; Spells <a href=\"https://www.finalfantasyd20.com/magic/spells/c/cure/\">Cure</a></p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 900,
+    "proficient": true,
+    "slot": "belt",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "a brown belt"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 3
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!8MBwKs9EyNiyPLQ9",
+  "flags": {}
+}

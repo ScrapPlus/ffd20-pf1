@@ -1,0 +1,45 @@
+{
+  "_id": "qzGB079d0fmcnYd0",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "KETWsLMYQKam5tqP",
+  "img": "icons/svg/book.svg",
+  "name": "Monk Talents: HP Boost",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "Kkz3ozXz",
+        "formula": "@classes.monk.level",
+        "target": "mhp",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<h3>Monk Talents (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a> or <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>As the monk gains experience, he learns a number of talents that aid him and confound his foes. Starting at 2nd level, the monk gains one monk talent. He gains an additional monk talent for every 2 levels of monk attained after 2nd level. Unless specified otherwise, the monk cannot select an individual talent more than once.</p><ul><li>A complete list of monk talents can be found here: <a href=\"http://finalfantasyd20.com/classes/core-classes/monk/monk-talents/\">Monk Talents</a></li></ul><hr /><p>HP Boost (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</p><p>Monk 2 (1st rank),<br />Monk 6 (2nd rank),<br />Monk 10 (3rd rank)</p><p>Gain an additional amount of maximum hit points equal to your monk level. This talent may be taken up to three times; the 1st rank being accessible at 2nd level or higher, the 2nd rank at 6th level or higher, and the 3rd rank at 10th level or higher. These effects stack with eachother.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/monk-talents/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Talents"
+    ]
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!qzGB079d0fmcnYd0",
+  "flags": {}
+}

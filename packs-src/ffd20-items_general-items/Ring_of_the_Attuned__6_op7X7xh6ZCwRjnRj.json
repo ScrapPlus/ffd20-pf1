@@ -1,0 +1,45 @@
+{
+  "_id": "op7X7xh6ZCwRjnRj",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/neck/choker-chain-thick-silver.webp",
+  "name": "Ring of the Attuned +6",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "39n57asu",
+        "formula": "6",
+        "target": "str",
+        "type": "enh"
+      }
+    ],
+    "cl": 10,
+    "description": {
+      "value": "<p>Price 7,000 gil (+2), 28,000 gil (+4), 63,000 gil (+6); Slot ring; CL 10th; Weight &mdash;; Aura moderate enhancing</p> <p> </p> <p>DESCRIPTION</p> <p>A ring of woven metal, intricately designed to be either a linking chain or interlocking 8s. Extremely light and warm to the touch, this ring allows its wearer to expand a facet of their being.</p> <p> </p> <p>EFFECTS</p> <p>Every morning, and/or on first wearing, the wearer can choose a single ability score to gain an enhancement bonus of +2, +4 or +6. This bonus counts as permanent if the wearer keeps the same choice for a full day, though if it is ever changed they become temporary again if chosen. If the ring is ever removed the bonus is lost, becoming temporary again on retrieval until they wear it for another full day.</p> <p> </p> <p>CONSTRUCTION REQUIREMENTS</p> <p>Cost 3,500 gil (+2), 14,000 gil (+4), 31,500 gil (+6); Feats Forge Ring; Spells Dwarf's Endurance, Lesser, Elvaan's Splendor, Lesser, Galka's Strength, Lesser, Mithra's Grace, Lesser, Moogle's Wisdom, Lesser, Tarutaru's Cunning, Lesser;</p> <p> </p> <h2>Note</h2> <p>Please go into the changes tab and correct the ring to the ability you are boosting. Do not change anything else about it.</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 7000,
+    "proficient": true,
+    "slot": "ring",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Platinum Rings"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!op7X7xh6ZCwRjnRj",
+  "flags": {}
+}

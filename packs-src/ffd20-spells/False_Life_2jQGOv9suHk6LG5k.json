@@ -1,0 +1,63 @@
+{
+  "_id": "2jQGOv9suHk6LG5k",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "False Life",
+  "system": {
+    "actions": [
+      {
+        "_id": "yOn05Lr7DblLYJyg",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] hours or until discharged; see text"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You harness the power of unlife to grant yourself a limited ability to avoid death. While this spell is in effect, you gain temporary hit points equal to 1d10 + 1 per caster level (maximum +10).</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/false-life\">False Life</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 2
+      }
+    },
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!2jQGOv9suHk6LG5k",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "drk"
+      ]
+    }
+  }
+}

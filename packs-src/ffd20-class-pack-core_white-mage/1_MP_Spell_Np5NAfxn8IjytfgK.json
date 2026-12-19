@@ -1,0 +1,61 @@
+{
+  "_id": "Np5NAfxn8IjytfgK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "v98zhxJunCbPnEPi",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "1 MP Spell",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "lQMpJGwdFvzqoIdj",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "personal"
+        },
+        "tag": "1MpSpell"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 18th level, three times per day, as a free action, a white mage can reduce the cost of his next spell to 1 MP. The use of this ability cannot be used with metamagic feats.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 3
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Np5NAfxn8IjytfgK",
+  "flags": {}
+}

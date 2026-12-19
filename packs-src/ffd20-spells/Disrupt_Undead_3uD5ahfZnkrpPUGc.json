@@ -1,0 +1,69 @@
+{
+  "_id": "3uD5ahfZnkrpPUGc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Disrupt Undead",
+  "system": {
+    "actions": [
+      {
+        "_id": "gouaEvlGyZWM3q8X",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "effect": "ray",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "one undead creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You direct a ray of positive energy. You must make a ranged touch attack to hit, and if the ray hits an undead creature, it deals 1d6 points of damage to it.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/disrupt-undead/\">Disrupt Undead</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 0
+      }
+    },
+    "level": 0,
+    "school": "nec",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!3uD5ahfZnkrpPUGc",
+  "flags": {}
+}

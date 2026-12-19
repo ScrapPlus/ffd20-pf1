@@ -1,0 +1,33 @@
+{
+  "_id": "LGfeg425BCqKptAQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Fleet",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>While performing a battle dance, a dancer gains a +10 enhancement bonus to her land speed. This bonus increases by 5 feet for every four dancer levels gained after 1st level, to a maximum of +30 feet at 17th level.</p> <p> </p> <p>This gains a total of [[min(floor((@classes.dancer.level+3)/4) * 5 + 5, 30)]] feet while performing a battle dance.</p> <p> </p> <p>@Compendium[ffd20-pf1.ffd20-class-pack-hybrid_dancer.TpD5yMJsaOjOqzQ0]{Dancer: Fleet}</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Movement"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!LGfeg425BCqKptAQ",
+  "flags": {}
+}

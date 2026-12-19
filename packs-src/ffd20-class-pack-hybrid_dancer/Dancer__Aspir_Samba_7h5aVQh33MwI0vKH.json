@@ -1,0 +1,30 @@
+{
+  "_id": "7h5aVQh33MwI0vKH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/upgrade.svg",
+  "name": "Dancer: Aspir Samba",
+  "system": {
+    "contextNotes": [
+      {
+        "target": "melee",
+        "text": "Heals for [[@item.level d4]] points of MP, or heals that amount in HP if they do not have an MP pool."
+      },
+      {
+        "target": "melee",
+        "text": "Deals [[@item.level d4]] damage to the target's MP pool (if they have one)."
+      }
+    ],
+    "description": {
+      "value": "<p>Granted by Aspir Samba</p>\n<p>Level 1: 1d4 MP</p>\n<p>Level 2: 2d4 MP</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!7h5aVQh33MwI0vKH",
+  "flags": {}
+}

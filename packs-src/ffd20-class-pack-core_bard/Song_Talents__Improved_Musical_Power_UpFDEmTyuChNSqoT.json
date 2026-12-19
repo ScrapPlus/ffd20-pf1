@@ -1,0 +1,52 @@
+{
+  "_id": "UpFDEmTyuChNSqoT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Song Talents: Improved Musical Power",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "swi6Zb1xISRgYcgl",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "improvedMusicalPower"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisites:</strong> Bard 6, Musical Power class feature<br />The bard is able to produce an additional musical power attack at a -5 penalty as part of a full-attack.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Song Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!UpFDEmTyuChNSqoT",
+  "flags": {}
+}

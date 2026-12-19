@@ -1,0 +1,74 @@
+{
+  "_id": "HzSTavuElKp8eFj8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Gale",
+  "system": {
+    "actions": [
+      {
+        "_id": "oACswokvrLNpMDvR",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "15-ft.-wide, 30-ft.-line",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d8",
+              "types": [
+                "wind"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "ray"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You bring forth a wave of air that slices all in its wake dealing 1d8 wind damage per ninja level (maximum of 15d8) to all in a 15-ft.-wide, 30-ft.-line. A Reflex save reduces this damage by half.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/gale/\">Gale</a></p>"
+    },
+    "descriptors": [
+      "wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Ninja": 5
+      }
+    },
+    "level": 5,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!HzSTavuElKp8eFj8",
+  "flags": {}
+}

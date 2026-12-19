@@ -1,0 +1,79 @@
+{
+  "_id": "EUCtxoa3vl3e1nmi",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Aero",
+  "system": {
+    "actions": [
+      {
+        "_id": "EwkG4Fw4Du6ZdUbj",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rwak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6 + @ablMod + min(5, @cl)",
+              "types": [
+                "wind"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; 1d4 rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Reflex partial (object — see text)"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You direct a blast of wind at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of wind damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +5) and inflicts the Squalled status effect for 1d4 rounds. A successful Reflex save prevents the status effect from taking effect.</p> <p> </p> <p>Squalled: Wind surrounds the character's body, making it difficult to concentrate and to make ranged weapon attack rolls. Characters that are inflicted with this status effect suffer a -2 penalty to Concentration checks and -1 penalty to ranged weapon attack rolls.</p>"
+    },
+    "descriptors": [
+      "Wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 1,
+        "Red Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/aero/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!EUCtxoa3vl3e1nmi",
+  "flags": {}
+}

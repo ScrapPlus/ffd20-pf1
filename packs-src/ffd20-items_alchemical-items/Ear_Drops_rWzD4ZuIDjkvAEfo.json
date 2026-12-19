@@ -1,0 +1,77 @@
+{
+  "_id": "rWzD4ZuIDjkvAEfo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/potions/minor-empty.jpg",
+  "name": "Ear Drops",
+  "system": {
+    "actions": [
+      {
+        "_id": "DrWnaiMljdXDHEjS",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/items/potions/minor-empty.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Cures Deafened status"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "earDrops",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 5,
+    "description": {
+      "value": "<p>Cures Deafened status.</p>\n<p>usage: contact</p>\n<p>Aure: faint healing</p>\n<p>CL: 5th</p>\n<p>Spell Needed: Dispel</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 700,
+    "subType": "alchContact",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!rWzD4ZuIDjkvAEfo",
+  "flags": {}
+}

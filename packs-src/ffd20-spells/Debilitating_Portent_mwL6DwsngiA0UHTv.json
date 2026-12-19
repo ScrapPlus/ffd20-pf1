@@ -1,0 +1,61 @@
+{
+  "_id": "mwL6DwsngiA0UHTv",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Debilitating Portent",
+  "system": {
+    "actions": [
+      {
+        "_id": "rDgzH251JwSDenJm",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 * @cl]] rounds, see text"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target is surrounded by a glowing green aura of ill fate. Each time the spell's subject makes an attack or casts a spell, it must succeed at a Will saving throw with a DC = 10 + 1/2 caster level + Wisdom modifier. If it fails the saving throw, it deals half damage with the attack or spell. You can dismiss this spell as an immediate action when the target confirms a critical hit; doing so negates the critical hit. The attack that you negated still hits, but only deals half damage.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/debilitating-portent/\">Debilitating Portent</a></p>"
+    },
+    "descriptors": [
+      "mindAffecting"
+    ],
+    "learnedAt": {
+      "class": {
+        "Astrologian": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "charm"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!mwL6DwsngiA0UHTv",
+  "flags": {}
+}

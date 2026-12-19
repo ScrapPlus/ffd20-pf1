@@ -1,0 +1,48 @@
+{
+  "_id": "5ulHcXQxbSpJDJRi",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Doll-Creation (Su) part 1",
+  "system": {
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "IjdSNUwl",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      },
+      {
+        "_id": "GsOgqQcS",
+        "formula": "floor((@classes.necromancer.level+1)/2)",
+        "target": "skill.crf",
+        "type": "untyped"
+      },
+      {
+        "_id": "i926O9bC",
+        "formula": "floor((@classes.necromancer.level+1)/2)",
+        "target": "skill.crf",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<h3><strong>Doll-Creation (Su)</strong></h3><p>At 1st level, the dollmaker gains <a href=\"https://www.d20pfsrd.com/feats/item-creation-feats/craft-poppet-item-creation/\">Craft Poppet </a>as a bonus feat and may modify Animated Dolls with augmentations. In addition, the dollmaker gains a +1 competence bonus to Craft (Carpentry) and Craft (Sculpting) checks, plus an additional +1 bonus per two necromancer levels after 1st.</p><p>This ability replaces spell proficiency and secrets of the dead.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/archetypes/dollmaker/#doll-creation\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p><hr><p>Make sure to add the correct feat as this just adds a bonus feat.</p><p>Make sure both skill bonuses under changes have been moved to the correct skill</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!5ulHcXQxbSpJDJRi",
+  "flags": {}
+}

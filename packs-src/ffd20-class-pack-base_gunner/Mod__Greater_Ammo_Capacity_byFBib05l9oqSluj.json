@@ -1,0 +1,32 @@
+{
+  "_id": "byFBib05l9oqSluj",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mod: Greater Ammo Capacity",
+  "system": {
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Cost:</strong> 1,500 gil</p>\n<p>The reconfigured weapon can hold 50% more ammunition than normal.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunsmith Modification"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!byFBib05l9oqSluj",
+  "flags": {}
+}

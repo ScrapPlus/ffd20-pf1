@@ -1,0 +1,30 @@
+{
+  "_id": "8wv5kXkqekzels2f",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Greater Rage",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>At 11th level, a berserker in a rage gains the benefit of his greater rage form. While raging, a berserker's bonus on melee attack rolls, melee damage rolls, thrown weapon damage rolls, and Will saves while raging increases to +3. While raging, he is immune to fear effects. In addition, the amount of temporary hit points gained when entering a rage increases to 3 per Hit Die.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!8wv5kXkqekzels2f",
+  "flags": {}
+}

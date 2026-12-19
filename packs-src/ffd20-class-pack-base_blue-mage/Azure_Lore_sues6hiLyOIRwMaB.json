@@ -1,0 +1,50 @@
+{
+  "_id": "sues6hiLyOIRwMaB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Azure Lore",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "1n2bzoJFuwa0747U",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 17th level, three times per day, as a swift action, a blue mage may apply any single metamagic feat that she knows to a 6th-level blue magic spell or lower that she is about to cast. This does not alter the level of the spell or the MP cost.</p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#armored-mage\">Link to Armored Mage on FFd20</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!sues6hiLyOIRwMaB",
+  "flags": {}
+}

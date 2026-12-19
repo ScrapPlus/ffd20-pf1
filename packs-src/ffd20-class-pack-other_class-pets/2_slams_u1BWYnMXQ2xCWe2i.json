@@ -1,0 +1,68 @@
+{
+  "_id": "u1BWYnMXQ2xCWe2i",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "2 slams",
+  "system": {
+    "actions": [
+      {
+        "_id": "k4Ab5cU8ZR65xwmr",
+        "ability": {
+          "attack": "str"
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "attackName": "Left Arm",
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 6, @size)",
+              "types": [
+                "bludgeoning"
+              ]
+            }
+          ]
+        },
+        "extraAttacks": {
+          "manual": [
+            {
+              "formula": "0",
+              "name": "Right Arm"
+            }
+          ],
+          "type": "custom"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "melee",
+          "units": "melee"
+        }
+      }
+    ],
+    "proficient": true,
+    "subType": "natural",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "attack",
+  "effects": [],
+  "_key": "!items!u1BWYnMXQ2xCWe2i",
+  "flags": {}
+}

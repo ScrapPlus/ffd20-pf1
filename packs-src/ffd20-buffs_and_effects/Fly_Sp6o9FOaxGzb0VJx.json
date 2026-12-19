@@ -1,0 +1,31 @@
+{
+  "_id": "Sp6o9FOaxGzb0VJx",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Fly",
+  "system": {
+    "changes": [
+      {
+        "_id": "puwe30kw",
+        "formula": "20",
+        "operator": "set",
+        "target": "flySpeed",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>Subject gains a flying speed of 20 feet.</p>"
+    },
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!Sp6o9FOaxGzb0VJx",
+  "flags": {}
+}

@@ -1,0 +1,31 @@
+{
+  "_id": "8WBPpyt82Eg8YP06",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Deshell.png",
+  "name": "Deshell",
+  "system": {
+    "changes": [
+      {
+        "_id": "7bc2sqqz",
+        "formula": "-(min(10,max(2,(2 * [[@item.level]]))))",
+        "target": "allSavingThrows",
+        "type": "resist"
+      }
+    ],
+    "description": {
+      "value": "<p>This status effect inflicts the character with a penalty to armor class, depending on the spell used. Does not stack with other deprotect spells.</p><p>Set level to level of the spell used (1-5)</p><p>-2/4/6/8/10 resistance bonus to saving throws versus spells, spell-like abilities, and supernatural abilities.</p>"
+    },
+    "level": null,
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!8WBPpyt82Eg8YP06",
+  "flags": {}
+}

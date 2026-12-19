@@ -1,0 +1,32 @@
+{
+  "_id": "STOiFdwvp35BZwZW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/treasure/trinket-plane-gold.webp",
+  "name": "Airship Operation",
+  "system": {
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "When operating an airship, you gain a +1 dodge bonus to your airship's AC per 5 ranks of your Pilot skill."
+      }
+    ],
+    "description": {
+      "value": "<p>You are proficient at operating airships of any type.</p> <h5>BENEFIT</h5> <p>You gain Pilot and Navigate as class skills you obtained this feat. When operating an airship, you gain a +1 dodge bonus to your airship's AC per 5 ranks of your Pilot skill.</p> <p>Normal: Without this feat, you do not gain the dodge bonus to your airship's AC.</p>"
+    },
+    "tags": [
+      "Skill"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!STOiFdwvp35BZwZW",
+  "flags": {}
+}

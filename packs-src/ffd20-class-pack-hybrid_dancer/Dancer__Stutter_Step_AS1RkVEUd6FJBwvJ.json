@@ -1,0 +1,28 @@
+{
+  "_id": "AS1RkVEUd6FJBwvJ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/downgrade.svg",
+  "name": "Dancer: Stutter Step",
+  "system": {
+    "changes": [
+      {
+        "_id": "up9rxor3",
+        "formula": "@item.level * -2",
+        "target": "spellResist",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>Elemental Resist Down.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!AS1RkVEUd6FJBwvJ",
+  "flags": {}
+}

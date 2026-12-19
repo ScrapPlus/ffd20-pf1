@@ -1,0 +1,58 @@
+{
+  "_id": "8LNKArcG5TQ4ig9P",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gun Arm Techniques: Danger Zone",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "XhEJTO2yRNfkf8Pw",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "gunArmTechniquesDangerZone"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>As a standard action, the gunbreaker fires infused ammo to bring forth a burning blade from his gun arm and swings it down in front of him in a 5-ft.-wide, 60-ft.-line, dealing 1d10 points of fire damage for every two gunbreaker levels he possesses. A successful Reflex save (DC 10 + half of the gunbreaker's level + his Wisdom modifier) reduces this damage by half.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gun Arm Techniques"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!8LNKArcG5TQ4ig9P",
+  "flags": {}
+}

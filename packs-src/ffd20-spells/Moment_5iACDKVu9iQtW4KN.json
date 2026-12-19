@@ -1,0 +1,57 @@
+{
+  "_id": "5iACDKVu9iQtW4KN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Moment",
+  "system": {
+    "actions": [
+      {
+        "_id": "VrpgSbCVUbAaCTGv",
+        "activation": {
+          "type": "immediate",
+          "unchained": {
+            "type": "reaction"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "self"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell grants the caster a brief moment of time in which to catch his breath and take measure of his situation. When the Time Mage uses this cantrip during a surprise round they are acting in they may use a full-round action or a standard and move action as if they had a full turn.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/moment/\">Moment</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!5iACDKVu9iQtW4KN",
+  "flags": {}
+}

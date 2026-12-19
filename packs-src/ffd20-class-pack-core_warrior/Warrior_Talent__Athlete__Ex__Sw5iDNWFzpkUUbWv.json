@@ -1,0 +1,35 @@
+{
+  "_id": "Sw5iDNWFzpkUUbWv",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Talent: Athlete (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "changes": [
+      {
+        "_id": "Ln6MScTj",
+        "formula": "floor((@classes.warrior.level)/2)",
+        "target": "skill.acr",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/warrior-talents/\">Warrior Talents on FFd20</a> This version updated on 09/23/2023</p><hr><h2>Athlete (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h2><h3>—</h3><p>A warrior adds half his warrior levels as a bonus to all Acrobatic skill checks. A warrior is considered always taking 10 on any Acrobatic skill checks. The warrior can also take 20 in half the time.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Warrior Talent"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Sw5iDNWFzpkUUbWv",
+  "flags": {}
+}

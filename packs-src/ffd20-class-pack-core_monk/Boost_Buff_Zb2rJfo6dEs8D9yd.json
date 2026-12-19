@@ -1,0 +1,46 @@
+{
+  "_id": "Zb2rJfo6dEs8D9yd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "pZ2YNrB5douNsuiv",
+  "img": "icons/svg/ice-aura.svg",
+  "name": "Boost Buff",
+  "system": {
+    "changes": [
+      {
+        "_id": "CdVEFb5g",
+        "formula": "floor(@classes.monk.level/3)*3",
+        "target": "mdamage",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<h3>Boost (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 3rd level, the monk learns to harness the power of his strikes for a short duration. As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a>, he can increase the damage of his melee attacks by 3 for 3 rounds. This damage increases by an additional point every three levels after 3rd.</p><p>The monk can use this ability a number of times per day equal to 3 + his Constitution modifier.</p>"
+    },
+    "duration": {
+      "end": "turnEnd",
+      "units": "round",
+      "value": "3"
+    },
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/#boost"
+      }
+    ],
+    "subType": "feat",
+    "uses": {
+      "maxFormula": "3+@abilities.con.mod",
+      "per": "day",
+      "value": 3
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!Zb2rJfo6dEs8D9yd",
+  "flags": {}
+}

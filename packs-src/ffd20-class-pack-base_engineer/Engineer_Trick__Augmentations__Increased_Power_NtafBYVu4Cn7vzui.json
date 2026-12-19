@@ -1,0 +1,33 @@
+{
+  "_id": "NtafBYVu4Cn7vzui",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Augmentations: Increased Power",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>The engineer outfits the core inside the Automaton to output more power on command, sending the engineer's Automaton beyond operational limits. As a swift action, the engineer commands the core augmentation to activate, granting the Automaton a +6 bonus on Strength and a +10 ft bonus to movement speed. This bonus lasts for a number of rounds equal to the Automaton's hit dice per day. These rounds need not be consecutive.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!NtafBYVu4Cn7vzui",
+  "flags": {}
+}

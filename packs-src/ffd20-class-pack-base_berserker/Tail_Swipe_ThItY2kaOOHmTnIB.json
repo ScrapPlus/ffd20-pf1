@@ -1,0 +1,63 @@
+{
+  "_id": "ThItY2kaOOHmTnIB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/skills/gray_10.jpg",
+  "name": "Tail Swipe",
+  "system": {
+    "actions": [
+      {
+        "_id": "dBMgzctT5TUy7vqZ",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "aoo"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d8",
+              "types": [
+                "bludgeoning"
+              ]
+            }
+          ]
+        },
+        "img": "systems/pf1/icons/skills/gray_10.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 8th level, the dragoner expresses his wrath through sweeps of a wicked tail. He can grow a scaly tail. This tail can be used only to make attacks of opportunity, but it allows him to make one additional attack of opportunity each round. This tail attack deals an amount of bludgeoning damage equal to 1d8 (1d6 if he is Small, 2d6 if he is Large, or 3d6 if he is Huge) + his Strength modifier. At 10th level, he can attempt a free trip combat maneuver check against any creature damaged by his tail attack. This does not provoke an attack of opportunity.</p> <p>This ability replaces bloodlust.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ThItY2kaOOHmTnIB",
+  "flags": {}
+}

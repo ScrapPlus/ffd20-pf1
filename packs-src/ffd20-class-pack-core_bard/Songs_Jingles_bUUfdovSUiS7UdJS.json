@@ -1,0 +1,29 @@
+{
+  "_id": "bUUfdovSUiS7UdJS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Songs/Jingles",
+  "system": {
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>A bard performs songs from his songbook, in which are drawn from the <a href=\"https://www.finalfantasyd20.com/magic/spells-by-class/bard/\">bard song list</a>. Unlike mages, bards keep a written account of his songs in his songbook. A bard begins play with 3 1st level bard songs of his choice. The bard also selects a number of additional 1st-level songs equal to his Charisma modifier to add to his songbook. Each time a character attains a new bard level, he gains two songs of his choice to add to his songbook. The two free songs must be of song levels he can perform. But like mages, the bard can also purchase songs for his songbook.</p> <p>To learn or perform a song, a bard must have a Charisma score equal to at least 10 + the song level (Cha 11 for 1st-<wbr />level songs, Cha 12 for 2nd-<wbr />level songs, and so forth). The Difficulty Class for a saving throw against a bard's song is 10 + the song's level + the bard's Charisma modifier. In addition, a bard gains additional MP for having a high attribute (Charisma&mdash;see <strong>Table: Bonus MP per Day (by Spell Level)</strong> on the <a href=\"https://www.finalfantasyd20.com/system-rules/mp-system/\">MP System page</a>).</p> <p> </p> <p>Performing a song also requires the bard to make a Perform skill check of DC 10 + twice the song's level in addition to spending MP. Failure in making the skill check still expends the MP cost of the song. Performing a song provokes an attack of opportunity and require concentration checks as if they were spells. All songs have a duration of one round + the bard's Charisma modifier and are dismissible with a standard action that does not provoke attacks of opportunity. The bard may do other things while the song duration is in effect, including other songs to a maximum allowed by their Additional Song ability and only 1 song per round. Most songs have a radius of 30 feet, centered on the bard, unless otherwise stated.</p> <p> </p> <p>Bards learn a number of jingles, or 0-<wbr />level songs. These songs do not require the Perform skill like any other song, nor do they take up a song slot, but they do not consume MP and may be used again. Bards begin with 2 jingles and gain an additional jingle every four levels after 1st level.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!bUUfdovSUiS7UdJS",
+  "flags": {}
+}

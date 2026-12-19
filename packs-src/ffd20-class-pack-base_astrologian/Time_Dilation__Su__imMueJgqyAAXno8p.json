@@ -1,0 +1,53 @@
+{
+  "_id": "imMueJgqyAAXno8p",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/time_dilation.png",
+  "name": "Time Dilation (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "hOO4LyHm57EjEdlT",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/time_dilation.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 16th level, the astrologian pulses out a time dilation, enabling her to rewrite time a little bit. The astrologian and her allies within a 30-<wbr />ft.-<wbr />radius that have any daily abilities regains one use. This ability may be only used once a day and is not affected by itself.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "1",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!imMueJgqyAAXno8p",
+  "flags": {}
+}

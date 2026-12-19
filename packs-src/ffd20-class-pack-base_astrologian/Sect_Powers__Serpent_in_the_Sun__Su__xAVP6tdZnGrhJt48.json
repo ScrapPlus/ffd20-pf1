@@ -1,0 +1,53 @@
+{
+  "_id": "xAVP6tdZnGrhJt48",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Sect Powers: Serpent in the Sun (Su)",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "allSavingThrows",
+        "text": "11th level: +2 vs disease, does not need to eat while in the sun."
+      },
+      {
+        "target": "allSavingThrows",
+        "text": "14th level: Immune to non-magical diseases.  No longer requires water while in the sun."
+      },
+      {
+        "target": "allSavingThrows",
+        "text": "17th level: Immune to magical diseases.  +2 to poisons while in the sun."
+      },
+      {
+        "target": "allSavingThrows",
+        "text": "20th level: immune to poisons and fatigue while in the sun."
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/sect-powers/\">Sect Powers</a></p> <p>Serpent in the Sun (Su)</p> <p>At 11th level, while under the Diurnal Sect, the astrologian no longer needs to eat to survive and she gains +2 bonus on saves against disease. In addition, at 14th level, she becomes immune to non-magical diseases and no longer need to drink water to survive. At 17th level, she becomes immune to magical diseases, gains a +2 bonus on saving throws against poisons, and only needs to sleep half as long to rest or recover from fatigue or exhaustion. At 20th level, she becomes immune to poison and fatigue. This ability only functions while the sun in shining.</p> <p> </p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Sect Power",
+      "Diurnal",
+      "Survival"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!xAVP6tdZnGrhJt48",
+  "flags": {}
+}

@@ -1,0 +1,59 @@
+{
+  "_id": "1jgqVEW3ByyC6n00",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Carbuncle Bite",
+  "system": {
+    "actions": [
+      {
+        "_id": "VsoQueZMXzd77dQ0",
+        "ability": {
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d3",
+              "types": [
+                "piercing"
+              ]
+            }
+          ]
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "melee",
+          "units": "melee"
+        }
+      }
+    ],
+    "proficient": true,
+    "subType": "natural",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "attack",
+  "effects": [],
+  "_key": "!items!1jgqVEW3ByyC6n00",
+  "flags": {}
+}

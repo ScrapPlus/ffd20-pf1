@@ -1,0 +1,53 @@
+{
+  "_id": "0mg0KsSHEk5L7dJC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/darkside.png",
+  "name": "Darkside",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "2crGltUdbsbyLEQ0",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/darkside.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>The dark knight conjures up the darkness from the abyss to fuel his power covering him with red malice.</p><p>At 1st level, he adds +3 points of damage to all melee attacks, increasing by an additional +1 for every 2 dark knight levels thereafter. Additionally, the dark knight gains a +1 bonus to attack rolls at 1st level, gaining an additional +1 for every 4 dark knight levels thereafter. He also gains spell resistance equal to 10 + his dark knight level. However, while activating Darkside, he sacrifices hit points (actual hit points, not temporary hit points he may have) equal to his dark knight level, as well as the beginning of each turn he remains in Darkside.</p><p>While succumbing to Darkside, the dark knight is immune to all healing effects other than from his own abilities or spells. Meaning only abyssal arts, spells, and class features may restore his hit points while in Darkside, as well as any other character abilities from other classes.</p><p>He may activate Darkside as a swift action. Darkside lasts until ended, or the dark knight is at -1 or less. This may be ended as a move action.</p><p>Damage Buff: [[2+floor(((@classes.darkKnight.level)+1)/2)]]</p><p>Attack Buff:[[1 + (floor(((@classes.darkKnight.level) -1) / 4))]]</p><p>Spell Resistance: [[10+@classes.darkKnight.level]]</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_dark-knight.RrDK6m3N7PhIB9I3]{Darkside}</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!0mg0KsSHEk5L7dJC",
+  "flags": {}
+}

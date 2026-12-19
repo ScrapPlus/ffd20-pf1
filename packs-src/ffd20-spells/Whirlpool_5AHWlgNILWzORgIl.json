@@ -1,0 +1,67 @@
+{
+  "_id": "5AHWlgNILWzORgIl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NUfIn4LDYA5Nya0d",
+  "img": "icons/svg/blood.svg",
+  "name": "Whirlpool",
+  "system": {
+    "actions": [
+      {
+        "_id": "RuxpZDWLuatSxrng",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "15-ft.-radius spread",
+        "damage": {
+          "parts": [
+            {
+              "formula": "10d6",
+              "types": [
+                "water"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous/[[1d6]] rounds"
+        },
+        "img": "icons/svg/blood.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "50"
+        },
+        "save": {
+          "description": "Will half; see text",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates Leviathan's ability to awaken a pool of water that roots his target in place. Any creatures within 15 feet-radius of the target take 10d6 points of water damage and are inflicted with Immobilize status effect for 1d6 rounds. All creatures within the area of effect must make a Will save to half the damage and negate the status effect.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "descriptors": [
+      "water"
+    ],
+    "learnedAt": null,
+    "level": 6,
+    "school": "multi"
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!5AHWlgNILWzORgIl",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

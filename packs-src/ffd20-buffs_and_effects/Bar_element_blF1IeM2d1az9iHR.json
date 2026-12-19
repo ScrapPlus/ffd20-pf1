@@ -1,0 +1,29 @@
+{
+  "_id": "blF1IeM2d1az9iHR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Bar-element",
+  "system": {
+    "contextNotes": [
+      {
+        "target": "allSavingThrows",
+        "text": "+[[min(6,max(4,(2 + (2 * @item.level))))]] vs elemental effects"
+      }
+    ],
+    "description": {
+      "value": "<p>Set level to level of the spell used (1 for Normal, 2 for -ga)</p> <p>Subject gains a +4/6 resistance bonus to saving throws versus elemental effects.</p>"
+    },
+    "level": 1,
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!blF1IeM2d1az9iHR",
+  "flags": {}
+}

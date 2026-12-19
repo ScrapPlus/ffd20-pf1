@@ -1,0 +1,53 @@
+{
+  "_id": "msDjjLspI4tij3XJ",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "qIIf2oMC8r9dn2j9",
+  "img": "icons/svg/paralysis.svg",
+  "name": "Druid Talents: Advantageous Terrain (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "1GZvm9W8gotK0U3Y",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Druid"
+      ]
+    },
+    "description": {
+      "value": "<h2 id=\"class-features\">Class Features</h2><p>All of the following are class features of the druid.</p><h3 id=\"druidic-talents\">Druidic Talents (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>Also, at 2nd level, a druid gains a set of talents that will boost her power and spells. Starting at 2nd level and every two druid levels thereafter, a druid gains a druidic talent. Unless specified otherwise, a druid cannot select an individual talent more than once.</p><hr /><hr /><p class=\"column-1\">Advantageous Terrain (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</p><p class=\"column-2\">—</p><p>When a druid with this talent is within one of her favored terrains, she can spend up to 3 consecutive rounds studying an area of terrain to gain the benefits below. Each round of studying terrain is a standard action. During the first round of studying terrain, the druid designates a 60-foot-radius-burst area from a single square within line of sight. Depending on how many rounds the druid spends studying the area, she or her allies gain the following benefits for 10 minutes per druid level she possesses.<br /><br />•1st Round: Allies within line of sight and that can hear the druid gain a +2 bonus on initiative checks while within the advantageous terrain area.<br />•2nd Round: Allies within line of sight and that can hear the druid gain a +2 on Perception, Stealth, and Survival checks while within the advantageous terrain area.<br />•3rd Round: The druid’s movement is not hampered by difficult terrain while within the advantageous terrain area. Furthermore, the druid can take 10 on Climb and Swim checks and checks to jump while within the area, even when in immediate danger or distracted.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-07-03",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/druid/druidic-talents/"
+      }
+    ],
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!msDjjLspI4tij3XJ",
+  "flags": {}
+}

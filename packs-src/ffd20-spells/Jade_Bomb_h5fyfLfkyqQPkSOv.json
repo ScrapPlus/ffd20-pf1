@@ -1,0 +1,84 @@
+{
+  "_id": "h5fyfLfkyqQPkSOv",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "egKb7sAVRS3OHjse",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+  "name": "Jade Bomb",
+  "system": {
+    "actions": [
+      {
+        "_id": "l88mhNKiESX7kUJO",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "15d10",
+              "types": [
+                "wind"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "save": {
+          "description": "Reflex save for half and negate status effect",
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The blue mage emulates the condensed air cannon of the Omega Weapon. Surrounded in shredding winds, this attack deals 15d10 points of wind damage and inflicts the Squalled status on the target (Reflex save for half the damage and to avoid the status effect).</p><hr /><p>Learned From Omega Weapon</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/j/jade-bomb/\">Link to Spell on FFd20</a> This version updated on 03/27/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "wind"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!h5fyfLfkyqQPkSOv",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

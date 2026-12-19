@@ -1,0 +1,32 @@
+{
+  "_id": "RKFPMTfYn47kaecU",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "EsRyv0LVSLwGbhz1",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/dark_arts.png",
+  "name": "Abyssal Arts - Carve and Spit",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>As a swift action, the dark knight infuses his melee weapon with the abyss, causing his strikes to bypass his enemy's defenses for a number of rounds equal to his Charisma modifier. While under this effect, the dark knight ignores up to the dark knight's level in damage reduction and hardness on creatures and cannot be disarmed.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/abyssal-arts/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "floor(@classes.darkKnight.level /2) + @abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!RKFPMTfYn47kaecU",
+  "flags": {}
+}

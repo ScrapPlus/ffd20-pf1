@@ -1,0 +1,64 @@
+{
+  "_id": "1aG81S4j8x3qs7y3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Enhanced Diplomacy",
+  "system": {
+    "actions": [
+      {
+        "_id": "CVXCsQxJGfYNm3Gm",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 minute or until discharged"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You imbue the subject with divine diplomacy skills. The creature gets a +2 competence bonus on a single Diplomacy or Intimidate check. It must choose to use the bonus before making the roll to which it applies.</p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/enhanced-diplomacy/\">Enhanced Diplomacy</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!1aG81S4j8x3qs7y3",
+  "flags": {}
+}

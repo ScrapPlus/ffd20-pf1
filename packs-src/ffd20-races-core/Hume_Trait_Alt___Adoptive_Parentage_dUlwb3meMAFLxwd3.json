@@ -1,0 +1,34 @@
+{
+  "_id": "dUlwb3meMAFLxwd3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Hume Trait Alt - Adoptive Parentage",
+  "system": {
+    "changes": [
+      {
+        "_id": "mukovAv2",
+        "formula": "0",
+        "target": "bonusFeats",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<h2>Alternate Racial Traits</h2><p>The following alternate racial traits may be selected in place of one or more of the standard racial traits above. Consult your GM before selecting any of these new options.</p><h2>Adoptive Parentage:</h2><p>Humes are sometimes orphaned and adopted by other races. Choose one humanoid race without the hume subtype. You start play with that race's languages and gain that race's weapon familiarity racial trait (if any). If the race does not have weapon familiarity, you gain either Skill Focus or Weapon Focus as a bonus feat that is appropriate for that race instead. </p><h5>This racial trait replaces the bonus feat trait.</h5><hr><p>Programming note</p><p>Put the language on the details tab, and make sure to add the correct racial trait. If you need to add the feat, go to changes and change the 0 for bonus feats to 1.</p>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Hume"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!dUlwb3meMAFLxwd3",
+  "flags": {}
+}

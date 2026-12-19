@@ -1,0 +1,62 @@
+{
+  "_id": "59rRIDoOg6lfOWeG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Plague Storm",
+  "system": {
+    "actions": [
+      {
+        "_id": "O7MbCPY3GklfOn3e",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "20-ft. radius, 20 ft. high",
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] minutes and instantaneous (see text)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You create a hideous gray cloud, similar to <a href=\"https://www.finalfantasyd20.com/magic/spells/f/fog-cloud/\">fog cloud</a>, which occasionally crackles with foul-smelling bolts of sickly green lightning. Creatures in the area must save or contract one of the following diseases: blinding sickness, bubonic plague, cackle fever, demon fever, devil chills, filth fever, leprosy, mindfire, red ache, shakes, or slimy doom (the disease is chosen by you when you cast the spell and applies to all creatures that fail the save). The disease is contracted immediately (the onset period does not apply) and is an instantaneous effect. Use the disease's listed frequency to determine further effects, but the disease's save DC increases by +2.</p> <p>Unlike a fog cloud, the plague storm moves away from you at 10 feet per round, rolling along the surface of the ground.</p> <p>Figure out the cloud's new spread each round based on its new point of origin, which is 10 feet farther away from the point of origin where you cast the spell. Because the vapors are heavier than air, they sink to the lowest level of the terrain, even pouring down den or sinkhole openings. The cloud cannot penetrate liquids, nor can it be cast underwater.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/plague-storm/\">Plague Storm</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 7
+      }
+    },
+    "level": 7,
+    "school": "nec",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!59rRIDoOg6lfOWeG",
+  "flags": {}
+}

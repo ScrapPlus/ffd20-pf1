@@ -1,0 +1,81 @@
+{
+  "_id": "qWXsFjCPihrLjLIL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Drown",
+  "system": {
+    "actions": [
+      {
+        "_id": "GITRoAzZ7pGWPruV",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 10))d6",
+              "types": [
+                "water"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude half/ends the effect — see description",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target of this spell is surrounded by a large globe of water, drowning for 1d6 points of water damage per caster level per round (maximum 10d6) and inflicts the Drenched status effect. A successful Fortitude save reduces the damage by half and negates the status effect. If the target fails the initial saving throw, it gets another chance to save every round to end the effect until the duration is ended.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/drown/\">Drown</a></p>"
+    },
+    "descriptors": [
+      "water"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 5,
+        "Red Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!qWXsFjCPihrLjLIL",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "_id": "dyq4K6keBTn46jRf",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NeslaF9QYbYUbkeY",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/throwing_dagger.png",
+  "name": "Throw Anything",
+  "system": {
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "liuE0O8q",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<h3 id=\"throw-anything\">Throw Anything (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>All ninjas gain the <a href=\"https://www.d20pfsrd.com/feats/combat-feats/throw-anything-combat-final/\">Throw Anything</a>&nbsp;feat as a bonus feat at 1st level.</p>"
+    },
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.pf1.feats.Item.gGfXQq0IZrxdcZDx"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "date": "2025-06-12",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/#throw-anything"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!dyq4K6keBTn46jRf",
+  "flags": {}
+}

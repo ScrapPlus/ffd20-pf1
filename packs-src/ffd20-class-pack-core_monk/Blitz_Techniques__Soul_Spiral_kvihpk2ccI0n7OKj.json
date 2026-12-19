@@ -1,0 +1,72 @@
+{
+  "_id": "kvihpk2ccI0n7OKj",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "nTZKzMx5Hj6rlezA",
+  "img": "icons/svg/book.svg",
+  "name": "Blitz Techniques: Soul Spiral",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "p4mMir2gzCOX7thK",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "0",
+              "types": [
+                "Healing"
+              ]
+            }
+          ]
+        },
+        "measureTemplate": {
+          "color": "#28ccb1",
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "target": {
+          "value": "Allies other than yourself within 20 feet of you"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "description": {
+      "instructions": "<p>All Blitz techniques need to be linked under Ki pool as <strong>Links&gt;Charges</strong></p><p>When using this, plug in how much hp is being sacrificed</p>",
+      "value": "<h3>Blitz Techniques (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a> or <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 3rd level and every third level thereafter, the monk can select one blitz technique. These powerful techniques employ the monk’s ki, expending 1 ki point on usage, to accomplish amazing feats of mystical power and strength. Once a blitz technique is selected, it cannot be changed later. Unless otherwise noted, a monk cannot select an individual blitz technique more than once.</p><hr /><p>Soul Spiral (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</p><p>Monk 6</p><p>Release your life force in the form of a dazzling spiral, invigorating nearby allies. You sacrifice a number of your hit points of your choosing, up to an amount that would bring you equal to your Constitution score in negative hit points (thereby killing you). Allies other than yourself within 20 feet of you are then healed for the amount of hit points you sacrificed.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/blitz-techniques/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Blitz Techniques"
+    ],
+    "uses": {
+      "per": "charges"
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!kvihpk2ccI0n7OKj",
+  "flags": {}
+}

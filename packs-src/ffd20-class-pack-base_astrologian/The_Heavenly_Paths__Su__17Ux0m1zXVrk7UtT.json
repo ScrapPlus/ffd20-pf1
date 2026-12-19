@@ -1,0 +1,61 @@
+{
+  "_id": "17Ux0m1zXVrk7UtT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "The Heavenly Paths (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "hH3QCBSJtBkGAXHo",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "personal"
+        },
+        "target": {
+          "value": "Self"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 5th level, early on in astrologian's studies, she learns about two different sects that map the stars using the positions of the sun and the moon and these two sects are reflective of their reference points. The Diurnal Sect uses the sun as their reference point, creating star maps with the sun being the key to navigation, while the Nocturnal Sect uses the moon as the reference point. The astrologian imbues herself with a specific sect and draws the powers from them. The astrologian may switch between sects as a swift action.</p> <ul> <li>Diurnal Sect (Su): The astrologian is able to empower her healing spells with the power of the sun. When she casts a spell that restores the hit points of an ally, she may leave a regenerative effect. After the spell is cast, allies affected gain Fast Healing equal to the spell's level for a number of rounds equal to the astrologian's Wisdom modifier. Multiple healing spells do not stack, but refreshes the duration.</li> <li>Nocturnal Sect (Su): The astrologian is able to empower her healing spells with the power of the moon. When she casts a spell that restores the hit points of an ally, she may leave a shielding effect. After the spell is cast, allies affected gain Damage Reduction/- equal to the spell's level for a number of rounds equal to the astrologian's Wisdom modifier. Multiple healing spells do not stack, but refreshes the duration.</li> </ul>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Stance"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!17Ux0m1zXVrk7UtT",
+  "flags": {}
+}

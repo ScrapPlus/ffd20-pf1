@@ -1,0 +1,75 @@
+{
+  "_id": "XlwsVhZpihdgUDZT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Call Lightning",
+  "system": {
+    "actions": [
+      {
+        "_id": "PvKU7SMBHVbaF0BV",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "round"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6",
+              "types": [
+                "lightning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] minutes"
+        },
+        "effect": "up to [[min(@cl,10)]] bolts of lightning",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "ray"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Immediately upon completion of the spell, and once per round thereafter, you may call down a 5-foot-wide, 30-foot-long, vertical bolt of lightning that deals 3d6 points of lightning damage. The bolt of lightning flashes down in a vertical stroke at whatever target point you choose within the spell's range (measured from your position at the time). Any creature in the target square or in the path of the bolt is affected.</p> <p>You need not call a bolt of lightning immediately; other actions, even spellcasting, can be performed first. Each round after the first you may use a standard action (concentrating on the spell) to call a bolt. You may call a total number of bolts equal to your caster level (maximum 10 bolts).</p> <p>If you are outdoors and in a stormy area - a rain shower, clouds and wind, hot and cloudy conditions, or even a tornado - each bolt deals 3d10 points of lightning damage instead of 3d6.</p> <p>This spell functions indoors or underground but not underwater.</p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/call-lightning/\">Call Lightning</a></p>"
+    },
+    "descriptors": [
+      "Lightning"
+    ],
+    "learnedAt": {
+      "class": {
+        "Geomancer": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!XlwsVhZpihdgUDZT",
+  "flags": {}
+}

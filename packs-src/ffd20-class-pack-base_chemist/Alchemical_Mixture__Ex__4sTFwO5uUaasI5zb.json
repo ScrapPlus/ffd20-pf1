@@ -1,0 +1,69 @@
+{
+  "_id": "4sTFwO5uUaasI5zb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Alchemical Mixture (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "Ab3xo3X45gJ3C7qb",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Craft 1 Mixture",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      },
+      {
+        "_id": "llMbN1OhOyLuFtkP",
+        "activation": {
+          "cost": 30,
+          "type": "minute"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Craft all Mixtures",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "@resources.alchemicalMixtureEx.value"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Chemist"
+      ]
+    },
+    "description": {
+      "value": "<h3>Alchemical Mixture (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 4th level, a chemist can make temporary <a href=\"https://www.finalfantasyd20.com/magical-items/alchemical-items/\">alchemical items</a> known as mixtures to use throughout the day. He can prepare a maximum number of mixtures equal to 3 + his Intelligence modifier, or a lesser amount as noted below. Additionally, the combined worth (price) of the alchemical items cannot exceed 750 gil per chemist level.</p><p>Max total value: [[750*@classes.chemist.level]] gil</p><p>After resting, a chemist prepares his mixtures for that day. If he wants to prepare all his mixtures, the process takes 30 minutes. Preparing some smaller portion of his daily capacity takes a proportionally smaller amount of time, but always at least 5 minutes, the minimum time required to mix the proper chemicals state. If the chemist purposely leaves some of his daily capacity empty, he can repeat the preparation process as often as he likes to fill in more mixtures. He cannot, however, remove previous mixtures for new ones, he instead makes use of any leftover capacity from his daily allotment.</p><p>Mixtures dissolve if not used within the same day of their creation. Because mixtures are created entirely from the chemist's aether, these items scintillate a brilliant aura and are rendered translucent, allowing even the layman to easily discern mixture from alchemical item.</p><p>At 4th level, these items can only be <a href=\"https://www.finalfantasyd20.com/magical-items/alchemical-items/#tablepress-337-name\">Tier 1</a> .</p><p>At 7th level, the chemist can create an alchemical item from the <a href=\"https://www.finalfantasyd20.com/magical-items/alchemical-items/#tablepress-338-name\">Tier 2</a> list.</p><p>At 10th level, the chemist can create an alchemical item from the <a href=\"https://www.finalfantasyd20.com/magical-items/alchemical-items/#tablepress-339-name\">Tier 3</a> list.</p><p>At 13th level, the chemist can create an alchemical item from the <a href=\"https://www.finalfantasyd20.com/magical-items/alchemical-items/#tablepress-340-name\">Tier 4</a> list.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#alchemical-mixture\">Link to Ability on FFd20 </a>This version updated on 02/15/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "3+@abilities.int.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!4sTFwO5uUaasI5zb",
+  "flags": {}
+}

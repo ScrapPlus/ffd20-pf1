@@ -1,0 +1,45 @@
+{
+  "_id": "CRsRZp9Wac6JlrcF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/wrist/bracer-studded-copper.webp",
+  "name": "Copper Armlet",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "f2q18gh9",
+        "formula": "5",
+        "target": "mmp",
+        "type": "untyped"
+      }
+    ],
+    "cl": 8,
+    "description": {
+      "value": "<p>This armlet grants a +5 MP to the wearer's maximum MP pool.</p>\n<p>Aura: moderate enhancing</p>\n<p>CL: 8th </p>\n<p>Spell needed: Restora </p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 25000,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!CRsRZp9Wac6JlrcF",
+  "flags": {}
+}

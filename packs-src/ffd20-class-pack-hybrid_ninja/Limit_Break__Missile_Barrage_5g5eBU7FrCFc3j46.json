@@ -1,0 +1,97 @@
+{
+  "_id": "5g5eBU7FrCFc3j46",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NeslaF9QYbYUbkeY",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Missile Barrage",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "tREeYJBWsB8Oq85A",
+        "actionType": "save",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(@classes.ninja.level)d6",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "measureTemplate": {
+          "size": "30",
+          "type": "cone"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "personal"
+        },
+        "save": {
+          "dc": "10+floor((@classes.ninja.level)/2)+@abilities.wis.mod",
+          "description": "Reflex half",
+          "type": "ref"
+        },
+        "tag": "limitBreakMissileBarrage",
+        "target": {
+          "value": "30 ft cone"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link this Limit Break to <span style=\"text-decoration: underline;\"><strong><span style=\"text-decoration: underline;\">Limit Break: Second Wind</span></strong></span> under in links&gt;charges</p>",
+      "value": "<p>This Limit Break creates hundreds of thrown weapons that the ninja throws a barrage of them in a 30-ft.-cone. Enemies within the area of effect take 1d6 points of shadow damage per ninja level, a Reflex save (DC 10 + half of the ninja's level + her Wisdom modifier) for half damage.</p> <p></p>"
+    },
+    "showInQuickbar": true,
+    "sources": [
+      {
+        "date": "2025-06-12",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/#limit-breaks"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!5g5eBU7FrCFc3j46",
+  "flags": {}
+}

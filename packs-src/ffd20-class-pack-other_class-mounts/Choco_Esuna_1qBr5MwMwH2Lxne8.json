@@ -1,0 +1,63 @@
+{
+  "_id": "1qBr5MwMwH2Lxne8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/04_WHM/HealerRollAction/esuna.png",
+  "name": "Choco Esuna",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "9DD8iRCs6vL6rz1z",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/04_WHM/HealerRollAction/esuna.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "cure one negative status effect of 4th level or lower that functions like an esuna spell with a CL of 7"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "ft",
+          "value": "30"
+        },
+        "tag": "chocoCure",
+        "target": {
+          "value": "itself or an ally"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Cure one negative status effect of 4th level or lower that functions like an esuna spell. A green chocobo has a CL of 7th. Blue mages may learn this ability as a 4th level spell (Knowledge: Arcana DC 23).</p>"
+    },
+    "showInQuickbar": true,
+    "subType": "racial",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!1qBr5MwMwH2Lxne8",
+  "flags": {}
+}

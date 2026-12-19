@@ -1,0 +1,63 @@
+{
+  "_id": "6Q82toHGLj5DIxhB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Temporal Repair",
+  "system": {
+    "actions": [
+      {
+        "_id": "kcYyw1hom0F2e6gw",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "50 ft.-radius-sphere centered on you",
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "50",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "50"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You cement the flow of time around you, preventing time-altering effects from affecting those within and returning any area of manipulated time back to normal. Any time altering spell of lower level than temporal repair cannot affect creatures within its area of effect. If the target of a time-altering effect that lasts for multiple rounds enters temporal repair's area of effect, that spell is dispelled. For spells of a higher level than temporal repair, you must make a caster level check against the opposing caster. If you fail, your opponent's time-altering spell proves stronger than your temporal repair and it functions normally. If you succeed, your opponent's time-altering spell is dispelled.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/temporal-repair/\">Temporal Repair</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!6Q82toHGLj5DIxhB",
+  "flags": {}
+}

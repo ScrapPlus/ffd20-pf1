@@ -1,0 +1,53 @@
+{
+  "_id": "w9H6rapUibUOoutI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Song Talents, Adv: Energetic Recharge",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "mnRGVw3ooMM0XFIm",
+        "activation": {
+          "type": "immediate"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "energeticRecharge"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>Once per day, as an immediate action, when the bard would take damage from earth, fire, ice, lightning, water, or wind damage, he can convert the damage into MP, at a rate of 1 MP per 10 damage. He suffers none of the converted damage, but may not gain more than half his caster level in MP. For example, if a 14th level bard suffers 80 points of ice damage, he may convert up to 70 points of that damage into 7 MP. He takes the remaining 10 points of ice damage as normal.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Song Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!w9H6rapUibUOoutI",
+  "flags": {}
+}

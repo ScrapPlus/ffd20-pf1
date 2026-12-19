@@ -1,0 +1,57 @@
+{
+  "_id": "rd2uiqaSKy76Bsq5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Commune",
+  "system": {
+    "actions": [
+      {
+        "_id": "0eH76jve71ubALcg",
+        "activation": {
+          "cost": 10,
+          "type": "minute"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 * @cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You contact your deity-or agents thereof-and ask questions that can be answered by a simple yes or no. You are allowed one such question per caster level. The answers given are correct within the limits of the entity's knowledge. “Unclear” is a legitimate answer, because powerful beings of the Outer Planes are not necessarily omniscient. In cases where a one-word answer would be misleading or contrary to the deity's interests, a short phrase (five words or less) may be given as an answer instead.</p> <p>The spell, at best, provides information to aid character decisions. The entities contacted structure their answers to further their own purposes. If you lag, discuss the answers, or go off to do anything else, the spell ends.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/commune/\">Commune</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!rd2uiqaSKy76Bsq5",
+  "flags": {}
+}

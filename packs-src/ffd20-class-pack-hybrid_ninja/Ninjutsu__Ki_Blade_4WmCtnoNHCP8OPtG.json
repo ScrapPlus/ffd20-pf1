@@ -1,0 +1,50 @@
+{
+  "_id": "4WmCtnoNHCP8OPtG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "TgKcLQ7Kdsr8SejQ",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Ninjutsu: Ki Blade",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "FGSPiyEol9dRfsoG",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "ninjutsuKiBlade"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "description": {
+      "value": "<p>A ninja can expend 1 ki point as a swift action to grant any weapon she is holding a +1 enhancement bonus for 1 minute. For every four levels beyond 3rd, the weapon gains another +1 enhancement bonus, to a maximum of +5 at 19th level. These bonuses can be added to the weapon, stacking with existing weapon enhancements to a maximum of +5. Multiple uses of this ability do not stack with themselves. These bonuses do not function if the weapon is wielded by anyone other than the ninja. A ninja can only enhance one weapon in this way at one time. If she uses this ability again, the first use immediately ends.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!4WmCtnoNHCP8OPtG",
+  "flags": {}
+}

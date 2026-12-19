@@ -1,0 +1,39 @@
+{
+  "_id": "ACRWrewnsyxkaykk",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "OnjSNS9JSXu5ghly",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-JobIcons/03_DPS/Class/Archer.png",
+  "name": "Quick Shot (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Archer"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Make custom attack that incorperates the extra attack as well as the -2 to keep the ability to use rapid shot avaliable.</p>",
+      "value": "<h3 id=\"quick-shot\">Quick Shot (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Also at 7th level, whenever an archer makes a full attack with a bow or crossbow, he can make one additional ranged attack. This attack is at the archer’s highest base attack bonus, but each attack in the round (including the extra one) takes a –2 penalty. This ability stacks with Rapid Shot feat.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-09",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/archer/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ACRWrewnsyxkaykk",
+  "flags": {}
+}

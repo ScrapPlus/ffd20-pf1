@@ -1,0 +1,51 @@
+{
+  "_id": "ABYTfCkQCBq2stlO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Talent, Adv: Inspiring Confidence (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "BA6tX9WEESUWXBHk",
+        "description": "<p>A number of times per day equal to his highest chosen weapon bonus as a swift action, the warrior can allow one ally within 30 feet to attempt a new saving throw against an ongoing fear effect that causes the ally to cower or to become frightened, panicked, or shaken. If the ally succeeds at the save, the effect ends.</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "self": {
+            "per": "day"
+          }
+        }
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/warrior-talents/\">Warrior Talents on FFd20</a> This version updated on 09/23/2023</p><hr><h2>Inspiring Confidence (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h2><h3>—</h3><p>A number of times per day equal to his highest chosen weapon bonus as a swift action, the warrior can allow one ally within 30 feet to attempt a new saving throw against an ongoing fear effect that causes the ally to cower or to become frightened, panicked, or shaken. If the ally succeeds at the save, the effect ends.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Warrior Talent, Adv"
+    ],
+    "uses": {
+      "maxFormula": "floor(((@classes.warrior.level) +3)/4)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ABYTfCkQCBq2stlO",
+  "flags": {}
+}

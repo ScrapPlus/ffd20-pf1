@@ -1,0 +1,52 @@
+{
+  "_id": "eGyE3mqtUF8V7wUz",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Steal Victory",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "DgkkB8bT1x6SdIHe",
+        "activation": {
+          "type": "immediate"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "10"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>At 5th level, the lady luck can stifle the luck of an opponent. As an immediate action, whenever a target within 10 ft rolls a d20 for an attack roll, the lady luck may spend a luck point to force the target to roll two dice for their attack, and use the lowest roll. The lady luck must do this before the result of the roll is known.</p> <p> </p> <p>This ability replaces breaking even.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/archetypes/lady-luck/\">Lady Luck features</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!eGyE3mqtUF8V7wUz",
+  "flags": {}
+}

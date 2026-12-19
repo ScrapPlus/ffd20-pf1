@@ -1,0 +1,56 @@
+{
+  "_id": "Mx3dCJ0Jel4kOrUE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Dissonance",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "pK4DU77JKvqRvyHP",
+        "actionType": "save",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "tag": "dissonance"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, usable per day equal to half of the bard's level + the bard's Charisma modifier, a bard can perform a mingling set of discordant sounds to cause discord amongst his enemies. Using dissonance requires a Perform check DC 10 + the CR of the creature. The bard's dissonance can affect only a single creature. The target creature must be within 60 feet, and must be able to hear the bard to be affected. Actions vary from the different dissonance abilities as well as duration (if any). The DC of any saving throw called for by a dissonance is equal to 10 + half of the bard's level + his Charisma modifier.</p> <p> </p> <ul> <li><em>Cackle (Su):</em> As a swift action, the bard emits a disturbing cackle, causing a target creature to become shaken for 1 round. If the bard succeeds on his Perform check by 5 or more, then the target creature becomes shaken for 3 rounds and the DC increases by 1. If the bard succeeds on his Perform check by 10 or more, then the target creature becomes frightened for 1 round instead and the DC increases by 2. If the bard succeeds on his Perform check by 20 or more, then the target creature becomes frightened for 3 rounds and the DC increases by 3. A successful Will save negates the effect. This is a <a href=\"https://www.finalfantasyd20.com/magic/#fear\">fear</a> and <a href=\"https://www.finalfantasyd20.com/magic/#mind-affecting\">mind-affecting</a> ability.</li> <li><em>Disrupt (Su):</em> As an immediate action, the bard bellows a disconcerting roar, causing a target creature that is attacking to suffer a -<wbr />2 penalty to that specific attack roll. If the bard succeeds on his Perform check by 5 or more, then the penalty increases to -<wbr />4 and the DC increases by 1. If the bard succeeds on his Perform check by 10 or more, then the penalty increases to -<wbr />6 and the DC increases by 2. If the bard succeeds on his Perform check by 20 or more, then the penalty increases to -<wbr />8 and the attacker cannot make multiple attacks and the DC increases by 3. A successful Will save negates the effect. This is a <a href=\"https://www.finalfantasyd20.com/magic/#mind-affecting\">mind-affecting</a> ability.</li> <li><em>Halt (Su):</em> As an immediate action, the bard commands a creature with a loud piercing yell to halt or otherwise stop. The target creature has its movement speed reduced by 5 feet. In addition, the creature cannot run or charge. If the bard succeeds on his Perform check by 5 or more, then the creature's movement speed is reduced by 10 feet instead and the DC increases by 1. If the bard succeeds on his Perform check by 10 or more, then the creature's movement speed is reduced by 15 feet instead and the DC increases by 2. If the bard succeeds on his Perform check by 20 or more, then the creature's movement speed is reduced by 20 feet instead and the DC increases by 3. A successful Will save negates the effect. This is a <a href=\"https://www.finalfantasyd20.com/magic/#language-dependent\">language-dependent</a> and <a href=\"https://www.finalfantasyd20.com/magic/#mind-affecting\">mind-affecting</a> ability.</li> <li><em>Interrupt (Su):</em> As an immediate action, the bard barks a distracting shout, causing a target creature who is casting a spell to need to make a concentration check (DC 15 + the level of the spell) with a -<wbr />2 penalty or the spell fails. If the bard succeeds on his Perform check by 5 or more, then the penalty increases to -<wbr />4 and the DC increases by 1. If the bard succeeds on his Perform check by 10 or more, then the penalty increases to -<wbr />6 and the DC increases by 2. If the bard succeeds on his Perform check by 20 or more, then the penalty increases to -<wbr />8 and the caster must pay an additional magic point and the DC increases by 3. A successful Will save negates the effect. This is a <a href=\"https://www.finalfantasyd20.com/magic/#mind-affecting\">mind-affecting</a> ability.</li> <li><em>Shatter (Su):</em> As a swift action, the bard emits a piercing cry, causing a target creature or object to take 1d6 + Charisma modifier points of non-<wbr />elemental damage. If the bard succeeds on his Perform check by 5 or more, then the damage increases to 2d6 + Charisma modifier. If the bard succeeds on his Perform check by 10 or more, then the damage increases to 3d6 + Charisma modifier. If the bard succeeds on his Perform check by 20 or more, then the damage increases to 4d6 + Charisma modifier. A successful Fortitude save reduces the damage by half.</li> <li><em>Sickening (Su):</em> As a swift action, the bard creates a sound similar to nails scratching on a chalkboard, causing a target creature to become sickened for 1 round. If the bard succeeds on his Perform check by 5 or more, then the target creature becomes sickened for 3 rounds and the DC increases by 1. If the bard succeeds on his Perform check by 10 or more, then the target creature becomes nauseated for 1 round instead and the DC increases by 2. If the bard succeeds on his Perform check by 20 or more, then the target creature becomes nauseated for 3 rounds and the DC increases by 3. A successful Fortitude save negates the effect.</li> <li><em>Warble (Su):</em> As a swift action, the bard trills a vibrating sound effect, causing a target creature to be staggered for 1 round. If the bard succeeds on his Perform check by 5 or more, then the target creature becomes staggered for 3 rounds and the DC increases by 1. If the bard succeeds on his Perform check by 10 or more, then the target creature becomes dazed for 1 round instead and the DC increases by 2. If the bard succeeds on his Perform check by 20 or more, then the target creature becomes dazed for 3 rounds and the DC increases by 3. A successful Fortitude save negates the effect. This is a <a href=\"https://www.finalfantasyd20.com/magic/#mind-affecting\">mind-affecting</a> ability.</li> </ul>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor(([[@classes.bard.level]]) / 2)+@abilites.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Mx3dCJ0Jel4kOrUE",
+  "flags": {}
+}

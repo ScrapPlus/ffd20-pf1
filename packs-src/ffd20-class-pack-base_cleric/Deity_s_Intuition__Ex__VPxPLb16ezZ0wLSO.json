@@ -1,0 +1,56 @@
+{
+  "_id": "VPxPLb16ezZ0wLSO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Deity's Intuition (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "G58Z58aVgFaLDrd2",
+        "activation": {
+          "type": "swift"
+        },
+        "description": "<p>Once per day as a swift action, he may add his Charisma modifier as a bonus on any single d20 roll made as part of a readied action. He can use this ability one additional time per day for every three cleric levels after 11th.</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Boost Roll",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "attack",
+        "text": "Whenever he is flanking or makes an attack of opportunity, he may add his Charisma bonus +[[@abilities.cha.mod]](if any) as a bonus on the attack roll."
+      }
+    ],
+    "description": {
+      "value": "<p>At 11th level, a cleric knows how to take best advantage of tactical opportunities. Whenever he is flanking or makes an attack of opportunity, he may add his Charisma bonus (if any) as a bonus on the attack roll. In addition, once per day as a swift action, he may add his Charisma modifier as a bonus on any single d20 roll made as part of a readied action. He can use this ability one additional time per day for every three cleric levels after 11th.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "floor((@classes.cleric.level-8)/3)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!VPxPLb16ezZ0wLSO",
+  "flags": {}
+}

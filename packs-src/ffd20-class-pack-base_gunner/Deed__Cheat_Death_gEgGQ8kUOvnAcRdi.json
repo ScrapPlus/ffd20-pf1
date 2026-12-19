@@ -1,0 +1,58 @@
+{
+  "_id": "gEgGQ8kUOvnAcRdi",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Deed: Cheat Death",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "PkwVna6VsiDedoyL",
+        "activation": {
+          "type": "nonaction"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 19th level, whenever the gunner is reduced to 0 or fewer hit points, he can spend all of his remaining grit points (minimum 1) to instead be reduced to 1 hit point.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Deed"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!gEgGQ8kUOvnAcRdi",
+  "flags": {}
+}

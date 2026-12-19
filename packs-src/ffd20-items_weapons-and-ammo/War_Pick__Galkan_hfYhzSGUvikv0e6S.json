@@ -1,0 +1,84 @@
+{
+  "_id": "hfYhzSGUvikv0e6S",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/axes/pickaxe-iron-green.webp",
+  "name": "War Pick, Galkan",
+  "system": {
+    "actions": [
+      {
+        "_id": "fe8jUyir3DI04kM2",
+        "ability": {
+          "attack": "str",
+          "critMult": 3,
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(2, 6, @size)",
+              "types": [
+                "piercing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/axes/pickaxe-iron-green.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A galkan war pick is too large to use in one hand without special training; thus, it is an exotic weapon. A Medium character can use a galkan war pick two-handed as a martial weapon, or a Large creature can use it one-handed in the same way. A galka treats a galkan war pick as a martial weapon even when using it in one hand. If your Strength score is less than 15, you take a -2 penalty on attacks rolls with a galkan war pick, as you're unable to wield the heavy pick.</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 75,
+    "proficient": true,
+    "properties": {
+      "trp": true
+    },
+    "showInQuickbar": false,
+    "subType": "exotic",
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "1h",
+    "weight": {
+      "value": 12
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!hfYhzSGUvikv0e6S",
+  "flags": {}
+}

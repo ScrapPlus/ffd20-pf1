@@ -1,0 +1,79 @@
+{
+  "_id": "ZPFEIIH3NRVmb2QK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Floatga",
+  "system": {
+    "actions": [
+      {
+        "_id": "sNVFUk6rtJVDRuWf",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature/2 levels (maximum of 5)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/f/float\">Float</a>, except it affects one creature per two levels (maximum of 5) within 30 feet of each other.</p> <p> </p> <p>You call upon the powers of wind to gently lift the target touched to rise a couple of feet into the air and float. For the duration of this spell, the subject ignores the adverse movement effects of difficult terrain, and can even take 5-foot steps in difficult terrain. If the subject falls more than 10 feet, he begins to fall slowly, as the <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-feather\">choco feather</a> spell, to the ground and this spell ends, regardless of duration left.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/floatga/\">Floatga</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/float\">Float</a></p>"
+    },
+    "descriptors": [
+      "Wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Astrologian": 4,
+        "Black Mage": 4,
+        "Druid": 4,
+        "Geomancer": 4,
+        "Red Mage": 4,
+        "White Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ZPFEIIH3NRVmb2QK",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "ele"
+      ]
+    }
+  }
+}

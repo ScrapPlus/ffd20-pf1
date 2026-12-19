@@ -1,0 +1,58 @@
+{
+  "_id": "LiWYpCmMIGeOG8Vu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Misfortune: Feast of Fate",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "jsfNo7kiRtajLz6G",
+        "actionType": "save",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "max(1,[[@abilites.cha.mod]])"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor(@classes.gambler.level/2)+@abilities.cha.mod",
+          "description": "Resists",
+          "type": "will"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending 2 luck points, the target of this misfortune must make a Will save, or be unable to benefit from natural or magical healing for the duration of the effect. The lady luck gains 5 temporary hit points for each enemy that fails to save versus this effect, although an individual enemy can only be targeted with this misfortune once per 24 hours. The temporary hit points gained in this manner stack and go away after the duration has elapsed.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/archetypes/lady-luck/\">Lady Luck features</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!LiWYpCmMIGeOG8Vu",
+  "flags": {}
+}

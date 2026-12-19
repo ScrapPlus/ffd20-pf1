@@ -1,0 +1,52 @@
+{
+  "_id": "uDOs653EWo77Z02Y",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Song Talents, Adv: Song Focus*",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "HJxX0RiieuIPkWk0",
+        "activation": {
+          "type": "free"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "songFocus"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>When the bard performs a song with an area, as a free action he may choose to focus the entire might of the song on a single target. The song's save DC is increased by +2, but only one target is affected by the song. He may do this a number of times per day equal to 3 + his Charisma modifier on a single target within that area.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Song Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!uDOs653EWo77Z02Y",
+  "flags": {}
+}

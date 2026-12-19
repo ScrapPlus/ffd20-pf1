@@ -1,0 +1,59 @@
+{
+  "_id": "NryHk1VPSnNnEJ7R",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Covering Fire",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "PzW1TxMyW3uFIGUp",
+        "activation": {
+          "type": "move"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>Starting from 12th level, a gunner can expend a move action to do nothing. Upon doing so, and until their next turn, he threatens attacks of opportunity with his firearm out to his first range increment.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Do Nothing"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!NryHk1VPSnNnEJ7R",
+  "flags": {}
+}

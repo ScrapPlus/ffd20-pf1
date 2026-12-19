@@ -1,0 +1,33 @@
+{
+  "_id": "RdS3D1wr65YxK1Ld",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Gadget: Crossbow Turret",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>The engineer creates a device that can automatically load, aim, and fire, any crossbow it is fitted with. This device is small-sized and swivels on a tripod. It has AC 9, Hardness 10, 15 HP, weighs 30 lbs., and has a magazine attachment capable of holding twenty bolts. It can be fitted to any light, heavy, or repeating crossbow with an hour's work. It takes a full round action to deploy the gadget into a space adjacent to the engineer. This space must be flat solid ground with no obstructions. Once deployed it immediately begins firing at its designated target as often as possible, taking all relevant penalties for doing so, using the engineer's base attack bonus + his Intelligence modifier and any bonuses present on the crossbow or its bolts. It loads and fires at the same speed as it normally takes to fire the crossbow normally and continues to fire until its magazine is empty or one minute passes. If the target is out of the turret's line of sight it ceases firing until the target is within sight again. An engineer can command a crossbow turret to change targets as a move action. The crossbow turret can remain activated for one minute before it must be recharged. A crossbow turret is recharged by operating the hand crank as a standard action to reset the mechanisms. Crossbow turrets may be attacked or disarmed or disabled with a Disable Device DC of 20, which triggers an attack of opportunity against the person attempting to disable it. Building a crossbow turret costs 50 gil.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!RdS3D1wr65YxK1Ld",
+  "flags": {}
+}

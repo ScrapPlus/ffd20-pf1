@@ -1,0 +1,55 @@
+{
+  "_id": "t9woewBo6rG78Vdk",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "qIIf2oMC8r9dn2j9",
+  "img": "icons/svg/paralysis.svg",
+  "name": "Druid Talents: Concentrate (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "JXHScF4ncBXWSVVQ",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Druid"
+      ]
+    },
+    "description": {
+      "value": "<h2 id=\"class-features\">Class Features</h2><p>All of the following are class features of the druid.</p><h3 id=\"druidic-talents\">Druidic Talents (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>Also, at 2nd level, a druid gains a set of talents that will boost her power and spells. Starting at 2nd level and every two druid levels thereafter, a druid gains a druidic talent. Unless specified otherwise, a druid cannot select an individual talent more than once.</p><hr /><hr /><p class=\"column-1\">Concentrate (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</p><p class=\"column-2\">—</p><p class=\"column-3\">The druid can reroll any concentration check she has just made with a +4 bonus. She must use this ability after the roll is made, but before the roll’s outcome is determined. The druid must take the second roll, even if it is worse. The druid can use this ability once per day.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-07-03",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/druid/druidic-talents/"
+      }
+    ],
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "1",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!t9woewBo6rG78Vdk",
+  "flags": {}
+}

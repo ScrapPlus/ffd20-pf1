@@ -1,0 +1,60 @@
+{
+  "_id": "LzjrViFubKlrOs5S",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/skills/affliction_10.jpg",
+  "name": "Deathly Abeyance (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "Yj6Gc9g7kppsWsmv",
+        "activation": {
+          "type": "immediate",
+          "unchained": {
+            "type": "reaction"
+          }
+        },
+        "img": "systems/pf1/icons/skills/affliction_10.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "Ally"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<h3>Deathly Abeyance (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 17th level, the necromancer can hold the spirits of death at bay, preventing an ally from dying. A number of times per day equal to the necromancer's Charisma modifier, as an immediate reaction, he can grant a creature within 30 feet that would die a second chance at life. If the target would die from an attack that deals damage, the necromancer can take the damage onto himself, preventing the ally from dying.</p><p>If the target would die as a result of a failed saving throw, the necromancer grants the target an immediate second saving throw. If the die roll of the second saving throw is a 1-10, the target adds +10 to the die roll (resulting in a die roll that must fall between 11-20). If the second save succeeds, the target does not die, though it suffers any other consequence of the effect. If the second save fails, the target still dies.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/#deathly-abeyance\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!LzjrViFubKlrOs5S",
+  "flags": {}
+}

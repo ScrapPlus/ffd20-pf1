@@ -1,0 +1,34 @@
+{
+  "_id": "ceweSXq7iIzki3Dk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/ice-aura.svg",
+  "name": "Bolster (Su)",
+  "system": {
+    "changes": [
+      {
+        "_id": "oKvmLFnI",
+        "formula": "@item.level",
+        "target": "attack",
+        "type": "profane"
+      },
+      {
+        "_id": "oGWC7LSt",
+        "formula": "@item.level",
+        "target": "allSavingThrows",
+        "type": "profane"
+      }
+    ],
+    "description": {
+      "value": "<h3>Bolster (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 1st level, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">move action </a>, a necromancer can infuse an undead creature within 30 feet with shadow energy. It gains a +1 profane bonus on all attack rolls and saving throws, as well as 1 temporary hit point per Hit Die and a +2 bonus to its turn resistance. The bonus on attack rolls and saving throws increases by +1 for every five necromancer levels he possesses. These bonuses last for a number of minutes equal to his necromancer level. He can use this ability a number of times per day equal to 3 + his Charisma modifier.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/#bolster\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p>"
+    },
+    "level": 1
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!ceweSXq7iIzki3Dk",
+  "flags": {}
+}

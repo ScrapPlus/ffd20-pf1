@@ -1,0 +1,46 @@
+{
+  "_id": "slqj8xHFrimxcOjc",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fPCyDvZI1CYRysvq",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Gunsmith",
+  "system": {
+    "associations": {
+      "classes": [
+        "Security Guard"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "JNKYfW2J",
+        "formula": "ceil((@classes.securityGuard.level+15)/20)",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "instructions": "<p>Make sure to take the feat at 5th level</p>",
+      "value": "<h3 id=\"gunsmith\">Gunsmith</h3><p>At 1st level, a security guard gains one of the following firearms of his choice: <a href=\"https://www.finalfantasyd20.com/equipment/firearms/\">trainee pistol, trainee rifle or trainee shotgun</a>. His starting weapon is battered, and only he knows how to use it properly. All other creatures treat his gun as if it had the broken condition. If the weapon already has the broken condition, it does not work at all for anyone else trying to use it. This starting weapon can only be sold for scrap (it’s worth 4d10 gil when sold).</p><p>At 5th level, the security guard gains <a href=\"https://www.finalfantasyd20.com/feats/general-feats/gunsmithing/\">Gunsmithing</a>&nbsp;as a bonus feat.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-20",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/npc-classes/security-guard/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!slqj8xHFrimxcOjc",
+  "flags": {}
+}

@@ -1,0 +1,62 @@
+{
+  "_id": "gFXR3XPABmeJcC7g",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/gems/materia-purple.PNG",
+  "name": "Shadow Materia",
+  "system": {
+    "aura": {
+      "school": "drk"
+    },
+    "changes": [
+      {
+        "_id": "29yjjw3x",
+        "formula": "0",
+        "target": "skill.ste",
+        "type": "circumstance"
+      }
+    ],
+    "cl": 7,
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "partial concealment (0% miss chance)"
+      }
+    ],
+    "description": {
+      "value": "<p>Type independent; Rarity uncommon<br />Price (Materia Level) 15,000 gil (L1); 25,000 gil (L2); 40,000 gil (L3)<br />Attachable Slot any<br />Aura moderate dark; Caster Level 7th<br />Activation &mdash;</p> <p>When affixed to a piece of worn equipment or weapon, this materia provides the user a circumstance bonus to Stealth skill checks and partial concealment.</p> <h5>BONUS</h5> <ul> <li>Level 1: This grants the user a +2 circumstance bonus to Stealth skill checks and partial concealment (10% miss chance).</li> <li>Level 2: This grants the user a +4 circumstance bonus to Stealth skill checks and partial concealment (20% miss chance).</li> <li>Level 3: This grants the user a +6 circumstance bonus to Stealth skill checks and partial concealment (30% miss chance).</li> </ul>"
+    },
+    "equipmentSubtype": "ability",
+    "hp": {
+      "base": 10
+    },
+    "price": 7500,
+    "proficient": true,
+    "slot": "any",
+    "sources": [
+      {
+        "date": "2025-03-13",
+        "pages": "https://www.finalfantasyd20.com/magical-items/materia/independent-materia/ability-boost-materia/",
+        "title": "FFd20 Website"
+      }
+    ],
+    "subType": "materia",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!gFXR3XPABmeJcC7g",
+  "flags": {
+    "ffd20-pf1": {
+      "materia": true,
+      "materiaType": "ability",
+      "materiaSlot": "any"
+    }
+  }
+}

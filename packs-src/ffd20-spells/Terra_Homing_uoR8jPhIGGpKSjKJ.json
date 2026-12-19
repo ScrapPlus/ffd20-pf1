@@ -1,0 +1,75 @@
+{
+  "_id": "uoR8jPhIGGpKSjKJ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Terra Homing",
+  "system": {
+    "actions": [
+      {
+        "_id": "atj9lV551UDXJ3CH",
+        "actionType": "rsak",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d4"
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1*@cl]] rounds (D)"
+        },
+        "effect": "ray",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude partial"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Madeen, the guardian of the espers who directs a blast of holy energy at your enemy. You must make a ranged touch attack to hit, and if the ray hits, it deals 5d4 points of holy damage and inflicts the Dazzled status effect unless the creature makes a Fortitude save.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/terra-homing/\">Terra Homing</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!uoR8jPhIGGpKSjKJ",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "lit",
+        "sum"
+      ]
+    }
+  }
+}

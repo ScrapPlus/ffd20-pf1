@@ -1,0 +1,50 @@
+{
+  "_id": "pvVqjbnj2eFRRXpM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/unleash.png",
+  "name": "Aura of Rage",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "7sUsccTq86rNrV78",
+        "actionType": "save",
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/unleash.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor((@classes.darkKnight.level)/2)+@abilities.cha.mod",
+          "description": "Will save to negate Berserk status for 1 minute",
+          "type": "will"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 19th level, a dark knight radiates an aura of anger and rage, causing all enemies within 10 feet to be inflicted with the Berserk status for 1 minute unless they make a Will save (DC 10 + half of dark knight's level + his Charisma modifier) to negate. Enemies succeeding the saving throw makes them immune to this aura's effects for 24 hours. This ability functions only while the dark knight remains conscious, not if he is unconscious or dead.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!pvVqjbnj2eFRRXpM",
+  "flags": {}
+}

@@ -1,0 +1,70 @@
+{
+  "_id": "wX2FhXLHl0tLPztw",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Superbolide",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "A16duQ7J7B0jEVpt",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1+floor(([[@classes.gunbreaker.level]]-1) / 4)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "The shield has a number of  hit points equal to the gunbreaker's level + 10 and has a hardness of 2."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "personal"
+        },
+        "tag": "limitBreakSuperbolide"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break puts up a magical shield that protects the gunbreaker from attacks. Anytime the gunbreaker would take damage, the shield is damaged instead. The shield has a number of hit points equal to the gunbreaker's level + 10 and has a hardness of 2. The hit points increase by 10 and the hardness increases by 2 per four gunbreaker levels after 1st for a duration of 1 round + 1 round per four gunbreaker levels after 1st or until destroyed or the end of combat. This limit break requires only a swift action.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@attributes.limitbreak.value",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wX2FhXLHl0tLPztw",
+  "flags": {}
+}

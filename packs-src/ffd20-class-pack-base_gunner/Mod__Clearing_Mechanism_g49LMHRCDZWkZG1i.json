@@ -1,0 +1,58 @@
+{
+  "_id": "g49LMHRCDZWkZG1i",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mod: Clearing Mechanism",
+  "system": {
+    "actions": [
+      {
+        "_id": "rZ41Du5M4qDSyise",
+        "activation": {
+          "type": "full"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Cost:</strong> 1,500 gil.</p> <p>This modification allows the gunner to remove the broken condition from this firearm as a full-round action, as long as that condition was gained by a firearm misfire.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunsmith Modification",
+      "Repair"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!g49LMHRCDZWkZG1i",
+  "flags": {}
+}

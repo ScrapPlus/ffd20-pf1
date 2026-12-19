@@ -1,0 +1,30 @@
+{
+  "_id": "b3rgWKKadb2GUinO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Perceptive Accuracy",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 12, Accurate Stance rage power</p> <p> </p> <p>While in the accurate stance, the berserker ignores miss chance due to concealment or total concealment, and any AC bonus due to cover that is less than total cover.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!b3rgWKKadb2GUinO",
+  "flags": {}
+}

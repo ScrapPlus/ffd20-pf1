@@ -1,0 +1,94 @@
+{
+  "_id": "UIWeYGHvqRPcEdKn",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Elemental Assessor",
+  "system": {
+    "actions": [
+      {
+        "_id": "5HE09FXRrZVpvcV5",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6",
+              "types": [
+                "earth"
+              ]
+            },
+            {
+              "formula": "2d6",
+              "types": [
+                "fire"
+              ]
+            },
+            {
+              "formula": "2d6",
+              "types": [
+                "ice"
+              ]
+            },
+            {
+              "formula": "2d6",
+              "types": [
+                "lightning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1d4+1 rounds (see text)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one elemental ray"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A ray of spiraling colors springs from your hand and streaks to its target. You must make a successful ranged touch attack to hit your target with the ray, which deals 2d6 points of earth damage, 2d6 points of fire damage, 2d6 points of ice damage, and 2d6 points of lightning damage. The type of energy that does the most points of damage to the target then persists, dealing another 4d6 points of that type of damage per round for 1d4+1 rounds.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/elemental-assessor/\">Elemental Assessor</a></p>"
+    },
+    "descriptors": [
+      "earth",
+      "fire",
+      "Ice",
+      "Lightning"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 6,
+        "Geomancer": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!UIWeYGHvqRPcEdKn",
+  "flags": {}
+}

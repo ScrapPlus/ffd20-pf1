@@ -1,0 +1,63 @@
+{
+  "_id": "ro6DPmIMSn0if9tD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Tonko-San",
+  "system": {
+    "actions": [
+      {
+        "_id": "UM6td5j4C5GbXpVc",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] minutes (D)"
+        },
+        "effect": "Will negates (harmless) or Will negates (harmless, object)",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "you or a creature or object weighing no more than 100 lbs./level"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This ninjutsu functions as <a href=\"https://www.finalfantasyd20.com/magic/spells/v/vanish-greater/\">greater vanish</a>.</p> <hr /> <p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/v/vanish/\">Vanish</a>, except that it doesn't end if the subject attacks.</p> <p>The creature or object touched becomes invisible. If the recipient is a creature carrying gear, that vanishes, too. If you cast the spell on someone else, neither you nor your allies can see the subject, unless you can normally see invisible things or you employ magic to do so.</p> <p>Items dropped or put down by an invisible creature become visible; items picked up disappear if tucked into the clothing or pouches worn by the creature. Light, however, never becomes invisible, although a source of light can become so (thus, the effect is that of a light with no visible source). Any part of an item that the subject carries but that extends more than 10 feet from it becomes visible.</p> <p>Of course, the subject is not magically silenced, and certain other conditions can render the recipient detectable (such as swimming in water or stepping in a puddle). If a check is required, a stationary invisible creature has a +40 bonus on its Stealth checks. This bonus is reduced to +20 if the creature is moving.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/tonko-san\">Tonko-San</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/v/vanish-greater/\">Vanish, Greater</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Ninja": 4
+      }
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ro6DPmIMSn0if9tD",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "ill",
+        "enh"
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "5WmHys9cwHi1Ie5Z",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Technique: Repair Flesh",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>The engineer learns to use his repair ability on living creatures to recover their hit points. However, using this ability only heals half the normal damage.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!5WmHys9cwHi1Ie5Z",
+  "flags": {}
+}

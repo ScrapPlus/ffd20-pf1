@@ -1,0 +1,47 @@
+{
+  "_id": "e3N5mn3ryV01Lidr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Pole Fighting (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "03ibqhKazzuPIm2S",
+        "activation": {
+          "type": "immediate"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "description": {
+      "value": "<h3>Pole Fighting (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 1st level, a dragoon can shorten the grip on his spear, lance, or polearm with reach and use it against adjacent targets as an <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#immediate\">immediate action</a>. While under this effect, this removes the reach special feature from the weapon. The dragoon can spend another <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#immediate\">immediate action</a> to return to the normal grip.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!e3N5mn3ryV01Lidr",
+  "flags": {}
+}

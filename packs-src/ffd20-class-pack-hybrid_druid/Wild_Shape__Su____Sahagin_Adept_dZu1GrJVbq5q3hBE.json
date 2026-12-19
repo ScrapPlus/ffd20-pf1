@@ -1,0 +1,56 @@
+{
+  "_id": "dZu1GrJVbq5q3hBE",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "bnHkd6dbSJb24oFO",
+  "img": "icons/svg/book.svg",
+  "name": "Wild Shape (Su) - Sahagin Adept",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "0Gg8bHLQ5Hqh6RO9",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "hour",
+          "value": "@classes.druid.level"
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Druid Archetype "
+      ]
+    },
+    "description": {
+      "value": "<h2 id=\"class-features\">Class Features</h2><p>All of the following are class features of the druid.</p><h3 id=\"wild-shape\">Wild Shape (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 5th level, a sahagin adept gains the ability to use wild shape. When a sahagin adept takes the form of a creature with the aquatic or water subtype, this ability functions at her druid level + 1. For all other forms, she uses her normal druid level.</p><p>This ability otherwise functions as and replaces wild shape.</p><hr /><p>At 5th level, a druid gains the ability to turn herself into any small or Medium animal and back again once per day. Her options for new forms include all creatures with the animal type. This ability functions like the <a href=\"https://www.finalfantasyd20.com/magic/spells/b/beast-shape-i\"><em>beast shape I</em></a> spell, except as noted here. The effect lasts for 1 hour per druid level, or until she changes back. Changing form (to animal or back) is a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a> and doesn’t provoke an attack of opportunity. The form chosen must be that of an animal the druid is familiar with.</p><p>A druid loses her ability to speak while in animal form because she is limited to the sounds that a normal, untrained animal can make, but she can communicate normally with other animals of the same general grouping as her new form. (The normal sound a wild parrot makes is a squawk, so changing to this form does not permit speech.)</p><p>A druid can use this ability an additional time per day at 7th level and every two druid levels thereafter, for a total of seven times at 17th level. At 19th level, a druid can use wild shape at will. As a druid gains in levels, this ability allows the druid to take on the form of larger and smaller animals, and plants. Each form expends one daily usage of this ability, regardless of the form taken.</p><p>At 7th level, a druid can use wild shape to change into a Large or Tiny animal. When taking the form of an animal, a druid’s wild shape now functions as <a href=\"https://www.finalfantasyd20.com/magic/spells/b/beast-shape-ii\"><em>beast shape II</em></a>.</p><p>At 9th level, a druid can use wild shape to change into a Huge or Diminutive animal or a Small or Medium plant creature. When taking the form of animals, a druid’s wild shape now functions as <a href=\"https://www.finalfantasyd20.com/magic/spells/b/beast-shape-iii\"><em>beast shape III</em></a>. When taking the form of a plant creature, the druid’s wild shape functions as <a href=\"https://www.finalfantasyd20.com/magic/spells/p/plant-shape-i\"><em>plant shape I</em></a>.</p><p>At 11th level, a druid can use wild shape to change into a Large plant creature. When taking the form of a plant, the druid’s wild shape now functions as <a href=\"https://www.finalfantasyd20.com/magic/spells/p/plant-shape-ii\"><em>plant shape II</em></a>.</p><p>At 13th level, a druid can use wild shape to change into a Huge plant creature. When taking the form of a plant, the druid’s wild shape now functions as <a href=\"https://www.finalfantasyd20.com/magic/spells/p/plant-shape-iii\"><em>plant shape III</em></a>.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-07-03",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/druid/#wild-shape"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor((@classes.druid.level-3)/2)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!dZu1GrJVbq5q3hBE",
+  "flags": {}
+}

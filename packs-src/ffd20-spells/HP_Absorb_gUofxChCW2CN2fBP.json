@@ -1,0 +1,55 @@
+{
+  "_id": "gUofxChCW2CN2fBP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "icons/svg/stoned.svg",
+  "name": "HP Absorb",
+  "system": {
+    "actions": [
+      {
+        "_id": "96zT5ewkZrWATILF",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/stoned.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the HP draining ability of an Emerald Eye. The target takes 5d6 points of non-elemental damage (Fortitude save to negate). Damage dealt this way heals the caster.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "learnedAt": null,
+    "level": 5,
+    "school": "enf"
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!gUofxChCW2CN2fBP",
+  "flags": {}
+}

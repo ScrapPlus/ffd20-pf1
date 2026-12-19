@@ -1,0 +1,28 @@
+{
+  "_id": "4u0gAEz3RqExO441",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/ice-aura.svg",
+  "name": "Battle Meditation Buff, Adv",
+  "system": {
+    "changes": [
+      {
+        "_id": "DVpcfig4",
+        "formula": "2",
+        "target": "attack",
+        "type": "insight"
+      }
+    ],
+    "description": {
+      "value": "<p>As a full-round action, he can give himself and all allies within 30 feet of him a +2 insight bonus on attack rolls that lasts until the end of the encounter. This bonus does not extend to allies outside the range of the effect, even if they move within 30 feet of the warrior later on. Allies who benefit from the Battle Meditation must remain within 30 feet of him to retain the insight bonus, and they lose it if the warrior is knocked unconscious or killed. This is a mind-affecting effect.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!4u0gAEz3RqExO441",
+  "flags": {}
+}

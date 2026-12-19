@@ -1,0 +1,69 @@
+{
+  "_id": "ZamIUFq4r0FSF4yp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Summon Stampede",
+  "system": {
+    "actions": [
+      {
+        "_id": "EZfOcl1fOvNbB1bK",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "4d6+9"
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds"
+        },
+        "effect": "20-ft.-radius herd of animals",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Reflex halves (see text)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You summon a herd of aurochs or similar herd animal that immediately stampedes in the direction you indicate. The herd takes up a 20-foot-radius space and moves at a rate of 120 feet per round in a straight line. Any creatures caught in the herd's path take 4d6+9 points of damage that round as they are trampled beneath dozens of animals' hooves. A successful Reflex save halves this damage.</p> <p>If the stampede's path would put it in an obviously dangerous area (such as over a cliff or through a fire) or force it to move through a solid barrier, the herd stops at the obstacle and moves in a new randomly determined direction until it reaches another obstacle or the spell's duration ends.</p> <p><a title=\"Summon Stampede\" href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-stampede/\" target=\"_blank\">Summon Stampede</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Druid": 6,
+        "Summoner": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ZamIUFq4r0FSF4yp",
+  "flags": {}
+}

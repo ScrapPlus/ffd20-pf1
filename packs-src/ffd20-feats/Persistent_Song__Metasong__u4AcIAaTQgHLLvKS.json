@@ -1,0 +1,23 @@
+{
+  "_id": "u4AcIAaTQgHLLvKS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Persistent Song (Metasong)",
+  "system": {
+    "description": {
+      "value": "<p>You can modify a song to become more tenacious when its targets resist its effect.</p> <h5>BENEFIT</h5> <p>Whenever a creature targeted by a persistent song or within its area succeeds on its saving throw against the song, it must make another saving throw against the effect. If a creature fails this second saving throw, it suffers the full effects of the song, as if it had failed its first saving throw. Songs that do not require a saving throw to resist or lessen the song's effect do not benefit from this feat.<br />MP Increase: +2 (a persistent song costs 2 additional MP more than the actual MP cost of the song.) In addition, the perform check DC increases by +2.</p>"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!u4AcIAaTQgHLLvKS",
+  "flags": {}
+}

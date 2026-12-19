@@ -1,0 +1,52 @@
+{
+  "_id": "fnx7DoYJg29cAfoH",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "moufgi2fN8rj2YNT",
+  "img": "icons/svg/book.svg",
+  "name": "Nature Sense (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Druid"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "ABR0JTuZ",
+        "formula": "2",
+        "target": "skill.kna",
+        "type": "untyped"
+      },
+      {
+        "_id": "M5FlPGnC",
+        "formula": "2",
+        "target": "skill.sur",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<h2 id=\"class-features\">Class Features</h2><p>All of the following are class features of the druid.</p><h3 id=\"nature-sense\">Nature Sense (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>A druid gains a +2 bonus on Knowledge (nature) and Survival checks.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-07-03",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/druid/#nature-sense"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!fnx7DoYJg29cAfoH",
+  "flags": {}
+}

@@ -1,0 +1,98 @@
+{
+  "_id": "ljc5RDmDYRVTCyP2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/tri-bind.png",
+  "name": "Choco Trishot",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "AgnXAdqI9xD6W8J4",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Vs Touch",
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6+5",
+              "types": [
+                "fire"
+              ]
+            },
+            {
+              "formula": "5d6+5",
+              "types": [
+                "ice"
+              ]
+            },
+            {
+              "formula": "5d6+5",
+              "types": [
+                "lightning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/tri-bind.png",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "inflicts the Burning status effect for [1d4] rounds if fort failed"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "melee",
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "dc": "13",
+          "description": "Reflex Negates",
+          "type": "ref"
+        },
+        "tag": "chocoCure",
+        "target": {
+          "value": "One Foe"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Blast an opponent with ice, fire and lightning all at once within 30 ft. Make a ranged touch attack (+17), if it hits, the attack deals 5d6+5 fire damage, 5d6+5 ice damage, and 5d6+5 lightning damage. Blue mages may learn this ability as a 8th level spell (DC 31).</p>"
+    },
+    "showInQuickbar": true,
+    "subType": "racial",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ljc5RDmDYRVTCyP2",
+  "flags": {}
+}

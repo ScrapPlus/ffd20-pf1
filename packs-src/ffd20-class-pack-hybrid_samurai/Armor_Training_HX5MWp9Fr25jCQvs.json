@@ -1,0 +1,44 @@
+{
+  "_id": "HX5MWp9Fr25jCQvs",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Armor Training",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Samurai"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "fzqkxh0k",
+        "formula": "-min(floor(((@classes.samurai.level+1)/4)),5)",
+        "target": "acpA",
+        "type": "base"
+      },
+      {
+        "_id": "uu8mbq8y",
+        "formula": "-min(floor(((@classes.samurai.level+1)/4)),5)",
+        "target": "mDexA",
+        "type": "base"
+      }
+    ],
+    "description": {
+      "value": "<h3>Armor Training (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3> <p>Starting at 3rd level, a samurai learns to be more maneuverable while wearing armor. Whenever he is wearing armor, he reduces the armor check penalty by 1 (to a minimum of 0) and increases the maximum Dexterity bonus allowed by his armor by 1. Every four levels thereafter (7th, 11th, 15th and 19th), these bonuses increase by +1 each time, to a maximum -5 reduction of the armor check penalty and a +5 increase of the maximum Dexterity bonus allowed. In addition, a samurai can also move at his normal speed while wearing medium armor. At 7th level, a samurai can move at his normal speed while wearing heavy armor.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!HX5MWp9Fr25jCQvs",
+  "flags": {}
+}

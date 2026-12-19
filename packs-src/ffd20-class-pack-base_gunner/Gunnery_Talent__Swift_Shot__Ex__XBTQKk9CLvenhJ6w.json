@@ -1,0 +1,51 @@
+{
+  "_id": "XBTQKk9CLvenhJ6w",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Gunnery Talent: Swift Shot (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "YtUFZLFIXitQ2dwj",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gunner/gunnery-talents/\">Link to Ability on FFd20 </a>This version updated on 02/11/2024</p><hr><p>Swift Shot (Ex)</p><p>—</p><p>Once per encounter, the gunner can make a single ranged attack with a firearm as a swift action instead of a standard action. However, she cannot use her remaining actions for an attack.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Gunnery Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!XBTQKk9CLvenhJ6w",
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "MN4mMM87aXI19uQ3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Master Feeder",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 6th level, a chocobo knight trains his chocobo mount to eat chocobo food efficiently. The chocobo knight reduces the time to permanently enhance his chocobo with chocobo food by 1 day for any weekly amount chocobo food or 3 days for any monthly amount chocobo food. This time is further reduce by 1 day/3 days for every six chocobo knight levels thereafter.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Mount"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!MN4mMM87aXI19uQ3",
+  "flags": {}
+}

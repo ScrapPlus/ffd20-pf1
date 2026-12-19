@@ -1,0 +1,89 @@
+{
+  "_id": "5Ydcp2Hv19fbNbfI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/chocobo/Company_Chocobo_Mount_yellow.png",
+  "name": "Mount - Race - Yellow Chocobo",
+  "system": {
+    "changes": [
+      {
+        "_id": "di7titwh",
+        "formula": "8",
+        "target": "str",
+        "type": "racial"
+      },
+      {
+        "_id": "eddmmljh",
+        "formula": "4",
+        "target": "dex",
+        "type": "racial"
+      },
+      {
+        "_id": "pyouzuvo",
+        "formula": "6",
+        "target": "con",
+        "type": "racial"
+      },
+      {
+        "_id": "th1th0z0",
+        "formula": "-8",
+        "target": "int",
+        "type": "racial"
+      },
+      {
+        "_id": "9pzkxyod",
+        "formula": "2",
+        "target": "wis",
+        "type": "racial"
+      },
+      {
+        "_id": "gd04rx0v",
+        "formula": "-4",
+        "target": "cha",
+        "type": "racial"
+      },
+      {
+        "_id": "4ec2vqci",
+        "formula": "2",
+        "target": "nac",
+        "type": "racial"
+      },
+      {
+        "_id": "kfb5pcgy",
+        "formula": "30",
+        "target": "landSpeed",
+        "type": "racial"
+      },
+      {
+        "_id": "b3xpme0g",
+        "formula": "3",
+        "target": "skill.acr",
+        "type": "racial"
+      },
+      {
+        "_id": "iwvv0seo",
+        "formula": "3",
+        "target": "skill.per",
+        "type": "racial"
+      }
+    ],
+    "creatureTypes": [
+      "magicalBeast"
+    ],
+    "description": {
+      "value": "<p>A bird-like creature with a pleasant temperament. Its choco cure can mend the wounds of its allies. The yellow chocobo can be found almost anywhere and are the most common bred type.</p> <h5>STARTING STATISTICS</h5> <p>Size: Large; Speed: 60 ft.; AC: +2 natural armor; Attack: bite (1d8), claw (1d6); Ability Scores: Str 18, Dex 14, Con 16, Int 2, Wis 12, Cha 6; Special Qualities: darkvision 60 ft, scent, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-cure\">Choco Cure</a> (1/day).</p>"
+    },
+    "flags": {
+      "dictionary": {
+        "Size": "Large"
+      }
+    }
+  },
+  "type": "race",
+  "effects": [],
+  "_key": "!items!5Ydcp2Hv19fbNbfI",
+  "flags": {}
+}

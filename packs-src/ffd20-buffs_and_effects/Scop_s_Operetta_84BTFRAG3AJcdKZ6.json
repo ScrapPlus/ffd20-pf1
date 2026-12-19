@@ -1,0 +1,29 @@
+{
+  "_id": "84BTFRAG3AJcdKZ6",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Bard-Song-Buff.png",
+  "name": "Scop's Operetta",
+  "system": {
+    "contextNotes": [
+      {
+        "target": "allSavingThrows",
+        "text": "+[[min(6,max(2,(2 * @item.level)))]] morale bonus vs silence/blind effects"
+      }
+    ],
+    "description": {
+      "value": "<p>Set level to level of the song used (1-3)</p>\n<p>Enhances saving throws against silence/blind by +2/4/6 morale bonus</p>"
+    },
+    "level": null,
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!84BTFRAG3AJcdKZ6",
+  "flags": {}
+}

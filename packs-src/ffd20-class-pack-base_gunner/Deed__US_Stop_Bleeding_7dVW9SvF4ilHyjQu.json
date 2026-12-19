@@ -1,0 +1,34 @@
+{
+  "_id": "7dVW9SvF4ilHyjQu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Deed: US-Stop Bleeding",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>The gunner makes a firearm attack and then presses the hot barrel against himself or an adjacent creature to staunch a bleeding wound. Instead of dealing damage, the shot ends a single bleed condition affecting the creature. The gunner does not have to make an attack roll when performing the deed in this way; he can instead shoot the firearm into the air, but that shot still uses up ammunition normally.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Deed",
+      "Utility Shot"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!7dVW9SvF4ilHyjQu",
+  "flags": {}
+}

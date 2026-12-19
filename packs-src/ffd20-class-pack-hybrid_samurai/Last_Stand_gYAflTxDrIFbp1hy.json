@@ -1,0 +1,48 @@
+{
+  "_id": "gYAflTxDrIFbp1hy",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Last Stand",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "TzmY3WpJfmyhYjnU",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Samurai"
+      ]
+    },
+    "description": {
+      "value": "<p>At 19th level, a samurai can spend 1 kenki as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a> to declare a last stand. For one round, the samurai takes minimum damage from all sources, becomes immune to death effects, and does not die from having negative hit points in excess of his Constitution score. In addition, the samurai remains conscious and is not staggered while he is below 0 hit points. At the start of each subsequent turn, the samurai can spend 1 kenki as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a> to extend the last stand for another round, but while under the effects of last stand, he cannot gain kenki.</p> <p>Once the last stand ends, the samurai gains 1 negative level. The negative level cannot be removed by normal means but heals when the samurai completes an 8-hour rest. If the samurai gains multiple negative levels through last stand, he is all healed by the same 8-hour rest.</p> <p> </p> <p>Info on Negitive levels</p> <p><em>Characters afflicted with a Negative Level suffers a -1 penalty to ability checks, Attack Rolls (including Combat Maneuver checks), Saving Throws and skill checks for each Negative Level that character has. On top of this, their Hit Points (both maximum and current) are reduced by five per Negative Level.</em></p> <h3></h3> <p> </p> <p>Link to Kenki Pool</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!gYAflTxDrIFbp1hy",
+  "flags": {}
+}

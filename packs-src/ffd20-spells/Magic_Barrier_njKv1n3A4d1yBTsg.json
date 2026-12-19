@@ -1,0 +1,61 @@
+{
+  "_id": "njKv1n3A4d1yBTsg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Magic Barrier",
+  "system": {
+    "actions": [
+      {
+        "_id": "Yw84fMZO3b34iyKz",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 round/2 levels (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A clear crystal barrier pops into existence around the subject touched. The target becomes immune to all spells, beneficial and harmful alike, up to 4th level. Only spell not affected is the Dispel spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/magic-barrier/\">Magic Barrier</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 8,
+        "White Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!njKv1n3A4d1yBTsg",
+  "flags": {}
+}

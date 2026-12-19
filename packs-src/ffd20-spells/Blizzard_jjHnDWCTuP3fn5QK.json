@@ -1,0 +1,77 @@
+{
+  "_id": "jjHnDWCTuP3fn5QK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Blizzard",
+  "system": {
+    "actions": [
+      {
+        "_id": "Ijp1h1NcQJri5ni5",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6 + @ablMod + min(5, @cl)",
+              "types": [
+                "ice"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; 1d4 rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude partial (object)",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You direct a blast of ice at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of ice damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +5) and inflicts the Frozen status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p>Frozen: Ice forms upon the character's legs and wings (if any), encasing him in solid ice. Characters that are inflicted with this status effect are frozen to the spot, unable to move. While frozen, the character takes 1d6 points of ice damage each round it has the frozen status. The ice has hardness 0 and 15 hit points; if broken, the creature is freed. They can, however, break loose by spending 1 round and making a DC 10 Strength check or a DC 15 Escape Artist check. Any fire spells and effects that deal fire damage can melt the ice and remove the status effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard/\">Blizzard</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 1,
+        "Red Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!jjHnDWCTuP3fn5QK",
+  "flags": {}
+}

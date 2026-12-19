@@ -1,0 +1,48 @@
+{
+  "_id": "kvjDv5B7VEXyYv99",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Merciful Eyes",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "hCiD0M9ROkzMnqX2",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Samurai"
+      ]
+    },
+    "description": {
+      "value": "<h3>Also at 15th level, when the samurai dodges an attack while using Third Eye, he may gain temporary hit points equal to his samurai level that last until the end of combat or is lost. This ability cannot be used at the same time as Deliverance.</h3>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!kvjDv5B7VEXyYv99",
+  "flags": {}
+}

@@ -1,0 +1,65 @@
+{
+  "_id": "HbgI72Q3DIvB4A2E",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "v98zhxJunCbPnEPi",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Divine Seal",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "RtaVKdd2h2o3Oa25",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal"
+        },
+        "tag": "divineSeal"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Beginning at 4th level, a white mage can increase the potency of her next healing spell as a swift action, so long as the casting time of the spell is 1 standard action or less. The next healing spell the white mage casts heals for half again as many hit points. She can use this ability once per day and every four levels thereafter, she gains an additional use. The use of this ability cannot be used with metamagic feats.</p> <p>At 11th level, when a white mage uses Divine Seal, her next healing spell not only heals for double, but also removes 1 negative status effect chosen by the white mage. The use of this ability cannot be used with metamagic feats.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor((@classes.whiteMage.level) / 4)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!HbgI72Q3DIvB4A2E",
+  "flags": {}
+}

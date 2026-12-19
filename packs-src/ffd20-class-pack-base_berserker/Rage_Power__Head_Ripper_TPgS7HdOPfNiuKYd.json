@@ -1,0 +1,30 @@
+{
+  "_id": "TPgS7HdOPfNiuKYd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Head Ripper",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 16, Limb Ripper rage power</p> <p> </p> <p>When using his limb ripper rage power, the berserker can attempt to tear off the head of the target instead of one of its limbs. If the sunder combat maneuver succeeds, any bite or gore attack made by the target is considered broken, suffering a -2 penalty to attack and damage rolls. If the sunder combat maneuver check exceeds the DC by 10 or more and the target fails its Fortitude save, its head is severed from its body. Most creatures are killed instantly. Creatures with multiple heads lose the use of the severed head and suffer bleed damage as normal for the limb ripper rage power.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!TPgS7HdOPfNiuKYd",
+  "flags": {}
+}

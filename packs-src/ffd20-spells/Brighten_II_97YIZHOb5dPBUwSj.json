@@ -1,0 +1,67 @@
+{
+  "_id": "97YIZHOb5dPBUwSj",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Brighten II",
+  "system": {
+    "actions": [
+      {
+        "_id": "iVQsGWxORGeyQ1M1",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negate",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature afflicted with dazzled status effect"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target for this spell requires the Dazzled status effect to be in effect. Once you cast this spell, the Dazzled status effect is removed and causes the target to shed bright light out to a 20-ft.-radius. This illumination increases the light level for an additional 20 feet by one step (darkness becomes dim light, dim light becomes normal light, and normal light becomes bright light). Creatures that take penalties in bright light take them while within the 20-foot radius of this magical light. Brighten II brought into an area of magical darkness (or vice versa) is temporarily negated, so that the otherwise prevailing light conditions exist in the overlapping areas of effect. This spell does not stack with itself. Brighten II can be used to dispel any dark spell of equal or lower spell level. In addition, any dark spells cast require a DC 20 Concentration check or the spell fails.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/brighten-ii/\">Brighten II</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "lit",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!97YIZHOb5dPBUwSj",
+  "flags": {}
+}

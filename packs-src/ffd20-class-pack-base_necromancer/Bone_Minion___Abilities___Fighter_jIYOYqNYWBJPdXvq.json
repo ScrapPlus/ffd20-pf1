@@ -1,0 +1,65 @@
+{
+  "_id": "jIYOYqNYWBJPdXvq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Bone Minion - Abilities - Fighter",
+  "system": {
+    "armorProf": [
+      "lgt",
+      "med"
+    ],
+    "bab": "",
+    "description": {
+      "value": "<p>These bone minions are front-<wbr />line melee. They begin play with Light and Medium Armor proficiency, <a href=\"https://www.d20pfsrd.com/feats/combat-feats/weapon-focus-combat-final/\">Weapon Focus</a> (weapon chosen by necromancer), and are proficient with all simple and martial weapons. When the necromancer reaches 11th level, bone fighters receive the <a href=\"https://www.d20pfsrd.com/feats/combat-feats/power-attack-combat-final/\">Power Attack</a> feat. At 17th level, bone fighters receive the <a href=\"https://www.d20pfsrd.com/feats/combat-feats/weapon-specialization-combat-final/\">Weapon Specialization</a> feat (weapon chosen from Weapon Focus feat). These bone fighters are summoned with a +1 weapon and armor which increases to +2 at 11th level, and +3 at 17th level. These items disappear when the bone fighter are destroyed or removed from the bone fighter's possession.</p>"
+    },
+    "hd": 0,
+    "hp": 0,
+    "links": {
+      "classAssociations": [
+        {
+          "level": 1,
+          "name": "Weapon Focus",
+          "uuid": "Compendium.pf1.feats.Item.n250dFlbykAIAg5Z"
+        },
+        {
+          "level": 11,
+          "name": "Power Attack",
+          "uuid": "Compendium.pf1.feats.Item.FUW5mIXHNBBIQ1Sq"
+        },
+        {
+          "level": 17,
+          "name": "Weapon Specialization",
+          "uuid": "Compendium.pf1.feats.Item.YLCvMNeAF9V31m1h"
+        }
+      ]
+    },
+    "savingThrows": {
+      "fort": {
+        "value": ""
+      },
+      "ref": {
+        "value": ""
+      },
+      "will": {
+        "value": ""
+      }
+    },
+    "subType": "racial",
+    "weaponProf": [
+      "simple",
+      "martial"
+    ]
+  },
+  "type": "class",
+  "effects": [],
+  "_key": "!items!jIYOYqNYWBJPdXvq",
+  "flags": {
+    "ffd20-pf1": {
+      "parentClass": "Necromancer"
+    }
+  }
+}

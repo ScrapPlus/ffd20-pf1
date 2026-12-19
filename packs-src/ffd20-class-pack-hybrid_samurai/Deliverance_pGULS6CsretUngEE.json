@@ -1,0 +1,47 @@
+{
+  "_id": "pGULS6CsretUngEE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Deliverance",
+  "system": {
+    "actions": [
+      {
+        "_id": "dwn5YiZ2WRxyC7Ba",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Samurai"
+      ]
+    },
+    "description": {
+      "value": "<h3>At 14th level, when the samurai dodges an attack while using Third Eye, he may make an attack of opportunity with a melee attack against the opponent attempting to strike him. This ability cannot be used at the same time as Merciful Eyes.</h3>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!pGULS6CsretUngEE",
+  "flags": {}
+}

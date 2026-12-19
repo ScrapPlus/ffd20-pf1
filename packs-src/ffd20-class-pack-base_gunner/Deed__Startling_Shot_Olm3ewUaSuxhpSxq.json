@@ -1,0 +1,33 @@
+{
+  "_id": "Olm3ewUaSuxhpSxq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Deed: Startling Shot",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 7th level, a gunner with least 1 grit point can spend a standard action to purposely miss a creature that he could normally hit with a firearm attack. When he does, that creature becomes flat-<wbr />footed until the start of its next turn.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Deed"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Olm3ewUaSuxhpSxq",
+  "flags": {}
+}

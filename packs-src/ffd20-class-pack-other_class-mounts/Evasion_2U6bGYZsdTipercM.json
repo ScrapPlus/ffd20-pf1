@@ -1,0 +1,36 @@
+{
+  "_id": "2U6bGYZsdTipercM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Evasion",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Avatar"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "ref",
+        "text": "If an avatar is subjected to an attack that normally allows a Reflex save for half damage, it takes no damage if it makes a successful saving throw."
+      }
+    ],
+    "description": {
+      "value": "<p>If the chocobo is subjected to an attack that normally allows a Reflex saving throw for half damage, it takes no damage if it makes a successful saving throw.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!2U6bGYZsdTipercM",
+  "flags": {}
+}

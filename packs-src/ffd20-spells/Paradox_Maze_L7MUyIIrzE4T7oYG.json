@@ -1,0 +1,58 @@
+{
+  "_id": "L7MUyIIrzE4T7oYG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Paradox Maze",
+  "system": {
+    "actions": [
+      {
+        "_id": "lq3i9M4JxdNH9IQF",
+        "activation": {
+          "type": "full"
+        },
+        "area": "60 ft.-radius emanation, centered on you",
+        "duration": {
+          "units": "spec",
+          "value": "1 round/2 levels"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "60",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You distort the nature of time around you, temporarily fusing your timeline with another, and allowing the time of each to flow together. Each creature in the area of this spell may take two rounds worth of actions every round.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/paradox-maze/\">Paradox Maze</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!L7MUyIIrzE4T7oYG",
+  "flags": {}
+}

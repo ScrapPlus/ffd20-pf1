@@ -1,0 +1,58 @@
+{
+  "_id": "Vow8trgQdaC58ygT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Amplify",
+  "system": {
+    "actions": [
+      {
+        "_id": "rOqbD95AbVMfDbDg",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "20-ft.-radius emanation centered on a creature, object, or point in space",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Will negates (see text)",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You cause an amplification of all sounds within the song's area. This decreases the DC to hear those sounds by 20. Those creatures within the song's area do not notice the increased amplification. Thus, anyone whose voice is amplified remains unaware of the increase in volume. The song can be centered on a creature, and the effect then radiates from the creature and moves as it moves. An unwilling creature can attempt a Will save to negate the song and can apply spell resistance, if any. Items in a creature's possession receive the benefits of saves and spell resistance, but unattended objects and points in space do not.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/amplify/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Vow8trgQdaC58ygT",
+  "flags": {}
+}

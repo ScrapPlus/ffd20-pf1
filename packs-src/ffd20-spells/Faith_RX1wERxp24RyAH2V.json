@@ -1,0 +1,60 @@
+{
+  "_id": "RX1wERxp24RyAH2V",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Faith",
+  "system": {
+    "actions": [
+      {
+        "_id": "9u2a4MzDhmoD4qT4",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 round/two levels (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell grants the subject touched an increase to all magical damage and healing by +1 per two caster levels.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/faith/\">Faith</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!RX1wERxp24RyAH2V",
+  "flags": {}
+}

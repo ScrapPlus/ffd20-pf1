@@ -1,0 +1,32 @@
+{
+  "_id": "IayDvlIPMn9v2NHb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Bahamut Scales Buff",
+  "system": {
+    "changes": [
+      {
+        "_id": "YPGuKQLN",
+        "formula": "1+floor((@classes.dragoon.level+1)/2)",
+        "target": "nac",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>This Limit Break causes the dragoon to grow magic dragon scales from his body, shielding him from harm. For the duration of 1 round + 1 round per four dragoon levels after 1st, the dragoon gains a +2 natural armor bonus to AC, increasing by an additional +1 for every two levels the dragoon possesses after 1st. Additionally, he gains an amount of temporary hit points equal to twice his dragoon level. This limit break requires only a swift action.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p><hr>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "(floor(((@classes.dragoon.level)+3)/4))"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!IayDvlIPMn9v2NHb",
+  "flags": {}
+}

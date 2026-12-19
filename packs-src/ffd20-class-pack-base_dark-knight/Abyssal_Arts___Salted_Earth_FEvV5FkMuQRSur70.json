@@ -1,0 +1,31 @@
+{
+  "_id": "FEvV5FkMuQRSur70",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/dark_arts.png",
+  "name": "Abyssal Arts - Salted Earth",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>As a standard action, the dark knight causes an area to be consumed by a consuming red malice that eats his enemies' life and corrupting the earth within. Enemies within a 30-ft.-radius take 1d6 shadow damage per four dark knight levels each round while in the radius and move at half speed while in it. A Fortitude save (DC 10 + half of the dark knight's level + his Charisma modifier) can negate the damage and the movement penalty, but must make the same save each round they are in the effect. This ability has a range of 50 feet and lasts for a number of rounds equal to the dark knight's Charisma modifier.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/abyssal-arts/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "floor(@classes.darkKnight.level /2) + @abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!FEvV5FkMuQRSur70",
+  "flags": {}
+}

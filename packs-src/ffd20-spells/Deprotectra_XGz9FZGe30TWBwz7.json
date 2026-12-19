@@ -1,0 +1,67 @@
+{
+  "_id": "XGz9FZGe30TWBwz7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Deprotectra",
+  "system": {
+    "actions": [
+      {
+        "_id": "FQb1S6VNvldqAMjR",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "20-ft.-radius burst",
+        "duration": {
+          "units": "spec",
+          "value": "3 rounds + [[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Creatures within the area of effect have their physical resistance reduced. Creatures in the area of effect are inflicted with a -2 penalty to Armor Class for the duration of the spell. Deprotectra counters and dispels Protectra.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/deprotectra/\">Deprotectra</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 3,
+        "White Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!XGz9FZGe30TWBwz7",
+  "flags": {}
+}

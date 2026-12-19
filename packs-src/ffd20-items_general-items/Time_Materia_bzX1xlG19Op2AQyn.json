@@ -1,0 +1,36 @@
+{
+  "_id": "bzX1xlG19Op2AQyn",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/gems/materia-green.PNG",
+  "name": "Time Materia",
+  "system": {
+    "description": {
+      "value": "<p>Type spell; Rarity rare<br />Price (Materia Level) 20,000 gil (L1); 35,000 gil (L2); 55,000 gil (L3)<br />Attachable Slot weapon or armor<br />Aura strong enhancing; Caster Level 12th<br />Activation &mdash;</p> <p>This materia provides the user the ability to strike easier with a weapon or react faster on the initiative. When attuned with the Use Magic Device skill, the user can cast Haste and Slow spells.</p> <h5>ARMOR BONUSES</h5> <ul> <li>Level 1: This grants a +2 luck bonus to the user's initiative.</li> <li>Level 2: This grants a +4 luck bonus to the user's initiative.</li> <li>Level 3: This grants a +6 luck bonus to the user's initiative.</li> </ul> <h5>WEAPON BONUSES</h5> <ul> <li>Level 1: This grants a +1 luck bonus to all attack rolls made by the user.</li> <li>Level 2: This grants a +2 luck bonus to all attack rolls made by the user.</li> <li>Level 3: This grants a +3 luck bonus to all attack rolls made by the user.</li> </ul> <h5>SPELLS</h5> <ul> <li>Level 1: <a href=\"https://www.finalfantasyd20.com/magic/spells/h/haste/\">Haste</a></li> <li>Level 2: <a href=\"https://www.finalfantasyd20.com/magic/spells/s/slow/\">Slow</a></li> <li>Level 3: <a href=\"https://www.finalfantasyd20.com/magic/spells/h/hastega/\">Hastega</a></li> </ul>"
+    },
+    "equipmentSubtype": "",
+    "hp": {
+      "base": 10
+    },
+    "price": 10000,
+    "proficient": true,
+    "slot": "weaponarmor",
+    "subType": "materia",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!bzX1xlG19Op2AQyn",
+  "flags": {
+    "ffd20-pf1": {
+      "materia": true,
+      "materiaSlot": "weaponarmor"
+    }
+  }
+}

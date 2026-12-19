@@ -1,0 +1,422 @@
+{
+  "_id": "Gs00BS6qsmoMQb6J",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Slot Machine",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "ShRFncAaTntM8usj",
+        "activation": {
+          "type": "swift"
+        },
+        "description": "<p>[[1d6]]-[[1d6]]-[[1d6]]</p>",
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.gambler.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Roll the dice! then activate the correct effect",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      },
+      {
+        "_id": "7yTlOeUIB9TjrRB6",
+        "actionType": "heal",
+        "activation": {
+          "type": "swift"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "@classes.gambler.level*10",
+              "types": [
+                "Healing"
+              ]
+            }
+          ]
+        },
+        "description": "<p>The gambler may cure all allies within 60ft of damage equal to 10 hit points per gambler level, or he may harm all opponents within 60ft with non-elemental damage equal to 10 points of damage per gambler level (Fort save for half).</p>",
+        "duration": {
+          "units": "inst",
+          "value": "(floor(((@classes.gambler.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "measureTemplate": {
+          "size": "60",
+          "type": "circle"
+        },
+        "name": "Combination: 6-6-6(Heal)",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "all allies within 60ft"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      },
+      {
+        "_id": "bhlwcJBtCcPLC0VH",
+        "activation": {
+          "type": "swift"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "@classes.gambler.level*10",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "description": "<p>The gambler may cure all allies within 60ft of damage equal to 10 hit points per gambler level, or he may harm all opponents within 60ft with non-elemental damage equal to 10 points of damage per gambler level (Fort save for half).</p>",
+        "duration": {
+          "units": "inst",
+          "value": "(floor(((@classes.gambler.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "measureTemplate": {
+          "size": "60",
+          "type": "circle"
+        },
+        "name": "Combination: 6-6-6 (Harm)",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "dc": "10+floor(@classes.gambler.level/2)+@abilities.cha.mod",
+          "description": "Fort save for half",
+          "type": "fort"
+        },
+        "target": {
+          "value": "all opponents within 60ft"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      },
+      {
+        "_id": "tcIR6OkouwgLp6IC",
+        "activation": {
+          "type": "swift"
+        },
+        "description": "<p>The gambler is dazed for 1d4 rounds.</p>",
+        "duration": {
+          "units": "round",
+          "value": "1d4"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Combination: 1-1-1",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      },
+      {
+        "_id": "fo1LcT9x0hQf2x3k",
+        "actionType": "heal",
+        "activation": {
+          "type": "swift"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "@classes.gambler.level*10",
+              "types": [
+                "Healing"
+              ]
+            }
+          ]
+        },
+        "description": "<p>The gambler may choose either to cure one ally within 60 feet of damage equal to 10 hit points per gambler level, or he may harm one opponent within 60 feet with non-elemental damage equal to 10 points per gambler level (Fort save for half).</p>",
+        "duration": {
+          "units": "inst",
+          "value": "(floor(((@classes.gambler.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Combination: Triples(except for all 1's or 6's)(Heal)",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "600"
+        },
+        "target": {
+          "value": "one ally within 60 feet"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      },
+      {
+        "_id": "GGvl7gegATeRsHdp",
+        "activation": {
+          "type": "swift"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "@classes.gambler.level*10",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "description": "<p>The gambler may choose either to cure one ally within 60 feet of damage equal to 10 hit points per gambler level, or he may harm one opponent within 60 feet with non-elemental damage equal to 10 points per gambler level (Fort save for half).</p>",
+        "duration": {
+          "units": "inst",
+          "value": "(floor(((@classes.gambler.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Combination: Triples(except for all 1's or 6's)(Harm)",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "save": {
+          "dc": "10+floor(@classes.gambler.level/2)+@abilities.cha.mod",
+          "description": "Fort save for half",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one opponent within 60 feet"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      },
+      {
+        "_id": "8Qqpc8RA5nc5PEu4",
+        "activation": {
+          "type": "swift"
+        },
+        "description": "<p>The image of the gambler doubles, granting him a 50% miss chance. It lasts until someone successfully strikes the gambler. If the attack misses and hits the duplicate (or the gambler is subject to an area effect), the attacker, instead, injures himself as if struck by the attack.</p>",
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.gambler.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Combination: Doubles (such as 2-2-any other number)",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      },
+      {
+        "_id": "whgUzIUjql1T0I4G",
+        "activation": {
+          "type": "swift"
+        },
+        "description": "<p>The gambler or an ally within 60 feet gains a luck bonus to a single attack, skill check, or saving throw equal to half the gambler's level (minimum 1). This bonus must be used by the end of the round or it's lost.</p><hr><p>Bonus: [[max(1,floor(@classes.gambler.level/2))]]</p>",
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Combination: Ascending (1-2-3, 2-3-4, 3-4-5, or 4-5-6)",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "The gambler or an ally within 60 feet"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      },
+      {
+        "_id": "YliT2HBEqGYNr0cr",
+        "activation": {
+          "type": "swift"
+        },
+        "description": "<p>The gambler can move one of his enemies within 60ft up to his movement speed, sliding them along the ground like a chess piece. This movement does not provoke attacks of opportunity. A successful Will save reduces this movement to half. The motion may take them beyond the effect's range.</p>",
+        "duration": {
+          "units": "inst",
+          "value": "(floor(((@classes.gambler.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Combination: All Odds (1-3-5)",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "one enemy within 60ft"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      },
+      {
+        "_id": "Can7I5rDQyaGieFR",
+        "activation": {
+          "type": "swift"
+        },
+        "description": "<p>The gambler can move one of his allies within 60ft up to his movement speed, sliding them along the ground like a chess piece. This movement does not provoke attacks of opportunity. The motion may take them beyond the effect's range.</p>",
+        "duration": {
+          "units": "inst",
+          "value": "(floor(((@classes.gambler.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Combination: All Even (2-4-6)",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "one ally within 60ft"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      },
+      {
+        "_id": "7CysHCEBexK7xv3U",
+        "actionType": "heal",
+        "activation": {
+          "type": "swift"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(floor(((@classes.gambler.level) +3)/4))",
+              "types": [
+                "Healing"
+              ]
+            }
+          ]
+        },
+        "description": "<p>The gambler heals 1 damage per gambler level and purges himself of one of any of the following status effects: </p><ul><li><p>blinded</p></li><li><p>confused</p></li><li><p>dazzled</p></li><li><p>deafened</p></li><li><p>diseased</p></li><li><p>fatigued</p></li><li><p>poisoned</p></li><li><p>sickened</p></li></ul>",
+        "duration": {
+          "units": "inst",
+          "value": "(floor(((@classes.gambler.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Combination: Any Other Combination",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "target": {
+          "value": "Self"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the gambler to test his luck and let the whims of fate determine what shall be his action. Roll 3d6 and consult the table below for the effect. He may choose targets after he has determined the effect of his dice. The DC for the saving throws are (DC 10 + half of the gambler's level + his Charisma modifier), where applicable. The gambler cannot use luck points to reroll the effect.</p><hr><p>Use this ability twice, first to roll the dice, then to activate the effect. (only one use of limit break should be used when you roll the dice)</p><h2>Table: Slot Machine Limit Break</h2><table><thead><tr><th>Combination</th><th>Effect</th></tr></thead><tbody><tr><td>6-6-6</td><td>The gambler may cure all allies within 60ft of damage equal to 10 hit points per gambler level, or he may harm all opponents within 60ft with non-elemental damage equal to 10 points of damage per gambler level (Fort save for half).</td></tr><tr><td>1-1-1</td><td>The gambler is dazed for 1d4 rounds.</td></tr><tr><td>Triples (except for all 1's or 6's)</td><td>The gambler may choose either to cure one ally within 60 feet of damage equal to 10 hit points per gambler level, or he may harm one opponent within 60 feet with non-elemental damage equal to 10 points per gambler level (Fort save for half).</td></tr><tr><td>Doubles (such as 2-2-any other number)</td><td>The image of the gambler doubles, granting him a 50% miss chance. It lasts until someone successfully strikes the gambler. If the attack misses and hits the duplicate (or the gambler is subject to an area effect), the attacker, instead, injures himself as if struck by the attack.</td></tr><tr><td>Ascending (1-2-3, 2-3-4, 3-4-5, or 4-5-6)</td><td>The gambler or an ally within 60 feet gains a luck bonus to a single attack, skill check, or saving throw equal to half the gambler's level (minimum 1). This bonus must be used by the end of the round or it's lost.</td></tr><tr><td>All Odds (1-3-5)</td><td>The gambler can move one of his enemies within 60ft up to his movement speed, sliding them along the ground like a chess piece. This movement does not provoke attacks of opportunity. A successful Will save reduces this movement to half. The motion may take them beyond the effect's range.</td></tr><tr><td>All Even (2-4-6)</td><td>The gambler can move one of his allies within 60ft up to his movement speed, sliding them along the ground like a chess piece. This movement does not provoke attacks of opportunity. The motion may take them beyond the effect's range.</td></tr><tr><td>Any Other Combination</td><td>The gambler heals 1 damage per gambler level and purges himself of one of any of the following status effects: blinded, confused, dazzled, deafened, diseased, fatigued, poisoned, or sickened.</td></tr></tbody></table><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Gs00BS6qsmoMQb6J",
+  "flags": {}
+}

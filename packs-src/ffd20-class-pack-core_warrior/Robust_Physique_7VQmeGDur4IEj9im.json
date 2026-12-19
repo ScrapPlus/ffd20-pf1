@@ -1,0 +1,29 @@
+{
+  "_id": "7VQmeGDur4IEj9im",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Robust Physique",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "description": {
+      "value": "<h3>Robust Physique (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 6th level, whenever the warrior takes lethal damage, 1 point of this damage may be converted to nonlethal damage, warrior's choice. The amount of damage that may be converted increases to 2 points of damage at 10th level, 3 points of damage at 14th level, and 4 points of damage at 18th level. This damage conversion has no effect on bleed damage or damage that is already nonlethal.</p><p>Max conversion: [[floor((@classes.warrior.level-2)/4)]]</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/#robust-physique\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!7VQmeGDur4IEj9im",
+  "flags": {}
+}

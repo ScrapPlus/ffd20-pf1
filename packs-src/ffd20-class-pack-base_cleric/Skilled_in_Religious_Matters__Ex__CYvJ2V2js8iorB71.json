@@ -1,0 +1,37 @@
+{
+  "_id": "CYvJ2V2js8iorB71",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Skilled in Religious Matters (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "pTOsGxJr",
+        "formula": "max(1,floor(@classes.cleric.level/2))",
+        "target": "skill.kre",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<h3>Skilled in Religious Matters (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Starting at 1st level, the yevonite gains a bonus to Knowledge (Religion) checks equal to half her cleric level (minimum 1).</p><p>This ability replaces deific order's class skills.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/archetypes/yevonite/\">Link to Ability on FFd20</a> This version updated on 02/05/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!CYvJ2V2js8iorB71",
+  "flags": {}
+}

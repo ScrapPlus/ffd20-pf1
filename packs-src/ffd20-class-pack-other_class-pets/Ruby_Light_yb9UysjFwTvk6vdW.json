@@ -1,0 +1,69 @@
+{
+  "_id": "yb9UysjFwTvk6vdW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Ruby Light",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "MApDciQtlTeovsYX",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1d6"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "tag": "rubyLight"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Avatar"
+      ]
+    },
+    "description": {
+      "value": "<p>At 14th level, Carbuncle imbues nearby allies with a magical shield. Allies must be within 30 feet of Carbuncle when he uses this ability to receive the effect. The shield deflects the next spell targeted at the affected individual back at its caster, and is then discharged. The shield also discharges after 1d6 rounds. Only spell not affected is the Dispel spell. This consumes 6 MP from the caster. Blue mages may learn this ability as a 6th level spell (Knowledge: Planes DC 27).</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Defencive",
+      "Avatar"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!yb9UysjFwTvk6vdW",
+  "flags": {}
+}

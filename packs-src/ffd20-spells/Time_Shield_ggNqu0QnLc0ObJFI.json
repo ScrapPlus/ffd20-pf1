@@ -1,0 +1,64 @@
+{
+  "_id": "ggNqu0QnLc0ObJFI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Time Shield",
+  "system": {
+    "actions": [
+      {
+        "_id": "dwvDJPOsKzfTmxqm",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "30-ft.-radius sphere centered on you",
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes"
+        },
+        "effect": "30-ft.-radius sphere centered on you",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You create a bubble of magically enhanced time that consumes spells at a quickened rate. Upon casting this spell, all spells and spell effects within the time shield have their durations consumed at double their normal rate. Any spell with a duration measured in rounds or minutes, whether beneficial or harmful, is affected (spells measured in hours, days, or longer are shortened imperceptibly). Creatures affected by spells cast outside a time shield that enter the time shield have their spells consumed at the increased rate. Upon leaving the time shield, the creature's spells again decrease at their normal rate.</p> <p>Even spending only a portion a round within a time shield causes spells to expire at an accelerated rate. Thus, if a creature begins and ends its turn outside a time shield but passes through the area of effect in the interim, any spells that affect the creature lose 2 rounds of duration that round.</p> <p>A time shield cannot affect another time shield, thus the spell has no effect on other instances of this spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/time-shield/\">Time Shield</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ggNqu0QnLc0ObJFI",
+  "flags": {}
+}

@@ -1,0 +1,47 @@
+{
+  "_id": "4vH4cH9lR2MHbpvS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mod: Cannon Bore",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "2vnxks9p",
+        "formula": "6",
+        "target": "wdamage",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "rangedWeapon",
+        "text": "Attack is -3 after the first roll."
+      }
+    ],
+    "description": {
+      "value": "<p><strong>Cost:</strong> 10,000</p> <p><strong>Prerequisite:</strong> Gunner, 17th Level</p> <p>Shot from this firearm gain a +6 bonus on firearm damage but attacks after the first take a -3 penalty on attack rolls. This cannot be used with Large Bore or Huge Bore</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunsmith Modification"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!4vH4cH9lR2MHbpvS",
+  "flags": {}
+}

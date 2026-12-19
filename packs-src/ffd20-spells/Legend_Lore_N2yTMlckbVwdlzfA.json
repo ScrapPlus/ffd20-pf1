@@ -1,0 +1,55 @@
+{
+  "_id": "N2yTMlckbVwdlzfA",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "wyj6osq73CzmDKro",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Legend Lore",
+  "system": {
+    "actions": [
+      {
+        "_id": "agMEWR3wPFNLzhea",
+        "activation": {
+          "type": "special"
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Legend lore brings to your mind legends about an important person, place, or thing. If the person or thing is at hand, or if you are in the place in question, the casting time is only 1d4 x 10 minutes. If you have only detailed information on the person, place, or thing, the casting time is 1d10 days, and the resulting lore is less complete and specific (though it often provides enough information to help you find the person, place, or thing, thus allowing a better legend lore result next time). If you know only rumors, the casting time is 2d6 weeks, and the resulting lore is vague and incomplete (though it often directs you to more detailed information, thus allowing a better legend lore result next time).</p> <p> </p> <p>During the casting, you cannot engage in other than routine activities: eating, sleeping, and so forth. When completed, the spell brings legends (if any) about the person, place, or things to your mind. These may be legends that are still current, legends that have been forgotten, or even information that has never been generally known. If the person, place, or thing is not of legendary importance, you gain no information. As a rule of thumb, characters who are 11th level and higher are “legendary,” as are the sorts of creatures they contend with, the major magic items they wield, and the places where they perform their key deeds.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/l/legend-lore/\">Legend Lore</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!N2yTMlckbVwdlzfA",
+  "flags": {}
+}

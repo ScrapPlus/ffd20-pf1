@@ -1,0 +1,60 @@
+{
+  "_id": "2yepOcbh0fTfhBbE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Dragoon Talent: Dragon's Roar (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "vUYEObEtKWVWPLlw",
+        "actionType": "save",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "icons/svg/book.svg",
+        "measureTemplate": {
+          "size": "60",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor(@classes.dragoon.level/2)+@abilities.con.mod",
+          "description": "Will negates",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/dragoon-talents/\">Dragoon Talents on FFd20</a> This version updated on 09/27/2023</p><h2>Dragon's Roar (Ex)</h2><h3>Blood of the Dragon class feature</h3><h4>A dragoon with this talent gains the ability to let loose a ferocious roar, frightening nearby enemies. By spending 1 point of dragon blood as a standard action, the dragoon can perform a roar to inflict the Shaken status effect to all enemies within 60 feet of him for 1 minute. A successful Will save (DC: 10 + half the dragoon's level + his Constitution modifier) negates this effect.</h4><hr><p>Programming note</p><p>Link this to Blood of the Dragon (Ex) - Lancet (Ex) under Links&gt;charges to ensure proper Blood of the Dragon daily use.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Dragoon Talent"
+    ],
+    "uses": {
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!2yepOcbh0fTfhBbE",
+  "flags": {}
+}

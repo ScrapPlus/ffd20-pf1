@@ -1,0 +1,81 @@
+{
+  "_id": "r2PmDBeVzTRSgbkd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Tornado Zone",
+  "system": {
+    "actions": [
+      {
+        "_id": "vYQ4JhjvhxBnkBKF",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "area": "cylinder (10-ft. radius, 40-ft. high)",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(10,@cl))d6",
+              "types": [
+                "wind"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1*@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Reflex half — see description"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Pandemona, a wind-based guardian force who conjures a tornado in the middle of your enemies. Enemies within the area of effect take 1d6 points of wind damage per caster level (maximum 10d6) and are inflicted with the Squalled status effect, a Reflex save for half damage and negates the status effect.</p> <p><a title=\"Tornado Zone\" href=\"https://www.finalfantasyd20.com/magic/spells/t/tornado-zone/\" target=\"_blank\">Tornado Zone</a></p> <p> </p>"
+    },
+    "descriptors": [
+      "Wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Summoner": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!r2PmDBeVzTRSgbkd",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "ele"
+      ]
+    }
+  }
+}

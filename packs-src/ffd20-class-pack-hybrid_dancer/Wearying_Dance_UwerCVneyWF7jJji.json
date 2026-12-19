@@ -1,0 +1,67 @@
+{
+  "_id": "UwerCVneyWF7jJji",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Wearying Dance",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "3qyz333ALr1lxPU7",
+        "actionType": "save",
+        "activation": {
+          "type": "special"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Creatures targetted by this ability cannot be affected again for 24 hours."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "@abilities.cha.mod+10+floor(@classes.dancer.level/2)",
+          "description": "Negate Fatigue/Exaustion.",
+          "type": "will"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 7th level, a dancer can perform a battle dance to tire her enemies. Whenever the dancer starts or maintains a wearying dance, all enemies within 30 feet who can see her must succeed on a Will save (DC 10 + half of the dancer's level + her Charisma modifier) or be fatigued for as long as she maintains the dance. Creatures failing this save that are already fatigued become exhausted. A creature can't be affected again by your wearying dance effect for 24 hours whether or not it succeeds on the saving throw.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!UwerCVneyWF7jJji",
+  "flags": {}
+}

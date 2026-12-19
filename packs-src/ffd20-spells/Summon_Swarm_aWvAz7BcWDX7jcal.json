@@ -1,0 +1,58 @@
+{
+  "_id": "aWvAz7BcWDX7jcal",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Summon Swarm",
+  "system": {
+    "actions": [
+      {
+        "_id": "wV4WGbGh01dnM5aM",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "concentration + 2 rounds"
+        },
+        "effect": "one swarm of bats, rats, or spiders",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You summon a swarm of bats, rats, or spiders (your choice), which attacks all other creatures within its area. (You may summon the swarm so that it shares the area of other creatures.) If no living creatures are within its area, the swarm attacks or pursues the nearest creature as best it can. The caster has no control over its target or direction of travel.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-swarm/\">Summon Swarm</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!aWvAz7BcWDX7jcal",
+  "flags": {}
+}

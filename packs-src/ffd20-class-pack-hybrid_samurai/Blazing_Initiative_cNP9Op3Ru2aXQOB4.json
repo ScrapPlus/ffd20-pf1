@@ -1,0 +1,47 @@
+{
+  "_id": "cNP9Op3Ru2aXQOB4",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Blazing Initiative",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "oeuIVkkFB7z9HKPI",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "-1"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>At 3rd level, if the samurai makes an initiative roll that would place him before his enemies in the turn order, he gains an additional kenki point.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "-1",
+      "per": "charges",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!cNP9Op3Ru2aXQOB4",
+  "flags": {}
+}

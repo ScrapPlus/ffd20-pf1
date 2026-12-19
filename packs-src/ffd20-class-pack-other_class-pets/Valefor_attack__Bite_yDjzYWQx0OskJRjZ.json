@@ -1,0 +1,54 @@
+{
+  "_id": "yDjzYWQx0OskJRjZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/explosion.svg",
+  "name": "Valefor attack: Bite",
+  "system": {
+    "actions": [
+      {
+        "_id": "MazxBbEdiTFmHD9b",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "attackName": "Bite",
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 6, @size)",
+              "types": [
+                "piercing"
+              ]
+            }
+          ]
+        },
+        "extraAttacks": {
+          "formula": {
+            "count": "0"
+          },
+          "type": "custom"
+        },
+        "img": "icons/svg/explosion.svg",
+        "name": "Attack"
+      }
+    ],
+    "proficient": true,
+    "subType": "natural",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "attack",
+  "effects": [],
+  "_key": "!items!yDjzYWQx0OskJRjZ",
+  "flags": {}
+}

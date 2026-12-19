@@ -1,0 +1,55 @@
+{
+  "_id": "bOR9SCZjn0MTQHir",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "moufgi2fN8rj2YNT",
+  "img": "icons/svg/book.svg",
+  "name": "Plant Whisperer (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "56JbLLXV66VOL5cb",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "minute",
+          "value": "10"
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Druid"
+      ]
+    },
+    "description": {
+      "value": "<h2 id=\"class-features\">Class Features</h2><p>All of the following are class features of the druid.</p><h3 id=\"plant-whisperer\">Plant Whisperer (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 13th level, a druid’s connection to nature becomes strong enough that she can always hear plants whispering. She is treated as constantly under the effects of <em>speak with plants</em>. Once per day, she can spend 10 minutes in communion with the plants to learn the answers to her questions, as <a href=\"https://www.finalfantasyd20.com/magic/spells/c/commune-with-nature/\"><em>commune with nature</em></a>.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-07-03",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/druid/#plant-whisperer"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!bOR9SCZjn0MTQHir",
+  "flags": {}
+}

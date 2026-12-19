@@ -1,0 +1,43 @@
+{
+  "_id": "N5QbYsoKPn7WVego",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/actions/upgrade.svg",
+  "name": "Negative Eruption",
+  "system": {
+    "changes": [
+      {
+        "_id": "JN7AbITn",
+        "formula": "2",
+        "target": "attack",
+        "type": "untyped"
+      },
+      {
+        "_id": "X5IdluFx",
+        "formula": "2",
+        "target": "damage",
+        "type": "untyped"
+      },
+      {
+        "_id": "5EAefXXh",
+        "formula": "2",
+        "target": "will",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>Affected undead creatures gain +2 bonus to attack rolls, damage rolls, and Will saving throws.</p><hr><p>@UUID[Compendium.ffd20-pf1.ffd20-spells.Vk4i0N2Z3MfA8gc5]{Negative Eruption}</p>"
+    },
+    "duration": {
+      "units": "minute"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!N5QbYsoKPn7WVego",
+  "flags": {}
+}

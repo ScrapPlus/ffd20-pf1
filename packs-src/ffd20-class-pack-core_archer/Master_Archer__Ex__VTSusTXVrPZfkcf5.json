@@ -1,0 +1,45 @@
+{
+  "_id": "VTSusTXVrPZfkcf5",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "OnjSNS9JSXu5ghly",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-JobIcons/03_DPS/Class/Archer.png",
+  "name": "Master Archer (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Archer"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "critical",
+        "text": "Any attacks made with any bow or crossbow that the archer wields automatically confirm all critical threats"
+      }
+    ],
+    "description": {
+      "instructions": "<p>Adjust Attacks for crit multi, not the weapon.</p>",
+      "value": "<h3 id=\"master-archer\">Master Archer (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 20th level, an archer’s skill with archery becomes legendary. Any attacks made with any bow or crossbow that the archer wields automatically confirm all critical threats and have their damage multiplier increased by 1 (×2 becomes ×3, for example). In addition, he cannot be disarmed while wielding any bow or crossbow.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-09",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/archer/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!VTSusTXVrPZfkcf5",
+  "flags": {}
+}

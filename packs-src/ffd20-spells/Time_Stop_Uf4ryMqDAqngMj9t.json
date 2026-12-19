@@ -1,0 +1,56 @@
+{
+  "_id": "Uf4ryMqDAqngMj9t",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Time Stop",
+  "system": {
+    "actions": [
+      {
+        "_id": "wpsxXLsIgqrtufPt",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1d4+1 rounds (apparent time); see text"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions as <a href=\"https://www.finalfantasyd20.com/magic/spells/t/time-stop-lesser/\">Lesser Time Stop</a> except you are free to act for 1d4+1 rounds of apparent time instead.</p> <p> </p> <p>This spell seems to make time cease to flow for everyone but you. In fact, you speed up so greatly that all other creatures seem frozen, though they are actually still moving at their normal speeds. You are free to act for 1 round of apparent time. Normal and magical fire, ice, gas, and the like can still harm you. While the lesser time stop is in effect, other creatures are invulnerable to your attacks and spells; you cannot target such creatures with any attack or spell. A spell that affects an area and has a duration longer than the remaining duration of the lesser time stop have their normal effects on other creatures once the lesser time stop ends. Most spellcasters use the additional time to improve their defenses, summon allies, or flee from combat. You cannot move or harm items held, carried, or worn by a creature stuck in normal time, but you can affect any item that is not in another creature's possession. Due to the constraints of the space/time continuum, you cannot cast time stop within a time stop effect and when the effect ends, you must wait 1 round to be able to cast it again.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/time-stop/\">Time Stop</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/time-stop-lesser/\">Time Stop, Lesser</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Uf4ryMqDAqngMj9t",
+  "flags": {}
+}

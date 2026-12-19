@@ -1,0 +1,77 @@
+{
+  "_id": "jy59639AGS9V1mYQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Potions/Res_39.png",
+  "name": "Remedy",
+  "system": {
+    "actions": [
+      {
+        "_id": "bhTAruoDOFoaviIH",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/Potions/Res_39.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Cures 1 magical status effect of 3rd level or lower."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "personal",
+          "value": "10"
+        },
+        "tag": "antidote",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 7,
+    "description": {
+      "unidentified": "<p>A small vial filled with green fluid, it seems to cling to the sides with a thickness like honey.</p>",
+      "value": "<p>Cures 1 magical status effect of 3rd level or lower.</p>\n<p>Aura: moderate healing</p>\n<p>CL: 7th</p>\n<p>Spell Needed: Esuna</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1400,
+    "subType": "alchIngested",
+    "unidentified": {
+      "name": "Unknown Potion"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!jy59639AGS9V1mYQ",
+  "flags": {}
+}

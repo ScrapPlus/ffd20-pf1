@@ -1,0 +1,55 @@
+{
+  "_id": "WLRq4uWhLPdhg0Ze",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Animate Dead",
+  "system": {
+    "actions": [
+      {
+        "_id": "7qFGwZ8TPFGbSlBj",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "one or more corpses touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell turns corpses into undead <a href=\"https://www.d20pfsrd.com/bestiary/monster-listings/templates/skeleton\">skeletons</a> or <a href=\"https://www.d20pfsrd.com/bestiary/monster-listings/templates/zombie\">zombies</a> that obey your spoken commands. The undead can be made to follow you, or they can be made to remain in an area and attack any creature (or just a specific kind of creature) entering the place. They remain animated until they are destroyed. A destroyed <a href=\"https://www.d20pfsrd.com/bestiary/monster-listings/templates/skeleton\">skeleton</a> or <a href=\"https://www.d20pfsrd.com/bestiary/monster-listings/templates/zombie\">zombie</a> can't be animated again.</p> <p>Regardless of the type of undead you create with this spell, you can't create more HD of undead than twice your caster level with a single casting of animate dead. The undead you create remain under your control indefinitely. No matter how many times you use this spell, however, you can control only 4 HD worth of undead creatures per caster level. If you exceed this number, all the newly created creatures fall under your control, and any excess undead from previous castings become uncontrolled. You choose which creatures are released.</p> <ul> <li><a href=\"https://www.d20pfsrd.com/bestiary/monster-listings/templates/skeleton\">Skeletons</a>: A skeleton can be created only from a mostly intact corpse or skeleton. The corpse must have bones. If a skeleton is made from a corpse, the flesh falls off the bones. Note: The <a href=\"https://www.d20pfsrd.com/bestiary/monster-listings/undead/skeleton-medium/skeleton-bloody\">bloody skeleton</a> and <a href=\"https://www.d20pfsrd.com/bestiary/monster-listings/undead/skeleton-medium/skeleton-burning\">burning skeleton</a> variants are created by use of the animate dead spell but count as double their normal HD when doing so.</li> <li><a href=\"https://www.d20pfsrd.com/bestiary/monster-listings/templates/zombie\">Zombies</a>: A zombie can be created only from a mostly intact corpse. The corpse must be that of a creature with a physical anatomy. Note: The rule regarding costing double HD for creating variant <a href=\"https://www.d20pfsrd.com/bestiary/monster-listings/undead/skeleton-medium/skeleton-bloody\">bloody skeleton</a> and <a href=\"https://www.d20pfsrd.com/bestiary/monster-listings/undead/skeleton-medium/skeleton-burning\">burning skeleton</a> variants was not included in the fast zombie and plague zombie variant zombie template details. It is left to the GMs discretion if that rule would apply to creating variant zombies.</li> </ul>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 3
+      }
+    },
+    "level": 3,
+    "school": "nec",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/animate-dead/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!WLRq4uWhLPdhg0Ze",
+  "flags": {}
+}

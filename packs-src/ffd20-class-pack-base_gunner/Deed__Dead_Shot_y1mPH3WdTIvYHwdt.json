@@ -1,0 +1,54 @@
+{
+  "_id": "y1mPH3WdTIvYHwdt",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Deed: Dead Shot",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "f7vAZAGzV9FBTRng",
+        "activation": {
+          "type": "full"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 7th level, as a full-<wbr />round action, the gunner can take careful aim and pool all of his attack potential into a single, deadly shot. When he does this, he shoots the firearm at a single target, but makes as many attack rolls as he can, based on his gunner level for base attack bonus. He makes the attack rolls in order from highest bonus to lowest, as if he were making a full attack. If any of the attack rolls hit the target, the gunner's single attack is considered to have hit. For each additional successful attack roll beyond the first, the gunner increases the damage of the shot by the base damage dice of the firearm. For instance, if a 7th-<wbr />level gunner firing a musket hits with both attacks, he does 2d12 points of damage with the shot, instead of 1d12 points of damage, before adding any damage modifiers. Precision damage and extra damage from weapon special abilities (such as flaming) are added with damage modifiers and are not increased by this deed. If one or more rolls are critical threats, he confirms the critical once using his highest base attack bonus -5. For each critical threat beyond the first, he reduces this penalty by 1 (to a maximum of 0). The gunner only misfires on a dead shot if all the attack rolls are misfires. He cannot perform this deed with a blunderbuss or other scatter weapon when attacking creatures in a cone. The gunner must spend 1 grit point to perform this deed.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Deed"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!y1mPH3WdTIvYHwdt",
+  "flags": {}
+}

@@ -1,0 +1,57 @@
+{
+  "_id": "5lRWK7batK0LuhKn",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Detect Poison",
+  "system": {
+    "actions": [
+      {
+        "_id": "BPkgHoWSz4a2k4bb",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "one creature, one object, or a 5-ft. cube",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature, one object, or a 5-ft. cube"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You determine whether a creature, object, or area has been poisoned or is poisonous.</p><p>You can determine the exact type of poison with a DC 20 <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Wisdom-Wis-\">Wisdom</a> check. A character with the <a href=\"https://www.d20pfsrd.com/skills/craft\">Craft</a> (alchemy) skill may try a DC 20 <a href=\"https://www.d20pfsrd.com/skills/craft\">Craft</a> (alchemy) check if the <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Wisdom-Wis-\">Wisdom</a> check fails, or may try the <a href=\"https://www.d20pfsrd.com/skills/craft\">Craft</a> (alchemy) check prior to the <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Wisdom-Wis-\">Wisdom</a> check.</p><p>This cantrip can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 0,
+        "Druid": 0,
+        "White Mage": 0
+      }
+    },
+    "level": 0,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2025-03-18",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/d/detect-poison/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!5lRWK7batK0LuhKn",
+  "flags": {}
+}

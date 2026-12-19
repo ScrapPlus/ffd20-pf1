@@ -1,0 +1,30 @@
+{
+  "_id": "VBVFzw5vVz8bQaMY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Calm Stance",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>The berserker can enter a state of calm. While in this stance, the berserker doesn't gain any benefits from rage other than the temporary hit points, but he doesn't take any of the penalties from rage (including the penalty to AC and the restriction on actions he can take). Rounds spent in a calm stance still count against his total number of rounds of rage per day. This is a stance rage power.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!VBVFzw5vVz8bQaMY",
+  "flags": {}
+}

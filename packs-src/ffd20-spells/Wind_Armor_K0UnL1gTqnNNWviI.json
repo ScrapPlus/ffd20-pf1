@@ -1,0 +1,71 @@
+{
+  "_id": "K0UnL1gTqnNNWviI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NUfIn4LDYA5Nya0d",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Wind Armor",
+  "system": {
+    "actions": [
+      {
+        "_id": "rUhDoFb24sbJY4YP",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>An invisible but tangible field of wind surrounds the subject of a wind armor spell, providing a +2 deflection bonus to AC. Unlike mundane armor, wind armor entails no armor check penalty, spell failure chance, or speed reduction. Since wind armor is made of wind, incorporeal creatures can't bypass it the way they do normal armor.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/wind-armor/\">Wind Armor</a></p>"
+    },
+    "descriptors": [
+      "Wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 1,
+        "Geomancer": 1,
+        "White Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!K0UnL1gTqnNNWviI",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "ele"
+      ]
+    }
+  }
+}

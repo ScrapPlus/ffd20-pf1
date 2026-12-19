@@ -1,0 +1,66 @@
+{
+  "_id": "aHcdq5zfwYDT2DUs",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Confusion, Mass",
+  "system": {
+    "actions": [
+      {
+        "_id": "Nnnfs2rIz0eOId12",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature/two levels (maximum of 5)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/c/confusion/\">Confusion</a>, except it affects one creature per two levels (maximum of 5) within 30 feet of each other.</p> <p> </p> <p>The target of this spell receives the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#confused\">Confused</a> status effect. The victim will randomly attack the nearest person until cured.</p> <p>Confused: This status effect causes the character to do random actions. A confused character's actions are determined by rolling percentage at the beginning of his turn: 01-25 act normally, 26-50 do nothing but babble incoherently, 51-75 deal 1d8 points of damage + Str modifier to self with item in hand, 76-100 attack nearest creature (for this purpose, a familiar counts as part of the subject's self). A confused character that can't carry out the indicated action does nothing but babble incoherently. Attackers are not at any special advantage when attacking a confused character. Any confused character that is attacked automatically attacks its attackers on its next turn, as long as it is still confused when its turn comes. A confused character does not make attacks of opportunity against any creature that is not already devoted to attacking (either because of its recent action or because it has just been attacked).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/confusion-mass/\">Confusion, Mass</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/confusion/\">Confusion</a></p>"
+    },
+    "descriptors": [
+      "mindAffecting"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "charm"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!aHcdq5zfwYDT2DUs",
+  "flags": {}
+}

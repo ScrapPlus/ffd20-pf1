@@ -1,0 +1,41 @@
+{
+  "_id": "pBl8v0tCq51GyyXh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Talent: Dazzling Intimidation (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "changes": [
+      {
+        "_id": "kvtxPvfl",
+        "formula": "floor(((@classes.warrior.level) +3)/4)",
+        "target": "skill.int",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skill.int",
+        "text": "can attempt an Intimidate check to demoralize or antagonize an opponent as a move action instead of a standard action. If he has the Dazzling Display feat, he can use it as a standard action instead of a full-round action."
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/warrior-talents/\">Warrior Talents on FFd20</a> This version updated on 09/23/2023</p><hr><h2>Dazzling Intimidation (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h2><h3>—</h3><p>The warrior applies his chosen weapon bonus to Intimidate checks and can attempt an Intimidate check to demoralize or antagonize an opponent as a move action instead of a standard action. If he has the Dazzling Display feat, he can use it as a standard action instead of a full-round action.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Warrior Talent"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!pBl8v0tCq51GyyXh",
+  "flags": {}
+}

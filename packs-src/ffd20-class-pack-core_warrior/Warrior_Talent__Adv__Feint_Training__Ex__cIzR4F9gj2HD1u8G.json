@@ -1,0 +1,33 @@
+{
+  "_id": "cIzR4F9gj2HD1u8G",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Talent, Adv: Feint Training (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "contextNotes": [
+      {
+        "target": "skill.blf",
+        "text": "+[[floor(((@classes.warrior.level) +3)/4)]] bonus on Bluff checks to feint and to the DCs of feint checks made against him. The warrior can use his base attack bonus in place of his ranks in Bluff on Bluff checks to feint, and if he does then for this purpose he counts as being trained in the Bluff skill and it being a class skill. In addition, if the warrior has the Improved Feint feat, he can feint in place of his first attack during a full attack."
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/warrior-talents/\">Warrior Talents on FFd20</a> This version updated on 09/23/2023</p><hr><h2>Feint Training (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h2><h3>—</h3><p>The warrior adds his chosen weapon bonus on Bluff checks to feint and to the DCs of feint checks made against him. The warrior can use his base attack bonus in place of his ranks in Bluff on Bluff checks to feint, and if he does then for this purpose he counts as being trained in the Bluff skill and it being a class skill. In addition, if the warrior has the Improved Feint feat, he can feint in place of his first attack during a full attack.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Warrior Talent, Adv"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!cIzR4F9gj2HD1u8G",
+  "flags": {}
+}

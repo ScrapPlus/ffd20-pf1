@@ -1,0 +1,30 @@
+{
+  "_id": "1JDZSXsbePV0HGN0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Guarded Life, Greater",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 6, Guarded Life rage power</p> <p> </p> <p>When using the guarded life rage power, 1 additional hit point of lethal damage per berserker level is converted to nonlethal damage.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!1JDZSXsbePV0HGN0",
+  "flags": {}
+}

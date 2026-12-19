@@ -1,0 +1,28 @@
+{
+  "_id": "h10Rhv1u5pIqDiPu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Insight",
+  "system": {
+    "changes": [
+      {
+        "_id": "hnaa56nl",
+        "formula": "@classes.astrologian.level",
+        "target": "ref",
+        "type": "dodge"
+      }
+    ],
+    "description": {
+      "value": "<p>Gained from the Insight ability from Astrologian.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!h10Rhv1u5pIqDiPu",
+  "flags": {}
+}

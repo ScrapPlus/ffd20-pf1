@@ -1,0 +1,28 @@
+{
+  "_id": "3582EjWs9AiE3PC1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/downgrade.svg",
+  "name": "Dancer: Desparate Flourish",
+  "system": {
+    "changes": [
+      {
+        "_id": "6hls8e4j",
+        "formula": "-1*@item.level",
+        "target": "attack",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>Granted by Desperate Flourish. </p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!3582EjWs9AiE3PC1",
+  "flags": {}
+}

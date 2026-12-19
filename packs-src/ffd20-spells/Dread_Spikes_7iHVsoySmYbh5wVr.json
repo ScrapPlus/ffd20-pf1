@@ -1,0 +1,79 @@
+{
+  "_id": "7iHVsoySmYbh5wVr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Dread-Spikes.png",
+  "name": "Dread Spikes",
+  "system": {
+    "actions": [
+      {
+        "_id": "Jco4ksAqcLD3UthV",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d4",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds (D)"
+        },
+        "img": "modules/ffd20-pf1/assets/Status-Icons/Dread-Spikes.png",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A dark, eerie aura covers the subject touched by this spell. Anytime creatures attacking with natural weapons, unarmed strikes, or handheld weapons successfully strike the subject of this spell take 1d4 points of shadow damage and the subject is healed by that much.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dread-spikes/\">Dread Spikes</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 2,
+        "Necromancer": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!7iHVsoySmYbh5wVr",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "drk"
+      ]
+    }
+  }
+}

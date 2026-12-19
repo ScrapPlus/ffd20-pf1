@@ -1,0 +1,93 @@
+{
+  "_id": "XCIQYbzho5nRIVPO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/wands/wand-carved-fire.webp",
+  "name": "Power Multi-Rod, Gaia Powered",
+  "system": {
+    "actions": [
+      {
+        "_id": "bdMpkJxjzL8qs1XZ",
+        "ability": {
+          "attack": "dex",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "rwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 2, @size) + 1d2",
+              "types": [
+                "Pick Elements"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/wands/wand-carved-fire.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "tag": "powerMultirod"
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 12,
+    "description": {
+      "value": "<p><strong>Power Multi-Rod:</strong> Combining 2 elements, this multi-rod deals more varied elemental damage at a single target. This is a single attack roll, with both elements hitting the same target, split your casting mod evenly between both elements, in the case of a decimal you may decide which element has the higher bonus. This rod otherwise works like a normal rod. When created or bought, they only deal two elemental types of damage (Earth, Fire, Holy, Ice, Lightning, Shadow, Water, or Wind) and are named as such (Magma Rod for fire and earth, Sleet Rod for ice and water, etc). They have 5 Hardness and HP 5.</p>"
+    },
+    "hardness": 5,
+    "hp": {
+      "base": 5
+    },
+    "price": 8100,
+    "proficient": true,
+    "properties": {
+      "dbl": true
+    },
+    "showInQuickbar": false,
+    "subType": "power",
+    "unidentified": {
+      "name": "Crystal topped shaft"
+    },
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "ranged",
+    "weight": {
+      "value": 3
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!XCIQYbzho5nRIVPO",
+  "flags": {}
+}

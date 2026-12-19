@@ -1,0 +1,62 @@
+{
+  "_id": "w88GDwZvcWHVJZYS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Omnistrike",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "nVkg2Rwk5HM2ztMT",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.warrior.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break hones the warrior's speed, increasing his number of attacks. For a duration of 1 round + 1 round per four warrior levels after 1st, during a full-attack with his chosen weapon, the warrior can make 1 additional attack at his highest BAB, another at -5 at 6th level, another at -10 at 11th level, and one last one at -15 at 16th level. These attacks are not doubled by any other effect but otherwise stack with haste and similar effects. </p><p>This limit break requires only a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!w88GDwZvcWHVJZYS",
+  "flags": {}
+}

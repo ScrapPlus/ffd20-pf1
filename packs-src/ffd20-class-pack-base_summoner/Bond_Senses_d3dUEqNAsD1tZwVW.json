@@ -1,0 +1,72 @@
+{
+  "_id": "d3dUEqNAsD1tZwVW",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "d4z3WxTIKTrLhXN2",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/devotion.png",
+  "name": "Bond Senses",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "E4RoQStzkvdtrMsf",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "dismiss": true,
+          "units": "round",
+          "value": "1"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/devotion.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "nonlethal": true,
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "bondSenses"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Summoner"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"bond-senses\">Bond Senses (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>Starting at 3rd level, a summoner can, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, share the senses of his avatar, hearing, seeing, smelling, tasting, and touching everything the avatar does. He can use this ability a number of rounds per day equal to his summoner level. There is no range to this effect, but the avatar and the summoner must be on the same plane. The summoner can end this effect as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a>.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-20",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Avatar"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@classes.summoner.level",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!d3dUEqNAsD1tZwVW",
+  "flags": {}
+}

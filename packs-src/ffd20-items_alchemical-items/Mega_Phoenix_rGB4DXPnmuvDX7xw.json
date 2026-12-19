@@ -1,0 +1,75 @@
+{
+  "_id": "rGB4DXPnmuvDX7xw",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/materials/feather-orange.webp",
+  "name": "Mega Phoenix",
+  "system": {
+    "actions": [
+      {
+        "_id": "rAcXack5VT0CEpK3",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/materials/feather-orange.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 17,
+    "description": {
+      "unidentified": "<p>A bright orange feather, it almost seems to be made of fire and is warm to the touch.</p>",
+      "value": "<p>Price 9,500 gil; Slot -; CL 17th; Weight 0.1 lb; Aura strong healing</p> <h5>DESCRIPTION</h5> <p>A consecrated talisman or feather that takes on miraculous properties by way of divine powers. Often found in the wake of the deity Phoenix and its primal copies.</p> <h5>EFFECTS</h5> <p>When placed upon a corpse, or thrown from a distance, the feather revives a dead ally (as <a href=\"https://www.finalfantasyd20.com/magic/spells/f/full-life/\">Full-Life</a> spell) that has been dead no longer than 3 hours,  bringing the target back with full hit points, and all of the magic points possessed by the creature when it died.</p> <p>This feather only affects recently dead allies that wish to return back to life. It has no effect on undead creatures.</p> <h5>CONSTRUCTION REQUIREMENTS</h5> <p>Cost 4,750 gil; Feats <a href=\"https://www.finalfantasyd20.com/feats/item-creation-feats/craft-alchemical-item/\">Craft Alchemical Item</a>; Spells <a href=\"https://www.finalfantasyd20.com/magic/spells/f/full-life/\">Full-Life</a></p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 9500,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "A bright fiery feather"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!rGB4DXPnmuvDX7xw",
+  "flags": {}
+}

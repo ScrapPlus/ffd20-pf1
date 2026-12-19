@@ -1,0 +1,30 @@
+{
+  "_id": "bH9W74wLkm6CXH1U",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Skilled Performer",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>The rattling nerves and jitteriness is long gone, replaced by a calm serenity that allows the bard to play his best music. He gains 5 bonus skill points to any Perform skill at 7th level; this value increases to 10 at 13th level and 15 at 19th level. The bard may distribute the skill points however he wants among his Perform skills.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!bH9W74wLkm6CXH1U",
+  "flags": {}
+}

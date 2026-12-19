@@ -1,0 +1,33 @@
+{
+  "_id": "dX3PNZZyw7Hujw1x",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Gadget: Invisibility Cloak",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite(s): Engineer 4</p> <p>The engineer creates a cloak that bends light and effectively turns him invisible. Activating the cloak is a standard action and hides the engineer as the Vanish spell using the engineer's level as the caster level. The engineer can use this cloak once per day before it must be recharged. The cloak can be recharged by exposing it to sunlight for 8 hours. This gadget takes up the engineer's shoulder item slot.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!dX3PNZZyw7Hujw1x",
+  "flags": {}
+}

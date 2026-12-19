@@ -1,0 +1,69 @@
+{
+  "_id": "ZDKqqJ9UujWhm9dC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/tools/scribal/lens-blue.webp",
+  "name": "Glasses of Magical Teachings",
+  "system": {
+    "actions": [
+      {
+        "_id": "iIPrQAgWP6NFoHYa",
+        "activation": {
+          "type": "move"
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "icons/tools/scribal/lens-blue.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "With a move action, the user may tap the glasses to gain the benefits of detect magic at will for 1 minute. The user must still be trained in Spellcraft or the relative knowledge skills to identify magic, but they can still discern auras."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "glassesOfMagicalTeachings",
+        "target": {
+          "value": "Self"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 1,
+    "description": {
+      "unidentified": "<p>This set of square-rimmed glasses look sturdy, eloquent and authoritative.</p>",
+      "value": "<p>Price 1,000 gil; Slot Eyes; CL 1st; Weight -; Aura faint enhancing</p> <p> </p> <p>DESCRIPTION</p> <p>This set of square-rimmed glasses look sturdy, eloquent and authoritative. Often seen on the faces of magical tutors and scholars, these glasses are a common sight amongst the magically inclined.</p> <p> </p> <p>EFFECTS</p> <p>With a move action, the user may tap the glasses to gain the benefits of detect magic at will for 1 minute. The user must still be trained in Spellcraft or the relative knowledge skills to identify magic, but they can still discern auras.</p> <p> </p> <p>CONSTRUCTION REQUIREMENTS</p> <p>Cost 500 gil; Feats Craft Wondrous Item; Spells Detect Magic</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1000,
+    "proficient": true,
+    "slot": "eyes",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Square rimmed glasses"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!ZDKqqJ9UujWhm9dC",
+  "flags": {}
+}

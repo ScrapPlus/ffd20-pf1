@@ -1,0 +1,53 @@
+{
+  "_id": "qdq7drsUyVS5RCc8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Guado: Mana Echoes (Drawback)",
+  "system": {
+    "actions": [
+      {
+        "_id": "ptKFXw8kIa6mQ2lL",
+        "actionType": "save",
+        "img": "icons/svg/book.svg",
+        "name": "while in a mist-heavy area",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "On failure suffer a -4 on Perception and Craft skill checks as well as a -4 on Attack rolls"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+@attributes.hd.total",
+          "description": "If they succeed, they ignore this effect for one hour.",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Due to their close connection with life, death and the in-between, Guado are adversely affected whenever they enter locations that are heavy in Mana or Mist. They can hear the voices, or screams, of the surrounding area, making it so they cannot focus entirely on their task.</p><h1>EFFECT</h1><p>Once per minute while in a mist-heavy area, the Guado can attempt a Will saving throw (DC 10 + character level), or suffer a -4 on Perception and Craft skill checks as well as a -4 on Attack rolls. If they succeed, they ignore this effect for one hour.</p><p>DC: [[10+@attributes.hd.total]]</p><hr><p><a href=\"https://www.finalfantasyd20.com/traits/drawbacks/mana-echoes-guado/\">Link to Trait on FFd20</a> This version updated on 09/12/2023</p>"
+    },
+    "subType": "trait",
+    "tags": [
+      "Guado"
+    ],
+    "traitType": "drawback",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!qdq7drsUyVS5RCc8",
+  "flags": {}
+}

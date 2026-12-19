@@ -1,0 +1,66 @@
+{
+  "_id": "1ZHyUDrd3uBpD9TD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Metallasis",
+  "system": {
+    "actions": [
+      {
+        "_id": "5Yl1UCkLuVxVxGJW",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude negates"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell wraps itself around a target, increasing the magnetic forces around the metallic objects the target wields.</p> <p>If the target fails a fortitude save, they treat all their metallic gear as being 3x heavier than usual, this does not affect the damage or attack rolls of weapons. This increase in weight may push the target into heavier loads. This effect increases to 4x at CL10, 5x at CL 14, and 6x at CL 19.</p> <p><a title=\"Metallasis\" href=\"https://www.finalfantasyd20.com/magic/spells/m/metallasis/\" target=\"_blank\">Metallasis</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 4,
+        "Druid": 4,
+        "Geomancer": 4,
+        "Red Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!1ZHyUDrd3uBpD9TD",
+  "flags": {}
+}

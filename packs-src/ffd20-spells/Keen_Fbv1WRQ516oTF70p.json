@@ -1,0 +1,68 @@
+{
+  "_id": "Fbv1WRQ516oTF70p",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Y08JxOinv0UTbZSi",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Keen",
+  "system": {
+    "actions": [
+      {
+        "_id": "JMFKNQ1BeB5CfNHX",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds(1 round/level)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates (object)",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "weapon touched or 50 projectiles, all of which must be together at the time of casting"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell makes a weapon magically <a href=\"https://www.d20pfsrd.com/magic-items/magic-weapons#TOC-Keen\">keen</a>, improving its ability to deal telling blows. This transmutation doubles the threat range of the weapon. A threat range of 20 becomes 19-20, a threat range of 19-20 becomes 17-20, and a threat range of 18-20 becomes 15-20. The spell can be cast only on piercing or slashing weapons. If cast on arrows or crossbow bolts, the keen on a particular projectile ends after one use, whether or not the missile strikes its intended target. Treat shuriken as arrows, rather than as thrown weapons, for the purpose of this spell. Multiple effects that increase a weapon's threat range (such as the <a href=\"https://www.d20pfsrd.com/magic-items/magic-weapons#TOC-Keen\">keen</a> special weapon property and the <a href=\"https://www.d20pfsrd.com/feats/combat-feats/improved-critical-combat-\">Improved Critical</a> feat) don't stack. You can't cast this spell on a natural weapon, such as a claw. </p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/k/keen/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Red Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Fbv1WRQ516oTF70p",
+  "flags": {
+    "ffd20-pf1": {
+      "srInfo": "harmless, object"
+    }
+  }
+}

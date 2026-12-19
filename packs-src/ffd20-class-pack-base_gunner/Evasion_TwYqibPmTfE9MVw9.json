@@ -1,0 +1,43 @@
+{
+  "_id": "TwYqibPmTfE9MVw9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Evasion",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "ref",
+        "text": "If she makes a successful Reflex saving throw against an attack that normally deals half damage on a successful save, she instead takes no damage."
+      },
+      {
+        "target": "ref",
+        "text": "At 15th level, if she doesn't make the reflex throw, she takes half damage."
+      }
+    ],
+    "description": {
+      "value": "<p>At 5nd level, a user can avoid even magical and unusual attacks with great agility. If she makes a successful Reflex saving throw against an attack that normally deals half damage on a successful save, she instead takes no damage. Evasion can be used only if the user is wearing light armor, or no armor. A helpless user (such as one who is unconscious or paralyzed) does not gain the benefit of evasion.</p> <p> </p> <p>At 15th level, the user knows when to run. Hell, he started running half a second earlier. This ability works like the gambler's evasion, except that while the gambler still takes no damage on a successful Reflex saving throw against attacks, henceforth, he takes only half damage on a failed save. A helpless user does not gain the benefit of improved evasion.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Defense"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!TwYqibPmTfE9MVw9",
+  "flags": {}
+}

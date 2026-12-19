@@ -1,0 +1,73 @@
+{
+  "_id": "yIi24V1oy4w9T8AP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Chocobo Stomp",
+  "system": {
+    "actions": [
+      {
+        "_id": "9AgDgMEkiniWbIeU",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "area": "15-ft.-radius",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(5,@cl))d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Reflex half — see description"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth the Fat Chocobo, an enormous chocobo of immense proportions that falls upon your enemies. Enemies within the area of effect take 1d6 points of non-elemental damage per level (maximum 5d6) and fall prone unless they make a successful Reflex save for half damage and prevents falling prone.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/chocobo-stomp/\">Chocobo Stomp</a></p>"
+    },
+    "descriptors": [
+      "Non-Elemental"
+    ],
+    "learnedAt": {
+      "class": {
+        "Summoner": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!yIi24V1oy4w9T8AP",
+  "flags": {}
+}

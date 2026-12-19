@@ -1,0 +1,33 @@
+{
+  "_id": "qIqF2MsyYnmJ1vzE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Song Talents: Improved Inspiration",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite:</strong> Inspiration class feature<br />The bard's inspiration class feature improves, gaining additional temporary hit points equal to his Charisma modifier</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Song talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!qIqF2MsyYnmJ1vzE",
+  "flags": {}
+}

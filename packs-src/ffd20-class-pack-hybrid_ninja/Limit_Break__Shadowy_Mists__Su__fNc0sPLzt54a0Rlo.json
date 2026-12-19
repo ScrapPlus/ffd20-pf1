@@ -1,0 +1,76 @@
+{
+  "_id": "fNc0sPLzt54a0Rlo",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "aAmxIbd3RaXQcwEO",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Shadowy Mists (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "nVkg2Rwk5HM2ztMT",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.ninja.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "measureTemplate": {
+          "color": "#6b666b",
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja - Archetype"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link this Limit Break to <span style=\"text-decoration: underline;\"><strong><span style=\"text-decoration: underline;\">Limit Break: Second Wind</span></strong></span> under in links&gt;charges</p>",
+      "value": "<h3 id=\"limit-breaks\">Limit Breaks (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 1st level, the nightshade receives the Limit Break (Shadowy Mists).</p><p><em>Shadowy Mists (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\"><em>Su</em></a><em>): </em>This Limit Break allows the nightshade to envelop a 30-ft.-radius area in a shroud of dark fog, centered on herself. This grants the nightshade and any allies within the area of effect total concealment for a duration of 1 round + 1 round per four ninja levels after 1st. Allies must be within 30 feet of the nightshade while this limit break is in effect to receive the concealment bonuses.</p><p>This ability replaces the Limit Break (Missile Barrage).</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-17",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/archetypes/nightshade/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!fNc0sPLzt54a0Rlo",
+  "flags": {}
+}

@@ -1,0 +1,72 @@
+{
+  "_id": "3zY0CiHaKxLQKUUW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Repose",
+  "system": {
+    "actions": [
+      {
+        "_id": "kI8s1xERWR3WH15O",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] minutes (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You fill a target's mind with peaceful thoughts, lulling them into a deep slumber, the images are so strong they can even affect those who would normally have lost all sense.</p> <p>The target of this spell receives the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#sleep\">Sleep</a> status effect. The victim falls into a magical slumber, can only be woken with a standard action. The target of this spell must have 13 HD or less to be affected by this spell. As this spell is filled with light-based energy, it can affect creatures with the <a href=\"https://www.finalfantasyd20.com/bestiary/creature-properties/#undead\">undead</a> type or <a href=\"https://www.finalfantasyd20.com/bestiary/creature-properties/#cie'th\">cie'th</a> subtype, even when they are normally immune to mind-affecting spells and/or the sleep status.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/repose/\">Repose</a></p>"
+    },
+    "descriptors": [
+      "mindAffecting"
+    ],
+    "learnedAt": {
+      "class": {
+        "White Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "charm"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!3zY0CiHaKxLQKUUW",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enflit"
+      ]
+    }
+  }
+}

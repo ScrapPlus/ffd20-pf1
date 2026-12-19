@@ -1,0 +1,74 @@
+{
+  "_id": "ZBPPJ0pfGSOLXzEZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Guidance",
+  "system": {
+    "actions": [
+      {
+        "_id": "mZ7O90jGgFon53H7",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 minute or until discharged"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        },
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell imbues the subject with a touch of divine guidance. The creature gets a +1 competence bonus on a single attack roll, saving throw, or skill check. It must choose to use the bonus before making the roll to which it applies.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 0,
+        "Blue Mage": 0,
+        "Druid": 0,
+        "Geomancer": 0,
+        "Red Mage": 0,
+        "Summoner": 0,
+        "White Mage": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2025-03-18",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/g/guidance/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ZBPPJ0pfGSOLXzEZ",
+  "flags": {}
+}

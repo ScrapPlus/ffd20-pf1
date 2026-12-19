@@ -1,0 +1,37 @@
+{
+  "_id": "msIR6zGFnembJQfx",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/wrist/wrap-wide-cloth-green.webp",
+  "name": "Air Armlet",
+  "system": {
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 12,
+    "description": {
+      "value": "<p>This armlet absorbs all Wind elemental damage, healing the wearer.</p>\n<p>Aura: moderate elemental (air)</p>\n<p>CL: 12th</p>\n<p>Spell Needed: Protection from Elements</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 96000,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!msIR6zGFnembJQfx",
+  "flags": {}
+}

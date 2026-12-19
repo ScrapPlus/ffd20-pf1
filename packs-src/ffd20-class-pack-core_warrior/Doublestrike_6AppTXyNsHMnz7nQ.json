@@ -1,0 +1,50 @@
+{
+  "_id": "6AppTXyNsHMnz7nQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Doublestrike",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "vMARbzIJnJBE990h",
+        "activation": {
+          "type": "full"
+        },
+        "description": "<p>Once per day, a warrior can spend a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#full-round\">full-round action</a> to make a full attack with double his normal number of attacks. He must declare his opponent beforehand and cannot switch targets while he executes his Doublestrike ability. Doublestrike doesn't double extra attacks gain through <a href=\"https://www.finalfantasyd20.com/magic/spells/h/haste/\"><em>haste</em></a> or any other similar effects that grants additional attacks nor does it stack with any other class feature that doubles a number of attacks. He cannot make critical hits or precision-based attacks (such as sneak attack), and Strength modifiers are halved (rounded down) during the round he uses this ability.</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "description": {
+      "value": "<h3>Doublestrike (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 19th level, once per day, a warrior can spend a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#full-round\">full-round action</a> to make a full attack with double his normal number of attacks. He must declare his opponent beforehand and cannot switch targets while he executes his Doublestrike ability. Doublestrike doesn't double extra attacks gain through <a href=\"https://www.finalfantasyd20.com/magic/spells/h/haste/\"><em>haste</em></a> or any other similar effects that grants additional attacks nor does it stack with any other class feature that doubles a number of attacks. He cannot make critical hits or precision-based attacks (such as sneak attack), and Strength modifiers are halved (rounded down) during the round he uses this ability.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/#doublestrike\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "1",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!6AppTXyNsHMnz7nQ",
+  "flags": {}
+}

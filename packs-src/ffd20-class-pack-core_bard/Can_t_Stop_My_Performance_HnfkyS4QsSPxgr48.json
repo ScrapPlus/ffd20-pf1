@@ -1,0 +1,36 @@
+{
+  "_id": "HnfkyS4QsSPxgr48",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Can't Stop My Performance",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "allSavingThrows",
+        "text": "immune to all silence and blind spells and effects"
+      }
+    ],
+    "description": {
+      "value": "<p>At 13th level, a bard becomes immune to all silence and blind spells and effects.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!HnfkyS4QsSPxgr48",
+  "flags": {}
+}

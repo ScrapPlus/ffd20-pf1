@@ -1,0 +1,47 @@
+{
+  "_id": "ZNf9bOGwul2BD3ar",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Meditate",
+  "system": {
+    "actions": [
+      {
+        "_id": "6k4fCOHKzInNkvpE",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Samurai"
+      ]
+    },
+    "description": {
+      "value": "<h3>At 6th level, the samurai can take time to focus his body and mind for the coming battles ahead. He can spend 30 minutes in meditation to grant himself an insight bonus on one saving throw type, chosen when he meditates, equal to his Charisma modifier for 24 hours. If the samurai meditates again, he loses the previous bonus.</h3>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ZNf9bOGwul2BD3ar",
+  "flags": {}
+}

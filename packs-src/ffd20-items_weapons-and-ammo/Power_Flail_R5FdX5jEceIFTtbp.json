@@ -1,0 +1,90 @@
+{
+  "_id": "R5FdX5jEceIFTtbp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/maces/flail-cube-grey.webp",
+  "name": "Power Flail",
+  "system": {
+    "actions": [
+      {
+        "_id": "XhKSsZmjoleWNHXs",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 4, @size)",
+              "types": [
+                "Choose me"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/maces/flail-cube-grey.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        },
+        "tag": "powerFlail"
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 1,
+    "description": {
+      "unidentified": "<p>A ball chained to a shaft</p>",
+      "value": "<p>An enchanted flail that changes normal physical damage for elemental, allowing the wielder to deal elemental energy to a target. A power flail requires a melee touch attack and can be wielded in 2 hands to deal extra elemental damage equal to the wielder's casting modifier (capped by their caster level) multiplied by 1.5 (ex: CL of 3 with a casting modifier of +5 would equal +4 elemental damage). When created or bought, they only deal one elemental type of damage (Earth, Fire, Holy, Ice, Lightning, Shadow, Water, or Wind) and are named as such (Fire Flail, Ice Flail, etc). They have 5 Hardness and HP 5.</p>"
+    },
+    "hardness": 5,
+    "hp": {
+      "base": 5
+    },
+    "price": 135,
+    "proficient": true,
+    "showInQuickbar": false,
+    "subType": "power",
+    "unidentified": {
+      "name": "Ball chained to a shaft"
+    },
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "1h",
+    "weight": {
+      "value": 5
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!R5FdX5jEceIFTtbp",
+  "flags": {}
+}

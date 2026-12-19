@@ -1,0 +1,54 @@
+{
+  "_id": "A4dIU5qKtJGHq485",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/skills/affliction_17.jpg",
+  "name": "Master of Undeath (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "MdlRQuTtTEI8BHGs",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "img": "systems/pf1/icons/skills/affliction_17.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<h3>Master of Undeath (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>As the necromancer comes closer and closer to his ultimate ascension into undeath, he also becomes more aware of how weak he used to be. At 12th level, when activating this ability as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action </a>, he may choose between body and mind. Master of undeath lasts for a number of rounds equal to the necromancer's caster level. He may use this ability one time per day per four necromancer levels he possesses.</p><ul><li><em>Body: </em>The necromancer sheds his life's shell and temporarily gains the undead subtype. While under this effect the necromancer loses his constitution score and gain the traits of an undead creature. This effect renders the necromancer medically dead for its duration.</li><li><em>Mind: </em>The necromancer gains spell resistance equal to 10 + necromancer level. Furthermore, any time the necromancer is forced to make a Will save, he may roll twice and take the best of both rolls.</li></ul><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/#master-of-undeath\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor(@classes.necromancer.level/4)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!A4dIU5qKtJGHq485",
+  "flags": {}
+}

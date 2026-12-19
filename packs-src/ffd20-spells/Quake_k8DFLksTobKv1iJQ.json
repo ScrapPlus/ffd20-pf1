@@ -1,0 +1,79 @@
+{
+  "_id": "k8DFLksTobKv1iJQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "KPnWALo5RSlIEiL7",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Quake",
+  "system": {
+    "actions": [
+      {
+        "_id": "lokQvODPBZUWpP1f",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d6",
+              "types": [
+                "earth"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Reflex half — Failure Weighted status effect for [[1d6]] rounds",
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The earth erupts around the targeted creature, exploding into jagged shrapnel dealing 1d6 points of earth damage per caster level (maximum 15d6) and inflicting the Weighted status effect for 1d6 rounds. A successful Fortitude save reduces the damage by half and negates the status effect. </p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/q/quake/\">Link to Spell on FFd20</a> This version updated on 03/27/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "Earth"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!k8DFLksTobKv1iJQ",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

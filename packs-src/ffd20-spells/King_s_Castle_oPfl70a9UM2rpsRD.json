@@ -1,0 +1,63 @@
+{
+  "_id": "oPfl70a9UM2rpsRD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Y08JxOinv0UTbZSi",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "King's Castle",
+  "system": {
+    "actions": [
+      {
+        "_id": "OdMpL3lit11ObYZC",
+        "actionType": "save",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell allows you to switch places with an ally. When you cast this spell, choose a single ally within range. You teleport to your ally's space while your ally teleports to your former space.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/k/kings-castle/\">Link to Spell on FFd20</a> This version updated on 03/24/2023</p>"
+    },
+    "descriptors": [
+      "teleportation"
+    ],
+    "learnedAt": {
+      "class": {
+        "Paladin": 4
+      }
+    },
+    "level": 4,
+    "school": "multi"
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!oPfl70a9UM2rpsRD",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "enh"
+      ],
+      "srInfo": "harmless"
+    }
+  }
+}

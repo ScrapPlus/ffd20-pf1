@@ -1,0 +1,58 @@
+{
+  "_id": "sivuNasvlhJ6l3tA",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "osIS8aOwRvXtoQqO",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Ohlightra",
+  "system": {
+    "actions": [
+      {
+        "_id": "5edwF1O0z7QAVtD0",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds or until discharge(1 round/level)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "[[@cl]] creatures, within 30 ft. of each other(one creature/level)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like Ohlight, except that it affects multiple creatures.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/o/ohlightra/\">Link to Spell on FFd20</a> This version updated on 03/24/2023</p><hr /><h3>@UUID[Compendium.ffd20-pf1.ffd20-spells.qIgo4iYph3cOBYOx]{Ohlight}</h3><p>Upon casting this spell, the caster infuses the weapon touched with holy energy. The next time this weapon strikes a creature, it discharges the holy energy. The weapon deals holy damage instead of the physical damage it would normally do. The weapon loses this property if its wielder drops it or otherwise loses contact with it.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/o/ohlight/\">Link to Spell on FFd20</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Paladin": 4
+      }
+    },
+    "level": 4,
+    "school": "multi"
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!sivuNasvlhJ6l3tA",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "lit"
+      ]
+    }
+  }
+}

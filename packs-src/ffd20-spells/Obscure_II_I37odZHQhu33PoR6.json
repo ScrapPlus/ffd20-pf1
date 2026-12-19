@@ -1,0 +1,65 @@
+{
+  "_id": "I37odZHQhu33PoR6",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "osIS8aOwRvXtoQqO",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Obscure II",
+  "system": {
+    "actions": [
+      {
+        "_id": "wVnUOmTexGdoYUQx",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds(1 round/level) (D)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature afflicted with Dimmed status effect"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like @UUID[Compendium.ffd20-pf1.ffd20-spells.EoWUBJyhvDPM2BUi]{obscure}, but the area of effect increases to 20-ft.-radius. Concealment increases miss chance to 20% in dim light and 50% miss chance in darkness.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/o/obscure-ii/\">Link to Spell on FFd20</a> This version updated on 03/24/2023</p><hr /><p>The target for this spell requires the Dimmed status effect to be in effect. Once you cast this spell, the Dimmed status effect is removed and causes the target to radiate darkness out to a 10-ft.-radius. This spell causes the illumination level in the area to drop one step, from bright light to normal light, from normal light to dim light, or from dim light to darkness. This spell has no effect in an area that is already dark. Creatures with light vulnerability or sensitivity take no penalties in normal light. All creatures gain concealment (10% miss chance) in dim light. All creatures gain total concealment (25% miss chance) in darkness. Creatures with darkvision can see in an area of dim light or darkness without penalty. Nonmagical sources of light, such as torches and lanterns, do not increase the light level in an area of obscure. Magical light sources only increase the light level in an area if they are of a higher spell level than obscure. This spell does not stack with itself. Obscure can be used to dispel any light spell of equal or lower spell level.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/o/obscure/\">Link to Spell on FFd20</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 2,
+        "Dark Knight": 2,
+        "Necromancer": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "drk",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!I37odZHQhu33PoR6",
+  "flags": {}
+}

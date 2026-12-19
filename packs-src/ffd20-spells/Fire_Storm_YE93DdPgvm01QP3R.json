@@ -1,0 +1,72 @@
+{
+  "_id": "YE93DdPgvm01QP3R",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Fire Storm",
+  "system": {
+    "actions": [
+      {
+        "_id": "3rWH0CGwtud2G0nJ",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "two 10-ft. cubes per level (S)",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 20))d6",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1*@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>When this spell is cast, the whole area is shot through with sheets of roaring flame. The raging flames do not harm natural vegetation, ground cover, or any plant creatures in the area that you wish to exclude from damage. Any other creature within the area takes 1d6 points of fire damage per caster level (maximum 20d6). Creatures that fail their Reflex save suffer the Burning status effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/fire-storm/\">Fire Storm</a></p>"
+    },
+    "descriptors": [
+      "fire"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 8,
+        "Geomancer": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!YE93DdPgvm01QP3R",
+  "flags": {}
+}

@@ -1,0 +1,86 @@
+{
+  "_id": "aBYaAYpSaUi3MexR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/daggers/dagger-notched-blackened.webp",
+  "name": "Gunknife",
+  "system": {
+    "actions": [
+      {
+        "_id": "KokuRP2BPNflf2br",
+        "ability": {
+          "attack": "str",
+          "critRange": 18,
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 4, @size)",
+              "types": [
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/daggers/dagger-notched-blackened.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        },
+        "tag": "gunbladeStandard"
+      }
+    ],
+    "description": {
+      "unidentified": "<p>A strange chunk of metal with engravings.</p>",
+      "value": "<p>This gun arm has a curved handle and a short curved blade. The small, sleek barrel resides on top of the blade. This versatile weapon can form switch into a Pistol. This functions as a normal Pistol. The melee attack cannot be used while the gunblade is in the pistol form. Those who are proficient with Gunknives are also proficient with Pistols but not vice versa. However, ones who have proficiency with Pistols can use the Pistol form normally. This gun arm comes in pairs. This weapon is a combination of knife and pistol, requiring a move action to reload.</p>"
+    },
+    "hardness": 8,
+    "hp": {
+      "base": 10
+    },
+    "price": 310,
+    "proficient": true,
+    "showInQuickbar": false,
+    "unidentified": {
+      "name": "Technological device"
+    },
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "",
+    "weight": {
+      "value": 4
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!aBYaAYpSaUi3MexR",
+  "flags": {}
+}

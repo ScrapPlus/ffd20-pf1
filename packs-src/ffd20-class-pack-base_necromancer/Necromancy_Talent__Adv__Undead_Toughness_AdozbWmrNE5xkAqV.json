@@ -1,0 +1,39 @@
+{
+  "_id": "AdozbWmrNE5xkAqV",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent, Adv: Undead Toughness",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "fort",
+        "text": "immune to disease, nonlethal damage, poison and stunning."
+      }
+    ],
+    "description": {
+      "value": "<p><strong>Prerequisites:</strong> Augmented Health necromancy talent</p> <hr /> <p>A necromancer takes on even more of the qualities of an undead creature. He becomes immune to disease, nonlethal damage, poison and stunning.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!AdozbWmrNE5xkAqV",
+  "flags": {}
+}

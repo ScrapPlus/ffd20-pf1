@@ -1,0 +1,60 @@
+{
+  "_id": "zPrQhHQnkQ85zoi3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Bone Minion - Abilities - Mage",
+  "system": {
+    "bab": "",
+    "description": {
+      "value": "<p>These bone minions cast dark spells. They begin play with Power Staff Proficiency, <a href=\"https://www.finalfantasyd20.com/magic/spells/d/dark/\">dark</a> spell and use the necromancer's MP pool to cast. When the necromancer reaches 11th level, bone mages can cast <a href=\"https://www.finalfantasyd20.com/magic/spells/d/dark-ii/\">dark II</a> spell. At 17th level, bone mages can cast <a href=\"https://www.finalfantasyd20.com/magic/spells/d/dark-iii/\">dark III</a> spell. Bone mages use their own level as their spell-<wbr />casting level, but utilizes the necromancer's Charisma modifier as their casting attribute. These bone mages are summoned with a +1 dark power staff which increases to +2 at 11th level, and +3 at 17th level. This item disappears when the bone mage is destroyed or removed from the bone mage's possession.</p>"
+    },
+    "hd": 0,
+    "hp": 0,
+    "links": {
+      "classAssociations": [
+        {
+          "level": 1,
+          "name": "Weapon Focus",
+          "uuid": "Compendium.pf1.feats.Item.n250dFlbykAIAg5Z"
+        },
+        {
+          "level": 11,
+          "name": "Power Attack",
+          "uuid": "Compendium.pf1.feats.Item.FUW5mIXHNBBIQ1Sq"
+        },
+        {
+          "level": 17,
+          "name": "Weapon Specialization",
+          "uuid": "Compendium.pf1.feats.Item.YLCvMNeAF9V31m1h"
+        }
+      ]
+    },
+    "savingThrows": {
+      "fort": {
+        "value": ""
+      },
+      "ref": {
+        "value": ""
+      },
+      "will": {
+        "value": ""
+      }
+    },
+    "subType": "racial",
+    "weaponProf": [
+      "Power Staff"
+    ]
+  },
+  "type": "class",
+  "effects": [],
+  "_key": "!items!zPrQhHQnkQ85zoi3",
+  "flags": {
+    "ffd20-pf1": {
+      "parentClass": "Necromancer"
+    }
+  }
+}

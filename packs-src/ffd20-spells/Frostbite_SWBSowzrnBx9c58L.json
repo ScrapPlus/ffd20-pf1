@@ -1,0 +1,84 @@
+{
+  "_id": "SWBSowzrnBx9c58L",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Frostbite",
+  "system": {
+    "actions": [
+      {
+        "_id": "1GCClo9fySQwi1xh",
+        "ability": {
+          "attack": "str"
+        },
+        "actionType": "msak",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6+@cl"
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "effect": "Vs touch",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "notes": {
+          "effect": [
+            "target is fatigued unless a successful Fortitude save is made"
+          ]
+        },
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Your melee touch attack deals 1d6 points of ice damage + 1 point per level, and the target is fatigued unless a successful Fortitude save is made. This spell cannot make a creature exhausted even if it is already fatigued.</p>"
+    },
+    "descriptors": [
+      "Ice"
+    ],
+    "learnedAt": {
+      "class": {
+        "Geomancer": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!SWBSowzrnBx9c58L",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

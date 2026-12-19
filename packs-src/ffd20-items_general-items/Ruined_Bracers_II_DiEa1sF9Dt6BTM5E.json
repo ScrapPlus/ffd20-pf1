@@ -1,0 +1,82 @@
+{
+  "_id": "DiEa1sF9Dt6BTM5E",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/wrist/bracer-simple-leather-red.webp",
+  "name": "Ruined Bracers II",
+  "system": {
+    "actions": [
+      {
+        "_id": "6wegC32covD0BEZx",
+        "ability": {
+          "attack": "dex"
+        },
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6+5",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "img": "icons/equipment/wrist/bracer-simple-leather-red.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Check SR, Half splash to all creatures in a 5ft radius (Reflex save 16 for half) per missile"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "aura": {
+      "school": "nel"
+    },
+    "cl": 7,
+    "description": {
+      "unidentified": "<p>A set of bracers with a set of three holes in the top portion and bottom potions forming a Y that faces to the fist of the wielder.</p>",
+      "value": "<p>Price 33,600 gil; Slot Wrist; CL 7th; Weight 2 lbs; Aura moderate non-elemental</p> <h5>DESCRIPTION</h5> <p>A set of magical bracers with a set of three holes in the top portion and bottom potions forming a Y that faces to the fist of the wielder.</p> <h5>EFFECTS</h5> <p>3 times per day, these bracers allow the wearer to cast <a href=\"https://www.finalfantasyd20.com/magic/spells/r/ruinra/\">Ruinra</a> of CL7 by thrusting their fist forward, no command word required, attacking a single target within 170ft for 2d6+5 points of non-elemental damage, as well as half damage to all creatures in a 5ft radius (Reflex save 16 for half). As a full-round action, the user may fire all missiles that are left in the bracers, choosing targets just like the spell.</p> <h5>CONSTRUCTION REQUIREMENTS</h5> <p>Cost 16,800 gil; Feats <a href=\"https://www.d20pfsrd.com/feats/item-creation-feats/craft-wondrous-item-item-creation/\">Craft Wondrous Item</a>; Spells <a href=\"https://www.finalfantasyd20.com/magic/spells/r/ruinra/\">Ruinra</a></p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 33600,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Leather bracers"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 3
+    },
+    "weight": {
+      "value": 2
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!DiEa1sF9Dt6BTM5E",
+  "flags": {}
+}

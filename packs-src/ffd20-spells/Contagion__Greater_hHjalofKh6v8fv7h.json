@@ -1,0 +1,59 @@
+{
+  "_id": "hHjalofKh6v8fv7h",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/conditions/diseased.png",
+  "name": "Contagion, Greater",
+  "system": {
+    "actions": [
+      {
+        "_id": "sMxnXWVsos3eQrre",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/conditions/diseased.png",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "living creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions as <a href=\"https://www.finalfantasyd20.com/magic/spells/c/contagion/\">contagion</a>, except the victim cannot overcome the disease without magic—making the required number of saves does not cure it. The DC to remove the disease with esuna is equal to the save DC + 5.</p> <hr /> <p>The subject contracts one of the following diseases: blinding sickness, bubonic plague, cackle fever, filth fever, leprosy, mindfire, red ache, shakes, or slimy doom. The disease is contracted immediately (the onset period does not apply). Use the disease's listed frequency and save DC to determine further effects. For more information see <a href=\"https://www.d20pfsrd.com/gamemastering/afflictions/diseases/diseases-paizo-inc/\">Diseases</a>.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/contagion-greater/\">Contagion, Greater</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/contagion/\">Contagion</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 6
+      }
+    },
+    "level": 6,
+    "school": "nec",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!hHjalofKh6v8fv7h",
+  "flags": {}
+}

@@ -1,0 +1,62 @@
+{
+  "_id": "5VI7xspmrFWHqzZQ",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "KETWsLMYQKam5tqP",
+  "img": "icons/svg/book.svg",
+  "name": "Monk Talents: Invigorate",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "yKVT7hgKDaJfxpRV",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "@classes.monk.level+@abilities.wis.mod"
+        },
+        "name": "Invigorate (Su)",
+        "notes": {
+          "footer": [
+            "Gain Fast Healing [[@abilities.con.mod]]"
+          ]
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link to Ki Pool under links&gt;Children so they apply the correct change to the pool</p>",
+      "value": "<h3>Monk Talents (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a> or <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>As the monk gains experience, he learns a number of talents that aid him and confound his foes. Starting at 2nd level, the monk gains one monk talent. He gains an additional monk talent for every 2 levels of monk attained after 2nd level. Unless specified otherwise, the monk cannot select an individual talent more than once.</p><ul><li>A complete list of monk talents can be found here: <a href=\"http://finalfantasyd20.com/classes/core-classes/monk/monk-talents/\">Monk Talents</a></li></ul><hr /><p>Invigorate (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</p><p>Chakra blitz technique</p><p>Chakra heals your wounds slowly over time as opposed to all at once. You may activate your Chakra blitz technique as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, granting you fast healing equal to your Constitution bonus instead of healing you all at once. This effect lasts for a number of rounds equal to your monk level + your Wisdom bonus.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/monk-talents/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Talents"
+    ],
+    "uses": {
+      "per": "charges"
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!5VI7xspmrFWHqzZQ",
+  "flags": {}
+}

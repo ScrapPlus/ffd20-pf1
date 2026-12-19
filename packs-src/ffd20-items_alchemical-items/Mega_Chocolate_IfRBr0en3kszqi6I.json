@@ -1,0 +1,77 @@
+{
+  "_id": "IfRBr0en3kszqi6I",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/sundries/documents/document-bound-white.webp",
+  "name": "Mega Chocolate",
+  "system": {
+    "actions": [
+      {
+        "_id": "8GgRHnt7gJd8CNhu",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/sundries/documents/document-bound-white.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Restores all ability damage and 1 negative level."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "personal",
+          "value": "10"
+        },
+        "tag": "antidote",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 7,
+    "description": {
+      "unidentified": "<p>A flat wrapped package.</p>",
+      "value": "<p>Restores all ability damage and 1 negative level.</p>\n<p>Aura: moderate healing</p>\n<p>CL: 7th</p>\n<p>Spell Needed: Restora</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1400,
+    "subType": "alchIngested",
+    "unidentified": {
+      "name": "small package"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!IfRBr0en3kszqi6I",
+  "flags": {}
+}

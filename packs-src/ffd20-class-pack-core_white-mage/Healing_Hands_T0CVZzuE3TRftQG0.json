@@ -1,0 +1,35 @@
+{
+  "_id": "T0CVZzuE3TRftQG0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "dCEfutyXA1V94wWQ",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Healing Hands",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Whenever a white mage casts a spell that cures hit point damage, she adds her Wisdom modifier to the amount of damage healed.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "White Mage Talent",
+      "White Mage Talent, Advanced"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!T0CVZzuE3TRftQG0",
+  "flags": {}
+}

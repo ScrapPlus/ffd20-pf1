@@ -1,0 +1,71 @@
+{
+  "_id": "xsPTnM8j2c1gcmJD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "egKb7sAVRS3OHjse",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Jitterbugs",
+  "system": {
+    "actions": [
+      {
+        "_id": "l88mhNKiESX7kUJO",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds (1 round/level)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "nonlethal": true,
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You cause the target to perceive itself as being covered in creeping, crawling, stinging bugs. This causes the target to become jittery and unable to stay still, forcing it to constantly move and twitch. The target takes a -4 penalty on all Dexterity checks and Dexterity-based skill checks, and cannot take the delay, ready, or total defense actions.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/j/jitterbugs/\">Link to Spell on FFd20</a> This version updated on 03/27/2023</p><hr /><p>@UUID[Compendium.ffd20-pf1.ffd20-buffs_and_effects.ShyRWMAA3Trj0E8H]{Jitterbugs}</p>"
+    },
+    "descriptors": [
+      "mindAffecting"
+    ],
+    "learnedAt": {
+      "class": {
+        "Illusionist": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "ill",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "charm"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!xsPTnM8j2c1gcmJD",
+  "flags": {}
+}

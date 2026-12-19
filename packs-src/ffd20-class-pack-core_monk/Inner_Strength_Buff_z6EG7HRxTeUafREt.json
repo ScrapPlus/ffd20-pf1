@@ -1,0 +1,49 @@
+{
+  "_id": "z6EG7HRxTeUafREt",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "pZ2YNrB5douNsuiv",
+  "img": "icons/svg/ice-aura.svg",
+  "name": "Inner Strength Buff",
+  "system": {
+    "actions": [
+      {
+        "_id": "SZHfRmNH5u28WEEQ",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "DR[[@abilities.con.mod]]/–. This effect stacks with any existing sources of DR/–"
+      }
+    ],
+    "description": {
+      "value": "<p>At 19th level, the monk attains the ability to draw out his latent power, bolstering his defenses. As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, the monk gains a source of DR/–, with this amount being equal to the monk’s Constitution bonus. This effect stacks with any existing sources of DR/–, and lasts for 1 minute.</p><p>The monk can use this ability 3 times per day.</p>"
+    },
+    "duration": {
+      "end": "turnEnd",
+      "units": "minute",
+      "value": "1"
+    },
+    "subType": "feat",
+    "uses": {
+      "maxFormula": "3",
+      "per": "day",
+      "value": 3
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!z6EG7HRxTeUafREt",
+  "flags": {}
+}

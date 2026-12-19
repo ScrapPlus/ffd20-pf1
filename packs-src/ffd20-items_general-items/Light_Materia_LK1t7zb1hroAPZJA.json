@@ -1,0 +1,40 @@
+{
+  "_id": "LK1t7zb1hroAPZJA",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/gems/materia-purple.PNG",
+  "name": "Light Materia",
+  "system": {
+    "aura": {
+      "school": "lit"
+    },
+    "cl": 3,
+    "description": {
+      "value": "<p>Type independent; Rarity uncommon<br />Price (Materia Level) 300 gil (L1); 600 gil (L2); 1,000 gil (L3)<br />Attachable Slot any<br />Aura faint light; Caster Level 3rd<br />Activation 1 swift action</p> <p>When affixed to a piece of worn equipment or weapon, this materia provides the user with the ability to make a bright illumination around the user.</p> <h5>WEAPON BONUS</h5> <ul> <li>Level 1: This sheds normal light in a 5-foot radius and dim light for 5 feet beyond that.</li> <li>Level 2: This sheds normal light in a 20-foot radius and dim light for 20 feet beyond that.</li> <li>Level 3: This sheds normal light in a 60-foot radius and dim light for 60 feet beyond that.</li> </ul>"
+    },
+    "equipmentSubtype": "",
+    "hp": {
+      "base": 10
+    },
+    "price": 150,
+    "proficient": true,
+    "slot": "any",
+    "subType": "materia",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!LK1t7zb1hroAPZJA",
+  "flags": {
+    "ffd20-pf1": {
+      "materia": true,
+      "materiaSlot": "any"
+    }
+  }
+}

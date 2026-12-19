@@ -1,0 +1,56 @@
+{
+  "_id": "lDwXjdO2hL5LGC6F",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Temporal Abstraction",
+  "system": {
+    "actions": [
+      {
+        "_id": "ub5eIhMOYaJtCbwm",
+        "activation": {
+          "cost": 5,
+          "type": "round"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell concentrates time, releasing it in a single burst in the round the caster finishes casting the spell. Following the completion of this spell, the caster receives his normal action for that round (plus any additional actions the character may be receiving from haste spells etc.) In addition, the caster receives 1d10 bonus standard actions that he may use either before, or after, his normal actions that round.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/temporal-abstraction/\">Temporal Abstraction</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!lDwXjdO2hL5LGC6F",
+  "flags": {}
+}

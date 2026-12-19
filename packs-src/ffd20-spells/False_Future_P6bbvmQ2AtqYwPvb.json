@@ -1,0 +1,65 @@
+{
+  "_id": "P6bbvmQ2AtqYwPvb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "False Future",
+  "system": {
+    "actions": [
+      {
+        "_id": "w4xNCHSpgI3TtLh8",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You show the targeted creature a vision of the future that is slightly incorrect. At any point in the target's turn, you can reposition them 5 ft. to reflect their reaction to the false insight. The target may react after the reposition has occurred. This might make an action the creature was about to take invalid, such as repositioning them when they are about to make an attack, in which case the action is wasted. You cannot reposition the creature into a square which they could not occupy or where there is no ground (such as over a cliff, into a river, or a flow of lava). Repositions using this spell do not provoke attacks of opportunity.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/false-future/\">False Future</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 2,
+        "Time Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!P6bbvmQ2AtqYwPvb",
+  "flags": {}
+}

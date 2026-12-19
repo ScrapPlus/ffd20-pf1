@@ -1,0 +1,57 @@
+{
+  "_id": "zcQ7Ktf6WlybKFwJ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Basuna",
+  "system": {
+    "actions": [
+      {
+        "_id": "m9TiSpGg5dgRIRwW",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Basuna relieves any single magical status effect, caused by any spell, spell-like ability, supernatural ability, or spell-like effect from an item. Basuna only relieves one status effect per cast. The caster can select which status they are removing from their target upon the time of casting.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/basuna/\">Basuna</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 9,
+        "White Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!zcQ7Ktf6WlybKFwJ",
+  "flags": {}
+}

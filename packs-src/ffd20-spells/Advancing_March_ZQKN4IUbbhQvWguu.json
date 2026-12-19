@@ -1,0 +1,62 @@
+{
+  "_id": "ZQKN4IUbbhQvWguu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Advancing March",
+  "system": {
+    "actions": [
+      {
+        "_id": "PKpL6mHpRDbB1HgR",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30 ft radius",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "allies within 30 ft"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You play a rousing march song, inspiring your allies to move and attack faster. Each round this song is in effect, allies within 30 feet of the bard gain the Haste status effect.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/advancing-march/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ZQKN4IUbbhQvWguu",
+  "flags": {}
+}

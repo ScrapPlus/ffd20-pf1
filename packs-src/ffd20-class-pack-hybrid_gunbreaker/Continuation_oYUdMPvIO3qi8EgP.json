@@ -1,0 +1,57 @@
+{
+  "_id": "oYUdMPvIO3qi8EgP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Continuation",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "92ptbvOH443DWhzU",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "continuation"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>At 10th level, the gunbreaker's skill has allowed him learn how to mix his attacks with those of his techniques. When making a full attack action, he can declare the use of continuation. This lowers his AC by 4, takes a -2 penalty to all attack rolls made for 1 round, and at the end of the full attack, he also performs a single gun arm technique that requires a standard action as part of the full attack action. This ability can be used a number of times per day equal to the gunbreaker's Wisdom modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Attack"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!oYUdMPvIO3qi8EgP",
+  "flags": {}
+}

@@ -1,0 +1,68 @@
+{
+  "_id": "PyYwXqyS20JDitql",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Y08JxOinv0UTbZSi",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Keep Watch",
+  "system": {
+    "actions": [
+      {
+        "_id": "9Bco9EeXr4hWBWIO",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "8 hours or less; see text"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "[[(floor(@cl/2))]] creatures(1 creature/2 levels)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell enables the subjects to stand watch or keep vigil throughout the night without any ill effects. The subjects suffer no fatigue and gain all the usual benefits of a full night's rest. The subjects gain hit points as though from resting, spellcasters may gain MP as though they had slept for 8 hours, and so on. Effects that rely on actual sleep or dreaming are ineffective, though the subjects are still susceptible to effects that would put them to sleep, such as sleep or deep slumber. Any vigorous activity, including fighting, immediately ends the effect, and the affected creatures must either have the spell cast on them again or sleep for the remaining hours to avoid fatigue and gain the benefits of a full night's rest.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/k/keep-watch/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Paladin": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!PyYwXqyS20JDitql",
+  "flags": {
+    "ffd20-pf1": {
+      "srInfo": "harmless"
+    }
+  }
+}

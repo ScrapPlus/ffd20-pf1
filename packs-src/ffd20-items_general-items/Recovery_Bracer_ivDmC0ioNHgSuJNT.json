@@ -1,0 +1,37 @@
+{
+  "_id": "ivDmC0ioNHgSuJNT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/finger/ring-inlay-red.webp",
+  "name": "Recovery Bracer",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 14,
+    "description": {
+      "value": "<p>This bracer grants the wearer the Auto-Regen ability. The wearer has the Regen status constantly. Dispel will only turn it off for 1 round.</p> <p>Aura: moderate enhancing</p> <p>CL: 14th</p> <p>Spell Needed: Regen</p> <p> </p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 75000,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!ivDmC0ioNHgSuJNT",
+  "flags": {}
+}

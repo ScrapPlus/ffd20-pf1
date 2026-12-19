@@ -1,0 +1,91 @@
+{
+  "_id": "VpiBqH1pSkv5BnED",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Hyosho Ranryu",
+  "system": {
+    "actions": [
+      {
+        "_id": "pNxC9pRtLPSE65fh",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackName": "vs Touch",
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6",
+              "types": [
+                "half water/half ice"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1d4]] rounds"
+        },
+        "extraAttacks": {
+          "formula": {
+            "count": "ceil(min(floor(@cl /2)),10) - 1",
+            "label": "vs Touch"
+          },
+          "type": "custom"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will partial (see text)",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature/two levels (maximum of 10)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You summon forth 1 shuriken of watery ice per ninja level (maximum of 15) that sail through the air striking their targets. You make a ranged touch attack against one creature per two ninja levels within the range of the ninjutsu, but each creature cannot be more than 50 feet from each other or you can choose multiple shurikens for a single target. With each successful attack, you deal 1d6 damage per shuriken (half ice/half water). Targets hit must make a Will save or be Silenced for 1d4 rounds. Multiple attacks against the target do not extend the effect but can refresh it.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/hyosho-ranryu\">Hyosho Ranryu</a></p>"
+    },
+    "descriptors": [
+      "ice/water"
+    ],
+    "learnedAt": {
+      "class": {
+        "Ninja": 6
+      }
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!VpiBqH1pSkv5BnED",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

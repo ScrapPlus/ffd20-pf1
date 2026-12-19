@@ -1,0 +1,68 @@
+{
+  "_id": "ZmeFrldnwZqsLK9A",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/head/goggles-leather-blue.webp",
+  "name": "Glasses of Magical Understanding",
+  "system": {
+    "actions": [
+      {
+        "_id": "cfBLGqmq1nGsWr7W",
+        "activation": {
+          "type": "move"
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "img": "icons/equipment/head/goggles-leather-blue.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "With a move action, the user may tap the glasses to gain the benefits of detect magic at will for 1 minute or read magic at will for 10 minutes. The user may use Spellcraft or any Knowledge skills as if they were trained when identifying, deciphering and learning spells as well as determining the properties of magical items. The user may benefit from both detect magic and read magic at the same time, though must be done with 2 separate move actions."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "glassesOfMagicalUnderstanding",
+        "target": {
+          "value": "self"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 1,
+    "description": {
+      "unidentified": "<p>This set of square-rimmed glasses with winged temples looks graceful yet effective in their duties.</p>",
+      "value": "<p>Price 3,000 gil; Slot Eyes; CL 1st; Weight -; Aura faint enhancing</p> <p> </p> <p>DESCRIPTION</p> <p>This set of square-rimmed glasses with winged temples looks graceful yet effective in their duties. Seen mostly on the faces of the higher-class or advanced tutors, these glasses are an uncommon sight amongst the magically inclined.</p> <p> </p> <p>EFFECTS</p> <p>With a move action, the user may tap the glasses to gain the benefits of detect magic at will for 1 minute or read magic at will for 10 minutes. The user may use Spellcraft or any Knowledge skills as if they were trained when identifying, deciphering and learning spells as well as determining the properties of magical items. The user may benefit from both detect magic and read magic at the same time, though must be done with 2 separate move actions.</p> <p> </p> <p>CONSTRUCTION REQUIREMENTS</p> <p>Cost 1,500 gil; Feats Craft Wondrous Item; Spells Detect Magic, Read Magic</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 3000,
+    "proficient": true,
+    "slot": "eyes",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Square-rimmed glasses with winged temples"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!ZmeFrldnwZqsLK9A",
+  "flags": {}
+}

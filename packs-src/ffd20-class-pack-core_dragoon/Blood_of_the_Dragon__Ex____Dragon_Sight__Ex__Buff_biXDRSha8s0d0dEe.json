@@ -1,0 +1,38 @@
+{
+  "_id": "biXDRSha8s0d0dEe",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/ice-aura.svg",
+  "name": "Blood of the Dragon (Ex) - Dragon Sight (Ex) Buff",
+  "system": {
+    "changes": [
+      {
+        "_id": "SiGAw30s",
+        "formula": "floor(@classes.dragoon.level/3)",
+        "target": "attack",
+        "type": "insight"
+      },
+      {
+        "_id": "ByMoncZE",
+        "formula": "floor(@classes.dragoon.level/3)",
+        "target": "damage",
+        "type": "insight"
+      }
+    ],
+    "description": {
+      "value": "<p>At 11th level, by spending 1 point of dragon blood as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, the azure dragoon creates a magical tether between himself and an ally within 20 feet, granting both of them a +1 insight bonus to attack and damage rolls for every 3 levels the dragoon possesses. If either the dragoon or his tethered ally starts or ends their turn more than 20 feet apart from the other, the tether breaks, immediately ending the bonuses for both of them. This effect lasts for a number of rounds equal to the dragoon's level.</p><hr><p>This ability modifies dragon sight.</p><p>Set level to that of the dragoon granting it</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "@item.level"
+    },
+    "level": 11
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!biXDRSha8s0d0dEe",
+  "flags": {}
+}

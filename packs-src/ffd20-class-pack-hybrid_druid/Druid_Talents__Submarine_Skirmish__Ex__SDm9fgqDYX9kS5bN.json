@@ -1,0 +1,53 @@
+{
+  "_id": "SDm9fgqDYX9kS5bN",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "qIIf2oMC8r9dn2j9",
+  "img": "icons/svg/paralysis.svg",
+  "name": "Druid Talents: Submarine Skirmish (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "HcU9BHhQPJh1ZVtU",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Druid"
+      ]
+    },
+    "description": {
+      "value": "<h2 id=\"class-features\">Class Features</h2><p>All of the following are class features of the druid.</p><h3 id=\"druidic-talents\">Druidic Talents (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>Also, at 2nd level, a druid gains a set of talents that will boost her power and spells. Starting at 2nd level and every two druid levels thereafter, a druid gains a druidic talent. Unless specified otherwise, a druid cannot select an individual talent more than once.</p><hr /><hr /><p class=\"column-1\">Submarine Skirmish (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</p><p class=\"column-2\">Favored Terrain (water) class feature</p><p class=\"column-3\">When the druid uses the charge action while swimming, she may choose to negate the normal -2 penalty to her AC for using the charge action. Alternatively, she can accept that penalty in order to take her charge attack at any point during her movement, continuing the remainder of her movement in a straight line after attacking. She must move at least 10 feet before taking her charge attack. If she uses the withdraw action while she is swimming, she may take a single melee attack before beginning her movement.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-07-03",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/druid/druidic-talents/"
+      }
+    ],
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!SDm9fgqDYX9kS5bN",
+  "flags": {}
+}

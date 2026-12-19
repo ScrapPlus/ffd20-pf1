@@ -1,0 +1,30 @@
+{
+  "_id": "IZjOQSXc1qm5bl1R",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Fortified Mind",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 8</p> <p> </p> <p>When the berserker fails a Will saving throw, he can attempt another Will saving throw at the end of his next turn (using the original DC). If the second saving throw is successful, the berserker is treated as if he succeeded at the first saving throw, negating or reducing the effect as determined by the spell or effect. If this second saving throw fails, the berserker suffers the full effects of the spell or effect as normal.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!IZjOQSXc1qm5bl1R",
+  "flags": {}
+}

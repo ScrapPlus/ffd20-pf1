@@ -1,0 +1,59 @@
+{
+  "_id": "T43MLgtrAgN2u1Si",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Distort Speech",
+  "system": {
+    "actions": [
+      {
+        "_id": "B1SJ1XoQtqn5hdOa",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You distort a creature's vocalizations. The voice of the affected target becomes warped and incomprehensible. The subject loses the ability to cast spells with verbal components for the duration of the spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/distort-speech/\">Distort Speech</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!T43MLgtrAgN2u1Si",
+  "flags": {}
+}

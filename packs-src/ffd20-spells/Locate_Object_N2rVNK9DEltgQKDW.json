@@ -1,0 +1,53 @@
+{
+  "_id": "N2rVNK9DEltgQKDW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "wyj6osq73CzmDKro",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Locate Object",
+  "system": {
+    "actions": [
+      {
+        "_id": "eUbARXvgJcY0c17R",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "circle, centered on you, with a radius of 400 ft. + 40 ft./level",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 * @cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You sense the direction of a well-known or clearly visualized object. You can search for general items, in which case you locate the nearest of its kind if more than one is within range. Attempting to find a certain item requires a specific and accurate mental image; if the image is not close enough to the actual object, the spell fails. You cannot specify a unique item unless you have observed that particular item firsthand (not through divination).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/l/locate-object/\">Locate Object</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!N2rVNK9DEltgQKDW",
+  "flags": {}
+}

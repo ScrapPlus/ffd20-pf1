@@ -1,0 +1,26 @@
+{
+  "_id": "2lSQQFtAGH4Nk4FB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Still Spell",
+  "system": {
+    "description": {
+      "value": "<p>You can cast spells without moving.</p> <h5>BENEFIT</h5> <p>A stilled spell can be cast with no somatic components. Spells without somatic components are not affected.</p> <p>MP Increase: +1 (a still spell costs 1 additional MP more than the actual MP cost of the spell.)</p> <p><a href=\"https://www.finalfantasyd20.com/feats/metamagic-feats/still-spell/\">Still Spell</a></p>"
+    },
+    "tags": [
+      "Metamagic"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!2lSQQFtAGH4Nk4FB",
+  "flags": {}
+}

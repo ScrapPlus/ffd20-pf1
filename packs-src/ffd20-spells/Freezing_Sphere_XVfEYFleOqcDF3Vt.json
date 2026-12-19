@@ -1,0 +1,72 @@
+{
+  "_id": "XVfEYFleOqcDF3Vt",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Freezing Sphere",
+  "system": {
+    "actions": [
+      {
+        "_id": "6WSp2B8oooCmawrw",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "see text",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d6",
+              "types": [
+                "ice"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous or [[1*@cl]] rounds; see text"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Reflex half — see description",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell creates a frigid globe of ice energy that streaks from your fingertips to the location you select, where it explodes in a 40-foot-radius burst, dealing 1d6 points of ice damage per caster level (maximum 15d6) to each creature in the area and inflicting the Frozen status effect. A creature of the water subtype instead takes 1d8 points of ice damage per caster level (maximum 15d8) and is staggered for 1d4 rounds. A successful Reflex save reduces the damage by half and negates the status effect.</p> <p>If the freezing sphere strikes a body of water or a liquid that is principally water (not including water-based creatures), it freezes the liquid to a depth of 6 inches in a 40-foot radius. This ice lasts for 1 round per caster level. Creatures that were swimming on the surface of a targeted body of water become trapped in the ice. Attempting to break free is a full-round action. A trapped creature must make a DC 25 Strength check or a DC 25 Escape Artist check to do so.</p> <p>You can refrain from firing the globe after completing the spell, if you wish. Treat this as a touch spell for which you are holding the charge. You can hold the charge for as long as 1 round per level, at the end of which time the freezing sphere bursts centered on you (and you receive no saving throw to resist its effect). Firing the globe in a later round is a standard action.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/freezing-sphere/\">Freezing Sphere</a></p>"
+    },
+    "descriptors": [
+      "Ice"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 6,
+        "Geomancer": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!XVfEYFleOqcDF3Vt",
+  "flags": {}
+}

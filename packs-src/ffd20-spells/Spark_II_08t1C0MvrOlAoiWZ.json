@@ -1,0 +1,75 @@
+{
+  "_id": "08t1C0MvrOlAoiWZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Spark II",
+  "system": {
+    "actions": [
+      {
+        "_id": "ZS7mbun7XZDFrS6n",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(3 * @ablMod) + min(10, @cl)",
+              "types": [
+                "lightning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Reflex partial",
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature afflicted with Static status effect"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/s/spark/\">Spark</a>, but deals lightning damage equal to your caster level (maximum 10) plus three times your Intelligence modifier and the secondary targets must all be within 20 feet of the primary target.</p> <p> </p> <p>The target for this spell requires the Static status effect to be in effect. Once you cast this spell, the Static status effect is removed and a blast of lightning bursts from the target. The blast deals lightning damage equal to your caster level (maximum 5) plus your Intelligence modifier to the primary target. After it strikes, lightning can arc to a number of secondary targets equal to your caster level (maximum 5). The secondary blasts each strike one target and deal half as much lightning damage as the primary bolt.</p> <p>Each target can attempt a Reflex saving throw for half damage. The Reflex DC to halve the damage of the secondary bolts is 2 lower than the DC to halve the damage of the primary bolt. You choose secondary targets as you like, but they must all be within 10 feet of the primary target, and no target can be struck more than once. You can choose to affect fewer secondary targets than the maximum.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/spark-ii/\">Spark II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/spark/\">Spark</a></p>"
+    },
+    "descriptors": [
+      "Lightning"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!08t1C0MvrOlAoiWZ",
+  "flags": {}
+}

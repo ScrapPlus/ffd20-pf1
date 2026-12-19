@@ -1,0 +1,31 @@
+{
+  "_id": "uW5xl0NyJ7zPOPTH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Fast Transformation",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker",
+        "Werewolf"
+      ]
+    },
+    "description": {
+      "value": "<p>At 8th level, a werewolf can transform as a standard action instead of a full-round action. Transforming in this way spends a round of transformation.</p> <p>This ability replaces bloodlust.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!uW5xl0NyJ7zPOPTH",
+  "flags": {}
+}

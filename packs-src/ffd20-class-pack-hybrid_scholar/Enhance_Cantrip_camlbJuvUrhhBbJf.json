@@ -1,0 +1,52 @@
+{
+  "_id": "camlbJuvUrhhBbJf",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ESpqdWEkW4HH9cSb",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/shadow_flare.png",
+  "name": "Enhance Cantrip",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "lerIuOeVOXnNBgeO",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Scholar"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"enhance-cantrip\">Enhance Cantrip (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 14th level, as a swift action, when casting a cantrip, the scholar can choose to augment it in any one of the following ways:</p><ul><li>Increase the damage it deals to a single creature by 1 point for every two scholar levels she possesses (minimum of 1). She can apply this to cantrips that normally deal no damage if she can give her GM a reasonable explanation of how it could harm a creature while still carrying out its normal effect. For instance, spark could produce a jet of flame against a creature in an adjacent square even as it sets an unattended object on fire.</li><li>Allow the scholar to cast the cantrip as part of the swift action used when triggering this ability. Casting it this way does not provoke an attack of opportunity.</li><li>Double the normal duration of the cantrip. The scholar cannot use this ability in conjunction with any other effect that increases the duration of that cantrip. This otherwise acts as if she had applied the Extend Spell metamagic feat to the cantrip without actually increasing its MP cost.</li><li>Increase the effective level of that casting of the cantrip up to a maximum of the highest level spell the scholar can cast. This otherwise acts identically to the Heighten Spell metamagic feat.</li><li>Use the cantrip to perform a combat maneuver in addition to its normal effect. The scholar must give her GM a reasonable explanation of how the cantrip could actually allow her to perform that combat maneuver. When calculating her CMB use her Intelligence modifier instead of Strength and she can apply the damage dealt by the cantrip (if any) as a bonus on the check along with any other feats, class features, or similar abilities she normally would when performing that combat maneuver.</li></ul><p>The scholar can use this ability a number of times per day equal to 3 + her Intelligence modifier.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.int.mod",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!camlbJuvUrhhBbJf",
+  "flags": {}
+}

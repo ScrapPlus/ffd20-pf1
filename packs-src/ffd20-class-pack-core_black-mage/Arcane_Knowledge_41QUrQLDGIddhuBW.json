@@ -1,0 +1,34 @@
+{
+  "_id": "41QUrQLDGIddhuBW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Arcane Knowledge",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Black Mage",
+        "Magus"
+      ]
+    },
+    "description": {
+      "value": "<p>Beginning at 7th level, a black mage adds half his class level (minimum 1) to all Knowledge skill checks.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Skills"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!41QUrQLDGIddhuBW",
+  "flags": {}
+}

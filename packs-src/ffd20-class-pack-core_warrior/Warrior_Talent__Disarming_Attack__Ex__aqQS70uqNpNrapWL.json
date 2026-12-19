@@ -1,0 +1,48 @@
+{
+  "_id": "aqQS70uqNpNrapWL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Talent: Disarming Attack (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "3UkhM5HxXoD7vYRN",
+        "activation": {
+          "type": "free"
+        },
+        "description": "<p>As a free action, once per day, the warrior can grant himself a +10 bonus on his attack roll when attempting to disarm an opponent while using his chosen weapon.</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/warrior-talents/\">Warrior Talents on FFd20</a> This version updated on 09/23/2023</p><hr><h2>Disarming Attack (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h2><h3>Improved Disarm feat</h3><p>As a free action, once per day, the warrior can grant himself a +10 bonus on his attack roll when attempting to disarm an opponent while using his chosen weapon.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Warrior Talent"
+    ],
+    "uses": {
+      "maxFormula": "1",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!aqQS70uqNpNrapWL",
+  "flags": {}
+}

@@ -1,0 +1,64 @@
+{
+  "_id": "ddRWBCjEPbCbkpI9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Moment of Prescience",
+  "system": {
+    "actions": [
+      {
+        "_id": "KsNclwVu0jkFF4Pu",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] hours or until discharged"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell grants you a sixth sense. Once during the spell's duration, you may choose to use its effect. This spell grants you an insight bonus equal to your caster level (maximum +25) on any single attack roll, combat maneuver check, opposed ability or skill check, or saving throw. Alternatively, you can apply the insight bonus to your AC against a single attack (even if flat-footed). Activating the effect doesn't take an action; you can even activate it on another character's turn. You must choose to use the moment of prescience before you make the roll it is to modify. Once used, the spell ends. You can't have more than one moment of prescience active on you at the same time.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/moment-of-prescience/\">Moment of Prescience</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 8,
+        "Time Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ddRWBCjEPbCbkpI9",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "crn",
+        "enh"
+      ]
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "_id": "0Wn4JkvozXeCnTtp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "WORyR1H3LhXUM6Qn",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Void Aura",
+  "system": {
+    "actions": [
+      {
+        "_id": "dYKTwCJYLvhIP3e4",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Reflex half — see description",
+          "type": "ref"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell surrounds you with an aura of nothingness that channels dark energy. Creatures adjacent to you when this spell is cast and at the start of your turn take 2d6 points of shadow damage. In addition, creatures affected by your aura are fatigued, and cannot speak or cast spells or perform songs. Creatures adjacent to you are allowed a Reflex save to halve the damage and negate the fatigue effect, but cannot speak regardless of whether their save is successful as long as they are adjacent to you.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/v/void-aura/\">Void Aura</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 3,
+        "Necromancer": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!0Wn4JkvozXeCnTtp",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "_id": "eRAPLaaYadtrZd2U",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mystic Dance: Drain Samba III",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "ZW9mhpim6Cww4asr",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "floor(@classes.dancer.level/2)"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite(s):</strong> Drain Samba II<br /><br />A dancer can perform a dance that allows herself and allies to drain health with every successful attack. For a duration of 1 round + 1 round per two dancer levels after 2nd, the dancer and her allies that successfully hit creatures deals 3d4 points of non-elemental damage and heals 3d4 points of damage.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Mystic Dance",
+      "Buff"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@resources.kiPool.value",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!eRAPLaaYadtrZd2U",
+  "flags": {}
+}

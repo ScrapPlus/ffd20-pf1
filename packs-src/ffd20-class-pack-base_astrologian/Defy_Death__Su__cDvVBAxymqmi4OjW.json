@@ -1,0 +1,56 @@
+{
+  "_id": "cDvVBAxymqmi4OjW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Defy Death (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "wQsABGULPikRCbcY",
+        "actionType": "save",
+        "activation": {
+          "type": "nonaction"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "20",
+          "type": "will"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 14th level, once per day, when an attack or spell that causes damage would result in the astrologian's death, she may attempt a DC 20 Will save. If successful, she is instead reduced to -1 hit points and are automatically stabilized; if she succeeds and already have less than -1 hit points, she instead takes no damage.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Survival"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!cDvVBAxymqmi4OjW",
+  "flags": {}
+}

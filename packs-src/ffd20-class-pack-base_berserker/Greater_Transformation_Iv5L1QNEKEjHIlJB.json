@@ -1,0 +1,31 @@
+{
+  "_id": "Iv5L1QNEKEjHIlJB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Greater Transformation",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Berserker",
+        "Werewolf"
+      ]
+    },
+    "description": {
+      "value": "<p>At 11th level, when a werewolf transforms into a hybrid or wolf transformation, she gains a + 2 natural armor bonus and an additional +2 circumstance bonus to Strength and Constitution.</p> <p>This ability replaces greater rage.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Iv5L1QNEKEjHIlJB",
+  "flags": {}
+}

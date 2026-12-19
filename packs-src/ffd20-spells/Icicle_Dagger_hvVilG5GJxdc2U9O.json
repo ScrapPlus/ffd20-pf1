@@ -1,0 +1,62 @@
+{
+  "_id": "hvVilG5GJxdc2U9O",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fhzn37nr08JeKq1c",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Icicle Dagger",
+  "system": {
+    "actions": [
+      {
+        "_id": "6APBlkHEUlDXgj3R",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes"
+        },
+        "effect": "one icicle",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "0"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You create a magical dagger +1 out of ice. The dagger deals 1 point of ice damage in addition to normal dagger damage. If the dagger leaves your hand for more than 1 round, it melts and the spell ends. At 6th level, the dagger functions as a +2 magical dagger and deals an additional 1d6 points of ice damage. At 11th level, the dagger can return to your hand when thrown, melting away and reforming in your hand just before your next turn.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/i/icicle-dagger/\">Icicle Dagger</a></p>"
+    },
+    "descriptors": [
+      "Ice"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 1,
+        "Geomancer": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!hvVilG5GJxdc2U9O",
+  "flags": {}
+}

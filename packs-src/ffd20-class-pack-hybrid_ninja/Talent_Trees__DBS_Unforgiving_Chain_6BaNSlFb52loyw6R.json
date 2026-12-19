@@ -1,0 +1,30 @@
+{
+  "_id": "6BaNSlFb52loyw6R",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "U2ESDuYHoLHpvXAk",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Talent Trees: DBS Unforgiving Chain",
+  "system": {
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "description": {
+      "value": "<p>Unforgiving Chain: As a swift action, the nightblade may activate this talent as a sustained mode. Each successful attack now increases critical hit range by 1 until a critical hit is rolled, then it resets. This bonus is applied after Improved Critical or Keen effects, but otherwise stacks. This mode uses up 20 stamina points of the nightblade's current and maximum stamina pool. </p> <p>Prerequisites: Flank Attack, Bloodied Prey, Dance of Death</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!6BaNSlFb52loyw6R",
+  "flags": {}
+}

@@ -1,0 +1,84 @@
+{
+  "_id": "GG9dKMuaTf54qEkY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/paralysis.svg",
+  "name": "Bone Commander - HD - Animated Doll",
+  "system": {
+    "armorProf": [
+      "lgt",
+      "med",
+      "hvy",
+      "shl"
+    ],
+    "bab": "med",
+    "changes": [
+      {
+        "_id": "lcnjxowa",
+        "formula": "floor(@classes.boneCommanderHd.level/3)",
+        "target": "nac",
+        "type": "base"
+      }
+    ],
+    "classSkills": {
+      "acr": true,
+      "clm": true,
+      "dis": true,
+      "int": true,
+      "kar": true,
+      "kre": true,
+      "per": true,
+      "sen": true,
+      "spl": true,
+      "ste": true,
+      "swm": true
+    },
+    "description": {
+      "value": "<p>Make sure this classes level follows the chart below for HD.</p><p>At 1st level, the dollmaker summons the souls of the dead to inhabit animated dolls. These animated dolls function as the bone commander class feature, except for the fact they count as Construct and Undead, and gain the Construct traits in addition to their Undead traits.</p><p>The dollmaker begins play with a masterwork animated doll of any kind. These animated dolls use the bone commander advancement table, gaining skills, natural armor bonus, saves, feats, class features, and stat points based on their primary and secondary ability scores. These animated dolls cannot use any weapons or wear any magical items but can be enchanted like a normal animated doll. They also cannot push or pull stuff, or interact with anything (such as applying a healing potion to a person). When attacking, they use their Dexterity modifier plus their BAB to attack with, and their Charisma modifier for damage, but otherwise acts as the animated doll's attack. Since spirits inhabit these animated dolls, they are always activated, only when the dollmaker is asleep or otherwise unconscious, do they become inanimate.</p><p>At 5th level and every four necromancer levels thereafter, the dollmaker can put another undead spirit into another animated doll. However, the dollmaker must have a masterwork or enhanced animated doll to put a spirit into. In addition, the dollmaker ignores the limitation of having only 1 animated doll out at a time.</p><p>Table: Bone Commander Base Statistics</p><table><thead><tr><td><p>Class<br>Level</p></td><td>HD</td><td>BAB</td><td>Fort</td><td>Ref</td><td>Will</td><td>Skills</td><td>Feats</td></tr></thead><tbody><tr><td>1st</td><td>2</td><td>+1</td><td>+0</td><td>+0</td><td>+3</td><td>8</td><td>1</td></tr><tr><td>2nd</td><td>3</td><td>+2</td><td>+1</td><td>+1</td><td>+3</td><td>12</td><td>2</td></tr><tr><td>3rd</td><td>3</td><td>+2</td><td>+1</td><td>+1</td><td>+3</td><td>12</td><td>2</td></tr><tr><td>4th</td><td>4</td><td>+3</td><td>+1</td><td>+1</td><td>+4</td><td>16</td><td>2</td></tr><tr><td>5th</td><td>5</td><td>+3</td><td>+1</td><td>+1</td><td>+4</td><td>20</td><td>3</td></tr><tr><td>6th</td><td>6</td><td>+4</td><td>+2</td><td>+2</td><td>+5</td><td>24</td><td>3</td></tr><tr><td>7th</td><td>6</td><td>+4</td><td>+2</td><td>+2</td><td>+5</td><td>24</td><td>3</td></tr><tr><td>8th</td><td>7</td><td>+5</td><td>+2</td><td>+2</td><td>+5</td><td>28</td><td>4</td></tr><tr><td>9th</td><td>8</td><td>+6</td><td>+2</td><td>+2</td><td>+6</td><td>32</td><td>4</td></tr><tr><td>10th</td><td>9</td><td>+6</td><td>+3</td><td>+3</td><td>+6</td><td>36</td><td>5</td></tr><tr><td>11th</td><td>9</td><td>+6</td><td>+3</td><td>+3</td><td>+7</td><td>36</td><td>5</td></tr><tr><td>12th</td><td>10</td><td>+7</td><td>+3</td><td>+3</td><td>+7</td><td>40</td><td>5</td></tr><tr><td>13th</td><td>11</td><td>+8</td><td>+3</td><td>+3</td><td>+7</td><td>44</td><td>6</td></tr><tr><td>14th</td><td>12</td><td>+9</td><td>+4</td><td>+4</td><td>+8</td><td>48</td><td>6</td></tr><tr><td>15th</td><td>12</td><td>+9</td><td>+4</td><td>+4</td><td>+8</td><td>48</td><td>6</td></tr><tr><td>16th</td><td>13</td><td>+9</td><td>+4</td><td>+4</td><td>+9</td><td>52</td><td>7</td></tr><tr><td>17th</td><td>14</td><td>+10</td><td>+5</td><td>+5</td><td>+9</td><td>56</td><td>7</td></tr><tr><td>18th</td><td>15</td><td>+11</td><td>+5</td><td>+5</td><td>+9</td><td>60</td><td>8</td></tr><tr><td>19th</td><td>15</td><td>+11</td><td>+5</td><td>+5</td><td>+9</td><td>60</td><td>8</td></tr><tr><td>20th</td><td>16</td><td>+12</td><td>+5</td><td>+5</td><td>+10</td><td>64</td><td>8</td></tr></tbody></table><p>Class Level: The character's necromancer level. The necromancer's class levels stack with levels of any other classes that are entitled to a bone commander for the purpose of determining the bone commander's statistics.</p><p>HD: This is the total number of eight-sided (d8) Hit Dice the bone commander possesses, but it possesses no Constitution score. Bone commanders use their Charisma score in place of their Constitution score.</p><p>BAB: This is the bone commander's base attack bonus. Bone commanders do not gain additional attacks using their natural weapons for a high base attack bonus.</p><p>Fort/Ref/Will: These are the bone commander's base saving throw bonuses. A bone commander has good Will saves.</p><p>Skills: This lists the total skill ranks for the bone commander. Bone commanders can assign skill ranks to any skill listed below. A bone commander cannot have more ranks in a skill than it has Hit Dice.</p><p>Bone commanders can have ranks in any of the following skills:</p><p>Acrobatics, Climb, Disguise, Intimidate, Knowledge (arcana), Knowledge (religion), Perception, Sense Motive, Spellcraft, Stealth, and Swim. In addition, at 1st level, the necromancer can choose 4 additional skills to be class skills for his bone commander.</p><p>Feats: This is the total number of feats possessed by a bone commander. Bone commanders can select any feat that they qualify for. Bone commander feats are set once chosen.</p>"
+    },
+    "level": 2,
+    "links": {
+      "classAssociations": [
+        {
+          "level": 1,
+          "name": "Slam",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.Rdo6qYDkILUQxMcE"
+        },
+        {
+          "level": 1,
+          "name": "Phantasmal Strings (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.iq4Q3mo3xy3DfMUk"
+        },
+        {
+          "level": 1,
+          "name": "Limit Break: Forbidden Grimoire (Su)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.6WISaEpcJ76MLMhz"
+        }
+      ]
+    },
+    "savingThrows": {
+      "will": {
+        "value": "high"
+      }
+    },
+    "skillsPerLevel": 4,
+    "subType": "racial",
+    "tag": "boneCommanderHd",
+    "weaponProf": [
+      "simple",
+      "martial"
+    ]
+  },
+  "type": "class",
+  "effects": [],
+  "_key": "!items!GG9dKMuaTf54qEkY",
+  "flags": {
+    "ffd20-pf1": {
+      "classType": "baseArc",
+      "parentClass": "Necromancer"
+    }
+  }
+}

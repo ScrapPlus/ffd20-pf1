@@ -1,0 +1,63 @@
+{
+  "_id": "AtCQUV3q3BcPu0S1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Tongues, Communal",
+  "system": {
+    "actions": [
+      {
+        "_id": "GxXkJqbfviItC2LB",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[10*@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creatures touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/t/tongues/\">Tongues</a>, except you divide the duration in 10-minute intervals among the creatures touched.</p> <p> </p> <p>This spell grants the creature touched the ability to speak and understand the language of any intelligent creature, whether it is a racial tongue or a regional dialect. The subject can speak only one language at a time, although it may be able to understand several languages. Tongues does not enable the subject to speak with creatures who don't speak. The subject can make itself understood as far as its voice carries. This spell does not predispose any creature addressed toward the subject in any way.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/tongues-communal\">Tongues, Communal</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/tongues/\">Tongues</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 5,
+        "Black Mage": 5,
+        "Red Mage": 5,
+        "White Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!AtCQUV3q3BcPu0S1",
+  "flags": {}
+}

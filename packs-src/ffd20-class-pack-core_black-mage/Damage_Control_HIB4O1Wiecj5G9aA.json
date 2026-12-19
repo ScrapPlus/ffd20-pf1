@@ -1,0 +1,33 @@
+{
+  "_id": "HIB4O1Wiecj5G9aA",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Damage Control",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Magus"
+      ]
+    },
+    "description": {
+      "value": "<p>At 3rd level, when the magus invokes Elemental Shield to defend against a radius spell he has casted, he doubles its efficiency. At 10th level, the magus's elemental shield triples the amount, and at 17th level, it quadruples.</p> <p> </p> <p>This ability replaces dark affliction.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Defencive"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!HIB4O1Wiecj5G9aA",
+  "flags": {}
+}

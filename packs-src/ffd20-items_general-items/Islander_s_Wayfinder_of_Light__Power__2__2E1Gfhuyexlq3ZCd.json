@@ -1,0 +1,61 @@
+{
+  "_id": "2E1Gfhuyexlq3ZCd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/neck/necklace-astrology-sun-gold.webp",
+  "name": "Islander's Wayfinder of Light (Power +2)",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "hka9bip7",
+        "formula": "2",
+        "target": "strChecks",
+        "type": "sacred"
+      },
+      {
+        "_id": "7v0obqb0",
+        "formula": "2",
+        "target": "fort",
+        "type": "sacred"
+      }
+    ],
+    "cl": 5,
+    "contextNotes": [
+      {
+        "target": "skill.sur",
+        "text": "+2 circumstance bonus on Survival checks to avoid becoming lost"
+      }
+    ],
+    "description": {
+      "unidentified": "<p>A star-shaped charm, can be made of either seashells, flowers, glass or metal, this charm can be rather colourfully designed.</p>",
+      "value": "<p>Price 5,000 gil (+1), 19,000 gil (+2), 43,000 gil (+3); Slot neck; CL 10th; Weight 1 lb; Aura moderate enhancing</p> <h5>DESCRIPTION</h5> <p>A more powerful version of the Islander's Wayfinder, this version is filled with the power of light.</p> <h5>EFFECTS</h5> <p>When clutched it can radiate light as per the torchlight cantrip. The Islander's wayfinder also acts as a magical compass, granting you a +2 <a href=\"https://www.d20pfsrd.com/basics-ability-scores/glossary#TOC-Circumstance-Bonus\">circumstance bonus</a> on <a href=\"https://www.d20pfsrd.com/skills/survival\">Survival</a> checks to avoid becoming lost. All wayfinders include a small indentation designed to hold a single <a href=\"https://www.finalfantasyd20.com/magical-items/materia/\">Materia</a>, counting as a magical item of different qualities, as noted below.</p> <p>This Wayfinder counts as a +1, +3, or +5 piece of armor (in correspondence with its +1/+2/+3 forms) for determining the bonuses of the slotted Materia. This Wayfinder also gives a differing bonus depending on how it was built or who it was crafted for, once this choice is made it cannot be changed. </p> <p>Power: This reddish-colored necklace grants a +1, +2, or +3 sacred bonus on all Strength-based checks. It also confers a +1, +2, or +3 sacred bonus on all <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> saving throws.</p> <p>Speed: This greenish-colored necklace grants a +1, +2, or +3 sacred bonus on all Dexterity-based checks. It also confers a +1, +2, or +3 sacred bonus on all <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Reflex\">Reflex</a> saving throws.</p> <p>Magic: This bluish-colored necklace grants a +1, +2, or +3 sacred bonus on all Intelligence-based checks. It also confers a +1, +2, or +3 sacred bonus on all <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Will\">Will</a> saving throws.</p> <p>As an immediate action, if a friend with another Wayfinder is within 50ft the wielder can confer their Wayfinder's bonus, along with Materia bonus, to their ally until the end of the wielder's next turn, this stops the wielder from receiving their bonus for 2 rounds.</p> <h5>CONSTRUCTION REQUIREMENTS</h5> <p>Cost 2,500 gil (+1), 9,500 gil (+2), 21,500 gil (+3); Feats <a href=\"https://www.d20pfsrd.com/feats/item-creation-feats/craft-wondrous-item-item-creation/\">Craft Wondrous Item</a>; Spells <a href=\"https://www.finalfantasyd20.com/magic/spells/t/torchlight\">Torchlight</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/g/galkas-strength-lesser\">Galka's Strength, Lesser</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/m/mithras-grace-lesser\">Mithra's Grace, Lesser</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/t/tarutarus-cunning-lesser\">Tarutaru's Cunning, Lesser</a>;</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 19000,
+    "proficient": true,
+    "slot": "neck",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Star pendant"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!2E1Gfhuyexlq3ZCd",
+  "flags": {}
+}

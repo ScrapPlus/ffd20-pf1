@@ -1,0 +1,67 @@
+{
+  "_id": "bbZcaVWt0XzLBShC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Ultima Weapons",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "nVkg2Rwk5HM2ztMT",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.blackMage.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Black Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the black mage to infuse all his allies and himself with magic to increase their destructive might. For himself, and allies in a 30-ft radius, for a duration of 1 round + 1 round per four black mage levels after 1st, all wielded natural, unarmed, and manufactured weapons are treated as magical and deal an additional 1d4 non-elemental damage + 1d4 per four black mage levels after 1st. This limit break requires only a swift action.</p><hr><p>Damage bonus: [[(floor(((@classes.blackMage.level) +3)/4))]]d4 non-elemental damage</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!bbZcaVWt0XzLBShC",
+  "flags": {}
+}

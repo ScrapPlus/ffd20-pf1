@@ -1,0 +1,74 @@
+{
+  "_id": "Sbh5D0mrPWEbo2L5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Pain",
+  "system": {
+    "actions": [
+      {
+        "_id": "Wr1WolfnwgfJqON9",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6 + @ablMod",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target of this spell receives the Blind, Poison and Silence status effect. The target takes 1d6 points of non-elemental damage + your Charisma modifier per round.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/pain/\">Pain</a></p>"
+    },
+    "descriptors": [
+      "mindAffecting",
+      "pain"
+    ],
+    "learnedAt": {
+      "class": {
+        "Necromancer": 3
+      }
+    },
+    "level": 3,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Sbh5D0mrPWEbo2L5",
+  "flags": {}
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "g8FH03nv3FTIq1SF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NUfIn4LDYA5Nya0d",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Wall of Fire",
+  "system": {
+    "actions": [
+      {
+        "_id": "O2x1Y1GVrYCOaUdZ",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "concentration + [[1*@cl]] rounds"
+        },
+        "effect": "opaque sheet of flame up to [[20*@cl]] ft. long or a ring of fire with a radius of up to 5 ft./two levels; either form 20 ft. high",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>An immobile, blazing curtain of shimmering violet fire springs into existence. One side of the wall, selected by you, sends forth waves of heat, dealing 2d4 points of fire damage to creatures within 10 feet and 1d4 points of fire damage to those past 10 feet but within 20 feet. The wall deals this damage when it appears, and to all creatures in the area on your turn each round. In addition, the wall deals 2d6 points of fire damage + 1 point of fire damage per caster level (maximum +20) to any creature passing through it. The wall deals double damage to undead creatures.</p> <p>If you evoke the wall so that it appears where creatures are, each creature takes damage as if passing through the wall. If any 5-foot length of wall takes 20 points or more of water or ice damage in 1 round, that length goes away. (Do not divide water or ice damage by 2, as normal for objects.)</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/wall-of-fire/\">Wall of Fire</a></p>"
+    },
+    "descriptors": [
+      "fire"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 4,
+        "Geomancer": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!g8FH03nv3FTIq1SF",
+  "flags": {}
+}

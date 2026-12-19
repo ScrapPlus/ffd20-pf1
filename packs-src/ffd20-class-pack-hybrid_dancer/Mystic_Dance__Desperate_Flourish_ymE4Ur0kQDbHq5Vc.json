@@ -1,0 +1,68 @@
+{
+  "_id": "ymE4Ur0kQDbHq5Vc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mystic Dance: Desperate Flourish",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "Pg4dnZeZ0QDXG1gh",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "floor(@classes.dancer.level/2)"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "dc": "@abilities.cha.mod + floor(@classes.dancer.level/2) + 10",
+          "description": "Negate attack reduction.",
+          "type": "will"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>A dancer can perform a dance that inflicts a penalty on Attack Rolls for a creature within 30 feet. A creature within range must make a Will save (DC 10 + half of the dancer's level + her Charisma modifier) or suffer a -1 penalty to Attack Rolls plus an additional -1 penalty per four dancer levels after 2nd for a duration of 1 round + 1 round per two dancer levels after 2nd.</p> <p> </p> <p>Attack reduction: [[-1 * (floor((@classes.dancer.level - 2)/4) + 1)]]</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Mystic Dance",
+      "Debuff"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@resources.kiPool.value",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ymE4Ur0kQDbHq5Vc",
+  "flags": {}
+}

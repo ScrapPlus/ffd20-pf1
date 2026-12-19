@@ -1,0 +1,75 @@
+{
+  "_id": "8VhwOebo1Omaqjy6",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "igX5iRyZ4YHwDwck",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-ninja.svg",
+  "name": "Yain",
+  "system": {
+    "actions": [
+      {
+        "_id": "t1AVK1CibDmItUZT",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1d4]] rounds"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-ninja.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature and yourself or one ally"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You cause a target creature to avoid attacking yourself or ally. Both targets must be within the ninjutsu's range. The target must make a Will save and, if successful, the target cannot attack the chosen target for 1d4 rounds. However, if the ninja attacks the target, this ninjutsu ends.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/y/yain/\">Link to Spell on FFd20</a> This version updated on 03/27/2023</p>"
+    },
+    "descriptors": [
+      "mindAffecting"
+    ],
+    "learnedAt": {
+      "class": {
+        "Ninja": 3
+      }
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "charm"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!8VhwOebo1Omaqjy6",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "illenf"
+      ]
+    }
+  }
+}

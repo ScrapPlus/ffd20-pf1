@@ -1,0 +1,47 @@
+{
+  "_id": "QVTv6bA4ZpcXVqfg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Fiend Hunter (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "LeqVYhUNz8yKAU4h",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "creature type Bane",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<h3>Fiend Hunter (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 4th level, the gun mage may choose a creature type (and subtype, if he chooses Humanoid or Outsider). He may spend 1 MP as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a> to grant his sapphire guns the bane ability against that creature type. This benefit lasts until the beginning of his next turn. At 8th level and every four levels thereafter, the gun mage may select an additional creature type, and can choose to grant his sapphire guns the bane ability against that creature type instead. The gun mage may only have one fiend hunter ability active at a time.</p><p>Beginning at 12th level, the gun mage may spend an additional 2 MP to gain an additional +2 bonus to Attack rolls and +2d6 damage against the creature type.</p><p>This ability replaces azure physical training.</p><hr><p>A <em>bane</em> weapon excels against certain foes. Against a designated foe, the weapon's <a href=\"https://www.d20pfsrd.com/basics-ability-scores/glossary#TOC-Enhancement-Bonus\">enhancement bonus</a> is +2 better than its actual bonus. It also deals an extra 2d6 points of damage against such foes. To randomly determine a weapon's designated foe, roll on the following table.</p><hr><p>programming note</p><p>Change the name of the use action under details, for additional types, duplicate the action and rename as needed. Manually deduct MP when using this ability.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/archetypes/gun-mage/\">Link to Ability on FFd20</a> This version updated on 02/08/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!QVTv6bA4ZpcXVqfg",
+  "flags": {}
+}

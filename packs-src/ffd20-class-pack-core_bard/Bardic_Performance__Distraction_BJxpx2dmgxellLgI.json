@@ -1,0 +1,33 @@
+{
+  "_id": "BJxpx2dmgxellLgI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Bardic Performance: Distraction",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, a bard can use his performance to counter magic effects that depend on sight. Each round of the Distraction, he makes a Perform (act, comedy, dance, or oratory) skill check. Any creature within 30 feet of the bard (including the bard himself) that is affected by an illusion magical attack may use the bard's Perform check result in place of its saving throw if, after the saving throw is rolled, the Perform check result proves to be higher. If a creature within range of the Distraction is already under the effect of a non-<wbr />instantaneous illusion magical attack, it gains another saving throw against the effect each round it sees the Distraction, but it must use the bard's Perform check result for the save. Distraction does not work on effects that don't allow saves. Distraction relies on visual components.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Bardic Performance"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!BJxpx2dmgxellLgI",
+  "flags": {}
+}

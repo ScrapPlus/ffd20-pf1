@@ -1,0 +1,41 @@
+{
+  "_id": "qGRni1pO95SVzefU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Combat Awareness",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "1xbybnqj",
+        "formula": "@abilities.int.mod",
+        "target": "init",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>At 2nd level, an engineer is ready to spring into action at a moment's notice. He gains his Intelligence modifier as a bonus on all initiative rolls.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!qGRni1pO95SVzefU",
+  "flags": {}
+}

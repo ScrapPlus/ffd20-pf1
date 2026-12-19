@@ -1,0 +1,33 @@
+{
+  "_id": "xKYqxDCi02dth7CL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "General's Awe",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 17th level, whenever a chocobo knight is riding his mount, he can spend 4 rounds of his commander's aura as a free action while making an attack. If the attack is successful, the attacked creature must make a successful Will saving throw (DC 10 + half of the chocobo knight's level + his Charisma modifier) or be stunned for 1 round.</p> <p>In addition, for a number of rounds equal to the chocobo knight's Charisma modifier, at the beginning of each of the creature's turns, it must make an additional successful Will saving throw or be unable to make an attack targeting the chocobo knight or his mount. Once a creature has been affected by this ability, it cannot be affected by it again for 24 hours. This second effect is a mind-affecting effect.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!xKYqxDCi02dth7CL",
+  "flags": {}
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "oY0zANzNdkT17tNp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Heroic Leadership",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 16, Great Leadership rage power</p> <p> </p> <p>This rage power functions as the great leadership rage power but duplicates the effects of the inspire heroics bardic performance.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!oY0zANzNdkT17tNp",
+  "flags": {}
+}

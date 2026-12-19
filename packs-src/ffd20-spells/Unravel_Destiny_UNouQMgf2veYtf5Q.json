@@ -1,0 +1,60 @@
+{
+  "_id": "UNouQMgf2veYtf5Q",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Bwi8Z5hE1k3UOalu",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Unravel Destiny",
+  "system": {
+    "actions": [
+      {
+        "_id": "N7WDvvNCxPXjIea4",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds(1 round/level)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You utter a dire portent, causing destiny and fate to unravel around the target. This profoundly disturbing effect causes the target to suffer a -2 penalty on all ability checks, attack rolls, saving throws, and skill checks plus an additional -2 penalty for every 5 caster levels after 5th.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/u/unravel-destiny/\">Link to Spell on FFd20</a> This version updated on 03/30/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!UNouQMgf2veYtf5Q",
+  "flags": {}
+}

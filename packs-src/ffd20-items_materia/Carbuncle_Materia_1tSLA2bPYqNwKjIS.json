@@ -1,0 +1,48 @@
+{
+  "_id": "1tSLA2bPYqNwKjIS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/gems/materia-red.PNG",
+  "name": "Carbuncle Materia",
+  "system": {
+    "aura": {
+      "school": "lit"
+    },
+    "cl": 9,
+    "description": {
+      "value": "<p>Type summon; Rarity uncommon<br />Price (Materia Level) 20,000 gil (L1); 30,000 gil (L2); 50,000 gil (L3)<br />Attachable Slot weapon or armor<br />Aura moderate light; Caster Level 9th<br />Activation 1 full-round action to summon Carbuncle</p> <p>This materia changes the user's weapon damage to holy damage or gain an elemental resistance to the Light element. This also allows the user to summon Carbuncle for a short period of time using the caster level of the item as the Summoner class level for purposes of determining HD of the Avatar. Once attuned with the Use Magic Device skill, the user can cast greater Light spells.</p> <h5>ARMOR BONUS</h5> <ul> <li>Level 1: This grants the user light resistance 5.</li> <li>Level 2: This grants the user light resistance 10.</li> <li>Level 3: This grants the user light resistance 15.</li> </ul> <h5>WEAPON BONUS</h5> <ul> <li>Level 1: This changes the user's weapon damage to holy damage.</li> <li>Level 2: This changes the user's weapon damage to holy damage and adds an extra 1d6 points of holy damage to the weapon's damage.</li> <li>Level 3: This changes the user's weapon damage to holy damage and adds an extra 2d6 points of holy damage to the weapon's damage.</li> </ul> <h5>SPELLS</h5> <ul> <li>Level 1: <a href=\"https://www.finalfantasyd20.com/magic/spells/l/light-iii/\">Light III</a></li> <li>Level 2: <a href=\"https://www.finalfantasyd20.com/magic/spells/l/lightra/\">Lightra</a></li> <li>Level 3: <a href=\"https://www.finalfantasyd20.com/magic/spells/l/lightga/\">Lightga</a></li> </ul> <h5>SUMMONS</h5> <ul> <li>Level 1: Summon Carbuncle for 3 rounds (1/day).</li> <li>Level 2: Summon Carbuncle for 6 rounds (2/day).</li> <li>Level 3: Summon Carbuncle for 9 rounds (3/day).</li> </ul>"
+    },
+    "equipmentSubtype": "ability",
+    "hp": {
+      "base": 10
+    },
+    "price": 10000,
+    "proficient": true,
+    "slot": "weaponarmor",
+    "sources": [
+      {
+        "date": "2025-03-13",
+        "pages": "https://www.finalfantasyd20.com/magical-items/materia/independent-materia/ability-boost-materia/",
+        "title": "FFd20 Website"
+      }
+    ],
+    "subType": "materia",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!1tSLA2bPYqNwKjIS",
+  "flags": {
+    "ffd20-pf1": {
+      "materia": true,
+      "materiaType": "ability",
+      "materiaSlot": "weaponarmor"
+    }
+  }
+}

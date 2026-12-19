@@ -1,0 +1,30 @@
+{
+  "_id": "fFMLPOny2qIXOe6E",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Intimidating Glare",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>The berserker adds his Strength modifier in place of his Charisma modifier on all Intimidate checks to demoralize a foe. He can attempt an Intimidate check to demoralize an adjacent foe as a move action instead of a standard action. If the berserker successfully demoralizes an adjacent foe, that foe is shaken for the remainder of the berserker's current rage.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!fFMLPOny2qIXOe6E",
+  "flags": {}
+}

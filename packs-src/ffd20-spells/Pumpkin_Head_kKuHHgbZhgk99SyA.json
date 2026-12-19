@@ -1,0 +1,71 @@
+{
+  "_id": "kKuHHgbZhgk99SyA",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Pumpkin Head",
+  "system": {
+    "actions": [
+      {
+        "_id": "cmUaww6Jx2dOF2Gl",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1 + (min((floor((@attributes.hp.max - @attributes.hp.value) / 5)),10))d4",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "15"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates a hedgehog pie dropping a pumpkin from the sky within 15 feet from itself. The caster must succeed at a ranged touch attack and the spell deals extra damage based on the number of hit points the caster has lost from max. Pumpkin head deals 1 point of non-elemental damage to a target. This damage is increase by 1d4 for every 5 hit points missing to a maximum of 10d4.</p> <hr /> <p>Learned From Hedgehog Pie Family and Evil Head Family</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/pumpkin-head/\">Pumpkin Head</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 1
+      }
+    },
+    "school": "nel",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!kKuHHgbZhgk99SyA",
+  "flags": {}
+}

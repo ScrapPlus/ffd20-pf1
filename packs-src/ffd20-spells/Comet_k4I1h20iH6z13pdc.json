@@ -1,0 +1,78 @@
+{
+  "_id": "k4I1h20iH6z13pdc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Comet",
+  "system": {
+    "actions": [
+      {
+        "_id": "vLbTa5IiyF3drboC",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "1d4 10-ft.-radius spheres",
+        "damage": {
+          "parts": [
+            {
+              "formula": "4d6 + @ablMod",
+              "types": [
+                "ice/earth (half each)"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "10",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You summon 1d4 frozen comets from the heavens to rain upon your enemies. You direct each of the spheres within 30 feet of each other. Those within the area of effect take 4d6 + your casting modifier (Intelligence) points of damage (half in ice damage, the other half in earth damage), a Reflex save for half damage. Creatures hit with multiple comets must make multiple Reflex saves. You must be in an outside environment to cast this spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/comet\">Comet</a></p>"
+    },
+    "descriptors": [
+      "Earth/Ice"
+    ],
+    "learnedAt": {
+      "class": {
+        "Time Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!k4I1h20iH6z13pdc",
+  "flags": {}
+}

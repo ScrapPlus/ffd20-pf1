@@ -1,0 +1,53 @@
+{
+  "_id": "ywqMPRQEwhQ2dzXb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/lightspeed.png",
+  "name": "Lightspeed (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "BSKh2y27SMZljPXH",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/lightspeed.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 3rd level, the astrologian may cast any healing or damage spell as a swift action, but it deals half as it normally would. She may use this ability a number of times per day equal to 3 + her Wisdom modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Spells"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ywqMPRQEwhQ2dzXb",
+  "flags": {}
+}

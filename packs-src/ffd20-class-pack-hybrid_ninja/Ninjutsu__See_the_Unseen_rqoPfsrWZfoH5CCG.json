@@ -1,0 +1,51 @@
+{
+  "_id": "rqoPfsrWZfoH5CCG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "TgKcLQ7Kdsr8SejQ",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Ninjutsu: See the Unseen",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "IvgcB6BkIYzKmYwa",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "ninjutsuSeeTheUnseen"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "description": {
+      "value": "<p>A ninja with this ninjutsu learns how to see that which cannot be seen. As a swift action, the ninja can cast <a href=\"https://www.finalfantasyd20.com/magic/spells/s/see-invisibility\">See Invisibility</a>, using her level as the caster level. Each use of this ability uses up 1 ki point.</p>"
+    },
+    "showInQuickbar": true,
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!rqoPfsrWZfoH5CCG",
+  "flags": {}
+}

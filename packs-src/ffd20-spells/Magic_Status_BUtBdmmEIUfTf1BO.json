@@ -1,0 +1,61 @@
+{
+  "_id": "BUtBdmmEIUfTf1BO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Magic Status",
+  "system": {
+    "actions": [
+      {
+        "_id": "RXE2qjTJXEoKZidk",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] hours"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one living creature touched per three levels"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions as <a href=\"https://www.finalfantasyd20.com/magic/spells/s/status/\">Status</a>, except that you also know the name and caster level of any spell cast upon your allies.</p> <p> </p> <p>When you need to keep track of comrades who may get separated, status allows you to mentally monitor their relative positions and general condition. You are aware of direction and distance to the creatures and any conditions affecting them: unharmed, wounded, disabled, staggered, unconscious, dying, nauseated, panicked, stunned, poisoned, diseased, confused, or any other status effects. Once the spell has been cast upon the subjects, the distance between them and the caster does not affect the spell as long as they are on the same plane of existence. If a subject leaves the plane, or if it dies, the spell ceases to function for it.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/magic-status/\">Magic Status</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/status/\">Status</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 6,
+        "White Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!BUtBdmmEIUfTf1BO",
+  "flags": {}
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "wZej6AMQYPlFf6ev",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent, Adv: Master of Atrocities",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "1aYjE2pKMYI9OMpc",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "special"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisites:</strong> Animate Dead spell or Animate Dead necromancy talent</p> <hr /> <p>A necromancer with this advanced talent significantly extends his mastery of Animate Dead (spell or talent). He can now raise his victims not only as zombies or skeletons, but as any kind of undead creature, provided the created undead challenge rating would not be higher than half of the necromancer's caster level and that the animated corpse/soul had in life at least enough HD as the chosen undead creature's base HD. Limit to the maximum HD resurrected per cast still applies and so does the maximum controlled HD limit that is shared among all undead creatures controlled via Animate Dead.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wZej6AMQYPlFf6ev",
+  "flags": {}
+}

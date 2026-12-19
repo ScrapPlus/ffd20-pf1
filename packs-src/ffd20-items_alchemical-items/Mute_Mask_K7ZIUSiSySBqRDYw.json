@@ -1,0 +1,84 @@
+{
+  "_id": "K7ZIUSiSySBqRDYw",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/head/mask-carved-wood-brown.webp",
+  "name": "Mute Mask",
+  "system": {
+    "actions": [
+      {
+        "_id": "pSawMH0q187mazyo",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackName": "Ranged Touch attack",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/equipment/head/mask-carved-wood-brown.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Inflicts Silence status for 1d4 rounds (DC 13 Will save)."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "13",
+          "description": "Will Negates",
+          "type": "will"
+        },
+        "tag": "muteMask",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 3,
+    "description": {
+      "value": "<p>Inflicts Silence status for 1d4 rounds (DC 13 Will save).</p>\n<p>Usage: contact</p>\n<p>Aura: faint enfeebling</p>\n<p>CL: 3rd</p>\n<p>Spell Needed: Silence</p>\n<p>'a mask with no mouth'</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "subType": "alchContact",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!K7ZIUSiSySBqRDYw",
+  "flags": {}
+}

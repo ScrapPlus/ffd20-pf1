@@ -1,0 +1,61 @@
+{
+  "_id": "H2yrJEsMblIXi3XB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Phalanx",
+  "system": {
+    "actions": [
+      {
+        "_id": "zX0TAAzocqDkXcpm",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Light surrounds you by reducing any physical damage you take. For the duration of the spell, the caster receives Damage Reduction 5/magic.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/phalanx/\">Phalanx</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Paladin": 1,
+        "Red Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!H2yrJEsMblIXi3XB",
+  "flags": {}
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "aONZPOcxtdIVoK6I",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "VZ1cUspPMdlqQLgG",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/chi.png",
+  "name": "Ki Power: Advanced Healing Technique ( Su )",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "fDg0bfkf5dcCFZCx",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "classSkills": {
+      "hea": true
+    },
+    "description": {
+      "instructions": "<p>All ki powers need to be linked under <strong>Ki Pool</strong> Links &gt; Charges</p>",
+      "value": "<p>As a ninja continues her training, she learns ki powers that allow her to confuse her foes and grant her supernatural abilities. Starting at 3rd level and every other level thereafter, a ninja learns a new ki power from the list below. Some ki powers have prerequisites. Unless otherwise noted, a ninja cannot select an individual ki power more than once.</p><hr /><h3>Healing Technique ( <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex </a>)</h3><p>—</p><p>The ninja has turned her study of vital areas and pressure points to potentially beneficial use. The ninja gains Heal as a class skill. The ninja may spend one ki point to gain a +4 insight bonus to a single Heal check.</p><h3>└- Advanced Healing Technique ( <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su </a>)</h3><p>Healing Technique ki power <br /></p><p>The ninja has learned to focus her ki into a subject’s pressure points, allowing for rapid stimulation of a target’s own healing abilities. The ninja may make a Heal check to provide first aid, treat a wound, or treat poison as a swift action or move action. A ninja may make a Heal check to treat a disease, tend to a creature wounded by a spike growth or spike stones spell, treat deadly wounds, or provide long-term care as a standard action. A ninja must have at least 1 ki point to use this ki power.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-26",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/ki-powers/"
+      }
+    ],
+    "subType": "misc",
+    "tags": [
+      "Ninja Ki Power"
+    ],
+    "uses": {
+      "per": "day"
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!aONZPOcxtdIVoK6I",
+  "flags": {}
+}

@@ -1,0 +1,60 @@
+{
+  "_id": "84N0sKwh0gRVhYOw",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NUfIn4LDYA5Nya0d",
+  "img": "icons/svg/wing.svg",
+  "name": "White Wind",
+  "system": {
+    "actions": [
+      {
+        "_id": "4DqsryOtYyi8twbZ",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "@attributes.hp.value",
+              "types": [
+                "healing"
+              ]
+            }
+          ]
+        },
+        "effect": "Allies other than yourself that are within the area of effect are healed for an amount equal to your current hit points in damage. The healing received per creature is capped at 10 per caster level (ex: 7th caster level would mean a cap of 70 healing for each creature).",
+        "img": "icons/svg/wing.svg",
+        "measureTemplate": {
+          "color": "#d0e1df",
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You emit a gust of white wind that heals nearby allies. Allies other than yourself that are within the area of effect are healed for an amount equal to your current hit points in damage. The healing received per creature is capped at 10 per caster level (ex: 7th caster level would mean a cap of 70 healing for each creature).</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "learnedAt": null,
+    "level": 4,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!84N0sKwh0gRVhYOw",
+  "flags": {}
+}

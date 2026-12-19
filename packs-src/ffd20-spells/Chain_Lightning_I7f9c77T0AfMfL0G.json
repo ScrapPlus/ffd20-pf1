@@ -1,0 +1,73 @@
+{
+  "_id": "I7f9c77T0AfMfL0G",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Chain Lightning",
+  "system": {
+    "actions": [
+      {
+        "_id": "L8dxPsIkIKsYlbhT",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 20))d6",
+              "types": [
+                "lightning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        },
+        "target": {
+          "value": "one primary target, plus [[1*@cl]] secondary targets which must be no more than 30 ft. apart"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell creates a lightning discharge that begins as a single stroke commencing from your fingertips. Unlike lightning bolt, chain lightning strikes one object or creature initially, then arcs to other targets.</p> <p>The bolt deals 1d6 points of lightning damage per caster level (maximum 20d6) to the primary target. After it strikes, lightning can arc to a number of secondary targets equal to your caster level (maximum 20). The secondary bolts each strike one target and deal as much damage as the primary bolt.</p> <p>Each target can attempt a Reflex saving throw for half damage. The Reflex DC to halve the damage of the secondary bolts is 2 lower than the DC to halve the damage of the primary bolt. You choose secondary targets as you like, but they must all be within 30 feet of the primary target, and no target can be struck more than once. You can choose to affect fewer secondary targets than the maximum.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/chain-lightning/\">Chain Lightning</a></p>"
+    },
+    "descriptors": [
+      "Lightning"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 6,
+        "Red Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!I7f9c77T0AfMfL0G",
+  "flags": {}
+}

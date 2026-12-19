@@ -1,0 +1,30 @@
+{
+  "_id": "wnRc1xbjeuzbJYZ6",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Strength Stance",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>The berserker can summon mighty strength. He gains a +1 competence bonus on combat maneuvers and to his CMD. These bonuses increase by 1 for every 4 levels the berserker has. In addition, he gains a +8 competence bonus on Strength checks to lift, push, bend, or break objects (this does not apply to combat maneuvers). This is a stance rage power.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wnRc1xbjeuzbJYZ6",
+  "flags": {}
+}

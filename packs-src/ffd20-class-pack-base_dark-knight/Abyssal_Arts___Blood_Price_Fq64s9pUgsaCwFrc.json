@@ -1,0 +1,32 @@
+{
+  "_id": "Fq64s9pUgsaCwFrc",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "EsRyv0LVSLwGbhz1",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/dark_arts.png",
+  "name": "Abyssal Arts - Blood Price",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>The dark knight can erupt blood from the ground, calling forth the abyss to pierce through, ripping his enemies and protecting the dark knight from harm from his foes. Enemies within 30 feet take 1d6 shadow damage per two dark knight levels, a Reflex save (DC 10 + half of the dark knight's level + his Charisma modifier) can half this damage. Those who fail the save, take a -4 penalty on attack rolls against the dark knight and his allies in the radius for 1 round.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/abyssal-arts/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "floor(@classes.darkKnight.level /2) + @abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Fq64s9pUgsaCwFrc",
+  "flags": {}
+}

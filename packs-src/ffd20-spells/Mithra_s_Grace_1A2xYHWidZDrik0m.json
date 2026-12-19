@@ -1,0 +1,66 @@
+{
+  "_id": "1A2xYHWidZDrik0m",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Mithra's Grace",
+  "system": {
+    "actions": [
+      {
+        "_id": "9Uf6pJKzKTD9zxUr",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The affected creature becomes more graceful, agile, and coordinated. The spell grants a +6 enhancement bonus to Dexterity, adding the usual benefits to AC, Reflex saves, and other uses of the Dexterity modifier.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/mithras-grace\">Mithra's Grace</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 4,
+        "Red Mage": 4,
+        "White Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!1A2xYHWidZDrik0m",
+  "flags": {}
+}

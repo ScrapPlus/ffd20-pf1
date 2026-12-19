@@ -1,0 +1,74 @@
+{
+  "_id": "EFHYl88sgNuGokDa",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-summon.svg",
+  "name": "Moogle Charm",
+  "system": {
+    "actions": [
+      {
+        "_id": "TuVDBAyRnyLiRvCO",
+        "actionType": "heal",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "area": "allies within a 15-ft.-radius centered on you",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(5,@cl))d4",
+              "types": [
+                "hit points"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "15"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Mogri, an immortal moogle king who bestows healing upon your allies. Allies within the area of effect heal for 1d4 points of damage per level (maximum 5d4).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/moogle-charm/\">Moogle Charm</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!EFHYl88sgNuGokDa",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "heal"
+      ]
+    }
+  }
+}

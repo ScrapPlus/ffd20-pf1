@@ -1,0 +1,34 @@
+{
+  "_id": "rmgzeInxplVKJ7st",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rider's Bond",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 9th level, as long as the chocobo knight's mount is above 0 hit points and the chocobo knight is within 60 feet of it, the chocobo knight gains the benefits of the Diehard and Deathless Initiate feats, regardless of if he qualifies for them.</p> <p>At 17th level, whenever the chocobo knight would normally be dead due to hit point damage, as long as his mount is still alive and within 60 feet, the chocobo knight can act as though he was still alive, as well as being able to be healed. If the chocobo knight is healed above the threshold he would need to be alive before leaving the area of this ability, he continue to be alive, although if he is still below 0 hit points, he falls unconscious as normal.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Mount",
+      "Feat"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!rmgzeInxplVKJ7st",
+  "flags": {}
+}

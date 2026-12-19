@@ -1,0 +1,59 @@
+{
+  "_id": "MOfntFhzsEb69GIE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Summon Chocobo",
+  "system": {
+    "actions": [
+      {
+        "_id": "iwgJIrqeZ0p1INvU",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] hours (D)"
+        },
+        "effect": "one chocobo",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "0"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You summon a Yellow Chocobo. It can be ridden only by you or by the one person for whom you specifically created the mount. It has what seems to be a saddle, bit, and bridle. It does not fight, but animals shun it and refuse to attack it.</p> <p>The chocobo has AC 18 (-1 size, +4 natural armor, +5 Dex) and 7 hit points + 1 hit point per caster level. If it loses all its hit points, the chocobo disappears. A chocobo has a speed of 20 feet per two caster levels, to a maximum of 100 feet at 10th level. It can bear its rider's weight plus up to 10 pounds per caster level.</p> <p>These chocobos gain certain powers and change colors according to caster level. A chocobo's abilities include those of chocobos of lower caster levels.</p> <p><strong>8th Level</strong> the chocobo's color changes to green and can ride over sandy, muddy, or even swampy ground without difficulty or decrease in speed.</p> <p><strong>10th Level</strong> the the chocobo's color changes to blue and can use water walk at will (as the spell, no action required to activate this ability).</p> <p><strong>12th Level</strong> the the chocobo's color changes to black and can use air walk at will (as the spell, no action required to activate this ability) for up to 1 round at a time, after which it falls to the ground.</p> <p><strong>14th Level</strong> the the chocobo's color changes to gold and can fly at its speed with a bonus on fly skill checks equal to your caster level.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-chocobo/\">Summon Chocobo</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!MOfntFhzsEb69GIE",
+  "flags": {}
+}

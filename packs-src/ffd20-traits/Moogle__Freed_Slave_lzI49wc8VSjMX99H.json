@@ -1,0 +1,44 @@
+{
+  "_id": "lzI49wc8VSjMX99H",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Moogle: Freed Slave",
+  "system": {
+    "changes": [
+      {
+        "_id": "paPj9FAK",
+        "formula": "1",
+        "target": "skill.dip",
+        "type": "trait"
+      },
+      {
+        "_id": "S1JbfxGs",
+        "formula": "1",
+        "target": "skill.kno",
+        "type": "trait"
+      }
+    ],
+    "classSkills": {
+      "kno": true
+    },
+    "description": {
+      "value": "<p>You grew up as a slave and know the ins and outs of nobility better than most.</p><h1>BENEFIT</h1><p>You gain a +1 trait bonus on Diplomacy and Knowledge (nobility) checks and Knowledge (nobility) is a class skill for you.</p><hr><p><a href=\"https://www.finalfantasyd20.com/traits/race-traits/freed-slave-moogle/\">Link to Trait on FFd20</a>This version updated on 09/12/2023</p>"
+    },
+    "subType": "trait",
+    "tags": [
+      "Race Trait",
+      "Moogle"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!lzI49wc8VSjMX99H",
+  "flags": {}
+}

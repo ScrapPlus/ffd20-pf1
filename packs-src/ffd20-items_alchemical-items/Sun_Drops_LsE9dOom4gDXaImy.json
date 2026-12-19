@@ -1,0 +1,78 @@
+{
+  "_id": "LsE9dOom4gDXaImy",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/potions/unique-6.jpg",
+  "name": "Sun Drops",
+  "system": {
+    "actions": [
+      {
+        "_id": "8D4QoBkFVanGCbDq",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "hour",
+          "value": "3"
+        },
+        "img": "systems/pf1/icons/items/potions/unique-6.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Grants low-light vision to the user for 3 hours. If the user already has low-light vision, its range is doubled."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "sunDrops",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 3,
+    "description": {
+      "unidentified": "<p>a vial of yellow liquid with a pipette</p>",
+      "value": "<p>Grants low-light vision to the user for 3 hours. If the user already has low-light vision, its range is doubled.</p> <p>Usage: contact</p> <p>Aura: Faint enhancing</p> <p>CL: 3rd</p> <p>Spell Needed Darkvision</p> <p>'a vial of yellow liquid with a pipette' </p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 300,
+    "subType": "alchContact",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!LsE9dOom4gDXaImy",
+  "flags": {}
+}

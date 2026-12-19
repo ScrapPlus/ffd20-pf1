@@ -1,0 +1,58 @@
+{
+  "_id": "2u03MCFCdy1pDm1q",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gun Arm Techniques: Divide",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "cCDmEmlThpn4GIsm",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "gunArmTechniquesDivide"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>As a standard action, the gunbreaker can bring his blade up with an upward strike, blowing away a target. He makes a single melee attack against a target within reach and, if successful, he deals normal melee weapon damage with his gun arm plus his gun arm's firearm damage to the target and the gunbreaker gets a free trip attempt on the target. The gunbreaker is not tripped in return if he fails. If the target is immune to being tripped, it is instead pushed back 5 feet, if able.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gun Arm Techniques"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!2u03MCFCdy1pDm1q",
+  "flags": {}
+}

@@ -1,0 +1,40 @@
+{
+  "_id": "afNKGEjfJkIuHr4B",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Hume Trait - Lufenian Skilled",
+  "system": {
+    "changes": [
+      {
+        "_id": "C0qFeDpZ",
+        "formula": "2",
+        "target": "skill.crf",
+        "type": "untyped"
+      },
+      {
+        "_id": "mq2SyYSK",
+        "formula": "1",
+        "target": "bonusSkillRanks",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>Replacing the skilled trait from the base heritage, please remember that any trait that replace skilled would replace this, or is unable to be swapped.</p><h2>Cetra Skilled:</h2><p>Lufenians gain a +2 racial bonus on a Craft or Profession skill of their choice and gain one additional rank in a Craft or Profession skill whenever they gain a level.</p><hr><p>For this under Changes change the Craft skill to the created skill described above. Also remember to put the extra skill point into the Craft or Profession skill.</p>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Hume"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!afNKGEjfJkIuHr4B",
+  "flags": {}
+}

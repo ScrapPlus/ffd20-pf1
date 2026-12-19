@@ -1,0 +1,34 @@
+{
+  "_id": "GmxuWTjVOICNbOqI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Shindroid Trait - Omicron Alternate Ability",
+  "system": {
+    "changes": [
+      {
+        "_id": "QqTthDsj",
+        "formula": "-4",
+        "target": "skill.acr",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<p>Alternate Skill Penalty:</p><p>While most shindroids receive a -4 penalty on Sense Motive checks, those of the variant heritages listed below receive a penalty to a different skill.</p><table><thead><tr><th>Heritage</th><th>Alternate Skill Penalty</th></tr></thead><tbody><tr><td>Android</td><td>Diplomacy</td></tr><tr><td>Allagan Automata</td><td>Bluff</td></tr><tr><td>Machine Lifeform</td><td>Intimidate</td></tr><tr><td>Omicron</td><td>Acrobatics</td></tr></tbody></table>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Shindroid"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!GmxuWTjVOICNbOqI",
+  "flags": {}
+}

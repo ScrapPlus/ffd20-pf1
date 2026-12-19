@@ -1,0 +1,65 @@
+{
+  "_id": "UtxKRq9h8z2tapVI",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "d4z3WxTIKTrLhXN2",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/enhanced_dreadwyrm_trance.png",
+  "name": "Blood Pact: Rage",
+  "system": {
+    "changes": [
+      {
+        "_id": "3MCIdlWh",
+        "formula": "4",
+        "target": "str",
+        "type": "morale"
+      },
+      {
+        "_id": "DrMq4aZx",
+        "formula": "4",
+        "target": "con",
+        "type": "morale"
+      },
+      {
+        "_id": "VY1KbKYE",
+        "formula": "-2",
+        "target": "ac",
+        "type": "untyped"
+      },
+      {
+        "_id": "1Gi1phun",
+        "formula": "2",
+        "target": "will",
+        "type": "morale"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skills",
+        "text": "While in rage, an avatar cannot use any Charisma-, Dexterity-, or Intelligence-based skills (except Acrobatics, Fly, Intimidate, and Ride) or any ability that requires patience or concentration."
+      }
+    ],
+    "description": {
+      "value": "<p>Rage: While in rage, an avatar gains a +4 morale bonus to its Strength and Constitution, as well as a +2 morale bonus on Will saves. In addition, it takes a –2 penalty to Armor Class. The increase to Constitution grants the avatar 2 hit points per Hit Dice, but these disappear when the rage ends and are not lost first like temporary hit points. While in rage, an avatar cannot use any Charisma-, Dexterity-, or Intelligence-based skills (except Acrobatics, Fly, Intimidate, and Ride) or any ability that requires patience or concentration. If an avatar falls unconscious, his rage immediately ends.</p>"
+    },
+    "duration": {
+      "end": "turnEnd",
+      "units": "minute",
+      "value": "1"
+    },
+    "sources": [
+      {
+        "date": "2026-04-20",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/"
+      }
+    ],
+    "subType": "feat"
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!UtxKRq9h8z2tapVI",
+  "flags": {}
+}

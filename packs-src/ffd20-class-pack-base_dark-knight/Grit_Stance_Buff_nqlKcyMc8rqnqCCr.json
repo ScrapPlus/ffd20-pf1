@@ -1,0 +1,34 @@
+{
+  "_id": "nqlKcyMc8rqnqCCr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/grit.png",
+  "name": "Grit Stance Buff",
+  "system": {
+    "changes": [
+      {
+        "_id": "CGIMWUZK",
+        "formula": "-2+floor(((@classes.darkKnight.level)-1)/3)",
+        "target": "attack",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "DR [[2+floor(((@classes.darkKnight.level)-1)/3)]]"
+      }
+    ],
+    "description": {
+      "value": "<p>At 1st level, the dark knight adopts an aggressive stance which slows his enemies' ability to advance or retreat and reduces the damage he takes while dealing less damage as well. While the dark knight maintains this stance, he takes a -2 penalty to all damage rolls and halves his total movement speed, but gains DR 2/-. This bonus and penalty increases by 1 per three dark knight levels after 1st. Entering and leaving grit stance is a move action.</p><p>At 5th level, any space he threatens is treated by hostile creatures as though it were difficult terrain for enemies. If a creature would not be affected by difficult terrain due to its movement type, the effects still apply. In addition, whenever the dark knight hits an opponent with an attack of opportunity, that opponent becomes flat-footed until the end of his next turn. If mounted or otherwise not on his feet, this stance ends automatically.</p><p>Attack penalty: -[[2+floor((@classes.darkKnight.level-1)/3)]]</p><p>DR bonus: [[2+floor((@classes.darkKnight.level-1)/3)]]</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!nqlKcyMc8rqnqCCr",
+  "flags": {}
+}

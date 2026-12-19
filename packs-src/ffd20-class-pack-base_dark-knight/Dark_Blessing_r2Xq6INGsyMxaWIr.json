@@ -1,0 +1,37 @@
+{
+  "_id": "r2Xq6INGsyMxaWIr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/dark_mind.png",
+  "name": "Dark Blessing",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "DmPzzQAi",
+        "formula": "@abilities.cha.mod",
+        "target": "allSavingThrows",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>At 3rd level, a dark knight applies his Charisma modifier (if positive) (this bonus is halved if he has a level in another non-prestige class and this is not his favored class) as a bonus on all saving throws. If the character is ever able to add his Charisma modifier to his saves through use of another ability (for example, the holy knight's holy grace) he may only add his Charisma modifier once to his saves.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!r2Xq6INGsyMxaWIr",
+  "flags": {}
+}

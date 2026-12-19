@@ -1,0 +1,1871 @@
+{
+  "_id": "YTZax3Fw9qTN9bhe",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/bestiary/Clockwork-mage.png",
+  "items": [
+    {
+      "_id": "Z5BDAvmjcagRhpuX",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/improved-initiative.jpg",
+      "name": "Improved Initiative",
+      "system": {
+        "changes": [
+          {
+            "_id": "ign7okhi",
+            "formula": "4",
+            "target": "init",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>Your quick reflexes allow you to react rapidly to danger.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +4 bonus on initiative checks.</p></p>"
+        },
+        "tags": [
+          "Combat"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.Z5BDAvmjcagRhpuX",
+      "flags": {}
+    },
+    {
+      "_id": "2DOtZ09Vn6fL7km5",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/lighting-reflexes.jpg",
+      "name": "Lightning Reflexes",
+      "system": {
+        "changes": [
+          {
+            "_id": "ni86uxwa",
+            "formula": "2",
+            "target": "ref",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>You have faster reflexes than normal.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +2 bonus on all Reflex saving throws.</p></p>"
+        },
+        "tags": [
+          "General",
+          "Saving Throw"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.2DOtZ09Vn6fL7km5",
+      "flags": {}
+    },
+    {
+      "_id": "0yL5fQtEiPo4Np81",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Winding",
+      "system": {
+        "description": {
+          "value": "<p>Can function for 1 day per HD each time it is wound up.</p>"
+        },
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.0yL5fQtEiPo4Np81",
+      "flags": {}
+    },
+    {
+      "_id": "AvbgVSmWf2p65RQc",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/mech_8.jpg",
+      "name": "Swift Reactions",
+      "system": {
+        "changes": [
+          {
+            "_id": "zevtcqrk",
+            "formula": "2",
+            "target": "ac",
+            "type": "dodge"
+          }
+        ],
+        "description": {
+          "value": "<p><a href=\"https://www.d20pfsrd.com/bestiary/monster-listings/templates/clockwork-construct-cr-0/421b171ae3e93f8d\">Clockwork</a> <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/creature-types#TOC-Construct\">constructs</a> generally react much more swiftly than other <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/creature-types#TOC-Construct\">constructs</a>. They gain <a href=\"https://www.d20pfsrd.com/feats/combat-feats/improved-initiative-combat\">Improved Initiative</a> and <a href=\"https://www.d20pfsrd.com/feats/general-feats/lightning-reflexes\">Lightning Reflexes</a> as bonus feats, and gain a +2 <a href=\"https://www.d20pfsrd.com/basics-ability-scores/glossary#TOC-Dodge-Bonus\">dodge bonus</a> to AC.</p>"
+        },
+        "subType": "misc",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.AvbgVSmWf2p65RQc",
+      "flags": {}
+    },
+    {
+      "_id": "ZBcM55XiBHAdjrnn",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/races/android.png",
+      "name": "Construct Traits (Ex)",
+      "system": {
+        "abilityType": "ex",
+        "changes": [
+          {
+            "_id": "nsos8r7e",
+            "formula": "20",
+            "target": "mhp",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "<p>Constructs are immune to death effects, disease, mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms), necromancy effects, <a draggable=\"false\" data-pack=\"pf1.conditions\" data-id=\"8zG4yDD2zGVSAJFH\">paralysis</a>, poison, sleep, <a draggable=\"false\" data-pack=\"pf1.conditions\" data-id=\"assqfdN6G1URo9MZ\">stun</a>, and any effect that requires a Fortitude save (unless the effect also works on objects or is harmless). Constructs are not subject to ability damage, ability drain, <a draggable=\"false\" data-pack=\"pf-content.pf-universal-monster-rules\" data-id=\"iRhl8Dcw1nH9RAZi\">energy drain</a>, <a draggable=\"false\" data-pack=\"pf1.conditions\" data-id=\"I1cKXhfBaFIrL9Ix\">exhaustion</a>, <a draggable=\"false\" data-pack=\"pf1.conditions\" data-id=\"nku8mgRBNt0iXqzB\">fatigue</a>, or nonlethal damage. Constructs are not at risk of death from taking massive damage.</p> <p> </p> <p><em>Format</em>: construct traits</p> <p><em>Location</em>: Immune.</p>"
+        },
+        "subType": "misc",
+        "tags": [
+          "Universal Monster Rules"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.ZBcM55XiBHAdjrnn",
+      "flags": {}
+    },
+    {
+      "_id": "GdLo7bGdXjKZE1h1",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/mech_7.jpg",
+      "name": "Construct",
+      "system": {
+        "bab": "high",
+        "description": {
+          "value": "<p>A construct is an animated object or artificially created creature.</p> <h2>Features</h2> <p>A construct has the following features.</p> <ul> <li>d10 Hit Die.</li> <li>Base attack bonus equal to total Hit Dice (fast progression).</li> <li>No good saving throws.</li> <li>Skill points equal to 2 + Int modifier (minimum 1) per Hit Die. However, most constructs are mindless and gain no skill points or feats. Constructs do not have any class skills, regardless of their <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores/#Intelligence_Int\">Intelligence</a> scores.</li> <li>Construct Size Bonus Hit Points Fine — Diminutive — Tiny — Small 10 Medium 20 Large 30 Huge 40 Gargantuan 60 Colossal 80</li> </ul> <h2>Traits</h2> <p>A construct possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li>No Constitution score. Any DCs or other statistics that rely on a Constitution score treat a construct as having a score of 10 (no bonus or penalty).</li> <li>Low-light vision.</li> <li>Darkvision 60 feet.</li> <li>Immunity to all mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms).</li> <li>Immunity to disease, death effects, necromancy effects, paralysis, poison, sleep effects, and stunning.</li> <li>Cannot heal damage on its own, but often can be repaired via exposure to a certain kind of effect (see the creature's description for details) or through the use of the <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/monster-feats#TOC-Craft-Construct-Item-Creation-\">Craft Construct</a> feat. Constructs can also be healed through spells such as <a href=\"https://www.d20pfsrd.com/magic/all-spells/m/make-whole\">make whole</a>. A construct with the fast healing special quality still benefits from that quality.</li> <li>Not subject to <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Ability-Damage-and-Drain-Ex-or-Su-\">ability damage</a>, <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Ability-Damage-and-Drain-Ex-or-Su-\">ability drain</a>, fatigue, exhaustion, energy drain, or nonlethal damage.</li> <li>Immunity to any effect that requires a <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> save (unless the effect also works on objects, or is harmless).</li> <li>Not at risk of death from massive damage. Immediately destroyed when reduced to 0 hit points or less.</li> <li>A construct cannot be raised or resurrected.</li> <li>A construct is hard to destroy, and gains bonus hit points based on size, as shown on the following table.</li> </ul> <ul> <li>Proficient with its natural weapons only, unless generally humanoid in form, in which case proficient with any weapon mentioned in its entry.</li> <li>Proficient with no armor.</li> <li>Constructs do not breathe, eat, or sleep.</li> </ul> <h2>Construct Size Bonus Hit Points</h2> <table> <tbody> <tr> <td>Fine</td> <td>10</td> </tr> <tr> <td>Diminutive</td> <td>10</td> </tr> <tr> <td>Tiny</td> <td>10</td> </tr> <tr> <td>Small</td> <td>10</td> </tr> <tr> <td>Medium</td> <td>20</td> </tr> <tr> <td>Large</td> <td>30</td> </tr> <tr> <td>Huge</td> <td>40</td> </tr> <tr> <td>Gargantuan</td> <td>60</td> </tr> <tr> <td>Colossal</td> <td>80</td> </tr> </tbody> </table>"
+        },
+        "hd": 10,
+        "hp": 10,
+        "level": 15,
+        "skillsPerLevel": 2,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.GdLo7bGdXjKZE1h1",
+      "flags": {
+        "ffd20-pf1": {
+          "mp": {
+            "auto": "no"
+          }
+        }
+      }
+    },
+    {
+      "_id": "SzZW5VhwmmmlbAB7",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/item-bag.svg",
+      "name": "Crystal Magic (Su)",
+      "system": {
+        "contextNotes": [
+          {
+            "target": "spellEffect",
+            "text": "A clockwork mage's crystal magic allows it to cast spells as if using a spell trigger magic item (CL 9th) without the use of MP. The crystal type determines a clockwork mage's spells. They cast 1st-level spells at will, 2nd-level spells 3 times per day, and 3rd level spells 1 time per day."
+          }
+        ],
+        "subType": "trait",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.SzZW5VhwmmmlbAB7",
+      "flags": {}
+    },
+    {
+      "_id": "y8zc1Rc3D3pglizl",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/07_MNK/shoulder_tackle.png",
+      "name": "Slam",
+      "system": {
+        "actions": [
+          {
+            "_id": "Wek3MdaN20MkbDzn",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d4"
+                }
+              ]
+            },
+            "extraAttacks": {
+              "manual": [
+                {}
+              ],
+              "type": "custom"
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/07_MNK/shoulder_tackle.png",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "tag": "slam"
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.y8zc1Rc3D3pglizl",
+      "flags": {}
+    },
+    {
+      "_id": "ec7zCk5YiHjjGiMC",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Blind",
+      "system": {
+        "actions": [
+          {
+            "_id": "ZcFNW1NtoLpiZPg7",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "1 round/level (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Will negates",
+              "type": "will"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>The target of this spell receives the Blind status effect. The victim suffers the effects of being Blind for the duration of the spell or until cured.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blind/\">Blind</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1,
+            "White Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.ec7zCk5YiHjjGiMC",
+      "flags": {}
+    },
+    {
+      "_id": "0tZ12NbmIsSozVBk",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Bone Armor",
+      "system": {
+        "actions": [
+          {
+            "_id": "1e20eAZihc32ca3B",
+            "activation": {
+              "type": "standard"
+            },
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] Hours"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "personal"
+            },
+            "target": {
+              "value": "Self"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>A tangle of bones surrounds the caster of this spell, providing a +4 armor bonus to AC. Unlike mundane armor, bone armor entails no armor check penalty, spell failure chance, or speed reduction.</p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Necromancer": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.0tZ12NbmIsSozVBk",
+      "flags": {
+        "ffd20-pf1": {
+          "multischool": [
+            "encdrk"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "dqtuNhZIBFMbNTSA",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Dark",
+      "system": {
+        "actions": [
+          {
+            "_id": "mOHQyYvkzfFbvdMi",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6 + @ablMod + min(5, @cl)",
+                  "types": [
+                    "dark"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d4 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude partial (object) — see text",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You direct a blast of shadow energy at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of shadow damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +5) and inflicts the Dimmed status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dark/\">Dark</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1,
+            "Dark Knight": 1,
+            "Necromancer": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.dqtuNhZIBFMbNTSA",
+      "flags": {}
+    },
+    {
+      "_id": "wQF8msJTRqnwR8mJ",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Dark II",
+      "system": {
+        "actions": [
+          {
+            "_id": "eAbHsC1zBiwzN3qF",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "3d6 + @ablMod + min(10, @cl)",
+                  "types": [
+                    "dark"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d6 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude partial (object) — see text",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/d/dark/\">Dark</a>, except it deals 3d6 points of shadow damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +10) and inflicts the Dimmed status effect for 1d6 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p>You direct a blast of shadow energy at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of shadow damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +5) and inflicts the Dimmed status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dark-ii/\">Dark II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dark/\">Dark</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Dark Knight": 2,
+            "Necromancer": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.wQF8msJTRqnwR8mJ",
+      "flags": {}
+    },
+    {
+      "_id": "AG6dzjzK8kFHOv00",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Dark III",
+      "system": {
+        "actions": [
+          {
+            "_id": "U92a71jAyW5E6bSB",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "5d6 + @ablMod + min(15, @cl)",
+                  "types": [
+                    "dark"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d4 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude partial (object) — see text",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/d/dark/\">Dark</a>, except it deals 5d6 points of shadow damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +15) and inflicts the Dimmed status effect for 1d8 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p>You direct a blast of shadow energy at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of shadow damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +5) and inflicts the Dimmed status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dark-iii\">Dark III</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dark/\">Dark</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 3,
+            "Dark Knight": 3,
+            "Necromancer": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.AG6dzjzK8kFHOv00",
+      "flags": {}
+    },
+    {
+      "_id": "aUHngonSfFpd6LNm",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Darkra",
+      "system": {
+        "actions": [
+          {
+            "_id": "1brq56bigHMX6zVC",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "area": "20-ft.-radius spread",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "(min(10, @cl))d6",
+                  "types": [
+                    "dark"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "long"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex half",
+              "type": "ref"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>A darkra spell is the area of effect version of the dark spell. A blast of dark energy explodes dealing 1d6 points of shadow damage per caster level (maximum 10d6) to every creature within the area.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/darkra/\">Darkra</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 3,
+            "Necromancer": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.aUHngonSfFpd6LNm",
+      "flags": {}
+    },
+    {
+      "_id": "mEiByDt8HS5xonsu",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Darkness",
+      "system": {
+        "actions": [
+          {
+            "_id": "yUCgHagZzWbmBT7q",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] minutes (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "touch"
+            },
+            "target": {
+              "value": "object touched"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell causes an object to radiate darkness out to a 20-foot radius. This darkness causes the illumination level in the area to drop one step, from bright light to normal light, from normal light to dim light, or from dim light to darkness. This spell has no effect in an area that is already dark. Creatures with light vulnerability or sensitivity take no penalties in normal light. All creatures gain concealment (20% miss chance) in dim light. All creatures gain total concealment (50% miss chance) in darkness. Creatures with darkvision can see in an area of dim light or darkness without penalty. Nonmagical sources of light, such as torches and lanterns, do not increase the light level in an area of darkness. Magical light sources only increase the light level in an area if they are of a higher spell level than darkness. If darkness is cast on a small object that is then placed inside or under a lightproof covering, the spell's effect is blocked until the covering is removed. This spell does not stack with itself. Darkness can be used to counter or dispel any light spell of equal or lower spell level.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/darkness/\">Darkness</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Necromancer": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "sr": false,
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.mEiByDt8HS5xonsu",
+      "flags": {
+        "ffd20-pf1": {
+          "multischool": [
+            "enfdrk"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "78KBTMwxVHVuemW2",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Darkvision",
+      "system": {
+        "actions": [
+          {
+            "_id": "987wMdbIWQDhF63k",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] hours"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "touch"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Will negates",
+              "harmless": true,
+              "type": "will"
+            },
+            "target": {
+              "value": "creature touched"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>The subject gains the ability to see 60 feet even in total darkness. Darkvision is black and white only but otherwise like normal sight.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/darkvision/\">Darkvision</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Necromancer": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.78KBTMwxVHVuemW2",
+      "flags": {
+        "ffd20-pf1": {
+          "multischool": [
+            "encdrk"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "IcFfq8aZdgieeIUX",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Dread",
+      "system": {
+        "actions": [
+          {
+            "_id": "AmmOF4KoUfulrfbD",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard"
+            },
+            "duration": {
+              "units": "spec",
+              "value": "[[@cl]] minutes"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "medium"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Will negates",
+              "type": "will"
+            },
+            "target": {
+              "value": "one living creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell fills a single subject with a feeling of horrible dread that causes it to become shaken.</p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Dark Knight": 1,
+            "Necromancer": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "subschool": [
+          "emotion",
+          "fear",
+          "mind-affecting"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.IcFfq8aZdgieeIUX",
+      "flags": {
+        "ffd20-pf1": {
+          "multischool": [
+            "enfdrk"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "yBeGnZRysNBLqB8R",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Obscure",
+      "system": {
+        "actions": [
+          {
+            "_id": "kDaHBKaPQC8VGGPA",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "swift",
+              "unchained": {
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] rounds (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Will negates",
+              "type": "will"
+            },
+            "target": {
+              "value": "one creature afflicted with Dimmed status effect"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>The target for this spell requires the Dimmed status effect to be in effect. Once you cast this spell, the Dimmed status effect is removed and causes the target to radiate darkness out to a 10-ft.-radius. This spell causes the illumination level in the area to drop one step, from bright light to normal light, from normal light to dim light, or from dim light to darkness. This spell has no effect in an area that is already dark. Creatures with light vulnerability or sensitivity take no penalties in normal light. All creatures gain concealment (10% miss chance) in dim light. All creatures gain total concealment (25% miss chance) in darkness. Creatures with darkvision can see in an area of dim light or darkness without penalty. Nonmagical sources of light, such as torches and lanterns, do not increase the light level in an area of obscure. Magical light sources only increase the light level in an area if they are of a higher spell level than obscure. This spell does not stack with itself. Obscure can be used to dispel any light spell of equal or lower spell level.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/o/obscure/\">Obscure</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1,
+            "Dark Knight": 1,
+            "Necromancer": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.yBeGnZRysNBLqB8R",
+      "flags": {}
+    },
+    {
+      "_id": "jEfaI6eG2S12SQ5D",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Obscure II",
+      "system": {
+        "actions": [
+          {
+            "_id": "ZK3TNlUAVWw3Pbx5",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "swift",
+              "unchained": {
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] rounds (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Will negates",
+              "type": "will"
+            },
+            "target": {
+              "value": "one creature afflicted with Dimmed status effect"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/o/obscure/\">obscure</a>, but the area of effect increases to 20-ft.-radius. Concealment increases miss chance to 20% in dim light and 50% miss chance in darkness.</p> <p> </p> <p>The target for this spell requires the Dimmed status effect to be in effect. Once you cast this spell, the Dimmed status effect is removed and causes the target to radiate darkness out to a 10-ft.-radius. This spell causes the illumination level in the area to drop one step, from bright light to normal light, from normal light to dim light, or from dim light to darkness. This spell has no effect in an area that is already dark. Creatures with light vulnerability or sensitivity take no penalties in normal light. All creatures gain concealment (10% miss chance) in dim light. All creatures gain total concealment (25% miss chance) in darkness. Creatures with darkvision can see in an area of dim light or darkness without penalty. Nonmagical sources of light, such as torches and lanterns, do not increase the light level in an area of obscure. Magical light sources only increase the light level in an area if they are of a higher spell level than obscure. This spell does not stack with itself. Obscure can be used to dispel any light spell of equal or lower spell level.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/o/obscure-ii/\">Obscure II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/o/obscure/\">Obscure</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Dark Knight": 2,
+            "Necromancer": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.jEfaI6eG2S12SQ5D",
+      "flags": {}
+    },
+    {
+      "_id": "p6Ir4vuufigrJv83",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Obscure III",
+      "system": {
+        "actions": [
+          {
+            "_id": "zgKw9DkTAgPOMoJs",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "swift",
+              "unchained": {
+                "type": "action"
+              }
+            },
+            "area": "30-ft.-radius",
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] rounds (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "measureTemplate": {
+              "size": "30",
+              "type": "circle"
+            },
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Will negates",
+              "type": "will"
+            },
+            "target": {
+              "value": "one creature afflicted with Dimmed status effect"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/o/obscure/\">obscure</a>, but the area of effect increases to 30-ft.-radius. Concealment increases miss chance to 30% in dim light and 75% miss chance in darkness.</p> <p> </p> <p>The target for this spell requires the Dimmed status effect to be in effect. Once you cast this spell, the Dimmed status effect is removed and causes the target to radiate darkness out to a 10-ft.-radius. This spell causes the illumination level in the area to drop one step, from bright light to normal light, from normal light to dim light, or from dim light to darkness. This spell has no effect in an area that is already dark. Creatures with light vulnerability or sensitivity take no penalties in normal light. All creatures gain concealment (10% miss chance) in dim light. All creatures gain total concealment (25% miss chance) in darkness. Creatures with darkvision can see in an area of dim light or darkness without penalty. Nonmagical sources of light, such as torches and lanterns, do not increase the light level in an area of obscure. Magical light sources only increase the light level in an area if they are of a higher spell level than obscure. This spell does not stack with itself. Obscure can be used to dispel any light spell of equal or lower spell level.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/o/obscure-iii/\">Obscure III</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/o/obscure/\">Obscure</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 3,
+            "Dark Knight": 3,
+            "Necromancer": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.p6Ir4vuufigrJv83",
+      "flags": {}
+    },
+    {
+      "_id": "M6UQ4sKw4AyqXanj",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Bone Shield",
+      "system": {
+        "actions": [
+          {
+            "_id": "YvC1ATZ6ajpc0rM0",
+            "activation": {
+              "type": "standard"
+            },
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] Hours or until discharged"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "personal"
+            },
+            "target": {
+              "value": "Self"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You animate a bone with dark energy, giving it the power to float near your body and interpose itself against physical attacks. This gives you damage reduction 5/-. Once the bone has prevented a total of 5 points of damage per caster level (maximum 50 points), it is destroyed and the spell is discharged.</p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Necromancer": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.M6UQ4sKw4AyqXanj",
+      "flags": {
+        "ffd20-pf1": {
+          "multischool": [
+            "encdrk"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "RH77VHB3hFqMi8Ev",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Blindga",
+      "system": {
+        "actions": [
+          {
+            "_id": "5c8Jkmh6dkPzcfmx",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] rounds (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Will negates",
+              "type": "will"
+            },
+            "target": {
+              "value": "one creature/two levels (maximum of 5)"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/b/blind\">Blind</a>, except it affects one creature per two levels (maximum of 5) within 30 feet of each other.</p> <p> </p> <p>The target of this spell receives the Blind status effect. The victim suffers the effects of being Blind for the duration of the spell or until cured.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blindga/\">Blindga</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blind/\">Blind</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 3,
+            "White Mage": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.RH77VHB3hFqMi8Ev",
+      "flags": {}
+    },
+    {
+      "_id": "BCFiOHGXEQAM3WxF",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Infect",
+      "system": {
+        "actions": [
+          {
+            "_id": "68Tj1bp6KCdh21Zd",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] rounds (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude negates",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>The target of this spell receives the Disease status effect. The victim is unable to be healed for the duration of the spell or until cured.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/i/infect/\">Infect</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 3,
+            "Necromancer": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.BCFiOHGXEQAM3WxF",
+      "flags": {}
+    },
+    {
+      "_id": "PDxv5g1S7cvVMk3R",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Void Aura",
+      "system": {
+        "actions": [
+          {
+            "_id": "O5sfEG3HqOTvyOPz",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] rounds (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "personal"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex half — see description",
+              "type": "ref"
+            },
+            "target": {
+              "value": "you"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell surrounds you with an aura of nothingness that channels dark energy. Creatures adjacent to you when this spell is cast and at the start of your turn take 2d6 points of shadow damage. In addition, creatures affected by your aura are fatigued, and cannot speak or cast spells or perform songs. Creatures adjacent to you are allowed a Reflex save to halve the damage and negate the fatigue effect, but cannot speak regardless of whether their save is successful as long as they are adjacent to you.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/v/void-aura/\">Void Aura</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 3,
+            "Necromancer": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!YTZax3Fw9qTN9bhe.PDxv5g1S7cvVMk3R",
+      "flags": {}
+    }
+  ],
+  "name": "Clockwork Mage (Shadow)",
+  "prototypeToken": {
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/bestiary/Clockwork-mage.png"
+    }
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 1
+      },
+      "dex": {
+        "value": 21
+      },
+      "str": {
+        "value": 16
+      },
+      "wis": {
+        "value": 14
+      }
+    },
+    "attributes": {
+      "naturalAC": 8,
+      "quadruped": false,
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "formula": "9",
+              "total": 0,
+              "value": 0
+            },
+            "inUse": true,
+            "kind": "arcane",
+            "name": "Primary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "secondary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared"
+          },
+          "tertiary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          }
+        }
+      },
+      "sr": {
+        "formula": "20"
+      }
+    },
+    "details": {
+      "cr": {
+        "base": 9
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "dr": {
+        "custom": "5/adamantine"
+      },
+      "dv": [
+        "lightning"
+      ],
+      "senses": {
+        "custom": "Darkvision 60 ft., low-light vision, see invisibility"
+      }
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!YTZax3Fw9qTN9bhe",
+  "flags": {}
+}

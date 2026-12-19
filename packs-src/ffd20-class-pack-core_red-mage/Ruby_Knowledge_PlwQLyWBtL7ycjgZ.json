@@ -1,0 +1,33 @@
+{
+  "_id": "PlwQLyWBtL7ycjgZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Ruby Knowledge",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Red Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>A red mage is specialized in dealing and healing damage with his spells. Whenever a red mage casts any 1st level spell or higher that deals a variable amount of damage (rather than a flat increase to damage), he adds his Intelligence bonus (if any) to the amount of damage dealt. Whenever a red mage casts any 1st level spell or higher that heals a variable amount of hit point damage (rather than a flat amount of healing), he adds his Wisdom bonus (if any) to the damage healed. A spell that can create more than one instance of damage/healing in its casting gains this extra damage/healing to the first one of those instances. (For example, Fiery Shuriken creates 2 or more shuriken upon casting, the first shuriken gets the extra damage of those created from the casting. The -ra line of spells get the extra damage/healing from Ruby Knowledge). If a spell deals or heals damage for more than 1 round, it does not gain the benefit of the ruby knowledge ability. The bonus from this ability applies only to spells that he casts as a red mage, not to those he might have by virtue of levels in another class.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!PlwQLyWBtL7ycjgZ",
+  "flags": {}
+}

@@ -1,0 +1,48 @@
+{
+  "_id": "t7Ru0VuqLRm3jxqB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/mug.png",
+  "name": "Mug",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "0PBq4GsKRAU8U0aI",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/mug.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Thief"
+      ]
+    },
+    "description": {
+      "value": "<p>At 10th level, as a standard action, a thief can make an attack and if the attack deals sneak attack damage, the thief can make a free Steal combat maneuver to take an item from the creature during combat; otherwise this ability can only be used in a surprise round before the target has acted. If the attack is successful, the target takes a -5 penalty on the Perception check to notice the theft.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!t7Ru0VuqLRm3jxqB",
+  "flags": {}
+}

@@ -1,0 +1,74 @@
+{
+  "_id": "RRALw8pq8HoRnAGj",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NeslaF9QYbYUbkeY",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Shroud in Darkness",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "co2GBTsRmBb1L6S9",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1+(floor((@classes.ninja.level-1) / 4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "limitBreakShroudinDarkness"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link this Limit Break to <span style=\"text-decoration: underline;\"><strong><span style=\"text-decoration: underline;\">Limit Break: Second Wind</span></strong></span> under in links&gt;charges</p>",
+      "value": "<p>This Limit Break makes the ninja invisible for a duration of 1 round + 1 round per four ninja levels after 1st. While invisible, the ninja can make attacks as normal and remain invisible. The ninja also receives a +1d6 sneak attack bonus + an additional 1d6 per four ninja levels after 1st while under this Limit Break. This limit break requires only a swift action.</p><p>Sneak Attack Bonus: [[1+(floor((@classes.ninja.level-1) / 4))]]d6</p>"
+    },
+    "showInQuickbar": true,
+    "sources": [
+      {
+        "date": "2025-06-12",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/#limit-breaks"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!RRALw8pq8HoRnAGj",
+  "flags": {}
+}

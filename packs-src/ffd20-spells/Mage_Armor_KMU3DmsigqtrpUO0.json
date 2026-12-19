@@ -1,0 +1,63 @@
+{
+  "_id": "KMU3DmsigqtrpUO0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Mage Armor",
+  "system": {
+    "actions": [
+      {
+        "_id": "LSFipUlTpNQWDRW8",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] hours (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>An invisible but tangible field of force surrounds the subject of a mage armor spell, providing a +4 armor bonus to AC. Unlike mundane armor, mage armor entails no armor check penalty, arcane spell failure chance, or speed reduction. Since mage armor is made of force, incorporeal creatures can't bypass it the way they do normal armor.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/mage-armor/\">Mage Armor</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 1,
+        "Black Mage": 1,
+        "Illusionist": 1,
+        "Time Mage": 1,
+        "White Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!KMU3DmsigqtrpUO0",
+  "flags": {}
+}

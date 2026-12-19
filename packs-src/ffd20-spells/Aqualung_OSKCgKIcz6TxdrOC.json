@@ -1,0 +1,76 @@
+{
+  "_id": "OSKCgKIcz6TxdrOC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "icons/svg/blood.svg",
+  "name": "Aqualung",
+  "system": {
+    "actions": [
+      {
+        "_id": "k1C5NX9owXbJWvoq",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "8d6",
+              "types": [
+                "water"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1d6]] rounds"
+        },
+        "effect": "Creatures within the area of effect take 8d6 points of water damage and are inflicted with Silence status for 1d6 rounds. A successful Fortitude save reduces the damage by half and negates the status effect.",
+        "img": "icons/svg/blood.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "cone"
+        },
+        "name": "Use",
+        "save": {
+          "description": "half damage, no silence",
+          "type": "fort"
+        },
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster can emulate the watery breath weapon of a bandersnatch. Creatures within the area of effect take 8d6 points of water damage and are inflicted with Silence status for 1d6 rounds. A successful Fortitude save reduces the damage by half and negates the status effect.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "descriptors": [
+      "water"
+    ],
+    "learnedAt": null,
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!OSKCgKIcz6TxdrOC",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "_id": "Uu6WnqlqE2uaXyze",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/conditions/imperil.png",
+  "name": "Imperil",
+  "system": {
+    "description": {
+      "value": "<p>This status effect lowers a creature's elemental resistance of an element (as described by the spell or ability) by one step (Absorb &gt; Immune &gt; Resist &gt; None &gt; Weakness). Creatures that are reduced from Immune to Resist are assumed to have Resist 20 for that respective element. Creatures with Weakness to an element receive 1.5x damage from that element as well as suffer a -2 penalty from saving throws associated with that element. This status effect stacks with itself, so long as each application is of a different element.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!Uu6WnqlqE2uaXyze",
+  "flags": {}
+}

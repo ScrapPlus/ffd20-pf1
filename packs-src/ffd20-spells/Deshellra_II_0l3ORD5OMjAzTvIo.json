@@ -1,0 +1,59 @@
+{
+  "_id": "0l3ORD5OMjAzTvIo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Deshellra II",
+  "system": {
+    "actions": [
+      {
+        "_id": "BZPW00ZWYTfIiRms",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "20-ft.-radius burst",
+        "duration": {
+          "units": "spec",
+          "value": "3 rounds + [[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/d/deshellra/\">Deshellra</a>, except the creatures in the area of effect are inflicted with a -4 penalty to Saving Throws versus spells, spell-like abilities, and supernatural abilities for the duration of the spell.</p> <p> </p> <p>Creatures within the area of effect have their magical resistance reduced. Creatures in the area of effect are inflicted with the Deshell status effect that incurs a -2 penalty to Saving Throws versus spells, spell-like abilities, and supernatural abilities for the duration of the spell. Deshellra counters and dispels Shellra.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/deshellra-ii/\">Deshellra II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/deshellra/\">Deshellra</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 5,
+        "White Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!0l3ORD5OMjAzTvIo",
+  "flags": {}
+}

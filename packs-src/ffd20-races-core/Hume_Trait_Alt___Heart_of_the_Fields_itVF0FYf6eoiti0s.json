@@ -1,0 +1,58 @@
+{
+  "_id": "itVF0FYf6eoiti0s",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Hume Trait Alt - Heart of the Fields",
+  "system": {
+    "actions": [
+      {
+        "_id": "Jpl2sd7Dd1BllceK",
+        "description": "<p>once per day they may ignore an effect that would cause them to become fatigued or exhausted</p>",
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "changes": [
+      {
+        "_id": "mukovAv2",
+        "formula": "floor(@attributes.hd.total/2)",
+        "target": "skill.crf",
+        "type": "racial"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skill.crf",
+        "text": "once per day they may ignore an effect that would cause them to become fatigued or exhausted(use this trait)"
+      }
+    ],
+    "description": {
+      "value": "<h2>Alternate Racial Traits</h2><p>The following alternate racial traits may be selected in place of one or more of the standard racial traits above. Consult your GM before selecting any of these new options.</p><h2>Heart of the Fields:</h2><p>Humes born in rural areas are used to hard labor. They gain a racial bonus equal to half their character level to any one Craft or Profession skill, and once per day they may ignore an effect that would cause them to become fatigued or exhausted.</p><h5>This racial trait replaces skilled.</h5><hr><p>Programing note</p><p>Make the skill first before going to changes and setting both the change and the context note to it.</p>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Hume"
+    ],
+    "uses": {
+      "maxFormula": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!itVF0FYf6eoiti0s",
+  "flags": {}
+}

@@ -1,0 +1,37 @@
+{
+  "_id": "lKObv1nesPkw86XI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/ice-aura.svg",
+  "name": "Aggressor Buff",
+  "system": {
+    "changes": [
+      {
+        "_id": "95szgU5C",
+        "formula": "-@item.links",
+        "target": "ac",
+        "type": "untyped"
+      },
+      {
+        "_id": "ww6Lzzep",
+        "formula": "@item.links",
+        "target": "attack",
+        "type": "circumstance"
+      }
+    ],
+    "description": {
+      "value": "<p>As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a>, the warrior may reduce his AC by an amount up to his Constitution modifier, adding this as a <a href=\"https://www.d20pfsrd.com/basics-ability-scores/glossary#TOC-Circumstance-Bonus\">circumstance</a> bonus to his attack rolls. This penalty and bonus last until the beginning of his next turn.</p><hr><p>Set Level to the amount that you are reducing your AC by</p>"
+    },
+    "duration": {
+      "units": "turn"
+    },
+    "level": 1
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!lKObv1nesPkw86XI",
+  "flags": {}
+}

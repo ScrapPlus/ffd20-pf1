@@ -1,0 +1,30 @@
+{
+  "_id": "Z8cQVdNWF8M817M0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Blood Sense",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 6</p> <p> </p> <p>The berserker's bloodlust allows him to perceive some enemies with perfect accuracy. The berserker ignores the concealment, total concealment, and invisibility of enemies below full health who have blood (typically all creatures besides constructs, oozes, plants, and incorporeal creatures).</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Z8cQVdNWF8M817M0",
+  "flags": {}
+}

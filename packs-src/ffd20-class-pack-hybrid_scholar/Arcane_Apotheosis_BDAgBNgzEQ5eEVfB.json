@@ -1,0 +1,79 @@
+{
+  "_id": "BDAgBNgzEQ5eEVfB",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ESpqdWEkW4HH9cSb",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+  "name": "Arcane Apotheosis",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "lerIuOeVOXnNBgeO",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use",
+        "uses": {
+          "self": {
+            "maxFormula": "1",
+            "per": "day",
+            "value": 1
+          }
+        }
+      },
+      {
+        "_id": "y07W1o5LWOypcMN1",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "3",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "name": "Use 3MP in place of a charge"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Scholar"
+      ]
+    },
+    "description": {
+      "instructions": "<p>When using the mp abilitiy, use the item as normal and refund the charge</p>",
+      "value": "<h3 id=\"arcane-apotheosis\">Arcane Apotheosis (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 18th level, the scholar's body surges with arcane power. Once per day, she can add any metamagic feats that she knows to her spells without increasing their MP cost. Whenever she uses magic items that require charges, she can instead use MP to power the item. For every three MP that she spends, she consumes one less charge when using a magic item that expends charges.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "1",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!BDAgBNgzEQ5eEVfB",
+  "flags": {}
+}

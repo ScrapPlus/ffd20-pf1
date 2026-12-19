@@ -1,0 +1,59 @@
+{
+  "_id": "9YOGMnI9IS4Jcvd7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "SSS5015JnIxeFhRf",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Zeal",
+  "system": {
+    "actions": [
+      {
+        "_id": "0uYbGTF6FB172C8L",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds(1 round/level)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Choose a foe as you cast this spell. You gain a +4 deflection bonus to AC against all attacks of opportunity from opponents other than the chosen foe. Also, you can move through enemies as if they were allies for the duration of this spell, as long as you finish your movement closer to your chosen foe than when you began it.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/z/zeal/\">Link to Spell on FFd20</a> This version updated on 03/27/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!9YOGMnI9IS4Jcvd7",
+  "flags": {}
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "wYqb7mMrmL7ggaOv",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fPCyDvZI1CYRysvq",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Unarmed Strike (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Martial Arts Student"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Make unarmed attack in combat page, and keep on top of dice size</p>",
+      "value": "<h3 id=\"unarmed-strike\">Unarmed Strike (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 5th level, a martial arts student also deals more damage with their unarmed strikes than others, as shown on the table below. A Small-sized martial arts student deals less damage than a Medium-sized martial arts student with their unarmed attacks, while a Large-sized martial arts student deals more damage; see the following table.</p><h2 id=\"table-small-medium-or-large-martial-arts-student-unarmed-damage\" class=\"tablepress-table-name tablepress-table-name-id-891\">Table: Small, Medium, or Large Martial Arts Student Unarmed Damage</h2><table><thead><tr class=\"row-1\"><th class=\"column-1\">Level</th><th class=\"column-2\">Damage (Small)</th><th class=\"column-3\">Damage (Medium)</th><th class=\"column-4\">Damage (Large)</th></tr></thead><tbody><tr class=\"row-2\"><td class=\"column-1\">5th – 8th</td><td class=\"column-2\">1d3</td><td class=\"column-3\">1d4</td><td class=\"column-4\">1d6</td></tr><tr class=\"row-3\"><td class=\"column-1\">8th – 11th</td><td class=\"column-2\">1d4</td><td class=\"column-3\">1d6</td><td class=\"column-4\">1d8</td></tr><tr class=\"row-4\"><td class=\"column-1\">12th – 15th</td><td class=\"column-2\">1d6</td><td class=\"column-3\">1d8</td><td class=\"column-4\">2d6</td></tr><tr class=\"row-5\"><td class=\"column-1\">16th – 19th</td><td class=\"column-2\">1d8</td><td class=\"column-3\">1d10</td><td class=\"column-4\">2d8</td></tr><tr class=\"row-6\"><td class=\"column-1\">20th</td><td class=\"column-2\">1d10</td><td class=\"column-3\">2d6</td><td class=\"column-4\">3d6</td></tr></tbody></table>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-20",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/npc-classes/martial-arts-student/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wYqb7mMrmL7ggaOv",
+  "flags": {}
+}

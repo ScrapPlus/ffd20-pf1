@@ -1,0 +1,53 @@
+{
+  "_id": "7DXsCNv9yonhruaW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gambit: Shot in the Dark",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "cW9PrZALCIhJfUGr",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "Gambit"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>The gambler has a knack for shooting blind. He can spend a luck point, as a swift action, to ignore the penalties of blindness, concealment, or invisibility with his next shot with any projectile.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/gambler-gambits/\">All Gambits</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Gambit",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!7DXsCNv9yonhruaW",
+  "flags": {}
+}

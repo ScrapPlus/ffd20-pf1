@@ -1,0 +1,78 @@
+{
+  "_id": "HJkq7NGtZ9DVOofU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Blizzard II",
+  "system": {
+    "actions": [
+      {
+        "_id": "D6lDLsmRD84f5zFA",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6 + @ablMod + min(10, @cl)"
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; 1d6 rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude partial (object)",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard/\">Blizzard</a>, except it deals 3d6 points of ice damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +10) and inflicts the Frozen status effect for 1d6 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p>You direct a blast of ice at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of ice damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +5) and inflicts the Frozen status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard-ii/\">Blizzard II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard/\">Blizzard</a></p>"
+    },
+    "descriptors": [
+      "Ice"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 2,
+        "Red Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!HJkq7NGtZ9DVOofU",
+  "flags": {}
+}

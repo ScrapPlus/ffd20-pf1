@@ -1,0 +1,57 @@
+{
+  "_id": "EViZY3081iObRXKN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Dual Azure Mastery",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "Mm0zDe2msIQ5odP4",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "floor((@classes.blueMage.level+3)/4)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the blue mage for a duration of 1 round + 1 round per four blue mage levels after 1st to cast two blue magic spells a round as a standard action. MP must be paid for both spells. This limit break requires only a swift action.</p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#limit-breaks\">Link to Limit Break on FFd20</a></p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!EViZY3081iObRXKN",
+  "flags": {}
+}

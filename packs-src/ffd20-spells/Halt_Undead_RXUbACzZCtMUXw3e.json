@@ -1,0 +1,67 @@
+{
+  "_id": "RXUbACzZCtMUXw3e",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Halt Undead",
+  "system": {
+    "actions": [
+      {
+        "_id": "1ioeEuOvdajkjEco",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates — see description",
+          "type": "will"
+        },
+        "target": {
+          "value": "up to three undead creatures, within 30 ft. of each other"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell renders as many as three undead creatures held as the <a href=\"https://www.finalfantasyd20.com/magic/spells/h/hold/\">hold</a> spell. A non-intelligent undead creature gets no saving throw; an intelligent undead creature does. If the spell is successful, it renders the undead creature held as the hold spell for the duration of the spell. The effect is broken if the halted creatures are attacked or take damage.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/halt-undead/\">Halt Undead</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 3
+      }
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!RXUbACzZCtMUXw3e",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

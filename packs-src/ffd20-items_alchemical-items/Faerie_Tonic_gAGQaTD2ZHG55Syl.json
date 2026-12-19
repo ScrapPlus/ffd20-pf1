@@ -1,0 +1,80 @@
+{
+  "_id": "gAGQaTD2ZHG55Syl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/potions/unique-6.jpg",
+  "name": "Faerie Tonic",
+  "system": {
+    "actions": [
+      {
+        "_id": "CvE3LtQab4M3aUmA",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/items/potions/unique-6.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Grants the user a +4 enhancement bonus to Intelligence for 3 minutes."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "personal",
+          "value": "10"
+        },
+        "tag": "faerieTonic",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 3,
+    "description": {
+      "unidentified": "<p>A small bottle that almost seems to have moats of light floating in it.</p>",
+      "value": "<p>Grants the user a +4 enhancement bonus to Intelligence for 3 minutes.</p> <p>usage: ingested</p> <p>Aura: faint enhancing</p> <p>CL: 3rd </p> <p>Spell Needed: Tarutaru's Cunning, Lesser</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 300,
+    "subType": "alchIngested",
+    "unidentified": {
+      "name": "Unknown potion"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!gAGQaTD2ZHG55Syl",
+  "flags": {}
+}

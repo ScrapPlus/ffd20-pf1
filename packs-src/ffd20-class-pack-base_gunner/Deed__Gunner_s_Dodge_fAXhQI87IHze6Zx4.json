@@ -1,0 +1,58 @@
+{
+  "_id": "fAXhQI87IHze6Zx4",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Deed: Gunner's Dodge",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "jKS3HMGfmjDSkLUf",
+        "activation": {
+          "type": "immediate"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, the gunner gains an uncanny knack for getting out of the way of ranged attacks. When a ranged attack is made against the gunner, he can spend 1 grit point to move 5 feet as an immediate action; doing so grants the gunner a +2 bonus to AC against the triggering attack. This movement is not a 5-<wbr />foot step, and provokes attacks of opportunity. Alternatively, the gunner can drop prone to gain a +4 bonus to AC against the triggering attack. The gunner can only perform this deed while wearing light or no armor, and while carrying no more than a light load.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Deed"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!fAXhQI87IHze6Zx4",
+  "flags": {}
+}

@@ -1,0 +1,44 @@
+{
+  "_id": "ZLXfJQnXYZaeHs1L",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Luck of the Damned",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "90himy20",
+        "formula": "@abilites.cha.mod",
+        "target": "fort",
+        "type": "untyped"
+      },
+      {
+        "_id": "98ts5uj3",
+        "formula": "@abilites.cha.mod",
+        "target": "ref",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>At 11th level, the lady luck's experience avoiding the caustic whims of the misfortune spirits enables her to subtly step between the jagged tendrils of misfortune. She adds her Charisma bonus to her Reflex and Fortitude saves.</p> <p> </p> <p>This ability replaces stalwart.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/archetypes/lady-luck/\">Lady Luck features</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ZLXfJQnXYZaeHs1L",
+  "flags": {}
+}

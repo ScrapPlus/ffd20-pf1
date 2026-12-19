@@ -1,0 +1,47 @@
+{
+  "_id": "qkx6nO3P8VwjGJzX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Deadly Lancer (Ex) - High Jump",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "72XTCplKZFyr5AYq",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Long Jump",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "description": {
+      "value": "<h3>Deadly Lancer (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 1st level, a dragoon has learned the technique of utilizing the impact of his jump attacks to devastate his enemies. This can manifest as either a long jump, a high jump, or a dive attack.</p><p><em>High Jump: </em>The dragoon can perform a high jump as part of a charge or <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a>, and for every 10 feet of altitude achieved with his high jump, the dragoon may move 5 feet horizontally from his starting location (simulating a diagonal high jump) to directly attack a target of equivalent altitude or lower (factoring in reach). Treat direct attacks with a high jump as a long jump for the purposes of calculating Deadly Lancer damage.</p><p>Damage increase: [[floor((@classes.dragoon.level+1)/2)]]</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#deadly-lancer\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!qkx6nO3P8VwjGJzX",
+  "flags": {}
+}

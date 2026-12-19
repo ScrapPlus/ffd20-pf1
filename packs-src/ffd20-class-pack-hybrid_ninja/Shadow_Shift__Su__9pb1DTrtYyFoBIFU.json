@@ -1,0 +1,169 @@
+{
+  "_id": "9pb1DTrtYyFoBIFU",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "aAmxIbd3RaXQcwEO",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/shukuchi.png",
+  "name": "Shadow Shift (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "p5IyTgvEvHHOSEG8",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Shadow Shift 10 feet",
+        "range": {
+          "units": "ft",
+          "value": "10"
+        },
+        "target": {
+          "value": "Self Only"
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      {
+        "_id": "TSXGa3pWx5Y9oB0q",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Shadow Shift 20 feet",
+        "range": {
+          "units": "ft",
+          "value": "20"
+        },
+        "target": {
+          "value": "Self Only"
+        },
+        "uses": {
+          "autoDeductChargesCost": "2"
+        }
+      },
+      {
+        "_id": "1v9dlThS9JLk4qiA",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Shadow Shift 30 feet",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "Self Only"
+        },
+        "uses": {
+          "autoDeductChargesCost": "3"
+        }
+      },
+      {
+        "_id": "N9vbIm9zlrdvf0Sk",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Shadow Shift 40 feet",
+        "range": {
+          "units": "ft",
+          "value": "40"
+        },
+        "target": {
+          "value": "Self Only"
+        },
+        "uses": {
+          "autoDeductChargesCost": "4"
+        }
+      },
+      {
+        "_id": "WCiCXzyczlmjmKEU",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Shadow Shift 50 feet",
+        "range": {
+          "units": "ft",
+          "value": "50"
+        },
+        "target": {
+          "value": "Self Only"
+        },
+        "uses": {
+          "autoDeductChargesCost": "5"
+        }
+      },
+      {
+        "_id": "38GcgRkJaTfzWoUB",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "description": "<p>Make sure to adjust charges remaining based on how far traveled, this does NOT subtract any from the pool. 1 point per 10 feet.</p>",
+        "name": "Shadow Shift 60+ feet",
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "target": {
+          "value": "Self Only"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja - Archetype"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "allSavingThrows",
+        "text": "He always takes minimum damage from heat, cold, hunger/thirst, or fatigue environmental effects and does not suffer the Fatigued status effect when damage is taken from these sources."
+      }
+    ],
+    "description": {
+      "instructions": "<p>First 50 feet jumps are programmed in, feel free to look and copy if you make specific distance jumps in the future.</p>",
+      "value": "<h3 id=\"shadow-shift\">Shadow Shift (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 10th level, the nightshade gains the ability to travel between shadows as if by means of a <a href=\"https://www.finalfantasyd20.com/magic/spells/d/dimension-door\"><em>dimension door</em></a> spell. The limitation is that the magical transport must begin and end in an area with at least some dim light. The nightshade can shift 30 feet per level each day in this manner. This amount can be split among many shifts, but each one, no matter how small, counts as a 10-foot increment. This ability functions as if casting a <a href=\"https://www.finalfantasyd20.com/magic/spells/d/dimension-door\"><em>dimension door</em></a> spell for the purpose of qualifying for and using feats such as Dimensional Agility. She cannot bring other creatures along.</p><p>This ability replaces a ninja trick gained at 10th level.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-17",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/archetypes/nightshade/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "3*@classes.ninja.level",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!9pb1DTrtYyFoBIFU",
+  "flags": {}
+}

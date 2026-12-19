@@ -1,0 +1,40 @@
+{
+  "_id": "qtmdOLO5tsFKXQiy",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Hume Trait Alt - Awareness",
+  "system": {
+    "changes": [
+      {
+        "_id": "mukovAv2",
+        "formula": "1",
+        "target": "allSavingThrows",
+        "type": "racial"
+      },
+      {
+        "_id": "MieT0TTk",
+        "formula": "1",
+        "target": "concentration",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<h2>Alternate Racial Traits</h2><p>The following alternate racial traits may be selected in place of one or more of the standard racial traits above. Consult your GM before selecting any of these new options.</p><h2>Awareness:</h2><p>Humes raised within monastic traditions or communities that encourage mindfulness seem to shrug off many dangers more easily than other humes. They gain a +1 racial bonus on all saving throws and concentration checks. </p><h5>This racial trait replaces the bonus feat.</h5>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Hume"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!qtmdOLO5tsFKXQiy",
+  "flags": {}
+}

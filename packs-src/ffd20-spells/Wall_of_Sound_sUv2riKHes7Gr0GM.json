@@ -1,0 +1,54 @@
+{
+  "_id": "sUv2riKHes7Gr0GM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NUfIn4LDYA5Nya0d",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Wall of Sound",
+  "system": {
+    "actions": [
+      {
+        "_id": "X1KZFkeWLXhxBg8B",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "effect": "translucent wall of sound up to 20 ft. long/level or a ring of sound with a radius of up to 5 ft./two levels; either form 20 ft. high",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A translucent barrier of pure sound springs into existence. This wall is silent except for a faint hum, but bursts with discordant noise when touched by an object or creature. The wall deflects arrows, bolts, loose debris, and Small or smaller flying creatures like a wind wall spell, except these things rebound harmlessly rather than being directed upward. The burst of discordant noise deals 2d4 points of non-elemental damage to creatures within 10 feet of the triggering object or creature; touching or passing through the wall deals 2d6 points of non-elemental damage + 1 point of non-elemental damage per caster level (maximum +20). If you place the wall so that it appears where creatures are, each creature takes damage as if passing through the wall. A silence spell suppresses the wall within its area, but the wall reappears when the silence ends.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/wall-of-sound/\">Wall of Sound</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!sUv2riKHes7Gr0GM",
+  "flags": {}
+}

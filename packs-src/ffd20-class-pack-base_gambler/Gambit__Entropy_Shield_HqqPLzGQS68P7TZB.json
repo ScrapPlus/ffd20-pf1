@@ -1,0 +1,54 @@
+{
+  "_id": "HqqPLzGQS68P7TZB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gambit: Entropy Shield",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "rNW3DtzU5gUsJR7l",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "100"
+        },
+        "tag": "Gambit"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending a luck point, as a swift action, the gambler can cause a probability field to generate around him or an ally within 100 feet. This field deflects incoming arrows, rays, and other ranged attacks for 1 minute per gambler level. Each ranged attack directed at the subject, the attacker must make an attack roll has a 20% miss chance (similar to the effects of concealment). By spending 2 luck points, this miss chance increases to 50%. The actual intervening factor is subject to GM determination but the default is often a random animal or vermin native to the area moving into the line of fire at the wrong moment, a stone causing the subject to stumble ruining the lead time of targeting foe or an odd gust of wind catching the projectile badly.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/gambler-gambits/\">All Gambits</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Gambit",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!HqqPLzGQS68P7TZB",
+  "flags": {}
+}

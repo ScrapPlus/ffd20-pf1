@@ -1,0 +1,60 @@
+{
+  "_id": "deqVr9DxAYQ2S5f5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Quick Cast",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "uG4wVuvfcUjMKjad",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "quickCastEx",
+        "target": {
+          "value": "One Spell of 1 standard action or less"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Red Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Beginning at 4th level, once per day, a red mage can cast one spell up to 6th level spells as a swift action, so long as the casting time of the spell is 1 standard action or less. He can use this ability an additional time per day for every four red mage levels thereafter.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor([[@classes.redMage.level]] / 4)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!deqVr9DxAYQ2S5f5",
+  "flags": {}
+}

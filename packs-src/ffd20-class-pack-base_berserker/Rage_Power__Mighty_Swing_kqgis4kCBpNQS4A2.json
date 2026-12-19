@@ -1,0 +1,30 @@
+{
+  "_id": "kqgis4kCBpNQS4A2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Mighty Swing",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 12</p> <p> </p> <p>By spending three rounds of rage, the berserker automatically confirms a critical hit. This power is used as an immediate action once a critical threat has been determined.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!kqgis4kCBpNQS4A2",
+  "flags": {}
+}

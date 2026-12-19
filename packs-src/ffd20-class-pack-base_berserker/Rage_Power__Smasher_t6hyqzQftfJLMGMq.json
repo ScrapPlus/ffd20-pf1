@@ -1,0 +1,30 @@
+{
+  "_id": "t6hyqzQftfJLMGMq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Smasher",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>Whenever the berserker attempts a sunder combat maneuver or makes an attack against an unattended object, he ignores 1 point of the object's hardness per berserker level he has.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!t6hyqzQftfJLMGMq",
+  "flags": {}
+}

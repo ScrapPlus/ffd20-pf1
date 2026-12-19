@@ -1,0 +1,59 @@
+{
+  "_id": "IqE6Y80jiP4K1WUh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "v98zhxJunCbPnEPi",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Doublecast",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "lSqozyMbIHf9rH0i",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "doublecast"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 10th level, a white mage can cast two spells using one standard action. Both of the spells must have the same standard action casting time. The white mage can make any decisions concerning the spells independently of each other. Any target affected by both of the spells takes a -4 penalty on saves made against each spell. A white mage receives a +4 bonus on caster level checks made to overcome spell resistance with these two spells. The white mage may use this ability once per day at 10th level and one additional time per day at 15th and 20th level.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Healing"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "1+floor(([[@classes.whiteMage.level]]-10) /5)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!IqE6Y80jiP4K1WUh",
+  "flags": {}
+}

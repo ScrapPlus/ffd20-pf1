@@ -1,0 +1,40 @@
+{
+  "_id": "Tio7AU74AkYwEtXh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/conditions/frightened.png",
+  "name": "Panicked",
+  "system": {
+    "changes": [
+      {
+        "_id": "3AKh9L1V",
+        "formula": "-2",
+        "target": "allChecks",
+        "type": "untyped"
+      },
+      {
+        "_id": "bRrRNjWc",
+        "formula": "-2",
+        "target": "allSavingThrows",
+        "type": "untyped"
+      },
+      {
+        "_id": "L4rlt3Dy",
+        "formula": "-2",
+        "target": "skills",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>A panicked creature must drop anything it holds and flee at top speed from the source of its fear, as well as any other dangers it encounters, along a random path. It can't take any other actions. In addition, the creature takes a -2 penalty on all saving throws, skill checks, and ability checks. If cornered, a panicked creature cowers and does not attack, typically using the total defense action in combat. A panicked creature can use special abilities, including spells, to flee; indeed, the creature must use such means if they are the only way to escape. Panicked is a more extreme state of fear than shaken or frightened.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!Tio7AU74AkYwEtXh",
+  "flags": {}
+}

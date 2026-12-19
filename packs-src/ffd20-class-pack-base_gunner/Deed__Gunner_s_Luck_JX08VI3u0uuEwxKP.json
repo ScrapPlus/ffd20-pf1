@@ -1,0 +1,43 @@
+{
+  "_id": "JX08VI3u0uuEwxKP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Deed: Gunner's Luck",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "skills",
+        "text": "Gunner can reroll for one grit point, but must take the second roll."
+      },
+      {
+        "target": "allSavingThrows",
+        "text": "Gunner can reroll for one grit point, but must take the second roll."
+      }
+    ],
+    "description": {
+      "value": "<p>At 15th level, the gunner can spend grit to reroll a saving throw or a skill check. It costs 2 grit points to reroll a saving throw, and 1 grit point to reroll a skill check. The gunner must take the result of the second roll, even if it is lower. The deed's cost cannot be reduced by the true grit class ability, the <a href=\"https://www.d20pfsrd.com/feats/general-feats/signature-deed-grit/\">Signature Deed</a> feat, or any other effect that reduces the amount of grit a deed costs.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Deed"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!JX08VI3u0uuEwxKP",
+  "flags": {}
+}

@@ -1,0 +1,55 @@
+{
+  "_id": "6YxDCEBIBgmoZRGT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Interrogate",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "UguFMCUC8QvvtHyG",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Thief",
+        "Solid Snake"
+      ]
+    },
+    "description": {
+      "value": "<p>At 3rd level as a full-round action, a solid snake can ask a target one question for every two thief levels he has. The target is not compelled to answer truthfully, but the solid snake's implicit or explicit threats and looming manner leads the target to believe the solid snake will cause it serious harm if it lies. This imposes a -2 penalty on the target's Bluff checks to lie when answering the specific questions the solid snake asked. At 6th level and every three thief levels thereafter, the penalty increases by 2 (to a maximum of -12 at 18th level). He can use this ability a number of times per day equal to 3 + his Intelligence modifier. This is a mind-affecting fear effect.</p> <p> </p> <p>This ability replaces danger sense.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.int.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!6YxDCEBIBgmoZRGT",
+  "flags": {}
+}

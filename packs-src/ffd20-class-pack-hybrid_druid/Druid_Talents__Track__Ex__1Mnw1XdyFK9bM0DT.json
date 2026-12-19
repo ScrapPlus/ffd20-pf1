@@ -1,0 +1,47 @@
+{
+  "_id": "1Mnw1XdyFK9bM0DT",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "qIIf2oMC8r9dn2j9",
+  "img": "icons/svg/paralysis.svg",
+  "name": "Druid Talents: Track (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Druid"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "skill.sur",
+        "text": "A druid with this talent adds half her druid level, +[[floor(@classes.druid.level/2)]], to Survival skill checks made to follow tracks."
+      }
+    ],
+    "description": {
+      "value": "<h2 id=\"class-features\">Class Features</h2><p>All of the following are class features of the druid.</p><h3 id=\"druidic-talents\">Druidic Talents (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>Also, at 2nd level, a druid gains a set of talents that will boost her power and spells. Starting at 2nd level and every two druid levels thereafter, a druid gains a druidic talent. Unless specified otherwise, a druid cannot select an individual talent more than once.</p><hr /><hr /><p class=\"column-1\">Track (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</p><p class=\"column-2\">—</p><p class=\"column-3\">A druid with this talent adds half her druid level to Survival skill checks made to follow tracks.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-07-03",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/druid/druidic-talents/"
+      }
+    ],
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!1Mnw1XdyFK9bM0DT",
+  "flags": {}
+}

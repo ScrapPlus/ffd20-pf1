@@ -1,0 +1,49 @@
+{
+  "_id": "Xo26qhQFDfV8qi99",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Breaking Even",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "Sk4wJHXBeraiQ4HY",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>At 5th level, as a swift action, the gambler chooses one creature he can see. For the next minute, whenever he hits the target with an attack, he regains hit points equal to his Charisma modifier (minimum of 1). However, whenever he misses the target, he takes damage equal to the same amount. The gambler can use this ability a number of times per day equal to 3 + his Charisma modifier.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/#breaking-even\">Breaking Even</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Xo26qhQFDfV8qi99",
+  "flags": {}
+}

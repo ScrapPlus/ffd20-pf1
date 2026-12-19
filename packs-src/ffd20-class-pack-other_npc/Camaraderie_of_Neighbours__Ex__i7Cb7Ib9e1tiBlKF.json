@@ -1,0 +1,52 @@
+{
+  "_id": "i7Cb7Ib9e1tiBlKF",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fPCyDvZI1CYRysvq",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Camaraderie of Neighbours (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "CipHkJkfzIqskVrS",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Commonfolk"
+      ]
+    },
+    "description": {
+      "value": "<div class=\"page-content\"><h3 id=\"camaraderie-of-neighbours\"><strong>Camaraderie of Neighbours (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>)</strong></h3><p>At 5th level, the commonfolk is well known amongst his settlement, enough to the point he can call on even more aid either through a louder voice or by others spreading the word. Once per day, the commonfolk can attract the attention of 1 <a href=\"https://www.finalfantasyd20.com/classes/npc-classes/influencer/\">Influencer</a> and 1 <a href=\"https://www.finalfantasyd20.com/classes/npc-classes/lil-witch/\">Lil’ witch</a> when using his allies of the fields (this does not count as a use for that ability), though these NPCs only help with one activity.</p></div>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-20",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/npc-classes/commonfolk/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "1",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!i7Cb7Ib9e1tiBlKF",
+  "flags": {}
+}

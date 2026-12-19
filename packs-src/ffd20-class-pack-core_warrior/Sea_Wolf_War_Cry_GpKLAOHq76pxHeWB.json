@@ -1,0 +1,50 @@
+{
+  "_id": "GpKLAOHq76pxHeWB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Sea Wolf War Cry",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "UcLrEDjbAugEvQuR",
+        "activation": {
+          "type": "swift"
+        },
+        "description": "<p>His allies (the warrior is unaffected) that can hear him gains a +2 competence bonus on attack rolls, +2 morale bonus on saving throws, and a +2 dodge bonus to AC. The effect lasts for 1 round per two warrior class levels.</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-core_warrior.c1rYl8e7eoZ67c6v]{War Cry Buff}</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "description": {
+      "value": "<h3>War Cry (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 10th level, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, a warrior can give a war cry to his allies, inspiring them to fight better. A sea wolf can use War Cry a number of times per day equal to 3 + his Constitution modifier, instead of spending stamina.</p><p>His allies (the warrior is unaffected) that can hear him gains a +2 competence bonus on attack rolls, +2 morale bonus on saving throws, and a +2 dodge bonus to AC. The effect lasts for 1 round per two warrior class levels.</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-core_warrior.c1rYl8e7eoZ67c6v]{War Cry Buff}</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/archetypes/sea-wolf/#fast-swimming\">Link to Changes on FFd20</a></p><hr><p>Programming note</p><p></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "3+@abilities.con.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!GpKLAOHq76pxHeWB",
+  "flags": {}
+}

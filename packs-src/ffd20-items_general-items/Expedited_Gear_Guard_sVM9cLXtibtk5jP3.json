@@ -1,0 +1,41 @@
+{
+  "_id": "sVM9cLXtibtk5jP3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/wrist/bracer-armored-steel-white.webp",
+  "name": "Expedited Gear Guard",
+  "system": {
+    "aura": {
+      "school": "sum"
+    },
+    "cl": 9,
+    "description": {
+      "unidentified": "<p>A metallic wrist gauntlet, often called a vambrace, of varying colours with wings flowing up the arm.</p>",
+      "value": "<p>Price 23,000 gil; Slot wrist; CL 9th; Weight 2 lbs.; Aura moderate summoning</p> <p> </p> <p>DESCRIPTION</p> <p>A metallic wrist gauntlet, often called a vambrace, of varying colours with wings flowing up the arm. There is a large portion in the middle of the gauntlet that can be pressed down, opening up and growing the equipment inside around the wearer.</p> <p> </p> <p>EFFECTS</p> <p>With a standard action, the wearer may touch the gauntlet to summon the gear stored within it onto the wearer. The gear inside the gauntlet cannot be equipped if the wearer is currently wearing armor, or lacks a free hand for the weapons and/or shields. </p> <p> </p> <p>The gauntlet can hold up to 50lbs worth of 1 piece of armour, 2 shields, and 2 weapons. The user can decide what is summoned onto them when they activate the gauntlet. It takes 1 minute for armor and 1 round for each weapon and shield to return back into the gauntlet. The gauntlet cannot hold any form of ammunition aside from what is already inside of a weapon.</p> <p> </p> <p>If the gauntlet is destroyed, all gear will spill out onto the floor adjacent to the wearer. If the gauntlet is dispelled, and the gear is still within the gauntlet, the gear is locked within the gauntlet until reactivated.</p> <p> </p> <p>CONSTRUCTION REQUIREMENTS</p> <p>Cost 11,500 gil; Feats Craft Wondrous Item; Spells Summon Equipment III;</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 23000,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Vambrace"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 2
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!sVM9cLXtibtk5jP3",
+  "flags": {}
+}

@@ -1,0 +1,81 @@
+{
+  "_id": "XlmiarzN9VjCMEks",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/cloth/cloth-worn-teal.webp",
+  "name": "Light Curtain",
+  "system": {
+    "actions": [
+      {
+        "_id": "Qptvw0ry4D59TO7j",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "5"
+        },
+        "img": "icons/commodities/cloth/cloth-worn-teal.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Bestows Protect upon the target for five rounds."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "lightCurtain",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 2,
+    "description": {
+      "unidentified": "<p>A rolled up silver sheet of some very light material.</p>",
+      "value": "<p>Bestows <a href=\"https://www.finalfantasyd20.com/magic/spells/p/protect/\">Protect</a> upon the target for five rounds.</p> <p>Usage: contact</p> <p>Aura: faint enhancing</p> <p>CL: 2nd</p> <p>Spell Needed: Protect</p> <p>From the Alchemical Items sheet on <a href=\"https://www.finalfantasyd20.com/magical-items/alchemical-items/\">FFd20</a></p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 100,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "fragile cylinder"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!XlmiarzN9VjCMEks",
+  "flags": {}
+}

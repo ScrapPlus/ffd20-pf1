@@ -1,0 +1,50 @@
+{
+  "_id": "1Ufk3ab5zzse5LC2",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "aRkG5IzZh9Id8RHf",
+  "img": "icons/svg/card-hand.svg",
+  "name": "Archery Talents: Close-Ranged Sniper",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Archer"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "RksYqE9J",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "instructions": "<p>Ensure correct feat is picked</p>",
+      "value": "<h3 id=\"archery-talents\">Archery Talents (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>As an archer gains experience, he learns a number of talents that aid him against his foes. Starting at 2nd level, an archer gains one archery talent. He gains an additional archery talent for every 2 levels of archer attained after 2nd level. Unless otherwise stated, an archer cannot select an individual talent more than once. Talents marked with an asterisk(*) cannot be combined with other asterisked talents, and each of these talents can only be used once per round each.</p><ul><li>A complete list of archery talents can be found here: <a href=\"http://finalfantasyd20.com/classes/core-classes/archer/archery-talents/\">Archery Talents</a></li></ul><h3>Close-Ranged Sniper</h3><p>—</p><p>The archer gains @UUID[Compendium.pf1.feats.Item.8rsFtye3PwM6CKli]{Point Blank Shot} as a bonus feat. If the archer already has Point Blank Shot, he can choose either @UUID[Compendium.pf1.feats.Item.HMCAM3Zyo77kG8Yg]{Far Shot} or @UUID[Compendium.pf1.feats.Item.53urYIbYYpQuoSLd]{Precise Shot} instead.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-09",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/archer/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!1Ufk3ab5zzse5LC2",
+  "flags": {}
+}

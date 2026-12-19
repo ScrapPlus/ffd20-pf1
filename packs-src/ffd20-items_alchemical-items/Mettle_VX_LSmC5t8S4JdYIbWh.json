@@ -1,0 +1,76 @@
+{
+  "_id": "LSmC5t8S4JdYIbWh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/potions/grand-yellow.jpg",
+  "name": "Mettle VX",
+  "system": {
+    "actions": [
+      {
+        "_id": "mkHy946xNrfFRppP",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "hour",
+          "value": "1"
+        },
+        "img": "systems/pf1/icons/items/potions/grand-yellow.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "mettleVx",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 1,
+    "description": {
+      "unidentified": "<p><em>An artisanal yellow-colored energy drink.</em></p>",
+      "value": "<p><em>An artisanal yellow-colored energy drink that takes on fortifying properties by way of enhancing magic, creating a magical barrier around the one who drinks it.</em></p> <p> </p> <p><em>Once imbibed, the user gains an invisible but tangible field of force around them, granting them +4 armor bonus to AC as per the <a href=\"https://www.finalfantasyd20.com/magic/spells/m/mage-armor/\">Mage Armor</a> spell for 1 hour.</em></p> <p> </p> <p><em>Original Article on the <a href=\"https://www.finalfantasyd20.com/magical-items/alchemical-items/mettle-vx/\">FFD20 Site</a></em></p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 50,
+    "subType": "alchIngested",
+    "unidentified": {
+      "name": "Unknown Vial"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!LSmC5t8S4JdYIbWh",
+  "flags": {}
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "aXRQCE2EyvHwi6LD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Intelligence-Up.png",
+  "name": "Tarutaru's Cunning",
+  "system": {
+    "changes": [
+      {
+        "_id": "hertwyvz",
+        "formula": "min(6,max(4,(2 + (2 * [[@item.level]]))))",
+        "target": "int",
+        "type": "enh"
+      }
+    ],
+    "description": {
+      "value": "<p>Set level to level of the spell used (1 for Lesser, 2 for Normal/Mass)</p> <p>+4/6 enhancement bonus to Intelligence.</p>"
+    },
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!aXRQCE2EyvHwi6LD",
+  "flags": {}
+}

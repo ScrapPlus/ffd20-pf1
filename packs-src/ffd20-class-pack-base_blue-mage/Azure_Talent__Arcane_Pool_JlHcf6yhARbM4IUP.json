@@ -1,0 +1,33 @@
+{
+  "_id": "JlHcf6yhARbM4IUP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Azure Talent: Arcane Pool",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite(s): Must not have an Arcane Pool</strong></p> <hr /> <p>The blue mage gains an arcane pool, as if she was a red mage of the same level as her blue mage level. The blue mage does not naturally gain any ruby arcana, but may select extra ruby arcana feat. The blue mage treats her blue mage level as her red mage level for all ruby arcana, and must meet their prerequisites. The blue mage does not gain any other red mage class feature (such as spell combat, spellstrike, or spell recall), and cannot select ruby arcana that affect or depend on these abilities.</p> <p>Link to Azure Talents on FFd20</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Azure Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!JlHcf6yhARbM4IUP",
+  "flags": {}
+}

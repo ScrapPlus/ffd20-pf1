@@ -1,0 +1,33 @@
+{
+  "_id": "lxucYlkk6yXKfkQX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Greater Charge",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 11th level, a chocobo knight learns to make devastating charge attacks while mounted. Double the threat range of any weapons wielded during a charge while mounted. This increase does not stack with other effects that increase the threat range of the weapon. In addition, the chocobo knight can make a free bull rush, disarm, sunder, or trip attempt if his charge attack is successful. This does not provoke an attack of opportunity.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Combat"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!lxucYlkk6yXKfkQX",
+  "flags": {}
+}

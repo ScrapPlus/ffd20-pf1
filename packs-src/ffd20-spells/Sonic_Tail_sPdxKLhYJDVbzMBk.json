@@ -1,0 +1,80 @@
+{
+  "_id": "sPdxKLhYJDVbzMBk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "icons/svg/daze.svg",
+  "name": "Sonic Tail",
+  "system": {
+    "actions": [
+      {
+        "_id": "0xmCFoOLQI1UO1B7",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "20-ft. radius centered on the caster",
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d4",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "20"
+        },
+        "save": {
+          "description": "Reflex half (see text)",
+          "type": "ref"
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates an anacondaur that vibrate its tail sending out sonic waves around himself and those within a 20-ft. radius around himself. Anyone caught in the sonic waves takes 5d4 points of non-elemental damage and are Dazed for 1 round unless they make a Reflex save for half damage and negate the status effect. This ability can also shatter anyone who is already petrified unless they make a Fortitude save. Anyone who cannot hear is immune to this effect unless they have the Petrified status effect.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "descriptors": [
+      "sonic"
+    ],
+    "learnedAt": null,
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!sPdxKLhYJDVbzMBk",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "nel"
+      ]
+    }
+  }
+}

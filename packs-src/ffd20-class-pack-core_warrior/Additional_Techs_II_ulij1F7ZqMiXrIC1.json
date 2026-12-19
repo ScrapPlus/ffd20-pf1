@@ -1,0 +1,66 @@
+{
+  "_id": "ulij1F7ZqMiXrIC1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Additional Techs II",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "8vLS4LGVjAYPIODJ",
+        "activation": {
+          "type": "free"
+        },
+        "description": "<p>Once per round as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a>, even outside of his turn, the warrior can spend 1 stamina to immediately reroll the last attack roll he just made with a weapon from his chosen weapon group, this must be done after the roll is made but before the outcome is known.</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Reliable Strike (Ex)",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      },
+      {
+        "_id": "5GR5hbpBGYR2rXDt",
+        "activation": {
+          "type": "full"
+        },
+        "description": "<p>The warrior can charge at an enemy as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#full-round\">full-round action</a> by spending 1 stamina, if his attack hits, he may make a free <a href=\"https://www.d20pfsrd.com/gamemastering/Combat/#TOC-Bull-Rush\">Bull Rush</a> attempt that adds +1 for every 5 feet he moved towards his target.</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Rush (Ex)",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "description": {
+      "value": "<h3><strong>Additional Techs II (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>)</strong></h3><p>At 5th level, the warrior can make use of the following warrior techniques:</p><ul><li><strong>Reliable Strike (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>):</strong> Once per round as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a>, even outside of his turn, the warrior can spend 1 stamina to immediately reroll the last attack roll he just made with a weapon from his chosen weapon group, this must be done after the roll is made but before the outcome is known.</li><li><strong>Rush (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>):</strong> The warrior can charge at an enemy as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#full-round\">full-round action</a> by spending 1 stamina, if his attack hits, he may make a free <a href=\"https://www.d20pfsrd.com/gamemastering/Combat/#TOC-Bull-Rush\">Bull Rush</a> attempt that adds +1 for every 5 feet he moved towards his target.</li></ul><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/#additional-techs-ii\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p><hr><p>Programming note</p><p>This ability use the Stamina pool granted by @UUID[Compendium.ffd20-pf1.ffd20-class-pack-core_warrior.IDSRC6TtlpYtwKzi]{Warrior Techniques} and should be linked to it under its links&gt;charges.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ulij1F7ZqMiXrIC1",
+  "flags": {}
+}

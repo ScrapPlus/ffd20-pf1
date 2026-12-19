@@ -1,0 +1,64 @@
+{
+  "_id": "Rdo6qYDkILUQxMcE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/skills/melee/unarmed-punch-fist.webp",
+  "name": "Slam",
+  "system": {
+    "actions": [
+      {
+        "_id": "7QGgL5mrUpqj6bxl",
+        "ability": {
+          "attack": "dex",
+          "damage": "cha",
+          "damageMult": 1.5
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack",
+          "unchained": {
+            "type": "attack"
+          }
+        },
+        "attackName": "Slam vs Touch",
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d4",
+              "types": [
+                "Pick a energy"
+              ]
+            }
+          ]
+        },
+        "extraAttacks": {
+          "formula": {
+            "count": "0"
+          },
+          "type": "custom"
+        },
+        "img": "icons/skills/melee/unarmed-punch-fist.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "touch": true
+      }
+    ],
+    "proficient": true,
+    "subType": "weapon",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "attack",
+  "effects": [],
+  "_key": "!items!Rdo6qYDkILUQxMcE",
+  "flags": {}
+}

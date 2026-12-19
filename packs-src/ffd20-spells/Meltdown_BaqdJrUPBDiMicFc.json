@@ -1,0 +1,61 @@
+{
+  "_id": "BaqdJrUPBDiMicFc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Meltdown",
+  "system": {
+    "actions": [
+      {
+        "_id": "CknTvA3kRAO86f90",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 round/3 levels"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A wave of white-hot magma and dark energies envelope the target, making it as if both their armor and their skin melts away.</p> <p>If the target fails a fortitude save they lose the benefit of Armor, Deflection, Dodge, Natural Armor, and Shield bonuses to their AC.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/meltdown/\">Meltdown</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 6,
+        "Necromancer": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!BaqdJrUPBDiMicFc",
+  "flags": {}
+}

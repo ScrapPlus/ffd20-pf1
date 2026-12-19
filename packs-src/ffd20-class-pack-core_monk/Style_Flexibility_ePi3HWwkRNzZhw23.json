@@ -1,0 +1,35 @@
+{
+  "_id": "ePi3HWwkRNzZhw23",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "zIWonj1m6jgjcs35",
+  "img": "icons/svg/book.svg",
+  "name": "Style Flexibility",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "description": {
+      "instructions": "<p>No nice way to program this</p>",
+      "value": "<h3>Style Flexibility (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 4th level, the monk gains the ability to deeply contemplate and refine his combat techniques, enhancing his adaptability in battle. This grants him a style feat slot which can be filled, or substituted, with a chosen style feat or a combat feat that lists a style feat as a prerequisite. Filling or substituting feats within any number of style feat slots requires one hour of uninterrupted meditation. The monk must meet all prerequisites for the chosen feat.</p><p>The monk gains an additional style feat slot at 9th and 14th levels.</p><p>Style Feats granted: [[min(3,floor((@classes.monk.level+1)/5))]]</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/"
+      }
+    ],
+    "subType": "classFeat"
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ePi3HWwkRNzZhw23",
+  "flags": {}
+}

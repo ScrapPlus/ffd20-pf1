@@ -1,0 +1,49 @@
+{
+  "_id": "ys5C3zwJetcoXYUJ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Deed: Deadeye",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "uG7I0TlS1U6CANXM",
+        "activation": {
+          "type": "special"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>At 1st level, the gunner can resolve an attack against touch AC instead of normal AC when firing beyond his firearm's first range increment. Performing this deed costs 1 grit point per range increment beyond the first. The gunner still takes the -2 penalty on attack rolls for each range increment beyond the first when he performs this deed.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Deed"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ys5C3zwJetcoXYUJ",
+  "flags": {}
+}

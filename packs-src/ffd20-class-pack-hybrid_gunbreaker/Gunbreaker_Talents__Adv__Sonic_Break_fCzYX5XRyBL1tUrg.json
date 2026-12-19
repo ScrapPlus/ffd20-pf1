@@ -1,0 +1,33 @@
+{
+  "_id": "fCzYX5XRyBL1tUrg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gunbreaker Talents, Adv: Sonic Break",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites: Ready to Rip, Ready to Tear, and Ready to Gouge gunbreaker talents</p> <p>The gunbreaker's critical hits can now Deafen the target for 1 round. He can only inflict the status effect once per critical hit. Multiple critical hits do not increase the duration. Prerequisites: The gunbreaker must have the ready to rip, ready to tear, and ready to gouge gunbreaker talents to select this advanced talent.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunbreaker Talents, Advanced"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!fCzYX5XRyBL1tUrg",
+  "flags": {}
+}

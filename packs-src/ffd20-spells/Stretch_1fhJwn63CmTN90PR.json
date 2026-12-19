@@ -1,0 +1,58 @@
+{
+  "_id": "1fhJwn63CmTN90PR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Stretch",
+  "system": {
+    "actions": [
+      {
+        "_id": "cSJDK1nPNzvEtpFf",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "one attack"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "weapon touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The affected weapon stretches, extending toward its target, though it can be wielded normally. The spell adds an additional 5 feet of reach to a melee weapon for a single attack.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/stretch/\">Stretch</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Red Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!1fhJwn63CmTN90PR",
+  "flags": {}
+}

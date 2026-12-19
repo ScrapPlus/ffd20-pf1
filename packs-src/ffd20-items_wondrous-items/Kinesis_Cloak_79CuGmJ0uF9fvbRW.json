@@ -1,0 +1,41 @@
+{
+  "_id": "79CuGmJ0uF9fvbRW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/equipment/cowl.jpg",
+  "name": "Kinesis Cloak",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 18,
+    "description": {
+      "unidentified": "<p>A silky cloak that flows easly.</p>",
+      "value": "<p>This cloak prevents the wearer from being inflicted with Slow and Stop status.</p> <p>Aura: Strong enhancing</p> <p>CL: 18th</p> <p>Spell Needed: Bar-Status</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 100000,
+    "proficient": true,
+    "slot": "shoulders",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Cloak"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!79CuGmJ0uF9fvbRW",
+  "flags": {}
+}

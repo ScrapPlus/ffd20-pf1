@@ -1,0 +1,64 @@
+{
+  "_id": "P1CJyaVtDT5MokTP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Stone Shape",
+  "system": {
+    "actions": [
+      {
+        "_id": "elAXe9Kw9h0t9lRs",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "stone or stone object touched, up to 10 cu. ft. + [[1*@cl]] cu. ft."
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You can form an existing piece of stone into any shape that suits your purpose. While it's possible to make crude coffers, doors, and so forth with stone shape, fine detail isn't possible. There is a 30% chance that any shape including moving parts simply doesn't work.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/stone-shape/\">Stone Shape</a></p>"
+    },
+    "descriptors": [
+      "earth"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 3,
+        "Geomancer": 3,
+        "White Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!P1CJyaVtDT5MokTP",
+  "flags": {}
+}

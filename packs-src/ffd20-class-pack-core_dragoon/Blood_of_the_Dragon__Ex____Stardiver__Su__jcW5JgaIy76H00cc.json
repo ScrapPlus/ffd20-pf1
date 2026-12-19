@@ -1,0 +1,58 @@
+{
+  "_id": "jcW5JgaIy76H00cc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Blood of the Dragon (Ex) - Stardiver (Su)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "jTLn0q9MCiyGHEO3",
+        "actionType": "save",
+        "activation": {
+          "type": "special"
+        },
+        "area": "See Text",
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor(@classes.dragoon.level/2)+@abilities.con.mod",
+          "description": "Reflex save for half damage",
+          "type": "ref"
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "description": {
+      "value": "<h2><em>Stardiver (Su)</em>: </h2><p>At 17th level, by spending 1 point of dragon blood as part of his dive attack action, the dragoon can cause his dive attack to erupt in a cataclysm of flames, incinerating creatures near his target. Upon a successful dive attack hit, the dragoon inflicts fire damage equal to his dive attack's Deadly Lancer damage to all creatures (excluding the target of the dive attack and the dragoon themselves) within 5 feet of his target. The dragoon may choose to widen the explosion's radius to his liking; it may grow by an additional 5 feet for every 10 feet of altitude difference. Creatures within this radius are allowed a Reflex save (DC 10 + half of the dragoon's level + his Constitution modifier) to halve the damage. The dragoon is unable to utilize Stardiver as part of a Multi-Jump.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p><hr><p>Programming note</p><p>This attack has variable damage that cannot be automated.</p><p>Link this to Blood of the Dragon (Ex) under Links&gt;charges to ensure proper Blood of the Dragon daily use.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!jcW5JgaIy76H00cc",
+  "flags": {}
+}

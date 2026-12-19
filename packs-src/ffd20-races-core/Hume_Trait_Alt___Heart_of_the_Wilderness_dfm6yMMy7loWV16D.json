@@ -1,0 +1,40 @@
+{
+  "_id": "dfm6yMMy7loWV16D",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Hume Trait Alt - Heart of the Wilderness",
+  "system": {
+    "changes": [
+      {
+        "_id": "mukovAv2",
+        "formula": "floor(@attributes.hd.total/2)",
+        "target": "skill.per",
+        "type": "racial"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "conChecks",
+        "text": "+5 racial bonus on Constitution checks to stabilize when dying and add half their character level to their Constitution score when determining the negative hit point total necessary to kill them"
+      }
+    ],
+    "description": {
+      "value": "<h2>Alternate Racial Traits</h2><p>The following alternate racial traits may be selected in place of one or more of the standard racial traits above. Consult your GM before selecting any of these new options.</p><h2>Heart of the Wilderness: </h2><p>Humes raised in the wild learn the hard way that only the strong survive. They gain a racial bonus equal to half their character level on Survival checks. They also gain a +5 racial bonus on Constitution checks to stabilize when dying and add half their character level to their Constitution score when determining the negative hit point total necessary to kill them. </p><h5>This racial trait replaces skilled.</h5>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Hume"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!dfm6yMMy7loWV16D",
+  "flags": {}
+}

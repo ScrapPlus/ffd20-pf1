@@ -1,0 +1,46 @@
+{
+  "_id": "wPFLaHFCHb2FBlWo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Obliterator",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "wHSqk5ttrashQnV7",
+        "activation": {
+          "type": "free"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "target": {
+          "value": "Target of Slam attack"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>At 12th level, whenever Alexander hits with his slam attack, he may make a bull rush or trip combat maneuver against the target of his attack as a free action that does not provoke an attack of opportunity.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wPFLaHFCHb2FBlWo",
+  "flags": {}
+}

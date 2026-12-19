@@ -1,0 +1,41 @@
+{
+  "_id": "QV7dz2AEVYkrx0Q5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Gunnery Talent: Versatile Precision, Improved (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "NKiR3nRD",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "trait"
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gunner/gunnery-talents/\">Link to Ability on FFd20 </a>This version updated on 02/11/2024</p><hr><p>Versatile Precision, Improved (Ex)</p><p>Gunner 12, Critical Focus feat</p><p>The gunner gains one critical feat from the following list: Bleeding, Blinding, Crippling, Deafening, Sickening, Staggering, or Tiring. The gunner may ignore the BAB prerequisites. This talent can be selected more than once.</p><hr><p>Programming note</p><p>Ensure the the correct feat is taken, as this just grants a extra feat slot.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Gunnery Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!QV7dz2AEVYkrx0Q5",
+  "flags": {}
+}

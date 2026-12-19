@@ -1,0 +1,38 @@
+{
+  "_id": "YHdSRxDJLlUAlKxH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Silent Threat",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "5187cj4x",
+        "formula": "[[floor([@classes.berserker.level]-6/3)]]",
+        "target": "skill.int",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>At 9th level, a berserker exudes hostility, creating a threatening atmosphere in his presence. The berserker gains a +1 bonus on Intimidate checks, and the DCs of Intimidate checks to demoralize or antagonize his enemies within 30 feet increase by 1. Both the bonus and the increase to DCs increase by 1 at 12th level and every three berserker levels thereafter.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!YHdSRxDJLlUAlKxH",
+  "flags": {}
+}

@@ -1,0 +1,59 @@
+{
+  "_id": "Gv3saY0MkZw611aW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Bwi8Z5hE1k3UOalu",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-ninja.svg",
+  "name": "Utsusemi-San",
+  "system": {
+    "actions": [
+      {
+        "_id": "hJeg6oC60lwIeTeL",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] minutes (until destroyed)(1 minute/level)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-ninja.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This ninjutsu functions as <a href=\"https://www.finalfantasyd20.com/magic/spells/u/utsusemi-ichi/\">Utsusemi-Ichi</a>, but creates 3 copied images. Each image negates a single successful attack made against the ninja.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/u/utsusemi-san/\">Link to Spell on FFd20</a> This version updated on 03/30/2023</p><hr /><p>This ninjutsu creates a single copied image of the ninja that shadows the ninjas every move and jumps in the way of attacks directed at the ninja If an attack is successful against the ninja and deals physical damage, or affects the ninja physically such as a combat maneuver. the copied image is destroyed and the damage or effect is negated and the ninjutsu ends. The copied image can be dispelled but cannot be destroyed by any other means but can be dismissed as a free action. Attacks without an attack roll do not affect the copied images and cannot be negated.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/u/utsusemi-ichi/\">Link to Spell on FFd20</a> This version updated on 03/30/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Ninja": 6
+      }
+    },
+    "level": 6,
+    "school": "ill",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Gv3saY0MkZw611aW",
+  "flags": {}
+}

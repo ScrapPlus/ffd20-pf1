@@ -1,0 +1,61 @@
+{
+  "_id": "PNbloJHPnKQbn82p",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/feet/boots-collared-rounded-brown.webp",
+  "name": "Sprint Shoes",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "bl5jf8mp",
+        "formula": "30",
+        "target": "landSpeed",
+        "type": "untyped"
+      },
+      {
+        "_id": "7cv4hx4o",
+        "formula": "4",
+        "target": "init",
+        "type": "untyped"
+      }
+    ],
+    "cl": 14,
+    "contextNotes": [
+      {
+        "target": "init",
+        "text": "+4 only counts if wearer doent have the Improved Initiative feat"
+      }
+    ],
+    "description": {
+      "unidentified": "<p>Wellworn but tight leather shoes</p>",
+      "value": "<p>These shoes grant the wearer the Improved Initiative feat and +30 ft bonus to base land speed.</p> <p>Aura: moderate enhancing</p> <p>CL: 14</p> <p>Spell Needed: Haste, Lesser Mithra's Grace</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 50000,
+    "proficient": true,
+    "slot": "feet",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Tight leather shoes"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!PNbloJHPnKQbn82p",
+  "flags": {}
+}

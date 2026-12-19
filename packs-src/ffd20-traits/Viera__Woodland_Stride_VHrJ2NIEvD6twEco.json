@@ -1,0 +1,58 @@
+{
+  "_id": "VHrJ2NIEvD6twEco",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Viera: Woodland Stride",
+  "system": {
+    "actions": [
+      {
+        "_id": "PgBARtcDr6QsnqTs",
+        "activation": {
+          "type": "special"
+        },
+        "description": "<p>For 3 rounds per day, you can move through light or heavy undergrowth at full speed. This ability doesn't work in terrain that has been magically manipulated to impede motion.</p>",
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Full Speed",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "self": {
+            "maxFormula": "3",
+            "per": "day",
+            "value": 3
+          }
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You were raised as a forest trapper, and are adept at moving quickly through underbrush.</p><h1>BENEFIT</h1><p>For 3 rounds per day, you can move through light or heavy undergrowth at full speed. This ability doesn't work in terrain that has been magically manipulated to impede motion.</p><hr><p><a href=\"https://www.finalfantasyd20.com/traits/race-traits/woodland-stride-viera/\">Link to Trait on FFd20</a>This version updated on 09/12/2023</p>"
+    },
+    "subType": "trait",
+    "tags": [
+      "Viera"
+    ],
+    "traitType": "race",
+    "uses": {
+      "maxFormula": "3",
+      "value": 3
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!VHrJ2NIEvD6twEco",
+  "flags": {}
+}

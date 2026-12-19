@@ -1,0 +1,31 @@
+{
+  "_id": "LyVjwTn5x60OvoGe",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Tireless Transformation",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker",
+        "Werewolf"
+      ]
+    },
+    "description": {
+      "value": "<p>Starting at 17th level, a werewolf no longer becomes fatigued at the end of her transformation.</p> <p>This ability replaces tireless rage.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!LyVjwTn5x60OvoGe",
+  "flags": {}
+}

@@ -1,0 +1,91 @@
+{
+  "_id": "xx8hKJhRtIVHeFZ4",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/polearms/halberd-crescent-stone-worn.webp",
+  "name": "Gunhalberd",
+  "system": {
+    "actions": [
+      {
+        "_id": "GytSSVqEbCg0IIdX",
+        "ability": {
+          "attack": "str",
+          "critMult": 3,
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 10, @size)",
+              "types": [
+                "piercing",
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/polearms/halberd-crescent-stone-worn.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        },
+        "tag": "gunbladeStandard"
+      }
+    ],
+    "description": {
+      "unidentified": "<p>A strange chunk of metal with engravings.</p>",
+      "value": "<p>This gun arm is a polearm usually resembling a type of halberd that has its barrel along the inside or outside of the shaft leading up to the tip, with the trigger mechanism located in the middle of the shaft. When used to fire at range, the shaft is braced onto the wielder's shoulder much like a rifle and the spear is used to help aim at targets. This weapon is a combination of halberd and rifle, requiring a swift action to reload.</p>"
+    },
+    "hardness": 8,
+    "hp": {
+      "base": 10
+    },
+    "price": 550,
+    "proficient": true,
+    "properties": {
+      "brc": true,
+      "trp": true
+    },
+    "showInQuickbar": false,
+    "unidentified": {
+      "name": "Technological device"
+    },
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "",
+    "weight": {
+      "value": 7
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!xx8hKJhRtIVHeFZ4",
+  "flags": {}
+}

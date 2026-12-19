@@ -1,0 +1,50 @@
+{
+  "_id": "Wh16Ld0suHgj8R0j",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gambit: All In",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "BRGPzOnvtpHJbsBZ",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "Gambit"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending a luck point, as a swift action, the gambler risks damage to himself to cause maximum damage to an opponent. Before an attack roll is made, he flips a coin (use a coin flip or roll a 1d2). If he calls it correctly and then successfully hits his opponent with an attack roll, his attack deals maximum damage. If he misses, he provokes an attack of opportunity from any creature that threatens him and takes maximum damage from the next attack made by the targeted opponent (if that attack is made within one round).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/gambler-gambits/\">All Gambits</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Gambit",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Wh16Ld0suHgj8R0j",
+  "flags": {}
+}

@@ -1,0 +1,31 @@
+{
+  "_id": "OpnqZvzLEDj8RaCi",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Food/Tantalplant_icon1.png",
+  "name": "Tantalplant",
+  "system": {
+    "description": {
+      "unidentified": "<p>A vibrant purple vegetable</p>",
+      "value": "<p>This plant grants a chocobo 10 temporary hit points for 1 hour or until lost.</p> <p>time to apply: immediately</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 40,
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!OpnqZvzLEDj8RaCi",
+  "flags": {}
+}

@@ -1,0 +1,28 @@
+{
+  "_id": "7TFeNyD4qCYdQDLS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/downgrade.svg",
+  "name": "Dancer: Quickstep",
+  "system": {
+    "changes": [
+      {
+        "_id": "85pw6i0i",
+        "formula": "2*@item.level*-1",
+        "target": "dex",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>Dexterity Penalty.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!7TFeNyD4qCYdQDLS",
+  "flags": {}
+}

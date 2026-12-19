@@ -1,0 +1,192 @@
+{
+  "_id": "msR0Qd9OWZVpT0ur",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "kKZdAIjgwBgc1T7T",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/doton.png",
+  "name": "Nightshade Art: Disguising Veil (Sp)",
+  "system": {
+    "abilityType": "sp",
+    "actions": [
+      {
+        "_id": "Rh28nxpRRO8cE7zO",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "name": "Activate for 1 Minute",
+        "save": {
+          "dc": "10+@abilities.wis.mod+floor(@classes.ninja.level/2)",
+          "description": "Will to disbelieve",
+          "type": "will"
+        },
+        "target": {
+          "value": "Self only"
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      {
+        "_id": "Wp4plfMEuN3odlVh",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "minute",
+          "value": "2"
+        },
+        "name": "Activate for 2 Minutes",
+        "save": {
+          "dc": "10+@abilities.wis.mod+floor(@classes.ninja.level/2)",
+          "description": "Will to disbelieve",
+          "type": "will"
+        },
+        "target": {
+          "value": "Self only"
+        },
+        "uses": {
+          "autoDeductChargesCost": "2"
+        }
+      },
+      {
+        "_id": "AfqBQ3jBoCjrrFwr",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "minute",
+          "value": "3"
+        },
+        "name": "Activate for 3 Minutes",
+        "save": {
+          "dc": "10+@abilities.wis.mod+floor(@classes.ninja.level/2)",
+          "description": "Will to disbelieve",
+          "type": "will"
+        },
+        "target": {
+          "value": "Self only"
+        },
+        "uses": {
+          "autoDeductChargesCost": "3"
+        }
+      },
+      {
+        "_id": "nnE8uRmIxsBN6Wi8",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "minute",
+          "value": "4"
+        },
+        "name": "Activate for 4 Minutes",
+        "save": {
+          "dc": "10+@abilities.wis.mod+floor(@classes.ninja.level/2)",
+          "description": "Will to disbelieve",
+          "type": "will"
+        },
+        "target": {
+          "value": "Self only"
+        },
+        "uses": {
+          "autoDeductChargesCost": "4"
+        }
+      },
+      {
+        "_id": "H0av9CyCpeFVJPkn",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "minute",
+          "value": "5"
+        },
+        "name": "Activate for 5 Minutes",
+        "save": {
+          "dc": "10+@abilities.wis.mod+floor(@classes.ninja.level/2)",
+          "description": "Will to disbelieve",
+          "type": "will"
+        },
+        "target": {
+          "value": "Self only"
+        },
+        "uses": {
+          "autoDeductChargesCost": "5"
+        }
+      },
+      {
+        "_id": "QZF3DuuwWDSCgjzV",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "description": "<p>Spend charges manually for the number of minutes used. This activation does not cost anything as a base.</p>",
+        "duration": {
+          "units": "minute",
+          "value": "5+"
+        },
+        "name": "Activate for more then 5 Minutes",
+        "save": {
+          "dc": "10+@abilities.wis.mod+floor(@classes.ninja.level/2)",
+          "description": "Will to disbelieve",
+          "type": "will"
+        },
+        "target": {
+          "value": "Self only"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja - Archetype"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"nightshade-art\">Nightshade Art</h3><p>As a nightshade gains experience, she learns a number of techniques and powers that enhance her combat skill. Starting at 3rd level, a nightshade gains one nightshade art. She gains an additional nightshade art for every three levels of ninja attained after 3rd level. A nightshade cannot select a particular art more than once. If a nightshade art calls for a saving throw, the DC is equal to 10 + half of the ninja’s level + her Wisdom modifier. A nightshade can choose from any of the following nightshade arts:</p><hr /><p><em>Disguising Veil (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#spell-like\"><em>Sp</em></a><em>):</em> The nightshade can mask her appearance, as <a href=\"https://www.finalfantasyd20.com/magic/spells/d/disguise-self\"><em>disguise self</em></a>, for a number of minutes per day equal to her ninja level. This duration does not need to be consecutive, but must be spent in 1-minute increments. The DC to disbelieve the disguising veil is equal to the nightshade’s art DC, rather than the normal DC for disguise self.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-17",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/archetypes/nightshade/"
+      }
+    ],
+    "subType": "misc",
+    "uses": {
+      "maxFormula": "@classes.ninja.level",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!msR0Qd9OWZVpT0ur",
+  "flags": {}
+}

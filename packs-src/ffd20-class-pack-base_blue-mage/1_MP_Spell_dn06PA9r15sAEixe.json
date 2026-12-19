@@ -1,0 +1,50 @@
+{
+  "_id": "dn06PA9r15sAEixe",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "1 MP Spell",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "GRo5CMBk7Hpb0p7U",
+        "activation": {
+          "type": "free"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 18th level, three times per day, as a free action, a blue mage can reduce the cost of her next spell to 1 MP. This MP reduction is applied after any metamagic cost increases. Additional metamagic cannot be applied after this cost reduction.</p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#armored-mage\">Link to Armored Mage on FFd20</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!dn06PA9r15sAEixe",
+  "flags": {}
+}

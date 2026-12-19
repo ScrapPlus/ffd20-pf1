@@ -1,0 +1,28 @@
+{
+  "_id": "qGxJ9W3FEF8st4WC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/upgrade.svg",
+  "name": "Dancer: Chocobo Jig",
+  "system": {
+    "changes": [
+      {
+        "_id": "85lxy75h",
+        "formula": "30",
+        "target": "landSpeed",
+        "type": "morale"
+      }
+    ],
+    "description": {
+      "value": "<p>Movement increased by 30 feet.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!qGxJ9W3FEF8st4WC",
+  "flags": {}
+}

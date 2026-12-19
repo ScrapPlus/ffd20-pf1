@@ -1,0 +1,58 @@
+{
+  "_id": "cVOzFT4DSa89wzOV",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "icons/svg/fire-shield.svg",
+  "name": "Magma Hoplon",
+  "system": {
+    "actions": [
+      {
+        "_id": "64nuqqhhJSVJJu3q",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "icons/svg/fire-shield.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the red, fiery barrier ability of a Cerberus. The caster gains 10/- Damage reduction and creatures attacking the caster with natural weapons, unarmed strikes, or handheld weapons take 3d6 points of fire damage.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "learnedAt": null,
+    "level": 7,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!cVOzFT4DSa89wzOV",
+  "flags": {}
+}

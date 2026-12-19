@@ -1,0 +1,1929 @@
+{
+  "_id": "6zi9VrXYfZoZm52i",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/bestiary/Clockwork-mage.png",
+  "items": [
+    {
+      "_id": "Z5BDAvmjcagRhpuX",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/improved-initiative.jpg",
+      "name": "Improved Initiative",
+      "system": {
+        "changes": [
+          {
+            "_id": "ign7okhi",
+            "formula": "4",
+            "target": "init",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>Your quick reflexes allow you to react rapidly to danger.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +4 bonus on initiative checks.</p></p>"
+        },
+        "tags": [
+          "Combat"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.Z5BDAvmjcagRhpuX",
+      "flags": {}
+    },
+    {
+      "_id": "2DOtZ09Vn6fL7km5",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/lighting-reflexes.jpg",
+      "name": "Lightning Reflexes",
+      "system": {
+        "changes": [
+          {
+            "_id": "ni86uxwa",
+            "formula": "2",
+            "target": "ref",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>You have faster reflexes than normal.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +2 bonus on all Reflex saving throws.</p></p>"
+        },
+        "tags": [
+          "General",
+          "Saving Throw"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.2DOtZ09Vn6fL7km5",
+      "flags": {}
+    },
+    {
+      "_id": "0yL5fQtEiPo4Np81",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Winding",
+      "system": {
+        "description": {
+          "value": "<p>Can function for 1 day per HD each time it is wound up.</p>"
+        },
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.0yL5fQtEiPo4Np81",
+      "flags": {}
+    },
+    {
+      "_id": "AvbgVSmWf2p65RQc",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/mech_8.jpg",
+      "name": "Swift Reactions",
+      "system": {
+        "changes": [
+          {
+            "_id": "zevtcqrk",
+            "formula": "2",
+            "target": "ac",
+            "type": "dodge"
+          }
+        ],
+        "description": {
+          "value": "<p><a href=\"https://www.d20pfsrd.com/bestiary/monster-listings/templates/clockwork-construct-cr-0/421b171ae3e93f8d\">Clockwork</a> <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/creature-types#TOC-Construct\">constructs</a> generally react much more swiftly than other <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/creature-types#TOC-Construct\">constructs</a>. They gain <a href=\"https://www.d20pfsrd.com/feats/combat-feats/improved-initiative-combat\">Improved Initiative</a> and <a href=\"https://www.d20pfsrd.com/feats/general-feats/lightning-reflexes\">Lightning Reflexes</a> as bonus feats, and gain a +2 <a href=\"https://www.d20pfsrd.com/basics-ability-scores/glossary#TOC-Dodge-Bonus\">dodge bonus</a> to AC.</p>"
+        },
+        "subType": "misc",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.AvbgVSmWf2p65RQc",
+      "flags": {}
+    },
+    {
+      "_id": "ZBcM55XiBHAdjrnn",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/races/android.png",
+      "name": "Construct Traits (Ex)",
+      "system": {
+        "abilityType": "ex",
+        "changes": [
+          {
+            "_id": "nsos8r7e",
+            "formula": "20",
+            "target": "mhp",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "<p>Constructs are immune to death effects, disease, mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms), necromancy effects, <a draggable=\"false\" data-pack=\"pf1.conditions\" data-id=\"8zG4yDD2zGVSAJFH\">paralysis</a>, poison, sleep, <a draggable=\"false\" data-pack=\"pf1.conditions\" data-id=\"assqfdN6G1URo9MZ\">stun</a>, and any effect that requires a Fortitude save (unless the effect also works on objects or is harmless). Constructs are not subject to ability damage, ability drain, <a draggable=\"false\" data-pack=\"pf-content.pf-universal-monster-rules\" data-id=\"iRhl8Dcw1nH9RAZi\">energy drain</a>, <a draggable=\"false\" data-pack=\"pf1.conditions\" data-id=\"I1cKXhfBaFIrL9Ix\">exhaustion</a>, <a draggable=\"false\" data-pack=\"pf1.conditions\" data-id=\"nku8mgRBNt0iXqzB\">fatigue</a>, or nonlethal damage. Constructs are not at risk of death from taking massive damage.</p> <p> </p> <p><em>Format</em>: construct traits</p> <p><em>Location</em>: Immune.</p>"
+        },
+        "subType": "misc",
+        "tags": [
+          "Universal Monster Rules"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.ZBcM55XiBHAdjrnn",
+      "flags": {}
+    },
+    {
+      "_id": "GdLo7bGdXjKZE1h1",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/mech_7.jpg",
+      "name": "Construct",
+      "system": {
+        "bab": "high",
+        "description": {
+          "value": "<p>A construct is an animated object or artificially created creature.</p> <h2>Features</h2> <p>A construct has the following features.</p> <ul> <li>d10 Hit Die.</li> <li>Base attack bonus equal to total Hit Dice (fast progression).</li> <li>No good saving throws.</li> <li>Skill points equal to 2 + Int modifier (minimum 1) per Hit Die. However, most constructs are mindless and gain no skill points or feats. Constructs do not have any class skills, regardless of their <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores/#Intelligence_Int\">Intelligence</a> scores.</li> <li>Construct Size Bonus Hit Points Fine — Diminutive — Tiny — Small 10 Medium 20 Large 30 Huge 40 Gargantuan 60 Colossal 80</li> </ul> <h2>Traits</h2> <p>A construct possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li>No Constitution score. Any DCs or other statistics that rely on a Constitution score treat a construct as having a score of 10 (no bonus or penalty).</li> <li>Low-light vision.</li> <li>Darkvision 60 feet.</li> <li>Immunity to all mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms).</li> <li>Immunity to disease, death effects, necromancy effects, paralysis, poison, sleep effects, and stunning.</li> <li>Cannot heal damage on its own, but often can be repaired via exposure to a certain kind of effect (see the creature's description for details) or through the use of the <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/monster-feats#TOC-Craft-Construct-Item-Creation-\">Craft Construct</a> feat. Constructs can also be healed through spells such as <a href=\"https://www.d20pfsrd.com/magic/all-spells/m/make-whole\">make whole</a>. A construct with the fast healing special quality still benefits from that quality.</li> <li>Not subject to <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Ability-Damage-and-Drain-Ex-or-Su-\">ability damage</a>, <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Ability-Damage-and-Drain-Ex-or-Su-\">ability drain</a>, fatigue, exhaustion, energy drain, or nonlethal damage.</li> <li>Immunity to any effect that requires a <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> save (unless the effect also works on objects, or is harmless).</li> <li>Not at risk of death from massive damage. Immediately destroyed when reduced to 0 hit points or less.</li> <li>A construct cannot be raised or resurrected.</li> <li>A construct is hard to destroy, and gains bonus hit points based on size, as shown on the following table.</li> </ul> <ul> <li>Proficient with its natural weapons only, unless generally humanoid in form, in which case proficient with any weapon mentioned in its entry.</li> <li>Proficient with no armor.</li> <li>Constructs do not breathe, eat, or sleep.</li> </ul> <h2>Construct Size Bonus Hit Points</h2> <table> <tbody> <tr> <td>Fine</td> <td>10</td> </tr> <tr> <td>Diminutive</td> <td>10</td> </tr> <tr> <td>Tiny</td> <td>10</td> </tr> <tr> <td>Small</td> <td>10</td> </tr> <tr> <td>Medium</td> <td>20</td> </tr> <tr> <td>Large</td> <td>30</td> </tr> <tr> <td>Huge</td> <td>40</td> </tr> <tr> <td>Gargantuan</td> <td>60</td> </tr> <tr> <td>Colossal</td> <td>80</td> </tr> </tbody> </table>"
+        },
+        "hd": 10,
+        "hp": 10,
+        "level": 15,
+        "skillsPerLevel": 2,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.GdLo7bGdXjKZE1h1",
+      "flags": {
+        "ffd20-pf1": {
+          "mp": {
+            "auto": "no"
+          }
+        }
+      }
+    },
+    {
+      "_id": "SzZW5VhwmmmlbAB7",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/item-bag.svg",
+      "name": "Crystal Magic (Su)",
+      "system": {
+        "contextNotes": [
+          {
+            "target": "spellEffect",
+            "text": "A clockwork mage's crystal magic allows it to cast spells as if using a spell trigger magic item (CL 9th) without the use of MP. The crystal type determines a clockwork mage's spells. They cast 1st-level spells at will, 2nd-level spells 3 times per day, and 3rd level spells 1 time per day."
+          }
+        ],
+        "subType": "trait",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.SzZW5VhwmmmlbAB7",
+      "flags": {}
+    },
+    {
+      "_id": "3QfEv1GTZ6MtqjMs",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/07_MNK/shoulder_tackle.png",
+      "name": "Slam",
+      "system": {
+        "actions": [
+          {
+            "_id": "X3IKyCXV8FdVaFDe",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d4"
+                }
+              ]
+            },
+            "extraAttacks": {
+              "manual": [
+                {}
+              ],
+              "type": "custom"
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/07_MNK/shoulder_tackle.png",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "tag": "slam"
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.3QfEv1GTZ6MtqjMs",
+      "flags": {}
+    },
+    {
+      "_id": "FaV1VE7oeTgAUkr7",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Aero",
+      "system": {
+        "actions": [
+          {
+            "_id": "tJzmdCv6ULj0xQkb",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rwak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6 + @ablMod + min(5, @cl)",
+                  "types": [
+                    "wind"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d4 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "close"
+            },
+            "save": {
+              "description": "Reflex partial (object — see text)"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You direct a blast of wind at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of wind damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +5) and inflicts the Squalled status effect for 1d4 rounds. A successful Reflex save prevents the status effect from taking effect.</p> <p> </p> <p>Squalled: Wind surrounds the character's body, making it difficult to concentrate and to make ranged weapon attack rolls. Characters that are inflicted with this status effect suffer a -2 penalty to Concentration checks and -1 penalty to ranged weapon attack rolls.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aero/\">Aero</a></p>"
+        },
+        "descriptors": [
+          "Wind"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1,
+            "Red Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.FaV1VE7oeTgAUkr7",
+      "flags": {}
+    },
+    {
+      "_id": "OyasPGrGIe5Ju7q1",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Aero II",
+      "system": {
+        "actions": [
+          {
+            "_id": "CnXUHiBFTxSSAHPs",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "3d6 + @ablMod + min(10, @cl)",
+                  "types": [
+                    "wind"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d6 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex partial (object — see text)",
+              "type": "ref"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You direct a blast of wind at your opponent. Requires a ranged touch attack roll to hit that deals 3d6 points of wind damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +10) and inflicts the Squalled status effect for 1d6 rounds. A successful Reflex save prevents the status effect from taking effect.</p> <p>Squalled: Wind surrounds the character's body, making it difficult to concentrate and to make ranged weapon attack rolls. Characters that are inflicted with this status effect suffer a -2 penalty to Concentration checks and -1 penalty to ranged weapon attack rolls.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aero-ii/\">Aero II</a></p>"
+        },
+        "descriptors": [
+          "Wind"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Red Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.OyasPGrGIe5Ju7q1",
+      "flags": {}
+    },
+    {
+      "_id": "p33U8PoAgctvDPpH",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Aero III",
+      "system": {
+        "actions": [
+          {
+            "_id": "9VRFEdvVzXXmZgh5",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "5d6 + @ablMod + min(@cl, 15)",
+                  "types": [
+                    "wind"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d6 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex partial (object — see text)",
+              "type": "ref"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like Aero, except it deals 5d6 points of wind damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +15) and inflicts the Squalled status effect for 1d6 rounds. A successful Reflex save prevents the status effect from taking effect.</p> <p> </p> <p>Squalled: Hurricanic winds circle around the creature, pushing back the creature and making it difficult to hear even themselves as their voice is carried into the squall. Squalled creatures suffer from 10% spell failure for spells with somatic and/or vocal components, automatically fail any Perception checks based on sound, and suffer from a cumulative -1 penalty to attacks made within a round (1st attack is -1, 2nd attack is -2 etc). Earth spells and effects remove this status effect</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aero-iii/\">Aero III</a></p>"
+        },
+        "descriptors": [
+          "Wind"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 3,
+            "Red Mage": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.p33U8PoAgctvDPpH",
+      "flags": {}
+    },
+    {
+      "_id": "XDYkqoaHZa6TdZnI",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Aera",
+      "system": {
+        "actions": [
+          {
+            "_id": "4fygXZVnJ7wjyNVy",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "area": "20-ft.-radius spread",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "(min(@cl, 10))d6",
+                  "types": [
+                    "wind"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "measureTemplate": {
+              "size": "20",
+              "type": "circle"
+            },
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "long"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex half",
+              "type": "ref"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>An aera spell is the area of effect version of the aero spell. A blast of powerful winds explodes dealing 1d6 points of wind damage per caster level (maximum 10d6) to every creature within the area.</p> <p> </p> <p>You direct a blast of wind at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of wind damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +5) and inflicts the Squalled status effect for 1d4 rounds. A successful Reflex save prevents the status effect from taking effect.</p> <p>Squalled: Hurricanic winds circle around the creature, pushing back the creature and making it difficult to hear even themselves as their voice is carried into the squall. Squalled creatures suffer from 10% spell failure for spells with somatic and/or vocal components, automatically fail any Perception checks based on sound, and suffer from a cumulative -1 penalty to attacks made within a round (1st attack is -1, 2nd attack is -2 etc). Earth spells and effects remove this status effect</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aera/\">Aera</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aero/\">Aero</a></p>"
+        },
+        "descriptors": [
+          "Wind"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 3,
+            "Red Mage": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.XDYkqoaHZa6TdZnI",
+      "flags": {}
+    },
+    {
+      "_id": "JtelCfu6kK22fuI7",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Blast",
+      "system": {
+        "actions": [
+          {
+            "_id": "qLoAokO5iqVGncNx",
+            "activation": {
+              "type": "swift",
+              "unchained": {
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex negates",
+              "type": "ref"
+            },
+            "target": {
+              "value": "one creature afflicted with Squalled status effect"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>The target for this spell requires the Squalled status effect to be in effect. Once you cast this spell, the Squalled status effect is removed and the creature knocked back 5 feet by a gust of wind. The target must also make a DC 15 Acrobatics to not fall prone.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blast/\">Blast</a></p>"
+        },
+        "descriptors": [
+          "Wind"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.JtelCfu6kK22fuI7",
+      "flags": {}
+    },
+    {
+      "_id": "FVnu488sAOWDgcs3",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Blast II",
+      "system": {
+        "actions": [
+          {
+            "_id": "BzuqGWB9H7LFqpeE",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "swift",
+              "unchained": {
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex negates",
+              "type": "ref"
+            },
+            "target": {
+              "value": "one creature afflicted with Squalled status effect"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>The target for this spell requires the Squalled status effect to be in effect. Once you cast this spell, the Squalled status effect is removed and the creature knocked back 5 feet by a gust of wind. The target must also make a DC 20 Acrobatics to not fall prone.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blast-ii/\">Blast II</a></p>"
+        },
+        "descriptors": [
+          "Wind"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.FVnu488sAOWDgcs3",
+      "flags": {}
+    },
+    {
+      "_id": "nheZwylFp36oNJ0w",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Blast III",
+      "system": {
+        "actions": [
+          {
+            "_id": "Dh5WgLloOJiMCLNj",
+            "activation": {
+              "type": "swift",
+              "unchained": {
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "target": {
+              "value": "one creature afflicted with Squalled status effect"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/b/blast/\">blast</a>, but the knockback increases to 15 feet and requires a DC 25 Acrobatics check to not fall prone.</p> <p> </p> <p>The target for this spell requires the Squalled status effect to be in effect. Once you cast this spell, the Squalled status effect is removed and the creature knocked back 5 feet by a gust of wind. The target must also make a DC 15 Acrobatics to not fall prone.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blast-iii/\">Blast III</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blast/\">Blast</a></p>"
+        },
+        "descriptors": [
+          "Wind"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.nheZwylFp36oNJ0w",
+      "flags": {}
+    },
+    {
+      "_id": "dNSZmt5cCY4Anlna",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Battering Blast",
+      "system": {
+        "actions": [
+          {
+            "_id": "bPYSdH3w9oG6QnCc",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "(min(5, floor(@cl / 2)))d6",
+                  "types": [
+                    "wind"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex partial (see description)",
+              "type": "ref"
+            },
+            "target": {
+              "value": "one creature or unattended object"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You hurl a fist-sized ball of wind resembling a sphere of spikes to ram a designated creature or object. You must succeed on a ranged touch attack to strike your target. On a successful hit, you deal 1d6 points of wind damage per two caster levels (maximum 5d6). For every 5 caster levels you possess beyond 5th, you gain an additional ball of wind.</p> <p>A creature struck by any of these is subject to a bull rush attempt. The wind has a Strength modifier equal to your Intelligence, Wisdom, or Charisma modifier (whichever is highest). The Attack roll for the wind's bull rush uses your caster level as its base attack bonus, adding the wind's Strength modifier and a +10 bonus for each additional blast directed against the same target. Each sphere of wind makes its own separate bull rush attempt&mdash;if multiple spheres strike one target, you make multiple Attack rolls but only take the highest result to determine success. If the bull rush succeeds, the wind pushes the creature away from you in a straight line, and the creature must make a Reflex save or fall prone.</p> <p>This spell pushes an unattended object struck by it 20 feet away from you, provided it weighs no more than 25 pounds per level (maximum 250 pounds). This spell cannot move creatures or objects beyond your range. Used on a door or other obstacle, the spell attempts a Strength check to destroy it if the sheer damage inflicted by the spell doesn't do the job.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/battering-blast/\">Battering Blast</a></p>"
+        },
+        "descriptors": [
+          "Wind"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 3,
+            "Druid": 3,
+            "Geomancer": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.dNSZmt5cCY4Anlna",
+      "flags": {}
+    },
+    {
+      "_id": "dvZ3FEbxKkWyzgx6",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Float",
+      "system": {
+        "actions": [
+          {
+            "_id": "hlXvrN5cbsZPKczY",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "1 round/level (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "touch"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Will negates",
+              "harmless": true,
+              "type": "will"
+            },
+            "target": {
+              "value": "creature touched"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You call upon the powers of wind to gently lift the target touched to rise a couple of feet into the air and float. For the duration of this spell, the subject ignores the adverse movement effects of difficult terrain, and can even take 5-foot steps in difficult terrain. If the subject falls more than 10 feet, he begins to fall slowly, as the <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-feather\">choco feather</a> spell, to the ground and this spell ends, regardless of duration left.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/float/\">Float</a></p>"
+        },
+        "descriptors": [
+          "Wind"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Astrologian": 2,
+            "Black Mage": 2,
+            "Geomancer": 2,
+            "Red Mage": 2,
+            "White Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.dvZ3FEbxKkWyzgx6",
+      "flags": {
+        "ffd20-pf1": {
+          "multischool": [
+            "encele"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "Tccm1qFrtEskgFAE",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Floatga",
+      "system": {
+        "actions": [
+          {
+            "_id": "WpjzssLtLjF1kGEr",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "1 round/level (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Will negates",
+              "harmless": true,
+              "type": "will"
+            },
+            "target": {
+              "value": "one creature/2 levels (maximum of 5)"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/f/float\">Float</a>, except it affects one creature per two levels (maximum of 5) within 30 feet of each other.</p> <p> </p> <p>You call upon the powers of wind to gently lift the target touched to rise a couple of feet into the air and float. For the duration of this spell, the subject ignores the adverse movement effects of difficult terrain, and can even take 5-foot steps in difficult terrain. If the subject falls more than 10 feet, he begins to fall slowly, as the <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-feather\">choco feather</a> spell, to the ground and this spell ends, regardless of duration left.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/floatga/\">Floatga</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/float\">Float</a></p>"
+        },
+        "descriptors": [
+          "Wind"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Astrologian": 4,
+            "Black Mage": 4,
+            "Druid": 4,
+            "Geomancer": 4,
+            "Red Mage": 4,
+            "White Mage": 4
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 4,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.Tccm1qFrtEskgFAE",
+      "flags": {
+        "ffd20-pf1": {
+          "multischool": [
+            "encele"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "0zWQNrXRdgtxsa8w",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Quick Step",
+      "system": {
+        "actions": [
+          {
+            "_id": "hl7PmKEuoOOAcjh3",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "1 round/level or until discharged"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "personal"
+            },
+            "target": {
+              "value": "you"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell creates a subtle and complicated force effect that is most effective when used by a still or slow-moving spellcaster. While you are subject to this spell, you can take two 5-foot steps each round and still cast spells and use spell-like abilities without provoking attacks of opportunity. This spell automatically discharges as soon as you make an attack, cast a harmful spell against another creature, or move more than 5 feet with a single move action. If the action that discharges the spell also provokes attacks of opportunity, that action still provokes attacks of opportunity as normal.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/q/quick-step/\">Quick Step</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Red Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "sr": false,
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.0zWQNrXRdgtxsa8w",
+      "flags": {}
+    },
+    {
+      "_id": "41OI735xnSLGxb9Q",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Wind Armor",
+      "system": {
+        "actions": [
+          {
+            "_id": "8fOJa1AYa0VQ5U5X",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "1 minute/level (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "touch"
+            },
+            "target": {
+              "value": "creature touched"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>An invisible but tangible field of wind surrounds the subject of a wind armor spell, providing a +2 deflection bonus to AC. Unlike mundane armor, wind armor entails no armor check penalty, spell failure chance, or speed reduction. Since wind armor is made of wind, incorporeal creatures can't bypass it the way they do normal armor.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/wind-armor/\">Wind Armor</a></p>"
+        },
+        "descriptors": [
+          "Wind"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1,
+            "Geomancer": 1,
+            "White Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "sr": false,
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.41OI735xnSLGxb9Q",
+      "flags": {
+        "ffd20-pf1": {
+          "multischool": [
+            "encele"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "OMnXCW9C5fyhLi5J",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Wind Shield",
+      "system": {
+        "actions": [
+          {
+            "_id": "6c5ldfowZ2874w3q",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "1 minute/level (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "personal"
+            },
+            "target": {
+              "value": "self"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>An ever-flowing gust of wind surrounds around you. This field deflects incoming arrows, rays, and other ranged attacks. Each ranged attack directed at you for whom the attacker must make an attack roll has a 20% miss chance (similar to the effects of concealment). Other attacks that simply work at a distance are not affected.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/wind-shield/\">Wind Shield</a></p>"
+        },
+        "descriptors": [
+          "Wind"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1,
+            "Geomancer": 1,
+            "Red Mage": 1,
+            "White Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "sr": false,
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.OMnXCW9C5fyhLi5J",
+      "flags": {
+        "ffd20-pf1": {
+          "multischool": [
+            "encele"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "pQGAqCBvZ0gAQPmk",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Wind Barrier",
+      "system": {
+        "actions": [
+          {
+            "_id": "2SREScVMKtEQZtIN",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "1 hour/level or until discharged"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "touch"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Will negates",
+              "harmless": true,
+              "type": "will"
+            },
+            "target": {
+              "value": "creature touched"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>The warded creature gains resistance to ranged weapons. The subject gains damage reduction 10/- against ranged weapons. This spell doesn't grant you the ability to damage creatures with similar damage reduction. Once the spell has prevented a total of 10 points of damage per caster level (maximum 100 points), it is discharged.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/wind-barrier/\">Wind Barrier</a></p>"
+        },
+        "descriptors": [
+          "Wind"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Geomancer": 2,
+            "Red Mage": 2,
+            "White Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.pQGAqCBvZ0gAQPmk",
+      "flags": {
+        "ffd20-pf1": {
+          "multischool": [
+            "encele"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "RAk7yvnPPehKC90J",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Cloak of Winds",
+      "system": {
+        "actions": [
+          {
+            "_id": "211OJkuqvK3Ame96",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "1 minute/level"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude negates",
+              "harmless": true,
+              "type": "fort"
+            },
+            "target": {
+              "value": "one living creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You shroud a creature in a whirling screen of strong, howling wind. The subject is never checked or blown away by strong winds of windstorm or lesser strength (whether natural or magically created), and ranged attack rolls against the subject take a -4 penalty. Tiny or smaller creatures must succeed at a Fortitude save to successfully touch or attack the subject in melee. Failure knocks the attacker prone and pushes it 5 feet away from the subject per level of the caster. This movement can pass through the squares of other creatures without affecting them and does not provoke attacks of opportunity, but the creature takes 3d6 points of nonlethal damage, plus 1d6 if the creature strikes a solid object that blocks its movement.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/cloak-of-winds/\">Cloak of Winds</a></p>"
+        },
+        "descriptors": [
+          "Wind"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 3,
+            "Geomancer": 3,
+            "Red Mage": 3,
+            "White Mage": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.RAk7yvnPPehKC90J",
+      "flags": {
+        "ffd20-pf1": {
+          "multischool": [
+            "encele"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "MEBkwcROB4UWEgiF",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Silence",
+      "system": {
+        "actions": [
+          {
+            "_id": "SJqK2ppg3UttU0du",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "1 round/level (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>The target of this spell receives the Silence status effect. The victim is unable to cast spells until cured. Casters with the Silent Spell feat can bypass this status effect if used with spells.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/silence/\">Silence</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Astrologian": 2,
+            "Black Mage": 2,
+            "Red Mage": 2,
+            "White Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!6zi9VrXYfZoZm52i.MEBkwcROB4UWEgiF",
+      "flags": {}
+    }
+  ],
+  "name": "Clockwork Mage (Wind)",
+  "prototypeToken": {
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/bestiary/Clockwork-mage.png"
+    }
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 1
+      },
+      "dex": {
+        "value": 21
+      },
+      "str": {
+        "value": 16
+      },
+      "wis": {
+        "value": 14
+      }
+    },
+    "attributes": {
+      "naturalAC": 8,
+      "quadruped": false,
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "formula": "9",
+              "total": 0,
+              "value": 0
+            },
+            "inUse": true,
+            "kind": "arcane",
+            "name": "Primary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "secondary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared"
+          },
+          "tertiary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          }
+        }
+      },
+      "sr": {
+        "formula": "20"
+      }
+    },
+    "details": {
+      "cr": {
+        "base": 9
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "dr": {
+        "custom": "5/adamantine"
+      },
+      "dv": [
+        "lightning"
+      ],
+      "senses": {
+        "custom": "Darkvision 60 ft., low-light vision, see invisibility"
+      }
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!6zi9VrXYfZoZm52i",
+  "flags": {}
+}

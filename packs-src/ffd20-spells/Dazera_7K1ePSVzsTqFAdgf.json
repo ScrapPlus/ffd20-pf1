@@ -1,0 +1,72 @@
+{
+  "_id": "7K1ePSVzsTqFAdgf",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Dazera",
+  "system": {
+    "actions": [
+      {
+        "_id": "3KOgdGf1kZ7tusLV",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one or more humanoid creatures, within 30 ft. of each other"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions as <a href=\"https://www.finalfantasyd20.com/magic/spells/d/daze/\">Daze</a>, except as noted above.</p> <p> </p> <p>This spell clouds the mind of a humanoid creature with 4 or fewer Hit Dice so that it takes no actions. Humanoids of 5 or more HD are not affected. A dazed subject is not stunned, so attackers get no special advantage against it. After a creature has been dazed by this spell, it is immune to the effects of this spell for 1 minute.</p> <p>Dazed Condition: The creature is unable to act normally. A dazed creature can take no actions, but has no penalty to AC.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dazera/\">Dazera</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/daze/\">Daze</a></p>"
+    },
+    "descriptors": [
+      "mindAffecting"
+    ],
+    "learnedAt": {
+      "class": {
+        "Astrologian": 4,
+        "Black Mage": 4,
+        "Time Mage": 4,
+        "White Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "charm"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!7K1ePSVzsTqFAdgf",
+  "flags": {}
+}

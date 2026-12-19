@@ -1,0 +1,52 @@
+{
+  "_id": "z3wlpasYIuZYECIz",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Azure Talent: Concentrate",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "Pg2iMIWmhTDNPXlB",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>The blue mage can reroll any concentration check she has just made with a +4 bonus. She must use this ability after the roll is made, but before the roll's outcome is determined. The blue mage must take the second roll, even if it is worse. The blue mage can use this ability once per day.</p> <p>Link to Azure Talents on FFd20</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Azure Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!z3wlpasYIuZYECIz",
+  "flags": {}
+}

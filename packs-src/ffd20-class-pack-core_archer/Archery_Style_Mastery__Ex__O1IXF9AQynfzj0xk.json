@@ -1,0 +1,47 @@
+{
+  "_id": "O1IXF9AQynfzj0xk",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "OnjSNS9JSXu5ghly",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-JobIcons/03_DPS/Class/Archer.png",
+  "name": "Archery Style Mastery (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Archer"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "SfI8O6Cf",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "instructions": "<p>Make sure to take one of the linked feats.</p>",
+      "value": "<h3 id=\"archery-style-mastery\">Archery Style Mastery (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 10th level, an archer’s aptitude in his archery improves again. He gains one of the following feats as a bonus feat or a feat from the previous two abilities: <a href=\"https://www.d20pfsrd.com/feats/combat-feats/master-sniper-combat/\">Master Sniper</a>, <a href=\"http://www.d20pfsrd.com/feats/combat-feats/pinpoint-targeting-combat-final\">Pinpoint Targeting</a> and <a href=\"http://www.d20pfsrd.com/feats/combat-feats/shot-on-the-run-combat-final\">Shot on the Run</a>, even if he does not have the normal prerequisites for that feat. As before, the benefits of this ability apply only when he wears light or no armor. He loses all benefits of this ability when wearing medium or heavy armor.</p><p>@UUID[Compendium.pf-content.pf-feats.Item.QEacJaPIlEau0E7Q]{Master Sniper}</p><p>@UUID[Compendium.pf1.feats.Item.ztV5oURW9cFsLdXT]{Pinpoint Targeting}</p><p>@UUID[Compendium.pf1.feats.Item.ymtj17MI4MdwB0v2]{Shot on the Run}</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-09",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/archer/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!O1IXF9AQynfzj0xk",
+  "flags": {}
+}

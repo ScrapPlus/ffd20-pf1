@@ -1,0 +1,58 @@
+{
+  "_id": "hV2utVnmvHUl9my5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Form Highway",
+  "system": {
+    "actions": [
+      {
+        "_id": "st085RXdMbSvESam",
+        "activation": {
+          "type": "special"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "effect": "10ft by 10ft section of road",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell forms concrete into a usable highway on any terrain excerpt in mid-air or in water, though the process is long it is considerably quicker than manually labouring the highway and waiting for it to settle. A highway can only be made up of concrete.</p> <p>A highway cannot be formed inside of a creature or object unless it is being dug into the earth to form foundations. Once formed the highway becomes a mundane structure and cannot be dispelled.</p> <ul> <li>Forming: To form a highway, you must spend 2-minutes casting per section of highway 10ft wide, 10ft long, and 1ft thick. You must be carrying, or have nearby, materials worth 50 gil of concrete to form a section of highway. If the materials are not processed for highway building, for example, are not combined and melted to form malleable concrete, the casting requires an additional 3 minutes per section. Concrete is made up of cement, aggregate (particles of stone) and sharp sand. Mixed with water to form the malleable cement.</li> </ul> <p>A highway becomes dry 20-minutes after it has been laid, rather than the normal 2 hours for manual placing. It reaches full hardness after 48 hours, rather than several days.</p> <p>If a highway is being formed onto a terrain that is ill-suited, like sand in deserts, swamps in marshes, you must spend an additional casting per segment to create suitable columns and foundations beneath the surface. These foundations need not be made of concrete, instead only rock or brick is required, costing 10gil and 15gil respectively, the casting time for the foundations also only takes 1 minute to cast.</p> <ul> <li>Effects: A highway created by this spell reduces the movement penalty of terrain by 2 tiers (to a max of normal movement), refer to the <a href=\"https://www.d20pfsrd.com/gamemastering/other-rules/kingdom-building/settlements/terrain-improvements/#TerrainTable\">Terrain and Terrain Improvements table</a> for more details. These roads are wide enough to allow for a single carriage to travel along with it, a double casting to make the road 20ft wide will allow carriages to move both directions.</li> </ul> <p>Due to the effectiveness of roads, removing most debris or obstacles and creating a smooth surface, any creature moving with the aid of a formed road gains a +4 circumstance bonus to the <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Constitution-Con-\">Constitution</a> check made for forced marches. Any creature than runs or changes on this surface gains an additional 10ft to their speed (multiplied as usual), vehicles increase their base speed by 10ft while driving on a highway and gain a +2 circumstance bonus on drive checks made to <a href=\"https://www.finalfantasyd20.com/equipment/vehicles/vehicle-rules/\">stop short</a>.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/form-highway/\">Form Highway</a></p>"
+    },
+    "descriptors": [
+      "earth"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 5,
+        "Druid": 5,
+        "Geomancer": 5,
+        "White Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!hV2utVnmvHUl9my5",
+  "flags": {}
+}

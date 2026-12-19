@@ -1,0 +1,65 @@
+{
+  "_id": "4vpL8dKCnoB9tZIX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Fateful Touch (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "nAIM8Xj0Yxr0dIeV",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "10"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "touch"
+        },
+        "target": {
+          "value": "One creature"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 2nd level, the astrologian can touch a creature as a standard action, granting them the ability to automatically roll a Natural 20 on one saving throw, skill check, or ability check. The automatic success must be used within one minute of being touched. The astrologian may use this ability a number of times per day equal to 3 + her Wisdom modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support",
+      "Rolls"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!4vpL8dKCnoB9tZIX",
+  "flags": {}
+}

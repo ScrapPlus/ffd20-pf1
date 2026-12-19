@@ -1,0 +1,32 @@
+{
+  "_id": "QHtMnpw68oksYAnC",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/dark_arts.png",
+  "name": "Abyssal Arts",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 2nd level, while under the effect of Darkside, the dark knight draws on the power of the abyss to utilize a new form of power. The dark knight gains an abyssal art ability at 2nd level and every two dark knight levels thereafter. The dark knight can use abyssal art abilities a number of times per day equal to half his dark knight level plus his Charisma modifier.</p><hr><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_dark-knight.CtVTyEnqCHY3xxVL]{Abyssal Arts - Abyssal Drain}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_dark-knight.Fq64s9pUgsaCwFrc]{Abyssal Arts - Blood Price}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_dark-knight.aZtGWIlFoA54wzxm]{Abyssal Arts - Bloodspiller}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_dark-knight.RKFPMTfYn47kaecU]{Abyssal Arts - Carve and Spit}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_dark-knight.CGZXmFlvZcTKUiYE]{Abyssal Arts - Dark Mind}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_dark-knight.YWLQVVbBLLGve2Bc]{Abyssal Arts - Dark Passenger}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_dark-knight.QJPX8LzGugx4r62y]{Abyssal Arts - Dark Pressure}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_dark-knight.plO7FyBm8l7STBVu]{Abyssal Arts - Darkness Unleash}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_dark-knight.l9ovlWilaH0tFWT2]{Abyssal Arts - Delirium}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_dark-knight.A3EocyJHrMFLC8fk]{Abyssal Arts - Hellish Grit}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_dark-knight.aMMJU8nrnr7uRFmw]{Abyssal Arts - Plunge}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_dark-knight.l62DHcJhbO3YahB8]{Abyssal Arts - Quietus}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_dark-knight.FEvV5FkMuQRSur70]{Abyssal Arts - Salted Earth}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_dark-knight.ANbRFxKQspqFl1yk]{Abyssal Arts - Sole Survivor}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_dark-knight.fkPlGM9Wk9lIkhYx]{Abyssal Arts - Spiteful Rebuke}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_dark-knight.wN6Qvxj97MhLNVxX]{Abyssal Arts - Syphon Strike}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_dark-knight.ECMcPRqTG9MJH6eD]{Abyssal Arts - The Blackest Night}</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/abyssal-arts/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p><p>Link all Abyssal Arts under Links&gt;Charges</p>"
+    },
+    "sources": [],
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "floor(@classes.darkKnight.level /2) + @abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!QHtMnpw68oksYAnC",
+  "flags": {}
+}

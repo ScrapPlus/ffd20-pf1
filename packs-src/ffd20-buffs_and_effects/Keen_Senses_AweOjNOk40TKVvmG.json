@@ -1,0 +1,37 @@
+{
+  "_id": "AweOjNOk40TKVvmG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/actions/upgrade.svg",
+  "name": "Keen Senses",
+  "system": {
+    "changes": [
+      {
+        "_id": "Srih3nCS",
+        "formula": "2",
+        "target": "skill.per",
+        "type": "competence"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skill.per",
+        "text": "Subjects that have low-light vision double the distance they can see under the effects of this spell."
+      }
+    ],
+    "description": {
+      "value": "<p>The subject gains a +2 competence bonus on Perception checks and gains low-light vision. Subjects that have low-light vision double the distance they can see under the effects of this spell.</p><hr><p>@UUID[Compendium.ffd20-pf1.ffd20-spells.GObnLfqHXg9QiLdh]{Keen Senses}</p>"
+    },
+    "duration": {
+      "units": "minute"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!AweOjNOk40TKVvmG",
+  "flags": {}
+}

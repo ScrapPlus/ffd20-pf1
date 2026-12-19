@@ -1,0 +1,57 @@
+{
+  "_id": "TVbZZGL7VrHeBsaR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Gunnery Talent: Big Iron on the Hip (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "D0bwSGPaeTKCoXSJ",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "init",
+        "text": "The gunner may draw a 1-handed firearm and make a single attack as part of rolling initiative. This attack cannot critically hit nor can precision damage be applied to it. Multiple characters with this talent make this \"free\" attack in initiative order."
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gunner/gunnery-talents/\">Link to Ability on FFd20</a> This version updated on 02/11/2024</p><hr><p>Big Iron On The Hip (Ex)</p><p>Gunner 6, Quick Draw feat or Fast Draw gunnery talent</p><p>The gunner may draw a 1-handed firearm and make a single attack as part of rolling initiative. This attack cannot critically hit nor can precision damage be applied to it. Multiple characters with this talent make this \"free\" attack in initiative order.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Gunnery Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!TVbZZGL7VrHeBsaR",
+  "flags": {}
+}

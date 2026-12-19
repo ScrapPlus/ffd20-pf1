@@ -1,0 +1,48 @@
+{
+  "_id": "T3XBkSpU79qiar7X",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/gems/materia-green.PNG",
+  "name": "Death Materia",
+  "system": {
+    "aura": {
+      "school": "drk"
+    },
+    "cl": 18,
+    "description": {
+      "value": "<p>Type spell; Rarity legendary<br />Price (Materia Level) 25,000 gil (L1); 40,000 gil (L2); 60,000 gil (L3)<br />Attachable Slot weapon or armor<br />Aura strong dark; Caster Level 18th<br />Activation &mdash;</p> <p>This materia provides the user the ability to deal shadow damage with a weapon or start becoming strong versus death spells and effects. Once attuned with the Use Magic Device skill, the user can cast greater Dark spells.</p> <h5>ARMOR BONUSES</h5> <ul> <li>Level 1: You auto-stabilize at -1 HP and lower.</li> <li>Level 2: Your death threshold (negative HP equal to your Constitution score) increases to Constitution score + character level.</li> <li>Level 3: Immunity to Death/Countdown and related spells and effects.</li> </ul> <h5>WEAPON BONUSES</h5> <ul> <li>Level 1: This adds an extra 1d6 points of shadow damage to the weapon's damage.</li> <li>Level 2: This adds an extra 2d6 points of shadow damage to the weapon's damage.</li> <li>Level 3: This adds an extra 3d6 points of shadow damage to the weapon's damage. On a successful critical hit, the target must succeed a DC 20 Fortitude save or die.</li> </ul> <h5>SPELLS</h5> <ul> <li>Level 1: <a href=\"https://www.finalfantasyd20.com/magic/spells/c/countdown/\">Countdown</a></li> <li>Level 2: <a href=\"https://www.finalfantasyd20.com/magic/spells/d/doom/\">Doom</a></li> <li>Level 3: <a href=\"https://www.finalfantasyd20.com/magic/spells/d/death/\">Death</a></li> </ul>"
+    },
+    "equipmentSubtype": "ability",
+    "hp": {
+      "base": 10
+    },
+    "price": 12500,
+    "proficient": true,
+    "slot": "weaponarmor",
+    "sources": [
+      {
+        "date": "2025-03-13",
+        "pages": "https://www.finalfantasyd20.com/magical-items/materia/independent-materia/ability-boost-materia/",
+        "title": "FFd20 Website"
+      }
+    ],
+    "subType": "materia",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!T3XBkSpU79qiar7X",
+  "flags": {
+    "ffd20-pf1": {
+      "materia": true,
+      "materiaType": "ability",
+      "materiaSlot": "weaponarmor"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "_id": "TNAlLmiJbmGvLlEX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Temporal Stasis",
+  "system": {
+    "actions": [
+      {
+        "_id": "ul3cja7XGqtUcgEu",
+        "ability": {
+          "attack": "str"
+        },
+        "actionType": "msak",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "perm"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You must succeed on a melee touch attack. You place the subject into a state of suspended animation. For the creature, time ceases to flow, and its condition becomes fixed. The creature does not grow older. Its body functions virtually cease, and no force or effect can harm it. This state persists until the magic is removed (such as by a successful dispel spell or a freedom of movement spell).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/temporal-stasis/\">Temporal Stasis</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!TNAlLmiJbmGvLlEX",
+  "flags": {}
+}

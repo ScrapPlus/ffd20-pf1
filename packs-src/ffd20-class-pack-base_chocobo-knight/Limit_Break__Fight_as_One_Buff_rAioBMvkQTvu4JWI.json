@@ -1,0 +1,40 @@
+{
+  "_id": "rAioBMvkQTvu4JWI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Fight as One Buff",
+  "system": {
+    "changes": [
+      {
+        "_id": "fEHavVf3",
+        "formula": "(floor(((@item.level) +3)/4)*2)",
+        "target": "attack",
+        "type": "morale"
+      },
+      {
+        "_id": "S7UXsLWA",
+        "formula": "(floor(((@item.level) +3)/4)*2)",
+        "target": "allSavingThrows",
+        "type": "morale"
+      },
+      {
+        "_id": "71rSmHOt",
+        "formula": "(floor(((@item.level) +3)/4)*2)",
+        "target": "skills",
+        "type": "morale"
+      }
+    ],
+    "description": {
+      "value": "<p>This Limit Break allows the chocobo knight and his mount to fight as if they were one mind and one body. They both receive a +2 morale bonus on Attack rolls, Saving Throws, and Skill checks + an additional +2 bonus per four chocobo knight levels after 1st. The mount can full-attack after a charge. This lasts for a duration of 1 round + 1 round per four chocobo knight levels after 1st.</p><hr><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_chocobo-knight.wI5hrlJkIbWZ8ek6]{Limit Break: Fight as One}</p><hr><p>Set Level of this buff to the level of the Chocobo Knight who used it.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!rAioBMvkQTvu4JWI",
+  "flags": {}
+}

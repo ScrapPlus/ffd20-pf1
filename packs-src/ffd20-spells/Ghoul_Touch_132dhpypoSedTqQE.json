@@ -1,0 +1,67 @@
+{
+  "_id": "132dhpypoSedTqQE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Ghoul Touch",
+  "system": {
+    "actions": [
+      {
+        "_id": "1SLL2khKM3ov6pVB",
+        "actionType": "msak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1d6+2]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "living humanoid touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Imbuing you with dark energy, this spell allows you to paralyze a single living humanoid for the duration of the spell with a successful melee touch attack. A paralyzed subject exudes a carrion stench that causes all living creatures (except you) in a 10-foot-radius spread to become sickened (Fortitude negates). A poisona spell removes the effect from a sickened creature, and creatures immune to poison are unaffected by the stench.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/ghoul-touch/\">Ghoul Touch</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 2
+      }
+    },
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!132dhpypoSedTqQE",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

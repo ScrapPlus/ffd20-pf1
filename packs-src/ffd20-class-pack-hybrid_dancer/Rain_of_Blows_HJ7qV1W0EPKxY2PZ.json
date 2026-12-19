@@ -1,0 +1,33 @@
+{
+  "_id": "HJ7qV1W0EPKxY2PZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Rain of Blows",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>Attack roll Bonus:[[floor(@classes.dancer.level/3-1)]]</p> <p>Dodge AC Bonus:[[floor(@classes.dancer.level/3-1)]]</p> <p>Reflex Bonus: [[floor(@classes.dancer.level/3-1)]]</p> <p>At 6th level, while performing a battle dance, a dancer can speed up her attacks. When making a full attack action, she may make one extra attack with unarmed strikes, weapons with the \"monk\" special feature or a bladed scarf, as though under the effects of a <a href=\"https://www.finalfantasyd20.com/magic/spells/h/haste/\">haste</a> spell. She also gains a +1 bonus on attack rolls and a +1 dodge bonus to AC and on Reflex saves. At 9th level, and every three dancer levels thereafter, these bonuses increase by +1, to a maximum of +5 at 18th level. These bonuses do not stack with the haste spell.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Haste"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!HJ7qV1W0EPKxY2PZ",
+  "flags": {}
+}

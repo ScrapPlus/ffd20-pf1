@@ -1,0 +1,58 @@
+{
+  "_id": "0yhLDiF5rKpIg4CA",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Deed: Steady Aim",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "6CBCDES1CETCvHGN",
+        "activation": {
+          "type": "move"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p> At 1st level, as long as a gunner has at least 1 grit point, he can take a move-<wbr />equivalent action to increase the accuracy of his firearm. When he does, he increases the range increment of the weapon by 10 feet. This stacks with other abilities that increase his range increment.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Deed"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!0yhLDiF5rKpIg4CA",
+  "flags": {}
+}

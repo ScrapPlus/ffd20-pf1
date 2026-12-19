@@ -1,0 +1,36 @@
+{
+  "_id": "EAJXXKOVHvpPaZ3s",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Precision Aiming",
+  "system": {
+    "abilityType": "ex",
+    "changes": [
+      {
+        "_id": "x0gej971",
+        "formula": "floor((@classes.gunner.level + 1)/3)",
+        "target": "skill.per",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>At 2nd level, a gunner gains a +1 bonus on Perception checks. This bonus increases by +1 for every three gunner levels beyond 2nd.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Passive"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!EAJXXKOVHvpPaZ3s",
+  "flags": {}
+}

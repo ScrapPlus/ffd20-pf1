@@ -1,0 +1,47 @@
+{
+  "_id": "rDnxguyO3YOgJQMd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Chain Reaction (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "pKXMqHB8SRLIKV2y",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Chemist"
+      ]
+    },
+    "description": {
+      "value": "<h3>Chain Reaction (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 10th level, whenever the chemist would administer or hit a creature with an alchemical item that successfully applies or removes an effect or status effect, he can set off a chemical chain reaction to affect an additional nearby creature. Any healing or damage that is part of an alchemical item's effect does not spread. The chemist may affect one additional creature at 10th level, gaining an additional creature to affect thereafter every fourth level after 10th, no two of which can be more than 20 feet apart. A chain reaction cannot occur off of another chain reaction.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#chain-reaction\">Link to Ability on FFd20 </a>This version updated on 02/15/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!rDnxguyO3YOgJQMd",
+  "flags": {}
+}

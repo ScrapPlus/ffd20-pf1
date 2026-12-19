@@ -1,0 +1,32 @@
+{
+  "_id": "qRV0eRjzven7KU9d",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Tireless Dragon Form",
+  "system": {
+    "associations": {
+      "classes": [
+        "Dragoner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 17th level and higher, a dragoner no longer becomes fatigued at the end of his dragon form.</p> <p>This ability replaces tireless rage.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Ability Improvement"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!qRV0eRjzven7KU9d",
+  "flags": {}
+}

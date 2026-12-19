@@ -1,0 +1,33 @@
+{
+  "_id": "FGv7lXbgT23zaM1y",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Talent, Adv: Combat Maneuver Defender (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "contextNotes": [
+      {
+        "target": "cmd",
+        "text": "+[[floor(((@classes.warrior.level) +3)/4)]] vs all combat maneuvers attempted against him"
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/warrior-talents/\">Warrior Talents on FFd20</a> This version updated on 09/23/2023</p><hr><h2>Combat Maneuver Defender (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h2><h3>—</h3><p>A warrior's chosen weapon bonus applies to his CMD against all combat maneuvers attempted against him, instead of just against disarm, steal, and sunder combat maneuvers.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Warrior Talent, Adv"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!FGv7lXbgT23zaM1y",
+  "flags": {}
+}

@@ -1,0 +1,63 @@
+{
+  "_id": "gYskgT6SZo5pvpt0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Restoraga",
+  "system": {
+    "actions": [
+      {
+        "_id": "71xo8CM2YbBzvisQ",
+        "actionType": "heal",
+        "activation": {
+          "cost": 3,
+          "type": "round"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/r/restore/\">Restore</a>, except that it dispels all permanent and temporary negative levels afflicting the healed creature. Restoraga also dispels all magical effects penalizing the creature's abilities, cures all temporary ability damage, and restores all points permanently drained from all ability scores. It also eliminates fatigue and exhaustion, and removes all forms of insanity, confusion, and similar mental effects.</p> <p> </p> <p>This spell dispels any magical effects reducing one of the subject's ability scores or cures 1d4 points of temporary ability damage to one of the subject's ability scores. It also eliminates any fatigue suffered by the character, and improves an exhausted condition to fatigued. It does not restore permanent ability drain. In addition, it restores stamina points equal to 5 + the target's Constitution modifier.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/restoraga/\">Restoraga</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/restore/\">Restore</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 7,
+        "White Mage": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!gYskgT6SZo5pvpt0",
+  "flags": {}
+}

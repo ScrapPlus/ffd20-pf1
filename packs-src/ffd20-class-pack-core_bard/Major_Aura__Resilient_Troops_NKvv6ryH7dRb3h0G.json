@@ -1,0 +1,33 @@
+{
+  "_id": "NKvv6ryH7dRb3h0G",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Major Aura: Resilient Troops",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>A major aura lets allies add +1 morale bonus to certain rolls. This bonus improves by +1 at 8th, 12th, 16th, and 20th level.</p> <p> </p> <p><em>Resilient Troops:</em> Bonus on all saves.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Major Aura"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!NKvv6ryH7dRb3h0G",
+  "flags": {}
+}

@@ -1,0 +1,71 @@
+{
+  "_id": "SfFjyJqU6QGiShQd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NUfIn4LDYA5Nya0d",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Withering",
+  "system": {
+    "actions": [
+      {
+        "_id": "P39aWSzS3Y2nudxO",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "spherical blast with a radius of 10 ft. / level",
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d4",
+              "types": [
+                "years"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "(@cl * 10)",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This horrendous spell ages every living thing in the area. All living things in the area of this effect are aged 5d4 years in the blink of an eye.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/withering/\">Withering</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!SfFjyJqU6QGiShQd",
+  "flags": {}
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "rRocPbAv2IWW5FiP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gambit: Critically Luck",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "VGUOfbD91oRHUEkH",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "Gambit"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending a luck point, as a swift action, the gambler gains the benefit of the Critical Focus or Improved Critical feat with the weapon he is currently wielding even if he does not meet its prerequisites for 1 minute. By spending 2 luck points, he can also choose any single Critical Feat and gain the benefits of that feat, though he must still meet the prerequisites of that feat. However, for the purposes of these prerequisites his base attack bonus is consider being equal to his gambler level. If he spends 3 luck points, he can choose a second Critical feat and use the first feat chosen as part of the prerequisites for the second feat.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/gambler-gambits/\">All Gambits</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Gambit",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!rRocPbAv2IWW5FiP",
+  "flags": {}
+}

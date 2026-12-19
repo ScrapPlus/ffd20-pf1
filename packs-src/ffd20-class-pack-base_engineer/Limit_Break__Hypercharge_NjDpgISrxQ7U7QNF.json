@@ -1,0 +1,62 @@
+{
+  "_id": "NjDpgISrxQ7U7QNF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Hypercharge",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "J95BSLssIUAYaJA2",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1+floor(([[@classes.engineer.level]]-1) / 4)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "limitBreakHypercharge"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Engineer",
+        "Gadgeteer"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the gadgeteer to hypercharge her gadgets. For a duration of 1 round + 1 round per four engineer levels after 1st, her gadgets' abilities are doubled. Bonuses are double, damage is doubled, etc. This limit break requires only a swift action.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@attributes.limitbreak.value",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!NjDpgISrxQ7U7QNF",
+  "flags": {}
+}

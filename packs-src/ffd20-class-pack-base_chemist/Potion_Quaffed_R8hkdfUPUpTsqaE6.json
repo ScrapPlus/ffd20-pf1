@@ -1,0 +1,32 @@
+{
+  "_id": "R8hkdfUPUpTsqaE6",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/ice-aura.svg",
+  "name": "Potion Quaffed",
+  "system": {
+    "changes": [
+      {
+        "_id": "TAqTIvyo",
+        "formula": "@classes.chemist.level > 12 ? 4 : 2",
+        "target": "allSavingThrows",
+        "type": "circumstance"
+      }
+    ],
+    "description": {
+      "value": "<p>At 7th level, the chemist can ingest alchemical items quickly. He can ingest an alchemical item as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a> instead of a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>. In addition, when the chemist ingests an alchemical item, he gains a +2 circumstance bonus to all saving throws for a number of rounds equal to his Intelligence modifier.</p><p>At 13th level, the chemist's ability to ingest alchemical items becomes legendary. He can ingest an alchemical item as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a> instead of a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a>. The chemist also doesn't provoke an attack of opportunity from ingesting an alchemical item. In addition, when ingesting an alchemical item, the bonus to saving throws increases to +4.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "@abilities.int.mod"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!R8hkdfUPUpTsqaE6",
+  "flags": {}
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "7c7F28Dm1zYTQPEO",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "aRkG5IzZh9Id8RHf",
+  "img": "icons/svg/card-hand.svg",
+  "name": "Archery Talents: Camouflage (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "RizFb8YqxzOnn6PM",
+        "activation": {
+          "type": "minute",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Archer"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Make a buff that can be turned on or off as needed</p>",
+      "value": "<h3 id=\"archery-talents\">Archery Talents (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>As an archer gains experience, he learns a number of talents that aid him against his foes. Starting at 2nd level, an archer gains one archery talent. He gains an additional archery talent for every 2 levels of archer attained after 2nd level. Unless otherwise stated, an archer cannot select an individual talent more than once. Talents marked with an asterisk(*) cannot be combined with other asterisked talents, and each of these talents can only be used once per round each.</p><ul><li>A complete list of archery talents can be found here: <a href=\"http://finalfantasyd20.com/classes/core-classes/archer/archery-talents/\">Archery Talents</a></li></ul><h3>Camouflage (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>—</p><p>An archer with this talent can craft simple but effective camouflage from the surrounding foliage. The archer needs 1 minute to prepare the camouflage, but once he does, it is effective for the rest of the day or until the archer fails a saving throw against an area-effect spell that deals earth, fire, ice, lightning, water, or wind damage, whichever comes first. The archer gains a +4 bonus on Stealth checks while within terrain that matches the foliage used to make the camouflage. This ability cannot be used in areas without natural foliage.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-09",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/archer/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!7c7F28Dm1zYTQPEO",
+  "flags": {}
+}

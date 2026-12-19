@@ -1,0 +1,34 @@
+{
+  "_id": "1FkltV0ddexAOS5A",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/ice-aura.svg",
+  "name": "Assured Crits (Ex) Buff",
+  "system": {
+    "changes": [
+      {
+        "_id": "ECG6fNrc",
+        "formula": "4",
+        "target": "critConfirm",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "attack",
+        "text": "Crit confirm only applies to a creature targets with sea wolf's bane"
+      }
+    ],
+    "description": {
+      "value": "<h3>Assured Crits (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Whenever the sea wolf targets a creature with sea wolf's bane, he and all allies within range gain the bonus to critical hit confirmations versus that creature.</p><p>This ability modifies assured crits.</p><h3>Assured Crits (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 16th level, a warrior gains a +4 bonus to confirm critical hits using weapons from his chosen weapon group.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/#assured-crits\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/archetypes/sea-wolf/#improved-deck-fighting\">Link to Change on FFd20</a></p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!1FkltV0ddexAOS5A",
+  "flags": {}
+}

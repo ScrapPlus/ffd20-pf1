@@ -1,0 +1,69 @@
+{
+  "_id": "0zejdxZq5aG7ysNE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "icons/svg/acid.svg",
+  "name": "Choco Meteor",
+  "system": {
+    "actions": [
+      {
+        "_id": "IF4DtnPECUI30gzC",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "one 20-ft.-radius sphere",
+        "damage": {
+          "parts": [
+            {
+              "formula": "10d6",
+              "types": [
+                "fire",
+                "earth"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/acid.svg",
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        },
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates a Gold Chocobo to summon a molten meteor from the sky to rain upon your enemies. Those within the area of effect take 10d6 points of damage (half fire, half earth), a Reflex save for half damage.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "descriptors": [
+      "fire"
+    ],
+    "learnedAt": null,
+    "level": 5,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!0zejdxZq5aG7ysNE",
+  "flags": {}
+}

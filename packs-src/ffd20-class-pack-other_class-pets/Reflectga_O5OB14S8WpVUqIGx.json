@@ -1,0 +1,65 @@
+{
+  "_id": "O5OB14S8WpVUqIGx",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Reflectga",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "sdgGBSOt0zDwTc9a",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "25+(5*(floor(@cl/2))"
+        },
+        "tag": "reflectga"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Avatar"
+      ]
+    },
+    "description": {
+      "value": "<p>At 18th level, Carbuncle is able to cast <a href=\"https://www.finalfantasyd20.com/magic/spells/r/reflectga\"><em>Reflectga</em></a> like the spell. This is a spell-like ability and consumes 9 MP from the summoner.</p> <p> </p> <p>Reflectga:<br />This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/r/reflect/\">Reflect</a>, except it affects one creature per two levels (maximum of 5), within 30 feet of each other.<br /><br />Reflect:</p> <p>Spells and spell-like effects targeted on you are turned back upon the original caster. The spell turns only spells that have you as a target. Effect and area spells are not affected. <em>Reflect</em> also fails to stop touch range spells. From seven to ten (1d4+6) spell levels are affected by the turning. The exact number is rolled secretly.</p> <p>When you are targeted by a spell of higher level than the amount of reflect you have left, that spell is partially turned. Subtract the amount of reflect left from the spell level of the incoming spell, then divide the result by the spell level of the incoming spell to see what fraction of the effect gets through. For damaging spells, you and the caster each take a fraction of the damage. For non-damaging spells, each of you has a proportional chance to be the one who is affected. If you and a spellcasting attacker are both warded by <em>reflect</em> effects in operation, a resonating field is created. Roll randomly to determine the result.</p> <p>Table: Reflect Resonance</p> <p> </p> <table> <thead> <tr> <th>d%</th> <th>Effect</th> </tr> </thead> <tbody> <tr> <td>01-70</td> <td>Spell drains away without effect.</td> </tr> <tr> <td>71-80</td> <td>Spell affects both of you equally at full effect.</td> </tr> <tr> <td>81-97</td> <td>Both turning effects are rendered nonfunctional for 1d4 minutes.</td> </tr> <tr> <td>98-100</td> <td>Both of you go through a rift into another plane.</td> </tr> </tbody> </table>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Spell",
+      "Avatar"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!O5OB14S8WpVUqIGx",
+  "flags": {}
+}

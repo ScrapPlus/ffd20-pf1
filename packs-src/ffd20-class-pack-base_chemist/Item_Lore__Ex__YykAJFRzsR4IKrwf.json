@@ -1,0 +1,29 @@
+{
+  "_id": "YykAJFRzsR4IKrwf",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Item Lore (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Chemist"
+      ]
+    },
+    "description": {
+      "value": "<h3>Item Lore (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Starting at 8th level, the chemist's knowledge of alchemy allows him to increase the potency of alchemical items of tier 1 quality. Any alchemical items created by the chemist that Inflicts damage or inflicts a negative status effect treat the effect as though it was a spell cast by the chemist himself, using his chemist level in place of a caster level and his Intelligence modifier as the casting modifier; for example, a 10th level chemist with an Intelligence score of 18 making an Earth Drum (which replicates the <em>stone II</em> spell) would make the item deal 3d6 + 4 (Int mod) + 10 (caster level) earth damage. At 12th level and every four chemist levels thereafter, the chemist applies this to the next tier of alchemical items.</p><p>Max tier: [[floor((@classes.chemist.level-4)/4)]] tier</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#improved-quaff-potion\">Link to Ability on FFd20 </a>This version updated on 02/15/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!YykAJFRzsR4IKrwf",
+  "flags": {}
+}

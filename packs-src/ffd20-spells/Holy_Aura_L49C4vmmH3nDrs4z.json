@@ -1,0 +1,70 @@
+{
+  "_id": "L49C4vmmH3nDrs4z",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Holy Aura",
+  "system": {
+    "actions": [
+      {
+        "_id": "buWNvLKIjlg9BkTi",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "See description",
+          "type": "fort"
+        },
+        "target": {
+          "value": "[[1*@cl]] creatures in a 20-ft.-radius burst centered on you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A brilliant holy radiance surrounds the subjects, protecting them from attacks, granting them resistance to spells cast by evil creatures, and causing evil creatures to become blinded when they strike the subjects. This spell has four effects.</p> <ul> <li>First, each warded creature gains a +4 deflection bonus to AC and a +4 resistance bonus on saves.</li> <li>Second, each warded creature gains spell resistance 25 against spells cast by evil creatures.</li> <li>Third, the spell protects the recipient from possession and mental influence. The subject immediately receives another saving throw (if one was allowed to begin with) against any spells or effects that possess or exercise mental control over the creature. This saving throw is made with a +2 morale bonus, using the same DC as the original effect. If successful, such effects are suppressed for the duration of this spell. The effects resume when the duration of this spell expires. While under the effects of this spell, the target is immune to any new attempts to possess or exercise mental control over the target.</li> <li>Finally, if an evil creature succeeds on a melee attack against a creature warded by a holy aura, the offending attacker is blinded (Fortitude save negates).</li> </ul> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/holy-aura/\">Holy Aura</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!L49C4vmmH3nDrs4z",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "lit"
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "_id": "AaJVbTb8Vd8YUIxt",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Fey Light",
+  "system": {
+    "actions": [
+      {
+        "_id": "tIOGyB13utj6Yy0E",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "area": "all allies within a 30-ft.-radius burst",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Faerie, a tiny feather-winged creature who releases feathers onto the battlefield, healing allies. A soft white glow envelopes the area, all allies within a 30-ft.-radius burst for 1d6 points of damage per caster level (maximum 10d6).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/fey-light/\">Fey Light</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!AaJVbTb8Vd8YUIxt",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "heal"
+      ]
+    }
+  }
+}

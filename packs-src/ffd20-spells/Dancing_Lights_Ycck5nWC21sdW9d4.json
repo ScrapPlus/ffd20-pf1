@@ -1,0 +1,69 @@
+{
+  "_id": "Ycck5nWC21sdW9d4",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Dancing Lights",
+  "system": {
+    "actions": [
+      {
+        "_id": "NeRnUDjZjIkKo2dG",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "dismiss": true,
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "target": {
+          "value": "up to four lights, all within a 10-ft.-radius area"
+        },
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Depending on the version selected, you create up to four lights that resemble lanterns or torches (and cast that amount of light), or up to four glowing spheres of light (which look like will-o'-wisps), or one faintly glowing, vaguely humanoid shape. The <em>dancing lights</em> must stay within a 10-foot-radius area in relation to each other but otherwise move as you desire (no concentration required): forward or back, up or down, straight or turning corners, or the like. The lights can move up to 100 feet per round. A light winks out if the distance between you and it exceeds the spell's range. You can only have one <em>dancing lights</em> spell active at any one time. If you cast this spell while another casting is still in effect, the previous casting is dispelled</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 0,
+        "Blue Mage": 0,
+        "Illusionist": 0,
+        "Red Mage": 0,
+        "Summoner": 0,
+        "White Mage": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "lit",
+    "sources": [
+      {
+        "date": "2025-03-18",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/d/dancing-lights/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Ycck5nWC21sdW9d4",
+  "flags": {}
+}

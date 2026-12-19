@@ -1,0 +1,60 @@
+{
+  "_id": "Y1RZwoqb7P1U2EBQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Aging Touch",
+  "system": {
+    "actions": [
+      {
+        "_id": "YbZoaMCveBUgaGj0",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "living creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Your touch ages living creatures. Any creature you touch with a successful melee touch attack takes 1 point of Strength, Dexterity, and Constitution damage. This aging is reflected in the target's appearance-skin becomes more wrinkled and pockmarked, hair turns white, posture stoops-and while this has no additional negative effect, it does provide a cumulative +2 bonus on Disguise checks. Only the target's body is aged by this spell, and it gains none of the benefits of growing older naturally. Creatures that gain benefits by age category do not gain additional advantages due to this spell.</p> <p> </p> <p>Every time a creature is affected by this spell, it is temporarily aged one age category. Every time the target ages in this way, the effects of this spell stack, until the target reaches venerable age. If a creature is aged past venerable, it instead takes 5d6 points of non-elemental damage each time it is struck, as its body succumbs to the ravages of incredibly swift decay.</p> <p> </p> <p>Ability damage dealt by this spell heals as normal, at a rate of 1 point per day for each affected ability. The bonus on Disguise checks also fades over time, decreasing at a rate of -2 every day until the target's Disguise modifier returns to normal.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/aging-touch/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Y1RZwoqb7P1U2EBQ",
+  "flags": {}
+}

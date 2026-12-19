@@ -1,0 +1,64 @@
+{
+  "_id": "56nSkKIJgTAtiHT6",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Anticipatory Strike",
+  "system": {
+    "actions": [
+      {
+        "_id": "MP9fJS78PFJHfdzy",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The air reverberates with an eager hum as your movements pick up speed. Once you cast this spell, until the start of your next turn, you can activate this spell in response of taking damage or being struck by a hostile spell. You take your normal action for the round, rather than waiting for your turn to come up in the initiative sequence. In subsequent rounds, your place in the initiative order does not change—you change the time when you act for this round only. You can take a standard action and a move action, or a full-round action, just as you could if you were taking your action at your normal place in initiative order. You can't cast this spell if you're flatfooted, and you can't cast this spell a second time until after your next turn has passed.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 5,
+        "Time Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/anticipatory-strike/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!56nSkKIJgTAtiHT6",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "crn",
+        "enh"
+      ]
+    }
+  }
+}

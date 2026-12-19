@@ -1,0 +1,70 @@
+{
+  "_id": "nU9HhaDkK2C9DqCv",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Shadow Blast",
+  "system": {
+    "actions": [
+      {
+        "_id": "xTtMaTwH1ToCH9kK",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "10*@cl",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell instantly delivers 10 points of shadow damage per caster level. If the target's Fortitude saving throw succeeds, it instead takes 3d6 points of shadow damage + 1 point per caster level. The subject might die from damage even if it succeeds on its saving throw.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/shadow-blast/\">Shadow Blast</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 7,
+        "Necromancer": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "drk",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!nU9HhaDkK2C9DqCv",
+  "flags": {}
+}

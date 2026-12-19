@@ -1,0 +1,73 @@
+{
+  "_id": "qtIF7bUjKICoN3X7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Bwi8Z5hE1k3UOalu",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+  "name": "Umbral Storm",
+  "system": {
+    "actions": [
+      {
+        "_id": "7SRou9mImQbGXdAs",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "8d6",
+              "types": [
+                "lightning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1d4+1]] rounds (1d4+1 rounds)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+        "name": "Use",
+        "save": {
+          "description": "Reflex half — see description",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the blinding lightning burst from an ahriman. Creatures within the area of effect take 8d6 points of lightning damage and are inflicted with the Blind status for 1d4+1 rounds. A successful Reflex halves the damage and negates the status effect.</p><hr /><p><strong>Learned From</strong> ahriman family, Nega Elemental, and lightning elemental family</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/u/umbral-storm/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 4
+      }
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "lightning"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!qtIF7bUjKICoN3X7",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

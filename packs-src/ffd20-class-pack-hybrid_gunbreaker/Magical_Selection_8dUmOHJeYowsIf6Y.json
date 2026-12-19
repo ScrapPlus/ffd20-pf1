@@ -1,0 +1,33 @@
+{
+  "_id": "8dUmOHJeYowsIf6Y",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Magical Selection",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>At 3rd level, when the sorceress knight's ward would cast a spell that would affect the sorceress knight due to being in the area of effect, the sorceress knight is excluded from the spell's effect. The ward can choose to include the sorceress knight in the effect if desired.</p> <p>This ability replaces jugular rip.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!8dUmOHJeYowsIf6Y",
+  "flags": {}
+}

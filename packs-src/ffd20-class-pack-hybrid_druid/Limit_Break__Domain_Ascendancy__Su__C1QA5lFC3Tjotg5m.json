@@ -1,0 +1,74 @@
+{
+  "_id": "C1QA5lFC3Tjotg5m",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "moufgi2fN8rj2YNT",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Domain Ascendancy (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "nVkg2Rwk5HM2ztMT",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.druid.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Druid"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link this Limit Break to <span style=\"text-decoration: underline;\"><strong><span style=\"text-decoration: underline;\">Limit Break: Second Wind</span></strong></span> under in links&gt;charges</p><p>Pick between <span style=\"font-family: Candara, Candara2, Arial, sans-serif\">Enlarging Protectors or Domain Ascendancy and delete the other</span></p>",
+      "value": "<h3 id=\"limit-breaks\">Limit Breaks (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 1st level, the druid chooses between two limit breaks (Enlarging Protectors or Domain Ascendancy), both of which count as Enlarging Protectors for Archetype replacements.</p><p><em>Domain Ascendancy (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\"><em>Su</em></a><em>):</em> This Limit Break allows the druid to enhance the <a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/domains/\">domain</a> spells gained from her <a href=\"https://www.finalfantasyd20.com/classes/hybrid-classes/druid/#nature-bond\">nature bond</a>. For 1 round + 1 round per four druid levels after 1st, she may activate her domain spells without affecting her daily uses of them, even if she has no daily uses remaining. In addition, those spells are treated as if they were empowered, increasing their variable, numeric effects by 50%. This does not stack with the Empowered Spell metamagic feat. This limit break only requires a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-07-03",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/druid/#limit-breaks"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!C1QA5lFC3Tjotg5m",
+  "flags": {}
+}

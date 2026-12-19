@@ -1,0 +1,393 @@
+{
+  "_id": "4z7VQVYANPVMU3n3",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ESpqdWEkW4HH9cSb",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+  "name": "Consume MP",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "M6fYg9PegWYvSiYV",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+        "name": "Consume 1MP",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "consumeMp",
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "-1"
+        }
+      },
+      {
+        "_id": "93s1tLa8lI30PvoG",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+        "name": "Consume 2MP",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "consumeMp",
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "-2"
+        }
+      },
+      {
+        "_id": "mDiERR4x29ZCKTYe",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "3",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+        "name": "Consume 3MP",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "consumeMp",
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "-3"
+        }
+      },
+      {
+        "_id": "IKkGwUIgHJFWwRGj",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "4",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+        "name": "Consume 4MP",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "consumeMp",
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "-4"
+        }
+      },
+      {
+        "_id": "hJHnQPGu071skdDx",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "5",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+        "name": "Consume 5MP",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "consumeMp",
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "-5"
+        }
+      },
+      {
+        "_id": "cLyI66aD0W2y27hs",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "6",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+        "name": "Consume 6MP",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "consumeMp",
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "-6"
+        }
+      },
+      {
+        "_id": "v11XUgAcQBiBDMNk",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "7",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+        "name": "Consume 7MP",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "consumeMp",
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "-7"
+        }
+      },
+      {
+        "_id": "vQd2m8louyEXs5B7",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "8",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+        "name": "Consume 8MP",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "consumeMp",
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "-8"
+        }
+      },
+      {
+        "_id": "23N4p9gaJ0RbVV9V",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "9",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+        "name": "Consume 9MP",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "consumeMp",
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "-9"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Scholar"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link as charges under <strong>Arcane Reservoir</strong></p>",
+      "value": "<h3 id=\"consume-mp\">Consume MP (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 5th level, a scholar can expend MP up to the maximum she can spend as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a>. Doing this adds a number of points to her arcane reservoir equal to MP consumed. Points gained in excess of the reservoir's maximum are lost.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "0",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!4z7VQVYANPVMU3n3",
+  "flags": {}
+}

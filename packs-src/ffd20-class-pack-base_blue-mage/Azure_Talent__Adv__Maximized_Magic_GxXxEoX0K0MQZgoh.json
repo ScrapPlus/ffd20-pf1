@@ -1,0 +1,52 @@
+{
+  "_id": "GxXxEoX0K0MQZgoh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Azure Talent, Adv: Maximized Magic",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "3zNu1ZopOzPIAIzj",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>The blue mage can cast one spell per day as if it were modified by the Maximize Spell feat. This does not increase the MP cost or the level of the spell.</p> <p>Link to Azure Talents on FFd20</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Azure Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!GxXxEoX0K0MQZgoh",
+  "flags": {}
+}

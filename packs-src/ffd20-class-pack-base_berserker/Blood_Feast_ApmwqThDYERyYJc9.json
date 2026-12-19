@@ -1,0 +1,30 @@
+{
+  "_id": "ApmwqThDYERyYJc9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Blood Feast",
+  "system": {
+    "associations": {
+      "classes": [
+        "Berserker",
+        "Werewolf"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, the werewolf gains <a href=\"https://www.d20pfsrd.com/feats/combat-feats/blood-feast-combat-monster\">Blood Feast</a> as a bonus feat. In addition, whenever the werewolf confirms a critical hit with his bite attack, he heals hit points equal to his Constitution modifier.</p> <p>This ability replaces destructive.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ApmwqThDYERyYJc9",
+  "flags": {}
+}

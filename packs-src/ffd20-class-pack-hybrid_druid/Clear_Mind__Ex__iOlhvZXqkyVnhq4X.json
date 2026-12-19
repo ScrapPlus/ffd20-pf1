@@ -1,0 +1,61 @@
+{
+  "_id": "iOlhvZXqkyVnhq4X",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "moufgi2fN8rj2YNT",
+  "img": "icons/svg/book.svg",
+  "name": "Clear Mind (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "gNiGdVl5Z7aTsC7i",
+        "actionType": "heal",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "floor(@classes.druid.level/5)",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "name": "Recover MP for one hour"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Druid"
+      ]
+    },
+    "description": {
+      "value": "<h2 id=\"class-features\">Class Features</h2><p>All of the following are class features of the druid.</p><h3 id=\"clear-mind\">Clear Mind (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 5th level, a druid can regain her MP quicker. The druid must be relaxed and must be free from overt distractions, such as combat raging nearby or other loud noises. For example, she could be riding in the back of a carriage and benefit from this ability. The druid does not gain this recovery if she is asleep or unconscious. The druid regains 1 MP per hour. This increases by 1 for every five druid levels after 5th.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-07-03",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/druid/#clear-mind"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!iOlhvZXqkyVnhq4X",
+  "flags": {}
+}

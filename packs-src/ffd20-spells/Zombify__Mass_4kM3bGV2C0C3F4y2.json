@@ -1,0 +1,72 @@
+{
+  "_id": "4kM3bGV2C0C3F4y2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "SSS5015JnIxeFhRf",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Zombify, Mass",
+  "system": {
+    "actions": [
+      {
+        "_id": "uGL153OGWdP4oouF",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "20-ft.-radius spread",
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds (1 round/level)(D)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like @UUID[Compendium.ffd20-pf1.ffd20-spells.pFB70sGHG9qE4Yn4]{Zombify}, but affects all living creatures within the area of effect.</p> <p>This spell inflicts the Zombie status effect on a living creature. This status effect causes the target to have their type changed to Undead], but without any of the benefits of that type. Those inflicted are now damaged by healing spells and effects, but immune to death spells and effects.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 7
+      }
+    },
+    "level": 7,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2023-03-27",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/z/zombify-mass/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!4kM3bGV2C0C3F4y2",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

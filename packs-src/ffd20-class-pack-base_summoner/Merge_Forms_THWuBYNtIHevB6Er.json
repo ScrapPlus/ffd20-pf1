@@ -1,0 +1,86 @@
+{
+  "_id": "THWuBYNtIHevB6Er",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "d4z3WxTIKTrLhXN2",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/mountain_buster.png",
+  "name": "Merge Forms",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "QPHKGJvghzGmLGyX",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/mountain_buster.png",
+        "name": "Merge/Mantain",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "mergeForms",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      {
+        "_id": "zPj0JDGGQ9VwGssi",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Leave",
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Summoner"
+      ]
+    },
+    "description": {
+      "instructions": "<p>charge can be decreased manually or by triggering merge/maintain each minute</p><p>might need to be checked if this is spent in minute increments or not</p>",
+      "value": "<h3 id=\"merge-forms\">Merge Forms (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 19th level, as a full-round action, a summoner can touch his avatar and the two can merge forms. This transformation includes all of the summoner's gear. While merged in this way, the summoner is protected from harm and cannot be the target of spells or effects. All effects and spells currently targeting the summoner are suspended until the summoner emerges from the avatar (although durations continue to expire). The summoner can cast spells while inside the avatar by taking control of the avatar for the duration of the casting. Any material components used for these spells are taken from the summoner's gear, even though they are otherwise inaccessible. The summoner can direct all of the avatar's actions while merged, can perceive through its senses, and can speak through its voice. The summoner can use this ability for a number of minutes per day equal to half his summoner level. He can end this effect at any time as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>. The summoner emerges in a square adjacent to the avatar if able. If the avatar is returned to its home plane while the summoner is merged with it, the summoner is immediately ejected, taking 4d6 points of damage, and is stunned for 1 round.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-20",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Avatar"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "0",
+      "maxFormula": "floor(@classes.summoner.level / 2)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!THWuBYNtIHevB6Er",
+  "flags": {}
+}

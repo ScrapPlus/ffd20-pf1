@@ -1,0 +1,69 @@
+{
+  "_id": "NRAjMjdB6QSuAq44",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Abhorrent Blight",
+  "system": {
+    "actions": [
+      {
+        "_id": "PAF9VjggZc4xjciu",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 10))d6",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will partial",
+          "type": "will"
+        },
+        "target": {
+          "value": "one living creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>With necromantic energies, you attack the bond between a living soul and its body which also damages its driving force of will. The target creature suffers 1d6 points of shadow damage/level (maximum 10d6) and 1 point/2 levels of Charisma damage (maximum 5). Upon a successful save the target suffers only half the hit point damage and negates the Charisma damage.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 3
+      }
+    },
+    "level": 3,
+    "school": "nec",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/abhorrent-blight/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!NRAjMjdB6QSuAq44",
+  "flags": {}
+}

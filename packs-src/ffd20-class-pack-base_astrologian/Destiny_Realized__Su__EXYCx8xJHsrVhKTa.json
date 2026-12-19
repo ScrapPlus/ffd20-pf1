@@ -1,0 +1,33 @@
+{
+  "_id": "EXYCx8xJHsrVhKTa",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Destiny Realized (Su)",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 19th level, the astrologian's moment of destiny is at hand. Any critical threats made against her only confirm if the second roll results in a natural 20 on the die. Any critical threats she scores with a spell are automatically confirmed. Once per day, she can automatically succeed at one caster level check made to overcome spell resistance. She must use this ability before making the roll.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Rolls"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!EXYCx8xJHsrVhKTa",
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "N3ZEkTlUSO0L3AUb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Black Magery",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Black Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level and every four black mage levels thereafter, a black mage increases his power with his spells of 1st level or higher. This ability applies only to spells that he casts as a black mage, not to those he might have by virtue of levels in another class. At each such opportunity, he can choose from the list of the following (with a maximum of 2 per):</p> <p> </p> <ul> <li><em>Elemental Mastery:</em> This increases the black mage's caster level by 1 for all spells with an elemental descriptor.</li> <li><em>Increased Damage:</em> This increases any damage spell from the black mage spell list the black mage casts by 1 extra die of the appropriate type. This allows you to overcome any damage cap a spell might restrict you to. Only applies once per casting, such spells with multiple attacks (such as Ruin) only applies to 1 missile.</li> <li><em>Spell Mastery:</em> This increases the DC for all of the black mage's spells by 1.</li> <li><em>Spell Penetration:</em> This increases the black mage's caster level checks by 1 made to overcome a creature's spell resistance. This stacks with the Spell Penetration feat.</li> </ul>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!N3ZEkTlUSO0L3AUb",
+  "flags": {}
+}

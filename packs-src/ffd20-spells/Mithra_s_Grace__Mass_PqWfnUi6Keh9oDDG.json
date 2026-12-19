@@ -1,0 +1,63 @@
+{
+  "_id": "PqWfnUi6Keh9oDDG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Mithra's Grace, Mass",
+  "system": {
+    "actions": [
+      {
+        "_id": "pxGRqIjxcNqa1jMj",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "[[1*@cl]] creatures, within 30 ft. of each other"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The affected creatures become more graceful, agile, and coordinated. The spell grants a +6 enhancement bonus to Dexterity, adding the usual benefits to AC, Reflex saves, and other uses of the Dexterity modifier.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/mithras-grace-mass/\">Mithra's Grace, Mass</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 6,
+        "Red Mage": 6,
+        "White Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!PqWfnUi6Keh9oDDG",
+  "flags": {}
+}

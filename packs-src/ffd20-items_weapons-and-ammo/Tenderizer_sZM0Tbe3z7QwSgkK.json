@@ -1,0 +1,79 @@
+{
+  "_id": "sZM0Tbe3z7QwSgkK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/maces/mace-flanged-steel-grey.webp",
+  "name": "Tenderizer",
+  "system": {
+    "actions": [
+      {
+        "_id": "v8fL1VA7Wx7n3Aot",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 6, @size)",
+              "types": [
+                "bludgeoning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/maces/mace-flanged-steel-grey.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A metal hammer designed to tenderize raw meat and the faces of your opponent.</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 8,
+    "proficient": true,
+    "showInQuickbar": false,
+    "subType": "chef",
+    "uses": {
+      "value": 0
+    },
+    "weight": {
+      "value": 3
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!sZM0Tbe3z7QwSgkK",
+  "flags": {}
+}

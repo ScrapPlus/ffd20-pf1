@@ -1,0 +1,60 @@
+{
+  "_id": "Viozvs4G4L0crY17",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Phalanx II",
+  "system": {
+    "actions": [
+      {
+        "_id": "PFb7NzZyfcEDpWlF",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/p/phalanx/\"><em>Phalanx</em></a>, except the caster receives Damage Reduction 10/cold iron instead.</p> <p><a title=\"Phalanx II\" href=\"https://www.finalfantasyd20.com/magic/spells/p/phalanx-ii/\" target=\"_blank\">Phalanx II</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Paladin": 2,
+        "Red Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Viozvs4G4L0crY17",
+  "flags": {}
+}

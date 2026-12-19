@@ -1,0 +1,34 @@
+{
+  "_id": "HvGO0OCEDFSdDILM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gunnery Talent: Weakness Shot",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending a grit point as a full-round action, the gunner can make a single attack against an opponent who is up to three range increments away. This attack bypasses a number of points of damage reduction the target might have equal to her Dexterity modifier. If the target has uncanny dodge, it retains its damage reduction against this attack. DR/- cannot be bypassed this way.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Gunnery Talent",
+      "Grit"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!HvGO0OCEDFSdDILM",
+  "flags": {}
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "qZVowgSth4w3q5ws",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Blood Rush",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Also at 5th level, the thrill of felling an enemy in the heat of battle further emboldens the berserker's resolve. For each enemy creature the berserker incapacitates or kills while raging, he gains a stacking +1 bonus to all damage rolls, up to the berserker's level. This bonus lasts until the rage ends, increasing by 1 for every five berserker levels thereafter.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!qZVowgSth4w3q5ws",
+  "flags": {}
+}

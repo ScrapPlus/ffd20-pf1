@@ -1,0 +1,39 @@
+{
+  "_id": "Gpothi1YA41EF3bS",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "OnjSNS9JSXu5ghly",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-JobIcons/03_DPS/Class/Archer.png",
+  "name": "Ranged Cleave (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Archer"
+      ]
+    },
+    "description": {
+      "instructions": "<p>This is on the player to remember to bring this ability up when a foe is dropped.</p>",
+      "value": "<h3 id=\"ranged-cleave\">Ranged Cleave (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>A bow in the hands of an 11th-level archer becomes a weapon capable of shots with incredible power and precision. Whenever an archer deals enough damage to a creature with a bow or crossbow to drop the creature below 0 hit points, the archer receives a second attack against another creature within half the weapon’s range increment of the first target. If the second target is dropped below 0 hit points by the attack, the archer may take a third attack against another creature within one-quarter of the weapon’s range increment from the second target, and so on – the maximum distance between potential targets halving each time a target is successfully dropped.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-09",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/archer/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Gpothi1YA41EF3bS",
+  "flags": {}
+}

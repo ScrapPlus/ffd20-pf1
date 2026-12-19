@@ -1,0 +1,41 @@
+{
+  "_id": "jeG7rhzuW24t8rx3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/tools/scribal/spectacles-glasses.webp",
+  "name": "Silver Glasses",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 4,
+    "description": {
+      "unidentified": "<p>a pair of silver rimmed glasses</p>",
+      "value": "<p>These glasses prevent the wearer from being inflicted with Blind status.</p> <p>Aura: moderate enhancing</p> <p>CL:4th</p> <p>Spell Needed: Bar-Status</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 16000,
+    "proficient": true,
+    "slot": "eyes",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "silver rimmed glasses"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!jeG7rhzuW24t8rx3",
+  "flags": {}
+}

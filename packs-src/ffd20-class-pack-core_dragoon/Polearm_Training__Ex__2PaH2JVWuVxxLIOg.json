@@ -1,0 +1,43 @@
+{
+  "_id": "2PaH2JVWuVxxLIOg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Polearm Training (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "VCnVKJQO",
+        "formula": "floor((@classes.dragoon.level)/5)",
+        "target": "attack",
+        "type": "untyped"
+      },
+      {
+        "_id": "2rD25HM6",
+        "formula": "floor((@classes.dragoon.level)/5)",
+        "target": "wdamage",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<h3>Polearm Training (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 5th level a dragoon gains a +1 bonus on attack and damage rolls with spears, lances, and polearms. This bonus increases by +1 for every five levels beyond 5th.</p><p>Attack and Damage bonus: [[floor((@classes.dragoon.level)/5)]]</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p><hr><p>Programming note</p><p>This ability is programmed in assuming you are always using one of the listed weapons.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!2PaH2JVWuVxxLIOg",
+  "flags": {}
+}

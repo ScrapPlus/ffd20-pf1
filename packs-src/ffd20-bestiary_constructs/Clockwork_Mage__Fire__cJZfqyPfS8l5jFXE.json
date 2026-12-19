@@ -1,0 +1,1942 @@
+{
+  "_id": "cJZfqyPfS8l5jFXE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/bestiary/Clockwork-mage.png",
+  "items": [
+    {
+      "_id": "Z5BDAvmjcagRhpuX",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/improved-initiative.jpg",
+      "name": "Improved Initiative",
+      "system": {
+        "changes": [
+          {
+            "_id": "ign7okhi",
+            "formula": "4",
+            "target": "init",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>Your quick reflexes allow you to react rapidly to danger.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +4 bonus on initiative checks.</p></p>"
+        },
+        "tags": [
+          "Combat"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.Z5BDAvmjcagRhpuX",
+      "flags": {}
+    },
+    {
+      "_id": "2DOtZ09Vn6fL7km5",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/lighting-reflexes.jpg",
+      "name": "Lightning Reflexes",
+      "system": {
+        "changes": [
+          {
+            "_id": "ni86uxwa",
+            "formula": "2",
+            "target": "ref",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>You have faster reflexes than normal.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +2 bonus on all Reflex saving throws.</p></p>"
+        },
+        "tags": [
+          "General",
+          "Saving Throw"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.2DOtZ09Vn6fL7km5",
+      "flags": {}
+    },
+    {
+      "_id": "0yL5fQtEiPo4Np81",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Winding",
+      "system": {
+        "description": {
+          "value": "<p>Can function for 1 day per HD each time it is wound up.</p>"
+        },
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.0yL5fQtEiPo4Np81",
+      "flags": {}
+    },
+    {
+      "_id": "AvbgVSmWf2p65RQc",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/mech_8.jpg",
+      "name": "Swift Reactions",
+      "system": {
+        "changes": [
+          {
+            "_id": "zevtcqrk",
+            "formula": "2",
+            "target": "ac",
+            "type": "dodge"
+          }
+        ],
+        "description": {
+          "value": "<p><a href=\"https://www.d20pfsrd.com/bestiary/monster-listings/templates/clockwork-construct-cr-0/421b171ae3e93f8d\">Clockwork</a> <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/creature-types#TOC-Construct\">constructs</a> generally react much more swiftly than other <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/creature-types#TOC-Construct\">constructs</a>. They gain <a href=\"https://www.d20pfsrd.com/feats/combat-feats/improved-initiative-combat\">Improved Initiative</a> and <a href=\"https://www.d20pfsrd.com/feats/general-feats/lightning-reflexes\">Lightning Reflexes</a> as bonus feats, and gain a +2 <a href=\"https://www.d20pfsrd.com/basics-ability-scores/glossary#TOC-Dodge-Bonus\">dodge bonus</a> to AC.</p>"
+        },
+        "subType": "misc",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.AvbgVSmWf2p65RQc",
+      "flags": {}
+    },
+    {
+      "_id": "ZBcM55XiBHAdjrnn",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/races/android.png",
+      "name": "Construct Traits (Ex)",
+      "system": {
+        "abilityType": "ex",
+        "changes": [
+          {
+            "_id": "nsos8r7e",
+            "formula": "20",
+            "target": "mhp",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "<p>Constructs are immune to death effects, disease, mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms), necromancy effects, <a draggable=\"false\" data-pack=\"pf1.conditions\" data-id=\"8zG4yDD2zGVSAJFH\">paralysis</a>, poison, sleep, <a draggable=\"false\" data-pack=\"pf1.conditions\" data-id=\"assqfdN6G1URo9MZ\">stun</a>, and any effect that requires a Fortitude save (unless the effect also works on objects or is harmless). Constructs are not subject to ability damage, ability drain, <a draggable=\"false\" data-pack=\"pf-content.pf-universal-monster-rules\" data-id=\"iRhl8Dcw1nH9RAZi\">energy drain</a>, <a draggable=\"false\" data-pack=\"pf1.conditions\" data-id=\"I1cKXhfBaFIrL9Ix\">exhaustion</a>, <a draggable=\"false\" data-pack=\"pf1.conditions\" data-id=\"nku8mgRBNt0iXqzB\">fatigue</a>, or nonlethal damage. Constructs are not at risk of death from taking massive damage.</p> <p> </p> <p><em>Format</em>: construct traits</p> <p><em>Location</em>: Immune.</p>"
+        },
+        "subType": "misc",
+        "tags": [
+          "Universal Monster Rules"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.ZBcM55XiBHAdjrnn",
+      "flags": {}
+    },
+    {
+      "_id": "GdLo7bGdXjKZE1h1",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/mech_7.jpg",
+      "name": "Construct",
+      "system": {
+        "bab": "high",
+        "description": {
+          "value": "<p>A construct is an animated object or artificially created creature.</p> <h2>Features</h2> <p>A construct has the following features.</p> <ul> <li>d10 Hit Die.</li> <li>Base attack bonus equal to total Hit Dice (fast progression).</li> <li>No good saving throws.</li> <li>Skill points equal to 2 + Int modifier (minimum 1) per Hit Die. However, most constructs are mindless and gain no skill points or feats. Constructs do not have any class skills, regardless of their <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores/#Intelligence_Int\">Intelligence</a> scores.</li> <li>Construct Size Bonus Hit Points Fine — Diminutive — Tiny — Small 10 Medium 20 Large 30 Huge 40 Gargantuan 60 Colossal 80</li> </ul> <h2>Traits</h2> <p>A construct possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li>No Constitution score. Any DCs or other statistics that rely on a Constitution score treat a construct as having a score of 10 (no bonus or penalty).</li> <li>Low-light vision.</li> <li>Darkvision 60 feet.</li> <li>Immunity to all mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms).</li> <li>Immunity to disease, death effects, necromancy effects, paralysis, poison, sleep effects, and stunning.</li> <li>Cannot heal damage on its own, but often can be repaired via exposure to a certain kind of effect (see the creature's description for details) or through the use of the <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/monster-feats#TOC-Craft-Construct-Item-Creation-\">Craft Construct</a> feat. Constructs can also be healed through spells such as <a href=\"https://www.d20pfsrd.com/magic/all-spells/m/make-whole\">make whole</a>. A construct with the fast healing special quality still benefits from that quality.</li> <li>Not subject to <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Ability-Damage-and-Drain-Ex-or-Su-\">ability damage</a>, <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Ability-Damage-and-Drain-Ex-or-Su-\">ability drain</a>, fatigue, exhaustion, energy drain, or nonlethal damage.</li> <li>Immunity to any effect that requires a <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> save (unless the effect also works on objects, or is harmless).</li> <li>Not at risk of death from massive damage. Immediately destroyed when reduced to 0 hit points or less.</li> <li>A construct cannot be raised or resurrected.</li> <li>A construct is hard to destroy, and gains bonus hit points based on size, as shown on the following table.</li> </ul> <ul> <li>Proficient with its natural weapons only, unless generally humanoid in form, in which case proficient with any weapon mentioned in its entry.</li> <li>Proficient with no armor.</li> <li>Constructs do not breathe, eat, or sleep.</li> </ul> <h2>Construct Size Bonus Hit Points</h2> <table> <tbody> <tr> <td>Fine</td> <td>10</td> </tr> <tr> <td>Diminutive</td> <td>10</td> </tr> <tr> <td>Tiny</td> <td>10</td> </tr> <tr> <td>Small</td> <td>10</td> </tr> <tr> <td>Medium</td> <td>20</td> </tr> <tr> <td>Large</td> <td>30</td> </tr> <tr> <td>Huge</td> <td>40</td> </tr> <tr> <td>Gargantuan</td> <td>60</td> </tr> <tr> <td>Colossal</td> <td>80</td> </tr> </tbody> </table>"
+        },
+        "hd": 10,
+        "hp": 10,
+        "level": 15,
+        "skillsPerLevel": 2,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.GdLo7bGdXjKZE1h1",
+      "flags": {
+        "ffd20-pf1": {
+          "mp": {
+            "auto": "no"
+          }
+        }
+      }
+    },
+    {
+      "_id": "SzZW5VhwmmmlbAB7",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/item-bag.svg",
+      "name": "Crystal Magic (Su)",
+      "system": {
+        "contextNotes": [
+          {
+            "target": "spellEffect",
+            "text": "A clockwork mage's crystal magic allows it to cast spells as if using a spell trigger magic item (CL 9th) without the use of MP. The crystal type determines a clockwork mage's spells. They cast 1st-level spells at will, 2nd-level spells 3 times per day, and 3rd level spells 1 time per day."
+          }
+        ],
+        "subType": "trait",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.SzZW5VhwmmmlbAB7",
+      "flags": {}
+    },
+    {
+      "_id": "i2bs8D8rPhgvzioQ",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/07_MNK/shoulder_tackle.png",
+      "name": "Slam",
+      "system": {
+        "actions": [
+          {
+            "_id": "b9DQvhEZMr22I33I",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d4"
+                }
+              ]
+            },
+            "extraAttacks": {
+              "manual": [
+                {}
+              ],
+              "type": "custom"
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/07_MNK/shoulder_tackle.png",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "tag": "slam"
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.i2bs8D8rPhgvzioQ",
+      "flags": {}
+    },
+    {
+      "_id": "CZ8LVWpoP3YITi6y",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Fire",
+      "system": {
+        "actions": [
+          {
+            "_id": "XwImzK44lIhzPGZt",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6 + @ablMod + min(5, @cl)",
+                  "types": [
+                    "fire"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d4 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "close"
+            },
+            "save": {
+              "description": "Reflex partial (see text)"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You direct a blast of flames at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of fire damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +5) and inflicts the Burning status effect for 1d4 rounds. A successful Reflex save prevents the status effect from taking effect.</p> <p>Burning: Fire engulfs the character's body, burning him. Characters that are inflicted with this status effect take 1d6 fire damage each round but are allowed a Reflex save (equal to spell DC) to avoid this fate. In each subsequent round, the burning character must make another Reflex saving throw. Failure means he takes another 1d6 points of fire damage that round. Success means that the fire has gone out. (That is, once he succeeds on his saving throw, he's no longer on fire.) A character on fire may, by spending 1 round, automatically extinguish the flames by jumping into enough water to douse himself. Water spells and effects also remove this status effect. If no body of water is at hand, by spending 1 round, rolling on the ground or smothering the fire with cloaks or the like permits the character another save with a +4 bonus.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/fire/\">Fire</a></p>"
+        },
+        "descriptors": [
+          "fire"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1,
+            "Red Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.CZ8LVWpoP3YITi6y",
+      "flags": {}
+    },
+    {
+      "_id": "Xm4RliA92uTmtSxe",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Fire II",
+      "system": {
+        "actions": [
+          {
+            "_id": "FbxLoD2o8tWLs6cf",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "3d6 +@ablMod + min(10, @cl)",
+                  "types": [
+                    "fire"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d6 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex partial (see text)",
+              "type": "ref"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You direct a blast of flames at your opponent. Requires a ranged touch attack roll to hit that deals 3d6 points of fire damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +10) and inflicts the Burning status effect for 1d6 rounds. A successful Reflex save prevents the status effect from taking effect.</p> <p>Burning: Fire engulfs the character's body, burning him. Characters that are inflicted with this status effect take 1d6 fire damage each round but are allowed a Reflex save (equal to spell DC) to avoid this fate. In each subsequent round, the burning character must make another Reflex saving throw. Failure means he takes another 1d6 points of fire damage that round. Success means that the fire has gone out. (That is, once he succeeds on his saving throw, he's no longer on fire.) A character on fire may, by spending 1 round, automatically extinguish the flames by jumping into enough water to douse himself. Water spells and effects also remove this status effect. If no body of water is at hand, by spending 1 round, rolling on the ground or smothering the fire with cloaks or the like permits the character another save with a +4 bonus.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/fire-ii/\">Fire II</a></p>"
+        },
+        "descriptors": [
+          "fire"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Red Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.Xm4RliA92uTmtSxe",
+      "flags": {}
+    },
+    {
+      "_id": "2aU6YEhYW7wgpxFc",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Fire III",
+      "system": {
+        "actions": [
+          {
+            "_id": "v7X9EUhtir1YZRxg",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "5d6 + @ablMod + min(15, @cl)",
+                  "types": [
+                    "fire"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d8 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex partial (see text)",
+              "type": "ref"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You direct a blast of flames at your opponent. Requires a ranged touch attack roll to hit that deals 5d6 points of fire damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +15) and inflicts the Burning status effect for 1d8 rounds. A successful Reflex save prevents the status effect from taking effect.</p> <p>Burning: A roaring flame surrounds and burns the target. Creatures inflicted with this status take 1d6 + spell level fire damage, and an additional 1d6 + spell level (<a href=\"https://www.finalfantasyd20.com/magic/spells/f/fire-iii\">Fire III</a> inflicts 1d6+3) at the beginning of each subsequent round. Burning creatures may attempt to make a Reflex save (equal to initial DC) to end the burning status at the beginning of their turns before the subsequent damage would take place. If the creature is able to find a body of water enough to submerge or cover them, the fire is immediately put out, or they can spend 1 round to stop-drop-and-roll to gain a +4 circumstance bonus on their reflex save to end the status.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/fire-iii/\">Fire III</a></p>"
+        },
+        "descriptors": [
+          "fire"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 3,
+            "Red Mage": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.2aU6YEhYW7wgpxFc",
+      "flags": {}
+    },
+    {
+      "_id": "IaglhCZvHJVQGmUD",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Fira",
+      "system": {
+        "actions": [
+          {
+            "_id": "2NRy7ZjTlI2U0NrE",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "area": "20-ft.-radius spread",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "(min(10, @cl))d6",
+                  "types": [
+                    "fire"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "long"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex half",
+              "type": "ref"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>A fira spell is the area of effect version of the fire spell. A blast of intense flames explodes dealing 1d6 points of fire damage per caster level (maximum 10d6) to every creature within the area.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/fira/\">Fira</a></p>"
+        },
+        "descriptors": [
+          "fire"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 3,
+            "Red Mage": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.IaglhCZvHJVQGmUD",
+      "flags": {}
+    },
+    {
+      "_id": "2sMWrBvmFlI0A62k",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Fiery Shuriken",
+      "system": {
+        "actions": [
+          {
+            "_id": "r6nm9s8VuECZhPmQ",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d8",
+                  "types": [
+                    "fire"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "1 round/level (D)"
+            },
+            "effect": "two or more fiery shurikens",
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You call forth two fiery projectiles resembling shuriken, plus one more for every two caster levels beyond 3rd (to a maximum of eight shuriken at 15th level), which hover in front of you. When these shuriken appear, you can launch some or all of them at the same target or different targets. Each shuriken requires a ranged touch attack roll to hit and deals 1d8 points of fire damage. You provoke no attacks of opportunity when launching them. Any shuriken you do not launch as part of casting this spell remains floating near you for the spell's duration. On rounds subsequent to your casting of this spell, you can spend a swift action to launch one of these remaining shuriken or a standard action to launch any number of these remaining shuriken. If you fail to launch a shuriken before the duration ends, that shuriken disappears and is wasted.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/fiery-shuriken/\">Fiery Shuriken</a></p>"
+        },
+        "descriptors": [
+          "fire"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Red Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.2sMWrBvmFlI0A62k",
+      "flags": {}
+    },
+    {
+      "_id": "XonrulAqaxB2Xk9Z",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Ash Storm",
+      "system": {
+        "actions": [
+          {
+            "_id": "VhOWVcecOdesW3dC",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "area": "cylinder (40-ft. radius, 20 ft. high)",
+            "duration": {
+              "units": "spec",
+              "value": "1 round/level"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "measureTemplate": {
+              "size": "40",
+              "type": "circle"
+            },
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "long"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Driving ash blocks all sight (even darkvision) within the spell's area of effect, and falling cinders cause the ground in the area to become difficult terrain.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/ash-storm/\">Ash Storm</a></p>"
+        },
+        "descriptors": [
+          "fire"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 3,
+            "Dark Knight": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "sr": false,
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.XonrulAqaxB2Xk9Z",
+      "flags": {
+        "ffd20-pf1": {
+          "multischool": [
+            "enfele"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "Zv6sGSqWRjGVsAyj",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Burning Arc",
+      "system": {
+        "actions": [
+          {
+            "_id": "celonrpEHFVAjtKI",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "(min(10, @cl))d6",
+                  "types": [
+                    "fire"
+                  ]
+                },
+                {
+                  "formula": "(min(((floor((min(10, @cl)) / 2))), @cl))d6",
+                  "types": [
+                    "fire"
+                  ]
+                },
+                {
+                  "formula": "(min((floor((floor((min(10, @cl)) / 2)) / 2)), @cl))d6",
+                  "types": [
+                    "fire"
+                  ]
+                },
+                {
+                  "formula": "(min((floor((floor((floor((min(10, @cl)) / 2)) / 2)) / 2)), @cl))d6",
+                  "types": [
+                    "fire"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex half",
+              "type": "ref"
+            },
+            "target": {
+              "value": "one primary target plus one additional target/3 levels (must be within 15 ft. of the primary target)"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell causes an arc of flame to leap from your fingers, burning a number of enemies nearby. It deals 1d6 points of fire damage per caster level (maximum 10d6). For every additional target the discharge arcs to, reduce the number of damage dice by half (rounded down). Therefore, at 9th level, your burning arc deals 9d6 points of fire damage to the primary target, then 4d6 points of fire damage to a secondary target, then 2d6 points of fire damage to an additional target.</p> <p>Each target can attempt a Reflex saving throw for half damage. The Reflex DC to halve the damage of the secondary bolts is 2 lower than the DC to halve the damage of the primary bolt. You may choose secondary targets as you like, but they must all be within 15 feet of the primary target, and no target can be struck more than once. You can choose to affect fewer secondary targets than the maximum.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/burning-arc/\">Burning Arc</a></p>"
+        },
+        "descriptors": [
+          "fire"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Geomancer": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.Zv6sGSqWRjGVsAyj",
+      "flags": {}
+    },
+    {
+      "_id": "jLzy2WwaY6KEk1ds",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Burning Disarm",
+      "system": {
+        "actions": [
+          {
+            "_id": "RU7ADrpBEHDW2gKg",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "(min(5, @cl))d6",
+                  "types": [
+                    "fire"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex negates (object — see description)",
+              "type": "ref"
+            },
+            "target": {
+              "value": "held metal item of one creature or 15 lbs. of unattended metal"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell causes a metal object to instantly become red hot. A creature holding the item may attempt a Reflex save to drop it and take no damage (even if it is not their turn), otherwise the hot metal deals 1d4 points of fire damage per caster level (maximum 5d4). Circumstances that prevent the creature from dropping the item (such as a locked gauntlet) mean the creature gets no saving throw. The heat does not harm the item, and it does not get hot enough or last long enough to ignite flammable objects. The item cools to its previous temperature almost instantly. If cast underwater, burning disarm deals half damage and boils the surrounding water.</p>"
+        },
+        "descriptors": [
+          "fire"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Geomancer": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.jLzy2WwaY6KEk1ds",
+      "flags": {}
+    },
+    {
+      "_id": "uM1yr2UcRZInn5oJ",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Detonate",
+      "system": {
+        "actions": [
+          {
+            "_id": "7MjbUA6RVksqLXHj",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "swift",
+              "unchained": {
+                "type": "action"
+              }
+            },
+            "area": "5ft radius",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "@ablMod + min(5, @cl)",
+                  "types": [
+                    "fire"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "measureTemplate": {
+              "size": "5",
+              "type": "circle"
+            },
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex halves",
+              "type": "ref"
+            },
+            "target": {
+              "value": "one creature afflicted with Burning status effect"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>The target for this spell requires the Burning status effect to be in effect. Once you cast this spell, the Burning status effect is removed and a blast of flame erupts from the creature, hitting all creatures within a 5-ft.-radius. Creatures within the area of effect take fire damage equal to your caster level (maximum 5) plus your Intelligence modifier, a Reflex save for half damage.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/detonate/\">Detonate</a></p>"
+        },
+        "descriptors": [
+          "fire"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.uM1yr2UcRZInn5oJ",
+      "flags": {}
+    },
+    {
+      "_id": "tC787zIjQhABlt0h",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Detonate II",
+      "system": {
+        "actions": [
+          {
+            "_id": "vH5DsV9ey88Iq8ws",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "swift",
+              "unchained": {
+                "type": "action"
+              }
+            },
+            "area": "10ft radius",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "(3 * @ablMod) + min(10, @cl)",
+                  "types": [
+                    "fire"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "measureTemplate": {
+              "size": "10",
+              "type": "circle"
+            },
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex halves",
+              "type": "ref"
+            },
+            "target": {
+              "value": "one creature afflicted with Burning status effect"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/d/detonate/\">detonate</a>, but the area of effect increases to 10-ft.-radius and deals fire damage equal to your caster level (maximum 10) plus three times your Intelligence modifier instead.</p> <p> </p> <p>The target for this spell requires the Burning status effect to be in effect. Once you cast this spell, the Burning status effect is removed and a blast of flame erupts from the creature, hitting all creatures within a 5-<wbr />ft.-<wbr />radius. Creatures within the area of effect take fire damage equal to your caster level (maximum 5) plus your Intelligence modifier, a Reflex save for half damage.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/detonate-ii/\">Detonate II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/detonate/\">Detonate</a></p>"
+        },
+        "descriptors": [
+          "fire"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.tC787zIjQhABlt0h",
+      "flags": {}
+    },
+    {
+      "_id": "YFKjCKJ0RWtcWCLK",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Detonate III",
+      "system": {
+        "actions": [
+          {
+            "_id": "u9Q0AkFQLKaA2ruP",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "swift",
+              "unchained": {
+                "type": "action"
+              }
+            },
+            "area": "15-ft radius",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "min(@cl, 15) + (5 * @ablMod)",
+                  "types": [
+                    "fire"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "measureTemplate": {
+              "size": "15",
+              "type": "circle"
+            },
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex halves",
+              "type": "ref"
+            },
+            "target": {
+              "value": "one creature afflicted with Burning status effect"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/d/detonate/\">detonate</a>, but the area of effect increases to 15-ft.-radius and deals fire damage equal to your caster level (maximum 15) plus five times your Intelligence modifier instead.</p> <p> </p> <p>The target for this spell requires the Burning status effect to be in effect. Once you cast this spell, the Burning status effect is removed and a blast of flame erupts from the creature, hitting all creatures within a 5-<wbr />ft.-<wbr />radius. Creatures within the area of effect take fire damage equal to your caster level (maximum 5) plus your Intelligence modifier, a Reflex save for half damage.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/detonate-iii/\">Detonate III</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/detonate/\">Detonate</a></p>"
+        },
+        "descriptors": [
+          "fire"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.YFKjCKJ0RWtcWCLK",
+      "flags": {}
+    },
+    {
+      "_id": "oWWzRnGAledzSbfU",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Flaming Sphere",
+      "system": {
+        "actions": [
+          {
+            "_id": "Fl81DY4nwKRedPAf",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "3d6",
+                  "types": [
+                    "fire"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "1 round/level"
+            },
+            "effect": "5-ft.-diameter sphere",
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "medium"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex negates",
+              "type": "ref"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>A burning globe of fire rolls in whichever direction you point and burns those it strikes. It moves 30 feet per round. As part of this movement, it can ascend or jump up to 30 feet to strike a target. If it enters a space with a creature, it stops moving for the round and deals 3d6 points of fire damage to that creature, though a successful Reflex save negates that damage. A flaming sphere rolls over barriers less than 4 feet tall. It ignites flammable substances it touches and illuminates the same area as a torch would.</p> <p>The sphere moves as long as you actively direct it (a move action for you); otherwise, it merely stays at rest and burns. It can be extinguished by any means that would put out a normal fire of its size. The surface of the sphere has a spongy, yielding consistency and so does not cause damage except by its flame. It cannot push aside unwilling creatures or batter down large obstacles. A flaming sphere winks out if it exceeds the spell's range.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/flaming-sphere/\">Flaming Sphere</a></p>"
+        },
+        "descriptors": [
+          "fire"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Geomancer": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.oWWzRnGAledzSbfU",
+      "flags": {}
+    },
+    {
+      "_id": "VgnhqDTDtRBoD1rC",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Temper",
+      "system": {
+        "actions": [
+          {
+            "_id": "WbHPwN4GVyqodgBw",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "duration": {
+              "units": "spec",
+              "value": "1 minute/level"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "touch"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Will negates (object)",
+              "harmless": true,
+              "type": "will"
+            },
+            "target": {
+              "value": "weapon touched"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You magically temper a weapon, temporarily increasing its effectiveness.. The weapon gains a +2 bonus on damage rolls, and if the weapon scores a critical hit, the target of that critical hit becomes shaken for 1 round with no Saving Throw. This is a mind-affecting fear effect. A ranged weapon affected by this spell applies these effects to its ammunition. You can't cast this spell on a natural weapon, but you can cast it on an unarmed strike.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/temper/\">Temper</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Dark Knight": 2,
+            "Red Mage": 2,
+            "White Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.VgnhqDTDtRBoD1rC",
+      "flags": {}
+    },
+    {
+      "_id": "WJVsEgDzRBRPJoos",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Shooting Star",
+      "system": {
+        "actions": [
+          {
+            "_id": "6NzsGkUKRzdAbXNI",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Vs Touch",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "(min(5, floor(@cl/2)))d6",
+                  "types": [
+                    "bludgeoning"
+                  ]
+                },
+                {
+                  "formula": "(min(5, floor(@cl/2)))d6",
+                  "types": [
+                    "fire"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "effect": "fiery, stony mass",
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "long"
+            },
+            "target": {
+              "value": "one creature or object"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "descriptors": [
+          "fire"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Astrologian": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.WJVsEgDzRBRPJoos",
+      "flags": {}
+    },
+    {
+      "_id": "chjCZoQfLdGKaJtz",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Flame Breath",
+      "system": {
+        "actions": [
+          {
+            "_id": "2QZCVlUC2JMGkuwI",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "area": "cone-shaped burst",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "(min(5, @cl))d4",
+                  "types": [
+                    "fire"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "measureTemplate": {
+              "size": "15",
+              "type": "cone"
+            },
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "seeText",
+              "units": "ft",
+              "value": "15"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex half",
+              "type": "ref"
+            },
+            "target": {
+              "value": "Area"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You breathe out a cone of searing flame. Any creature in the area of the flames takes 1d4 points of fire damage per caster level (maximum 5d4). Flammable materials burn if the flames touch them. A character can extinguish burning items as a full-round action.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/flame-breath/\">Flame Breath</a></p>"
+        },
+        "descriptors": [
+          "fire"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1,
+            "Geomancer": 1,
+            "Red Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!cJZfqyPfS8l5jFXE.chjCZoQfLdGKaJtz",
+      "flags": {}
+    }
+  ],
+  "name": "Clockwork Mage (Fire)",
+  "prototypeToken": {
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/bestiary/Clockwork-mage.png"
+    }
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 1
+      },
+      "dex": {
+        "value": 21
+      },
+      "str": {
+        "value": 16
+      },
+      "wis": {
+        "value": 14
+      }
+    },
+    "attributes": {
+      "naturalAC": 8,
+      "quadruped": false,
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "formula": "9",
+              "total": 0,
+              "value": 0
+            },
+            "inUse": true,
+            "kind": "arcane",
+            "name": "Primary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "secondary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared"
+          },
+          "tertiary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          }
+        }
+      },
+      "sr": {
+        "formula": "20"
+      }
+    },
+    "details": {
+      "cr": {
+        "base": 9
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "dr": {
+        "custom": "5/adamantine"
+      },
+      "dv": [
+        "lightning"
+      ],
+      "senses": {
+        "custom": "Darkvision 60 ft., low-light vision, see invisibility"
+      }
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!cJZfqyPfS8l5jFXE",
+  "flags": {}
+}

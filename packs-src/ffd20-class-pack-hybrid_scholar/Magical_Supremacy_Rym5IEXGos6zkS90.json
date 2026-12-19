@@ -1,0 +1,401 @@
+{
+  "_id": "Rym5IEXGos6zkS90",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ESpqdWEkW4HH9cSb",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/shadow_flare.png",
+  "name": "Magical Supremacy",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "iYeHhIj6IIxXa1Am",
+        "actionType": "heal",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+        "name": "Cast 1st level spell",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "consumeMp",
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "2"
+        }
+      },
+      {
+        "_id": "cw4RKF3vk2BpTKNz",
+        "actionType": "heal",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+        "name": "Cast 2nd level spell",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "consumeMp",
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "3"
+        }
+      },
+      {
+        "_id": "3VR3rmEMz5oWq2qg",
+        "actionType": "heal",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "3",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+        "name": "Cast 3rd level spell",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "consumeMp",
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "4"
+        }
+      },
+      {
+        "_id": "lemGugyWmgT2A9Wy",
+        "actionType": "heal",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "4",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+        "name": "Cast 4th level spell",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "consumeMp",
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "5"
+        }
+      },
+      {
+        "_id": "Ff2EiXX4d1FRnCOb",
+        "actionType": "heal",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "5",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+        "name": "Cast 5th level spell",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "consumeMp",
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "6"
+        }
+      },
+      {
+        "_id": "Cm7lFkWrH7FPyqEB",
+        "actionType": "heal",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "6",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+        "name": "Cast 6th level spell",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "consumeMp",
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "7"
+        }
+      },
+      {
+        "_id": "SkOlwBVShTAgcxL4",
+        "actionType": "heal",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "7",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+        "name": "Cast 7th level spell",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "consumeMp",
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "8"
+        }
+      },
+      {
+        "_id": "D9WQwQADBdDptJAi",
+        "actionType": "heal",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "8",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+        "name": "Cast 8th level spell",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "consumeMp",
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "9"
+        }
+      },
+      {
+        "_id": "yp10J5fBuNBMjpDC",
+        "actionType": "heal",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "9",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+        "name": "Cast 9th level spell",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "consumeMp",
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "10"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Scholar"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link as charges under <strong>Arcane Reservoir</strong></p><p></p><p>Use ability before casting the spell, apply mp healing after the spell is cast if mp pool was full enough to cast spell normally</p>",
+      "value": "<h3 id=\"magical-supremacy\">Magical Supremacy (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 19th level, the scholar learns how to convert her arcane reservoir into spells and back again. She can cast any spell she knows by expending a number of points from her arcane reservoir equal to 1 + the level of the spell to be cast instead of expending MP. When she casts a spell in this fashion, she treats her caster level as 2 higher than normal, and the DCs of any saving throws associated with the spell increase by 2. She cannot further expend points from her arcane reservoir to enhance a spell cast in this way nor can metamagic feats be applied.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Rym5IEXGos6zkS90",
+  "flags": {}
+}

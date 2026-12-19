@@ -1,0 +1,57 @@
+{
+  "_id": "0v3mRNLqdSfTQXyB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: No Mercy",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "m1gohKbabg2lzyAs",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "limitBreakNoMercy"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p><em>No Mercy (Su):</em> This Limit Break sends the gunbreaker into a relentless fury, granting him a +2 circumstance bonus on attack and damage rolls and increases his critical threat range with gun arms by 1 for a duration of 1 round + 1 round per four gunbreaker levels after 1st. For every four gunbreaker levels after 1st, the bonus to attack and damage rolls increases by 2. These bonuses apply to both the melee and firearm parts of a gun arm and the critical threat range increase is applied after all other effects that increase critical threat range. This limit break requires only a swift action.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@attributes.limitbreak.value",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!0v3mRNLqdSfTQXyB",
+  "flags": {}
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "DUqoZjXvR31VGyRH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Focusing Chant",
+  "system": {
+    "actions": [
+      {
+        "_id": "8wb6SLDfHI0KcEHO",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You gain a +1 circumstance bonus on attack rolls, skill checks, and ability checks for the duration of the song.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/focusing-chant/\">Focusing Chant</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!DUqoZjXvR31VGyRH",
+  "flags": {}
+}

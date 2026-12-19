@@ -1,0 +1,49 @@
+{
+  "_id": "2zExUp52y7Pn99dR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Elusive Jump (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "hPvPVCbazu5zDmEw",
+        "activation": {
+          "type": "immediate"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "description": {
+      "value": "<h3>Elusive Jump (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 4th level, whenever the dragoon would be presented with certain types of danger, he may long jump to an open square up to 15 feet away as an <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#immediate\">immediate action</a> without provoking attacks of opportunity. This ability confers different benefits depending on the type of scenario:</p><ul><li>Should the dragoon be targeted by an attack, he gains a +[[3+floor((@classes.dragoon.level-4)/5)]] dodge bonus to AC against that attack and any further attacks made against him in that action, with the long jump executing after all attacks are resolved by his foe.</li><li>If the dragoon is the target of an ability or spell with an area of effect that has a Reflex save component, the dragoon may long jump away in response. This confers a +[[3+floor((@classes.dragoon.level-4)/5)]] bonus to any Reflex saves imposed by that ability or spell should he land outside the area of effect.</li></ul><p>At 9th level, and every five levels thereafter, these bonuses increase by an additional +1 . (this boost is already accounted for above)</p><p>The dragoon must declare usage of this ability after his foe declares their intent, but before any rolls are made.</p><p>The dragoon may use this ability a number of times per day equal to 3 + his Constitution modifier.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "3+@abilities.con.mod",
+      "per": "day",
+      "value": 3
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!2zExUp52y7Pn99dR",
+  "flags": {}
+}

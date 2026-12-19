@@ -1,0 +1,62 @@
+{
+  "_id": "AkYVGwYa9wj3k64X",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Bolster (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "gzqBAQq6oCjL8oIM",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "max(1,floor(@classes.necromancer.level/2))"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<h3>Bolster (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 1st level, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">move action </a>, a necromancer can infuse an undead creature within 30 feet with shadow energy. It gains a +1 profane bonus on all attack rolls and saving throws, as well as 1 temporary hit point per Hit Die and a +2 bonus to its turn resistance. The bonus on attack rolls and saving throws increases by +1 for every five necromancer levels he possesses. These bonuses last for a number of minutes equal to his necromancer level. He can use this ability a number of times per day equal to 3 + his Charisma modifier.</p><p>Bonus to attack and saving throws: [[1+floor(@classes.necromancer.level/5)]]</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/#bolster\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.ceweSXq7iIzki3Dk]{Bolster (Su)}</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilites.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!AkYVGwYa9wj3k64X",
+  "flags": {}
+}

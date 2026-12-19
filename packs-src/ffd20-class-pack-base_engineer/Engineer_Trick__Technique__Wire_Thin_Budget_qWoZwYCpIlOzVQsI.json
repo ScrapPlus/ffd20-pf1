@@ -1,0 +1,33 @@
+{
+  "_id": "qWoZwYCpIlOzVQsI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Technique: Wire-Thin Budget",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>The engineer gains Craft Shoddy Item as a bonus feat. Any shoddy item he crafts is treated as a normal item for a number of days equal to his Intelligence modifier. Additionally, he adds his engineer level to the DC required to notice the shoddy condition of the item and half his engineer level as a circumstance bonus on Appraise/Craft checks to determine if an item is shoddy.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!qWoZwYCpIlOzVQsI",
+  "flags": {}
+}

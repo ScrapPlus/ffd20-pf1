@@ -1,0 +1,114 @@
+{
+  "_id": "ZERFPBGxAJSfP1Br",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ESpqdWEkW4HH9cSb",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/aetherflow.png",
+  "name": "Bottomless Well",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "h4EpxG52s0QtBU4r",
+        "actionType": "heal",
+        "activation": {
+          "type": "hour",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "@attributes.mp.recover",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/aetherdam.png",
+        "name": "First Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "bottomlessWell",
+        "uses": {
+          "autoDeductChargesCost": "-floor(@classes.scholar.level/2)",
+          "self": {
+            "maxFormula": "1",
+            "per": "day"
+          }
+        }
+      },
+      {
+        "_id": "zZC1ylDc39raU5kP",
+        "actionType": "heal",
+        "activation": {
+          "type": "hour",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "@attributes.mp.recover",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/aetherdam_ii.png",
+        "name": "Restore only MP",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "bottomlessWell",
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Scholar"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link as charges under <strong>Arcane Reservoir</strong></p>",
+      "value": "<h3 id=\"bottomless-well\">Bottomless Well (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 17th level, a scholar can spend 1 hour studying her grimoire to refuel herself. Doing so allows her to regain MP as if resting for 8 hours and regain points of arcane reservoir equal to half her scholar level. She can use this ability multiple times per day, however she still only regains MP once per day.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "0",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ZERFPBGxAJSfP1Br",
+  "flags": {}
+}

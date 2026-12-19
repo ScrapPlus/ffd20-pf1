@@ -1,0 +1,854 @@
+{
+  "_id": "h2BNGES5tHokSPOL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/races/creature-types/undead.png",
+  "items": [
+    {
+      "_id": "VcSxXtdtvh6nLr1a",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/races/dna.png",
+      "name": "Bone Minion - Race",
+      "system": {
+        "changes": [
+          {
+            "_id": "4j9kkiv7",
+            "formula": "5",
+            "target": "str",
+            "type": "racial"
+          },
+          {
+            "_id": "pc63xhoy",
+            "formula": "4",
+            "target": "dex",
+            "type": "racial"
+          },
+          {
+            "_id": "mjlf6bnt",
+            "formula": "-10",
+            "target": "con",
+            "type": "racial"
+          },
+          {
+            "_id": "iyqt2u6q",
+            "formula": "-10",
+            "target": "int",
+            "type": "racial"
+          },
+          {
+            "_id": "ze3a99ux",
+            "formula": "30",
+            "target": "landSpeed",
+            "type": "racial"
+          },
+          {
+            "_id": "1qpqk8ks",
+            "formula": "1",
+            "target": "nac",
+            "type": "racial"
+          }
+        ],
+        "creatureTypes": [
+          "undead"
+        ],
+        "description": {
+          "value": "<h5>STARTING STATISTICS</h5> <p>Size: Medium; Speed: 30 ft.; AC: +1 natural armor; Attack: 2 claws (1d4); Ability Scores: Str 15, Dex 14, Con &mdash;, Int &mdash;, Wis 10, Cha 10; Special Qualities: darkvision (60'), DR 5/bludgeoning.</p>"
+        }
+      },
+      "type": "race",
+      "effects": [],
+      "_key": "!actors.items!h2BNGES5tHokSPOL.VcSxXtdtvh6nLr1a",
+      "flags": {}
+    },
+    {
+      "_id": "8jptIzrasIR9bxPO",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/creatures/claws/claw-talons-glowing-purple.webp",
+      "name": "Claws",
+      "system": {
+        "actions": [
+          {
+            "_id": "0xtJU2MlX1eF1V8M",
+            "ability": {
+              "damage": "str",
+              "damageMult": 1.5
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d4",
+                  "types": [
+                    "slashing"
+                  ]
+                }
+              ]
+            },
+            "extraAttacks": {
+              "formula": {
+                "count": "2"
+              },
+              "type": "custom"
+            },
+            "img": "icons/creatures/claws/claw-talons-glowing-purple.webp",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "tag": "claws"
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!h2BNGES5tHokSPOL.8jptIzrasIR9bxPO",
+      "flags": {}
+    },
+    {
+      "_id": "ZzBWhaqwtZOLkLaL",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "flags": {
+        "ffd20-pf1": {
+          "legacy": {
+            "links": {
+              "classAssociations": {
+                "R1wJG0wZu06SNgOZ": 1,
+                "eEchIcWrqKcX0dAA": 1
+              }
+            }
+          },
+          "parentClass": "Necromancer"
+        }
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Bone Minion - HD",
+      "system": {
+        "bab": "med",
+        "description": {
+          "value": "<p>Make sure this classe's level follows the chart below for HD.</p> <h2>Table: Bone Minion</h2> <table> <thead> <tr> <th> <p>Necromancer</p> <p>Class Level</p> </th> <th>HD</th> <th>Special</th> </tr> </thead> <tbody> <tr> <td>3rd</td> <td>1</td> <td>Undead traits, link</td> </tr> <tr> <td>4th</td> <td>2</td> <td>&mdash;</td> </tr> <tr> <td>5th</td> <td>2</td> <td>&mdash;</td> </tr> <tr> <td>6th</td> <td>3</td> <td>&mdash;</td> </tr> <tr> <td>7th</td> <td>3</td> <td>&mdash;</td> </tr> <tr> <td>8th</td> <td>4</td> <td>&mdash;</td> </tr> <tr> <td>9th</td> <td>4</td> <td>&mdash;</td> </tr> <tr> <td>10th</td> <td>5</td> <td>&mdash;</td> </tr> <tr> <td>11th</td> <td>5</td> <td>&mdash;</td> </tr> <tr> <td>12th</td> <td>6</td> <td>&mdash;</td> </tr> <tr> <td>13th</td> <td>6</td> <td>&mdash;</td> </tr> <tr> <td>14th</td> <td>7</td> <td>&mdash;</td> </tr> <tr> <td>15th</td> <td>7</td> <td>&mdash;</td> </tr> <tr> <td>16th</td> <td>8</td> <td>&mdash;</td> </tr> <tr> <td>17th</td> <td>8</td> <td>&mdash;</td> </tr> <tr> <td>18th</td> <td>9</td> <td>&mdash;</td> </tr> <tr> <td>19th</td> <td>9</td> <td>&mdash;</td> </tr> <tr> <td>20th</td> <td>10</td> <td>&mdash;</td> </tr> </tbody> </table> <p>Class Level: The character's necromancer level. The necromancer's class levels stack with levels of any other classes that are entitled to a bone minion for the purpose of determining the bone minion's statistics.</p> <p>HD: This is the total number of eight-<wbr />sided (d8) Hit Dice the bone minion possesses, but it possesses no Constitution score. Bone minions use their Charisma score in place of their Constitution score.</p> <p>BAB: This is the bone minion's base attack bonus. Bone minions do not gain additional attacks using their natural weapons for a high base attack bonus.</p> <p>Fort/Ref/Will: These are the bone minion's base saving throw bonuses. Bone minions have good Will saves.</p> <p>Undead Traits (Ex): Bone minions have darkvision out to a range of 60 feet, have immunity to poison, sleep, disable, immobilize and stunning status effects. Immunity to any effect that requires a Fortitude save (unless the effect also works on objects or is harmless). Not at risk of death from massive damage, but are immediately destroyed when reduced to 0 hit points. Not affected by <a href=\"https://www.finalfantasyd20.com/magic/spells/r/raise/\">Raise</a> spells or abilities. Absorbs any shadow damage, and takes half again as much from holy damage.</p> <p>Link (Ex): A bone commander and its bone minions share a mental link allows for communication across any distance (as long as they are on the same plane). If the bone commander is destroyed, the bone minions are destroyed as well.</p>"
+        },
+        "links": {
+          "classAssociations": [
+            {
+              "level": 1,
+              "name": "Undead Traits - Bone Minion",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.K1OQ5dQoa6I8CjAi"
+            },
+            {
+              "level": 1,
+              "name": "Link - Bone Minion",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.DNoTZolkDqJr94im"
+            }
+          ]
+        },
+        "savingThrows": {
+          "will": {
+            "value": "high"
+          }
+        },
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!h2BNGES5tHokSPOL.ZzBWhaqwtZOLkLaL"
+    },
+    {
+      "_id": "R1wJG0wZu06SNgOZ",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Undead Traits - Bone Minion",
+      "system": {
+        "abilityType": "ex",
+        "contextNotes": [
+          {
+            "target": "allSavingThrows",
+            "text": "immunity to poison, sleep, disable, immobilize and stunning status effects"
+          },
+          {
+            "target": "fort",
+            "text": "Immunity to any effect that requires a Fortitude save (unless the effect also works on objects or is harmless)."
+          },
+          {
+            "target": "sr",
+            "text": "Absorbs any shadow damage, and takes half again as much from holy damage."
+          }
+        ],
+        "description": {
+          "value": "<p>Bone minions have darkvision out to a range of 60 feet, have immunity to poison, sleep, disable, immobilize and stunning status effects. Immunity to any effect that requires a Fortitude save (unless the effect also works on objects or is harmless). Not at risk of death from massive damage, but are immediately destroyed when reduced to 0 hit points. Not affected by <a href=\"https://www.finalfantasyd20.com/magic/spells/r/raise/\">Raise</a> spells or abilities. Absorbs any shadow damage, and takes half again as much from holy damage.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!h2BNGES5tHokSPOL.R1wJG0wZu06SNgOZ",
+      "flags": {}
+    },
+    {
+      "_id": "eEchIcWrqKcX0dAA",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Link - Bone Minion",
+      "system": {
+        "abilityType": "ex",
+        "associations": {
+          "classes": [
+            "Bone Commander"
+          ]
+        },
+        "description": {
+          "value": "<p>A bone commander and its bone minions share a mental link allows for communication across any distance (as long as they are on the same plane). If the bone commander is destroyed, the bone minions are destroyed as well.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!h2BNGES5tHokSPOL.eEchIcWrqKcX0dAA",
+      "flags": {}
+    },
+    {
+      "_id": "4CF9ijsoyZlpYpKI",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "flags": {
+        "ffd20-pf1": {
+          "legacy": {
+            "links": {
+              "classAssociations": {
+                "4WmPVCtripzhlawS": 1
+              }
+            }
+          },
+          "parentClass": "Necromancer"
+        }
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Bone Minion - Abilities - Archer",
+      "system": {
+        "armorProf": [
+          "lgt"
+        ],
+        "bab": "",
+        "description": {
+          "value": "<p>These bone minions uses bows to fire arrows from ranged. They begin play with Light Armor proficiency, <a href=\"https://www.d20pfsrd.com/feats/combat-feats/precise-shot-combat-final/\">Precise Shot</a>, and are proficient with all bows. When the necromancer reaches 11th level, bone archers receive the <a href=\"https://www.d20pfsrd.com/feats/combat-feats/rapid-shot-combat-final/\">Rapid Shot</a> feat. At 17th level, bone warriors receive the <a href=\"https://www.d20pfsrd.com/feats/combat-feats/manyshot-combat-final/\">Manyshot</a> feat. These bone archers are summoned with a +1 long bow and light armor which increases to +2 at 11th level, and +3 at 17th level. The bone archers have an unlimited supply of arrows. These items disappear when the bone archer is destroyed or removed from the bone archer's possession.</p>"
+        },
+        "hd": 0,
+        "hp": 0,
+        "links": {
+          "classAssociations": [
+            {
+              "level": 1,
+              "name": "Precise Shot",
+              "uuid": "Compendium.pf1.feats.Item.53urYIbYYpQuoSLd"
+            },
+            {
+              "level": 11,
+              "name": "Rapid Shot",
+              "uuid": "Compendium.pf1.feats.Item.NABgOSBRECIREaha"
+            },
+            {
+              "level": 17,
+              "name": "Manyshot",
+              "uuid": "Compendium.pf1.feats.Item.w23dO02t0poRrno0"
+            }
+          ]
+        },
+        "savingThrows": {
+          "fort": {
+            "value": ""
+          },
+          "ref": {
+            "value": ""
+          },
+          "will": {
+            "value": ""
+          }
+        },
+        "subType": "racial",
+        "weaponProf": [
+          "All Bows"
+        ]
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!h2BNGES5tHokSPOL.4CF9ijsoyZlpYpKI"
+    },
+    {
+      "_id": "4WmPVCtripzhlawS",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/precise-shot.jpg",
+      "name": "Precise Shot",
+      "system": {
+        "contextNotes": [
+          {
+            "target": "ranged",
+            "text": "Does not take penalty firing into melee"
+          }
+        ],
+        "description": {
+          "value": "                <i>You are adept at firing ranged attacks into melee.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Point-Blank Shot.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You can shoot or throw ranged weapons at an opponent engaged in melee without taking the standard -4 penalty on your attack roll.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Ranged",
+          "Weapon",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!h2BNGES5tHokSPOL.4WmPVCtripzhlawS",
+      "flags": {}
+    },
+    {
+      "_id": "glF59SU1tQhFRuFK",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/weapons/longbow.PNG",
+      "name": "Longbow",
+      "system": {
+        "actions": [
+          {
+            "_id": "IyfNfappvST868f9",
+            "ability": {
+              "attack": "dex",
+              "critMult": 3,
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "rwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "sizeRoll(1, 8, @size)",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "enh": {
+              "value": 1
+            },
+            "extraAttacks": {
+              "formula": {
+                "bonus": "@formulaicAttack * -5",
+                "count": "ceil(@attributes.bab.total / 5) - 1"
+              },
+              "type": "custom"
+            },
+            "img": "systems/pf1/icons/items/weapons/longbow.PNG",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "maxIncrements": 10,
+              "units": "ft",
+              "value": "100"
+            },
+            "tag": "longbow"
+          }
+        ],
+        "description": {
+          "value": "<p><em>At almost 5 feet in height, a longbow is made up of one solid piece of carefully curved wood.</em></p> <p>You need two hands to use a bow, regardless of its size. A longbow can't be used while mounted. If you have a penalty for low Strength, apply it to damage rolls when you use a longbow. You can apply your Strength modifier to damage rolls when you use a <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/longbow-composite\">composite longbow</a>, but not a regular longbow. A longbow fires arrows.</p> <p><strong>Eastern Version</strong>: Daikyu This long curved bow made of laminated bamboo or wood, and favored by many samurai, is equivalent to a longbow.</p>"
+        },
+        "enh": 1,
+        "hardness": 5,
+        "hp": {
+          "base": 5
+        },
+        "links": {
+          "children": [
+            {
+              "name": "Longbow",
+              "uuid": ".Item.WOkgJ9OewYZpXY2h"
+            }
+          ]
+        },
+        "price": 75,
+        "proficient": true,
+        "showInQuickbar": false,
+        "subType": "martial",
+        "uses": {
+          "value": 0
+        },
+        "weaponSubtype": "ranged",
+        "weight": {
+          "value": 3
+        }
+      },
+      "type": "weapon",
+      "effects": [],
+      "_key": "!actors.items!h2BNGES5tHokSPOL.glF59SU1tQhFRuFK",
+      "flags": {}
+    },
+    {
+      "_id": "WOkgJ9OewYZpXY2h",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/weapons/longbow.PNG",
+      "name": "Longbow",
+      "system": {
+        "actions": [
+          {
+            "_id": "vA4IlBpOzV9T9NOP",
+            "ability": {
+              "attack": "dex",
+              "critMult": 3
+            },
+            "actionType": "rwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "sizeRoll(1, 8, @size)",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "enh": {
+              "value": 1
+            },
+            "img": "systems/pf1/icons/items/weapons/longbow.PNG",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "maxIncrements": 10,
+              "units": "ft",
+              "value": "100"
+            }
+          }
+        ],
+        "enh": 1,
+        "proficient": true,
+        "subType": "weapon",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!h2BNGES5tHokSPOL.WOkgJ9OewYZpXY2h",
+      "flags": {}
+    },
+    {
+      "_id": "2KnTgAIuFAxqtX7P",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/armor/studded-leather.PNG",
+      "name": "Studded Leather Armor",
+      "system": {
+        "armor": {
+          "acp": 1,
+          "dex": 5,
+          "enh": 1,
+          "value": 3
+        },
+        "description": {
+          "value": "<p>An improved form of leather armor, studded leather armor is covered with dozens of metal protuberances. While these rounded studs offer little defense individually, in the numbers they are arrayed in upon such armor, they help catch lethal edges and channel them away from vital spots. The rigidity caused by the additional metal does, however, result in less mobility than is afforded by a suit of normal leather armor.</p>"
+        },
+        "hardness": 2,
+        "hp": {
+          "base": 15
+        },
+        "price": 25,
+        "proficient": true,
+        "slot": "armor",
+        "spellFailure": 15,
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        },
+        "weight": {
+          "value": 20
+        }
+      },
+      "type": "equipment",
+      "effects": [],
+      "_key": "!actors.items!h2BNGES5tHokSPOL.2KnTgAIuFAxqtX7P",
+      "flags": {}
+    }
+  ],
+  "name": "Bone Minion - Archer",
+  "prototypeToken": {
+    "actorLink": true,
+    "disposition": 1,
+    "sight": {
+      "enabled": true
+    },
+    "texture": {
+      "src": "systems/pf1/icons/races/creature-types/undead.png"
+    }
+  },
+  "system": {
+    "attributes": {
+      "hpAbility": "cha",
+      "quadruped": false,
+      "savingThrows": {
+        "fort": {
+          "ability": "cha"
+        }
+      },
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Primary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "quaternary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Quaternary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "secondary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "autoSpellLevels": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared"
+          },
+          "tertiary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          }
+        }
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "dr": {
+        "custom": "DR 5/bludgeoning"
+      },
+      "senses": {
+        "custom": "darkvision (60')"
+      }
+    }
+  },
+  "type": "character",
+  "effects": [],
+  "_key": "!actors!h2BNGES5tHokSPOL",
+  "flags": {}
+}

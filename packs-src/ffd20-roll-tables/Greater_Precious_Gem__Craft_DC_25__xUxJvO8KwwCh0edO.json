@@ -1,0 +1,66 @@
+{
+  "_id": "xUxJvO8KwwCh0edO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "description": "if the roll to determine the type of gem is an odd roll, the gem is unworked, which means its value is equal to half the total value of a normal gem of that type, but it can made into a worked gem with a successful Craft (jewelry) check of the appropriate DC based on the gem's grade",
+  "displayRoll": true,
+  "formula": "1d100",
+  "img": "modules/ffd20-pf1/assets/gems/gem_51.PNG",
+  "name": "Greater Precious Gem (Craft DC 25)",
+  "replacement": true,
+  "results": [
+    {
+      "_id": "btzrFE8YQIiOUlDc",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        25
+      ],
+      "text": "Diamond, large  @price[2500+2d4*500]",
+      "type": "text",
+      "weight": 25,
+      "_key": "!tables.results!xUxJvO8KwwCh0edO.btzrFE8YQIiOUlDc"
+    },
+    {
+      "_id": "Ca0XwlA5iGs46qVW",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        26,
+        50
+      ],
+      "text": "Emerald, brilliant green @price[2500+2d4*500]",
+      "type": "text",
+      "weight": 25,
+      "_key": "!tables.results!xUxJvO8KwwCh0edO.Ca0XwlA5iGs46qVW"
+    },
+    {
+      "_id": "OAnIf4Gh9l0bWeJ6",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        51,
+        75
+      ],
+      "text": "Ruby, large @price[2500+2d4*500]",
+      "type": "text",
+      "weight": 25,
+      "_key": "!tables.results!xUxJvO8KwwCh0edO.OAnIf4Gh9l0bWeJ6"
+    },
+    {
+      "_id": "3047VWDX1o0cfPuH",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        76,
+        100
+      ],
+      "text": "Sapphire, star @price[2500+2d4*500]",
+      "type": "text",
+      "weight": 25,
+      "_key": "!tables.results!xUxJvO8KwwCh0edO.3047VWDX1o0cfPuH"
+    }
+  ],
+  "sort": 0,
+  "_key": "!tables!xUxJvO8KwwCh0edO"
+}

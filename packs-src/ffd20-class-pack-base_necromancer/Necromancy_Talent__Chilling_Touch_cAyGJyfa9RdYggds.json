@@ -1,0 +1,76 @@
+{
+  "_id": "cAyGJyfa9RdYggds",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent: Chilling Touch",
+  "system": {
+    "abilityType": "sp",
+    "actions": [
+      {
+        "_id": "SPFoLrKxM8lwhS4v",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {}
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Second save needed only if level 16 or greater: [[@classes.necromancer.level]]"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor(@classes.necromancer.level/2)+abilities.cha.mod",
+          "description": "First save reduce damages, Second save negates paralyzed",
+          "type": "fort"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p>The necromancer can cause his hands to glow with a blue, flickering aura. This frigid radiance can both drain and paralyze the necromancer's victims. First, any living creature touched by the icy hands suffers the effect of a modified undead touch spell, with a Fortitude save (DC 10 + half of the necromancer's level + his Charisma modifier). If the victim fails his or her saving throw, the touch causes 2d4 points of damage and (temporarily) drains 1 point of both Strength and Constitution. If the saving throw is successful, though, the victim only loses 1d4 points of damage and just 1 point of Strength. In addition, if the necromancer is at least 16th level, the victim must make a second save or be paralyzed for 3d4 rounds. The necromancer can use this ability a number of times per day equal to his Charisma modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!cAyGJyfa9RdYggds",
+  "flags": {}
+}

@@ -1,0 +1,52 @@
+{
+  "_id": "cie5o6IQNyLcar7v",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Guignol (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "yFGgevn3SujOCYYD",
+        "activation": {
+          "type": "move"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<h3><strong>Guignol (Su)</strong></h3><p>At 5th level, the dollmaker can switch positions between himself and those he has connected to with his Phantasmal Strings as a move action. He does not provoke attacks of opportunity when he switches spaces with his construct. The dollmaker may use this ability up to 3 times per day + an additional time for every three necromancer levels after 5th.</p><p>This ability replaces fear aura.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/archetypes/dollmaker/#guignol\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "floor((@classes.necromancer.level+4)/3)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!cie5o6IQNyLcar7v",
+  "flags": {}
+}

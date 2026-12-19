@@ -1,0 +1,47 @@
+{
+  "_id": "oqV0XOCZn7jpqynu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gun Training",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "hf52rgla",
+        "formula": "floor(@classes.gunner.level/4)",
+        "target": "rattack",
+        "type": "untyped"
+      },
+      {
+        "_id": "p01bb5zj",
+        "formula": "floor(@classes.gunner.level/4)",
+        "target": "wdamage",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>Starting at 4th level, a gunner can select one specific type of firearm (such as standard pistol and standard rifle). He gains a +1 bonus on attack and damage rolls when making ranged attacks with that type of firearm. In addition, he uses his Dexterity modifier as a bonus to ranged damage rolls with that type of firearm as well. Furthermore, when he misfires with that type of firearm, the misfire value increases by 2 instead of 4. Every four levels thereafter (8th, 12th, 16th, and 20th), the bonus on attack and damage rolls increases by +1.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Misfires"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!oqV0XOCZn7jpqynu",
+  "flags": {}
+}

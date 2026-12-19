@@ -1,0 +1,30 @@
+{
+  "_id": "YZRO1oQcXiRmRVtr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Internal Fortitude",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p>\n<p>Berserker 8</p>\n<p> </p>\n<p>The berserker is immune to the sickened and nauseated conditions.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!YZRO1oQcXiRmRVtr",
+  "flags": {}
+}

@@ -1,0 +1,71 @@
+{
+  "_id": "oysQJK08PHQdJZZr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Gentle Repose",
+  "system": {
+    "actions": [
+      {
+        "_id": "XKOr5eKIb58vnzmE",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] days"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Fortitude negates (object)",
+          "type": "fort"
+        },
+        "target": {
+          "value": "corpse touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You preserve the remains of a dead creature so that they do not decay. Doing so effectively extends the time limit on raising that creature from the dead (see raise). Days spent under the influence of this spell don't count against the time limit. Additionally, this spell makes transporting a slain (and thus decaying) comrade less unpleasant. The spell also works on severed body parts and the like.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/gentle-repose/\">Gentle Repose</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 2,
+        "Time Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!oysQJK08PHQdJZZr",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "crn",
+        "nec"
+      ]
+    }
+  }
+}

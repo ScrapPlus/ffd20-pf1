@@ -1,0 +1,62 @@
+{
+  "_id": "wr3yT3KK7IMi5ni3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/skills/violet_25.jpg",
+  "name": "Miasma (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "NlUJGyUTqaJAeclf",
+        "actionType": "save",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "special"
+          }
+        },
+        "img": "systems/pf1/icons/skills/violet_25.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "If the creature makes its save, it is immune to this effect for 24 hours, as are creatures immune to disease."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor(@classes.necromancer.level/2)+@abilities.cha.mod",
+          "description": "Fort or be sickened",
+          "type": "fort"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<h3>Miasma (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Starting at 9th level, if a creature is within the necromancer's fear aura at the beginning of its turn, the creature must succeed at a Fortitude save with a DC 10 + half of the necromancer's level + his Charisma modifier or become sickened for 1 round. A creature of the animal, fey, or plant type that fails its save is nauseated for 1 round and sickened for 1 minute thereafter. If the creature makes its save, it is immune to this effect for 24 hours, as are creatures immune to disease.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/#miasma\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wr3yT3KK7IMi5ni3",
+  "flags": {}
+}

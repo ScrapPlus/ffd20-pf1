@@ -1,0 +1,195 @@
+{
+  "_id": "7CibV6DaQkN2PaGN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/classes/Red_Mage.png",
+  "name": "Red Mage",
+  "system": {
+    "armorProf": [
+      "lgt",
+      "med",
+      "shl"
+    ],
+    "bab": "med",
+    "classSkills": {
+      "acr": true,
+      "blf": true,
+      "clm": true,
+      "crf": true,
+      "dip": true,
+      "fly": true,
+      "int": true,
+      "kar": true,
+      "kpl": true,
+      "per": true,
+      "pro": true,
+      "rid": true,
+      "spl": true,
+      "swm": true,
+      "umd": true
+    },
+    "description": {
+      "value": "<p><em>Everyone wants to do something. Some people want to heal and help others, whether by magical or non-magical means. Some wish to become great warriors, forging their names in battle and increasing their martial prowess. Some wish to become better magicians, learning new spells or having better control over powers they already have. Others wish to become more skillful, learning new skills and becoming better at the skills they already have. But there are a rare few who wish to do everything at once. These skilled individuals are known as red mages. Red magic is an ancient arcane tradition that blends offensive spells, curative magic, and melee combat. While red mages do not belong to an organization, they tend to wear distinctive garb and share mannerisms and signals, allowing them to recognize each other and work together on short notice.</em></p><p><strong>Role:</strong> Red mages spend much of their time traveling the world, learning whatever martial or arcane secrets they can find. They might spend months learning a new sword-fighting style from a master warrior, while simultaneously moonlighting in the local library, poring through tomes of ancient lore. Most who take this path dabble in all sorts of lore, picking up anything that might aid them in their search for perfection.</p><p><strong>Alignment:</strong> Any</p><p><strong>Hit Die:</strong> d8</p><p><strong>Starting Wealth:</strong> 4d6 × 10 gil (average 140 gil.) In addition, each character begins play with an outfit worth 10 gil or less.</p><p><strong>Class Skills<br></strong>The red mage's class skills (and the key ability for each skill) are Acrobatics (Dex), Bluff (Cha), Climb (Str), Craft (Int), Diplomacy (Cha), Fly (Dex), Intimidate (Cha), Knowledge (arcana) (Int), Knowledge (planes) (Int), Perception (Wis), Profession (Wis), Ride (Dex), Spellcraft (Int), Swim (Str), and Use Magic Device (Cha).</p><p><strong>Skill Points Per Level:</strong> 6 + Int modifier</p><p><em><strong>Class Main Ability Scores:<br></strong></em>The red mage mainly focuses on STR/DEX for martial combat and CHA for their class features and spellcasting, though they also use INT and WIS for class features, as well as DEX for optional class features.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/\">Link to Class on FFd20</a> This version updated on 04/09/2023</p><hr><h2>Table: Red Mage</h2><table><thead><tr><th>Level</th><th>Base Attack Bonus</th><th>Fort Save</th><th>Ref Save</th><th>Will Save</th><th>Special</th><th>MP</th><th>Spell Level</th></tr></thead><tbody><tr><td>Type</td><td>3/4</td><td>Good</td><td>Bad</td><td>Good</td><td>—</td><td>—</td><td>—</td></tr><tr><td>1st</td><td>+0</td><td>+2</td><td>+0</td><td>+2</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#red-magery\">Red Magery</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#armored-mage\">Armored Mage</a> (Light), <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#spell-combat\">Spell Combat</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#spell-proficiency\">Spell Proficiency</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#cantrips\">Cantrips</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#limit-breaks\">Limit Breaks</a></td><td>2</td><td>1st</td></tr><tr><td>2nd</td><td>+1</td><td>+3</td><td>+0</td><td>+3</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#arcane-pool\">Arcane Pool</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#minor-quick-learner\">Minor Quick Learner</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#spellstrike\">Spellstrike</a></td><td>3</td><td>1st</td></tr><tr><td>3rd</td><td>+2</td><td>+3</td><td>+1</td><td>+3</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#ruby-arcana\">Ruby Arcana</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#ruby-knowledge\">Ruby Knowledge</a></td><td>4</td><td>1st</td></tr><tr><td>4th</td><td>+3</td><td>+4</td><td>+1</td><td>+4</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#quick-cast\">Quick Cast</a> (1/day), <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#spell-power\">Spell Power</a> +2</td><td>5</td><td>2nd</td></tr><tr><td>5th</td><td>+3</td><td>+4</td><td>+1</td><td>+4</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#clear-mind\">Clear Mind</a> I, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#red-magery\">Red Magery</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#convert\">Convert</a> (1/day)</td><td>6</td><td>2nd</td></tr><tr><td>6th</td><td>+4</td><td>+5</td><td>+2</td><td>+5</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#minor-quick-learner\">Minor Quick Learner</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#ruby-arcana\">Ruby Arcana</a></td><td>8</td><td>2nd</td></tr><tr><td>7th</td><td>+5</td><td>+5</td><td>+2</td><td>+5</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#armored-mage\">Armored Mage</a> (Medium)</td><td>10</td><td>3rd</td></tr><tr><td>8th</td><td>+6/+1</td><td>+6</td><td>+2</td><td>+6</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#improved-spell-combat\">Improved Spell Combat</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#quick-cast\">Quick Cast</a> (2/day)</td><td>13</td><td>3rd</td></tr><tr><td>9th</td><td>+6/+1</td><td>+6</td><td>+3</td><td>+6</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#red-magery\">Red Magery</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#ruby-arcana\">Ruby Arcana</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#convert\">Convert</a> (2/day), <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#spell-power\">Spell Power</a> +3</td><td>16</td><td>3rd</td></tr><tr><td>10th</td><td>+7/+2</td><td>+7</td><td>+3</td><td>+7</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#clear-mind\">Clear Mind</a> II, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#moderate-quick-learner\">Moderate Quick Learner</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#armored-mage\">Armored Mage</a> (Shield)</td><td>20</td><td>4th</td></tr><tr><td>11th</td><td>+8/+3</td><td>+7</td><td>+3</td><td>+7</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#jack-of-all-trades\">Jack-of-All-Trades</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#fighter-training\">Fighter Training</a></td><td>24</td><td>4th</td></tr><tr><td>12th</td><td>+9/+4</td><td>+8</td><td>+4</td><td>+8</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#quick-cast\">Quick Cast</a> (3/day), <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#ruby-arcana\">Ruby Arcana</a></td><td>29</td><td>4th</td></tr><tr><td>13th</td><td>+9/+4</td><td>+8</td><td>+4</td><td>+8</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#red-magery\">Red Magery</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#convert\">Convert</a> (3/day)</td><td>34</td><td>5th</td></tr><tr><td>14th</td><td>+10/+5</td><td>+9</td><td>+4</td><td>+9</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#greater-spell-combat\">Greater Spell Combat</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#moderate-quick-learner\">Moderate Quick Learner</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#spell-power\">Spell Power</a> +4</td><td>39</td><td>5th</td></tr><tr><td>15th</td><td>+11/+6/+1</td><td>+9</td><td>+5</td><td>+9</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#clear-mind\">Clear Mind</a> III, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#doublecast\">Doublecast</a> (1/day), <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#ruby-arcana\">Ruby Arcana</a></td><td>45</td><td>5th</td></tr><tr><td>16th</td><td>+12/+7/+2</td><td>+10</td><td>+5</td><td>+10</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#counterstrike\">Counterstrike</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#quick-cast\">Quick Cast</a> (4/day)</td><td>51</td><td>6th</td></tr><tr><td>17th</td><td>+12/+7/+2</td><td>+10</td><td>+5</td><td>+10</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#red-magery\">Red Magery</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#convert\">Convert</a> (4/day)</td><td>57</td><td>6th</td></tr><tr><td>18th</td><td>+13/+8/+3</td><td>+11</td><td>+6</td><td>+11</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#1-mp-spell\">1 MP Spell</a> (3/day), <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#ruby-arcana\">Ruby Arcana</a></td><td>64</td><td>6th</td></tr><tr><td>19th</td><td>+14/+9/+4</td><td>+11</td><td>+6</td><td>+11</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#major-quick-learner\">Major Quick Learner</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#spell-power\">Spell Power</a> +5</td><td>71</td><td>6th</td></tr><tr><td>20th</td><td>+15/+10/+5</td><td>+12</td><td>+6</td><td>+12</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#clear-mind\">Clear Mind</a> IV, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#red-wizard\">Red Wizard</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/#doublecast\">Doublecast</a> (2/day)</td><td>79</td><td>6th</td></tr></tbody></table><h2>Class Features</h2><p>All of the following are class features of the red mage.</p><h3>Weapon and Armor Proficiency</h3><p>Red Mages are proficient with all simple and martial weapons, including power rod, power staff, power flail, and power pole. They are also proficient with light armor, medium armor, and shields (except tower shields).</p><h3>Limit Breaks (Su)</h3><p>At 1st level, the red mage receives the Limit Breaks (Dual Spells and Flexibility).</p><p><em>Dual Spellcasting (Su):</em> This Limit Break allows the red mage to cast 1 healing spell and 1 damaging spell with the same standard action for a duration of 1 round + 1 round per four red mage levels after 1st. MP must be paid for both spells, and both spells must have a cast time of 1 standard action. This limit break requires only a swift action.</p><p><em>Flexibility (Su):</em> This Limit Break allows the red mage to change his current HP total and current MP total on the fly. Once per round as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a>, for a duration of 1 round + 1 round per four red mage levels after 1st, the red mage can swap any number of points from HP to MP or from MP to HP on a 3 to 1 basis (3 HP to 1 MP). The red mage cannot swap below 1 hit point. This limit break requires only a swift action.</p><h3>Spells</h3><p>A red mage casts red magic spells which are drawn from the <a href=\"https://www.finalfantasyd20.com/magic/spells-by-class/red-mage/\">red mage spell list</a>. A red mage begins play with 3 1st level red mage spells of his choice. The red mage also selects a number of additional 1st-level spells equal to his Charisma modifier to add to his list of spells. Each time a character attains a new red mage level, he gains two spells of his choice to add to his list of spells. The two free spells must be of spell levels he can cast. Like most mages, a red mage can find or purchase scrolls with spells to add to his repertoire.</p><p>To learn or cast a red mage spell, the red mage must have a Charisma score equal to at least 10 + the spell level (Cha 11 for 1st-level spells, Cha 12 for 2nd-level spells, and so forth). The Difficulty Class for a saving throw against a red mage's spell is 10 + the spell level + the red mage's Charisma modifier. In addition, a red mage gains additional MP for having a high attribute (Charisma—see <strong>Table: Bonus MP per Day (by Spell Level)</strong> on the <a href=\"https://www.finalfantasyd20.com/system-rules/mp-system/\">MP System page</a>).</p><h3>Red Magery (Ex)</h3><p>At 1st level and every four red mage levels thereafter, a red mage increases his power with his spells. At each such opportunity, he can choose from the list of the following (with a maximum of 2 per):</p><ul><li><em>Extra Quick Casts:</em> This grants the red mage an additional use of Quick Cast per day. (Cannot be obtained until 5th level.)</li><li><em>Quick Mind:</em> This grants the red mage an additional swift or <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#immediate\">immediate action</a> per round that can be used with red mage class features or spells. This does not increase the normal limit of one <a href=\"https://www.d20pfsrd.com/Magic/#Casting_Time\">swift cast spell per round</a>.</li><li><em>Ruby Knowledge Mastery:</em> This increases the Intelligence/Wisdom score for Ruby Knowledge as if it were two points higher.</li><li><em>Spell Combat Expertise:</em> This lowers the attack penalty of spell combat by 1.</li></ul><h3>Spell Proficiency (Ex)</h3><p>Red mages are considered to have the <a href=\"https://www.d20pfsrd.com/feats/combat-feats/precise-shot-combat/\">Precise Shot</a> feat while casting spells, using class features that require ranged touch or using any magical items that require ranged touch.</p><h3>Cantrips</h3><p>Red mages learn a number of cantrips, or 0-level spells. These spells are cast like any other spell, but they do not consume MP and may be used again. Red mages begin with 2 0-level spells and gain an additional 0-level spell every four levels after 1st level.</p><h3>Armored Mage (Ex)</h3><p>At 1st level, normally, armor of any kind interferes with a spell-caster's gestures, which can cause spells to fail if those spells have a somatic component. A red mage's limited focus and specialized training, however, allows him to avoid spell failure so long as he sticks to light armor and light shields. This training does not extend to medium armor or to heavy shields. This ability does not apply to spells gained from a different spell-casting class. At 7th level, a red mage learns to use medium armor with no chance of spell failure. At 10th level, a red mage learns to use heavy shields with no chance of spell failure.</p><h3>Spell Combat (Ex)</h3><p>Also at 1st level, a red mage learns to cast spells and wield his weapons at the same time. This functions much like two-weapon fighting, but the off-hand weapon is a spell that is being cast. To use this ability, the red mage must have one hand free, while wielding a light or one-handed melee weapon in the other hand. As a full-round action, he can make all of his attacks with his melee weapon at a -2 penalty and can also cast any spell from his red mage spell list with a casting time of 1 standard action (any attack roll made as part of this spell also takes this penalty). If he casts this spell defensively, he can decide to take an additional penalty on his attack rolls, up to his Charisma bonus, and add the same amount as a circumstance bonus on his Concentration check. If the check fails, the spell is wasted, but the attacks still take the penalty. A red mage can choose to cast the spell first or make the weapon attacks first, but if he has more than one attack, he cannot cast the spell between weapon attacks. This ability applies only to spells that he casts as a red mage, not to those he might have by virtue of levels in another class.</p><h3>Arcane Pool (Su)</h3><p>At 2nd level, the red mage gains a reservoir of mystical arcane energy that he can draw upon to fuel his powers and enhance his weapon. This arcane pool has a number of points equal to half his red mage level (minimum 1) + his Charisma modifier. The pool refreshes once per day when the red mage rests for a full 8 hours.</p><p>At 2nd level, a red mage can expend 1 point from his arcane pool as a swift action to grant any weapon he is holding a +1 enhancement bonus for 1 minute. For every four levels beyond 2nd the weapon gains another +1 enhancement bonus, to a maximum of +5 at 18th level. These bonuses can be added to the weapon, stacking with existing weapon enhancement to a maximum of +5. Multiple uses of this ability do not stack with themselves.</p><p>At 6th level, these bonuses can be used to add any of the following weapon properties: dancing, earthen, earthen burst, flaming, flaming burst, frost, icy burst, jetstream, jetstream burst, keen, roaring, roaring burst, shock, shocking burst, speed, or vorpal.</p><p>Adding these properties consumes an amount of bonus equal to the property's base price modifier. These properties are added to any the weapon already has, but duplicates do not stack. If the weapon is not magical, at least a +1 enhancement bonus must be added before any other properties can be added. These bonuses and properties are decided when the arcane pool point is spent and cannot be changed until the next time the red mage uses this ability. These bonuses do not function if the weapon is wielded by anyone other than the red mage.</p><p>A red mage can only enhance one weapon in this way at one time. If he uses this ability again, the first use immediately ends.</p><h3>Minor Quick Learner</h3><p>At 2nd and 6th level, the red mage chooses one of the following abilities to add to his list of class features:</p><ul><li><em>Advanced Learning (Ex):</em> The red mage can add a new spell from the black or white mage spell list to his list with a level of his highest known spell level or lower. He may select this special ability multiple times, each time he adds a different spell to his spells known.</li><li><em>Bonus Metamagic Feat:</em> The red mage gains a bonus metamagic feat he meets the prerequisites for.</li><li><em>Weapon Bond (Ex):</em> The red mage selects one weapon he is proficient with. He gains Weapon Focus with this weapon, even if he does not meet the prerequisites for it. The red mage can only take this ability once.</li></ul><h3>Spellstrike (Su)</h3><p>At 2nd level, whenever a red mage casts a touch (melee or ranged) spell from the red mage spell list, he can deliver the spell through any weapon he is wielding as part of a melee attack. Instead of the touch attack normally allowed to deliver the spell, a red mage can make one free melee attack with his weapon (at his highest base attack bonus) as part of casting this spell. If successful, this melee attack deals its normal damage as well as the effects of the spell. If the red mage makes this attack in concert with spell combat, this melee attack takes all the penalties accrued by spell combat melee attacks. This attack uses the weapon's critical range (20, 19-20, or 18-20 and modified by the keen weapon property or similar effects), but the spell effect only deals ×2 damage on a successful <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Critical-Hits\">critical hit</a>, while the weapon damage uses its own critical modifier.</p><h3>Ruby Arcana</h3><p>As he gains levels, a red mage learns arcane secrets tailored to his specific way of blending martial puissance and magical skill. Starting at 3rd level, a red mage gains one ruby arcana. He gains an additional ruby arcana for every three levels of red mage attained after 3rd level. Unless specifically noted in a ruby arcana's description, a red mage cannot select a particular ruby arcana more than once. Ruby arcana that affect spells can only be used to modify spells from the red mage spell list unless otherwise noted.</p><ul><li>A complete list of ruby arcana can be found here: <a href=\"https://www.finalfantasyd20.com/classes/core-classes/red-mage/ruby-arcana/\">Ruby Arcana</a></li></ul><h3>Ruby Knowledge (Ex)</h3><p>Also at 3rd level, the red mage becomes more specialized in dealing and healing damage with his spells. Whenever a red mage casts any 1st level spell or higher that deals a variable amount of damage (rather than a flat increase to damage), he adds his Intelligence bonus (if any) (to a maximum of his red mage level) to the amount of damage dealt. Whenever a red mage casts any 1st level spell or higher that heals a variable amount of hit point damage (rather than a flat amount of healing), he adds his Wisdom bonus (if any) (to a maximum of his red mage level) to the damage healed. Any spell that would normally add the red mage's casting modifier still gains the bonus (<a href=\"https://www.finalfantasyd20.com/magic/spells/f/fire/\">Fire</a> would be 1d6+CL+CHA+INT).</p><p>A spell that can create more than one instance of damage/healing in its casting gains this extra damage/healing to the first one of those instances. (For example, Fiery Shuriken creates 2 or more shuriken upon casting, the first shuriken gets the extra damage of those created from the casting. The -ra line of spells get the extra damage/healing from Ruby Knowledge). If a spell deals or heals damage for more than 1 round, it does not gain the benefit of the ruby knowledge ability.</p><p>The bonus from this ability applies only to spells that he casts as a red mage, not to those he might have by virtue of levels in another class.</p><h3>Quick Cast (Ex)</h3><p>Beginning at 4th level, once per day, a red mage can cast one currently known spell up to 6th level spells as a swift action, so long as the casting time of the spell is 1 standard action or less. He can use this ability an additional time per day for every four red mage levels thereafter.</p><h3>Spell Power (Ex)</h3><p>Starting at 4th level, the red mage can more easily overcome the spell resistance of any opponent he successfully injures with a melee attack. If he has injured an opponent with a melee attack, he gains a +2 bonus on his caster level check to overcome spell resistance for the remainder of the encounter. This bonus increases to +3 at 9th level, to +4 at 14th level, and to +5 at 19th level.</p><h3>Clear Mind (Ex)</h3><p>At 5th level, a red mage can regain his MP quicker. The red mage must be relaxed and must be free from overt distractions, such as combat raging nearby or other loud noises. For example, he could be riding in the back of a carriage and benefit from this ability. The red mage does not gain this recovery if he is asleep or unconscious. The red mage regains 1 MP per hour. This increases by 1 for every five red mage levels after 5th.</p><h3>Convert (Ex)</h3><p>Beginning of 5th level, once per day, a red mage can convert hit points into MP as a swift action. For every 5 hit points converted, the red mage receives 1 MP. The red mage cannot convert below 1 hit point and can only convert MP equal to his red mage level. He can use this ability twice per day at 9th level, three times per day at 13th level, and four times per day at 17th level.</p><h3>Improved Spell Combat (Ex)</h3><p>At 8th level, the red mage's ability to cast spells and make melee attacks improves. When using the spell combat ability, the red mage receives a +2 circumstance bonus on concentration checks, in addition to any bonus granted by taking an additional penalty on the attack roll.</p><h3>Moderate Quick Learner</h3><p>At 10th and 14th level, the red mage may add one of the following abilities to his list of class features.</p><ul><li><em>Advanced Learning (Ex):</em> The red mage can add a new spell from the black or white mage spell list to his list with a level of his highest known spell level or lower. He may select this special ability multiple times, each time he adds a different spell to his spells known.</li><li><em>Bonus Metamagic Feat:</em> The red mage gains a bonus metamagic feat he meets the prerequisites for.</li><li><em>Improved Weapon Bond (Ex):</em> The red mage selects a weapon for which he has the Weapon Bond ability. He is treated as having the Weapon Specialization feat for that weapon, even if he does not meet the prerequisites. The red mage can only take this ability once.</li></ul><h3>Fighter Training (Ex)</h3><p>Starting at 11th level, a red mage counts half his total red mage level as his fighter level for the purpose of qualifying for feats. If he has levels in fighter, these levels stack.</p><h3>Jack-of-All-Trades (Ex)</h3><p>Also at 11th level, the red mage can use any skill, even if the skill normally requires him to be trained. At 15th level, the red mage considers all skills to be class skills. At 19th level, the red mage can take 10 on any skill check, even if it is not normally allowed.</p><h3>Greater Spell Combat (Ex)</h3><p>At 14th level, the red mage gains the ability to seamlessly cast spells and make melee attacks. Whenever he uses the spell combat ability, his concentration check bonus equals double the amount of the attack penalty taken.</p><h3>Doublecast (Su)</h3><p>At 15th level, a red mage can cast two spells using one standard action. Both of the spells must have the same standard action casting time. The red mage can make any decisions concerning the spells independently of each other. A red mage receives a +4 bonus on caster level checks made to overcome spell resistance with these two spells. The red mage may use this ability once per day at 15th level and one additional time per day at 20th level.</p><h3>Counterstrike (Ex)</h3><p>At 16th level, whenever an enemy within reach of the red mage successfully casts a spell defensively, that enemy provokes an attack of opportunity from the red mage after the spell is complete. This attack of opportunity cannot disrupt the spell.</p><h3>1 MP Spell (Su)</h3><p>At 18th level, three times per day, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a>, a red mage can reduce the cost of his next spell to 1 MP. This MP reduction is applied after any metamagic cost increases. Additional metamagic cannot be applied after this cost reduction.</p><h3>Major Quick Learner</h3><p>At 19th level, the red mage may add one of the following abilities to his list of class features:</p><ul><li><em>Advanced Learning (Ex):</em> The red mage can add a new spell from the black or white mage spell list to his list with a level of his highest known spell level or lower. He may select this special ability multiple times, each time he adds a different spell to his spells known.</li><li><em>Greater Weapon Bond (Ex):</em> The red mage selects a weapon for which he has the Improved Weapon Bond ability. He is treated as having the Greater Weapon Focus feat for that weapon, even if he does not meet the prerequisites.</li><li><em>Innate Spell (Su):</em> A red mage with this ability selects one 1st level red mage spell that he knows. He may now cast that spell as a spell-like ability at will.</li></ul><h3>Red Wizard (Su)</h3><p>At 20th level, the red mage becomes a master of spells and combat. Whenever he uses his spell combat ability, he does not need to make a concentration check to cast the spell defensively. Whenever the red mage uses spell combat and his spell targets the same creature as his melee attacks, he can choose to either increase the DC to resist the spell by +2, grant himself a +2 circumstance bonus on any checks made to overcome spell resistance, or grant himself a +2 circumstance bonus on all attack rolls made against the target during his turn.</p><h2>Favored Class Bonuses</h2><p>Instead of receiving an additional skill rank or hit point whenever they gain a level in a favored class, some races have the option of choosing from a number of other bonuses, depending upon their favored classes. The following options are available to the listed race who have red mage as their favored class, and unless otherwise stated, the bonus applies each time you select the listed favored class reward.</p><ul><li><a href=\"https://www.finalfantasyd20.com/races/base-races/au-ra/\"><strong>Au Ra</strong></a><strong>:</strong> Add +1/4 point to the red mage's arcane pool.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/burmecian/\"><strong>Burmecian</strong></a><strong>:</strong> Add +1/4 to the red mage's arcane pool.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/dwarf/\"><strong>Dwarf</strong></a><strong>:</strong> Select one known ruby arcana usable only once per day. The red mage adds +1/6 to the number of times it can be used per day. Once that ruby arcana is usable twice per day, the red mage must select a different ruby arcana.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/elvaan/\"><strong>Elvaan</strong></a><strong>:</strong> The red mage gains 1/6 of a new ruby arcana.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/galka/\"><strong>Galka</strong></a><strong>:</strong> Add +1/3 on critical hit confirmation rolls when using spell combat (maximum bonus of +5). This bonus does not stack with Critical Focus.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/half-breed/\"><strong>Half-Breed</strong></a><strong>:</strong> Add +1/4 point to the red mage's arcane pool.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/hume/\"><strong>Hume</strong></a><strong>:</strong> Add +1/4 point to the red mage's arcane pool.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/kindred/\"><strong>Kindred</strong></a><strong>:</strong> Add a +1/2 bonus on concentration checks made to cast defensively.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/lambkin/\"><strong>Lambkin</strong></a><strong>:</strong> Add a +1/2 bonus on concentration checks made to cast defensively.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/mithra/\"><strong>Mithra</strong></a><strong>:</strong> Add a +1/6 bonus to melee weapon attack rolls when using spell combat and fighting with unarmed strikes or natural weapons.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/moogle/\"><strong>Moogle</strong></a><strong>:</strong> Add a +1/2 circumstance bonus on critical hit confirmation rolls when using spellstrike (to a maximum of +4). This bonus does not stack with Critical Focus.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/namazu/\"><strong>Namazu</strong></a><strong>:</strong> Add +1/4 point to the red mage's arcane pool.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/nu-mou/\"><strong>Nu Mou</strong></a><strong>:</strong> Add a +1/2 bonus on concentration checks made to cast defensively.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/qu/\"><strong>Qu</strong></a><strong>: </strong>Add +1/4 to the number of times the red mage can use the Convert ability. A red mage must be at least 5th level to select this benefit.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/quadav/\"><strong>Quadav</strong></a><strong>: </strong>Add +1/4 point to the red mage's arcane pool.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/sylph/\"><strong>Sylph</strong></a><strong>: </strong>The red mage gains +1/6 of a new ruby arcana.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/tarutaru/\"><strong>Tarutaru</strong></a><strong>:</strong> Add one of the following to the red mage's list of arcane pool weapon special abilities: allying, conductive, defending, ghost touch, menacing, merciful, mighty cleaving, or vicious. Once selected, it cannot be changed.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/vanu-vanu/\"><strong>Vanu Vanu</strong></a><strong>:</strong> The red mage gains +1/6 of a new ruby arcana.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/viera/\"><strong>Viera</strong></a><strong>:</strong> Add +1/4 point to the red mage's arcane pool.</li></ul>"
+    },
+    "links": {
+      "classAssociations": [
+        {
+          "level": 1,
+          "name": "Ruby Knowledge",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.PlwQLyWBtL7ycjgZ"
+        },
+        {
+          "level": 1,
+          "name": "Spells/Cantrips - Red Mage",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.cFd0V9sWsSvVGUWX"
+        },
+        {
+          "level": 1,
+          "name": "Red Magery",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.vD3VgoCKf7xbQR9U"
+        },
+        {
+          "level": 1,
+          "name": "Spell Proficiency",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.3p3QIMQRmLSkU9bn"
+        },
+        {
+          "level": 1,
+          "name": "Spell Combat",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.JRKyzuFay4IRh0aa"
+        },
+        {
+          "level": 1,
+          "name": "Limit Break: Second Wind",
+          "uuid": "Compendium.ffd20-pf1.ffd20-traits.Item.6DZK1PHIk1xja2c1"
+        },
+        {
+          "level": 1,
+          "name": "Limit Break: Dual Spellcasting",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.A8dkn0dYmuv6FFvj"
+        },
+        {
+          "level": 1,
+          "name": "Limit Break: Flexibility ",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.e0GsB08cjGOSzfK3"
+        },
+        {
+          "level": 2,
+          "name": "Arcane Pool",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.WxvctAI0wwwbiO4D"
+        },
+        {
+          "level": 2,
+          "name": "Quick Learner (Minor)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.UWuBtpWYn36wey5I"
+        },
+        {
+          "level": 2,
+          "name": "Spellstrike",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.1DQzoz5bJBciuW7K"
+        },
+        {
+          "level": 3,
+          "name": "Armored Mage",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.uSRbCuSc8PggWJhV"
+        },
+        {
+          "level": 3,
+          "name": "Ruby Arcana",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.UTLuttF3J23OmWnr"
+        },
+        {
+          "level": 4,
+          "name": "Quick Cast",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.deqVr9DxAYQ2S5f5"
+        },
+        {
+          "level": 4,
+          "name": "Spell Power",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.solX4f4EVcCstGDg"
+        },
+        {
+          "level": 5,
+          "name": "Clear Mind",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.wdZmMMX3DokltcOA"
+        },
+        {
+          "level": 5,
+          "name": "Convert",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.jNHBbLqYe3Kow7OS"
+        },
+        {
+          "level": 10,
+          "name": "Quick Learner (Moderate)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.fjurKFiht1xBugCO"
+        },
+        {
+          "level": 11,
+          "name": "Fighter Training",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.7RiBlxja8HUJomDD"
+        },
+        {
+          "level": 11,
+          "name": "Jack-of-All-Trades",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.DPWuLaOkoWida00t"
+        },
+        {
+          "level": 15,
+          "name": "Doublecast",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.5s7xYhggnniIGiy2"
+        },
+        {
+          "level": 16,
+          "name": "Counterstrike",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.BF6pUFNvWFAhvVa6"
+        },
+        {
+          "level": 18,
+          "name": "1 MP Spell",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.xsXNm7UURx3KueCm"
+        },
+        {
+          "level": 19,
+          "name": "Quick Learner (Major)",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.EbABAkkCL19wZgeM"
+        },
+        {
+          "level": 20,
+          "name": "Red Wizard",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_red-mage.Item.nxE5BIcpnpDCItQ8"
+        }
+      ]
+    },
+    "savingThrows": {
+      "fort": {
+        "value": "high"
+      },
+      "will": {
+        "value": "high"
+      }
+    },
+    "skillsPerLevel": 6,
+    "tag": "redMage",
+    "weaponProf": [
+      "simple",
+      "martial",
+      "pow"
+    ]
+  },
+  "type": "class",
+  "effects": [],
+  "_key": "!items!7CibV6DaQkN2PaGN",
+  "flags": {
+    "ffd20-pf1": {
+      "mp": {
+        "progression": "pacman",
+        "castingStat": "cha"
+      },
+      "classType": "core",
+      "parentClass": "Red Mage"
+    }
+  }
+}

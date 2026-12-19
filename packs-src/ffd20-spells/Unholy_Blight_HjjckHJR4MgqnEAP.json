@@ -1,0 +1,96 @@
+{
+  "_id": "HjjckHJR4MgqnEAP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Bwi8Z5hE1k3UOalu",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Unholy Blight",
+  "system": {
+    "actions": [
+      {
+        "_id": "hVYUsJ8aXNmcKuta",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "20-ft.-radius burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(5, (floor(@cl/2))))d8",
+              "types": [
+                "dark",
+                "Vs good"
+              ]
+            },
+            {
+              "formula": "(min(10, (floor(@cl))))d6",
+              "types": [
+                "dark",
+                "Vs good outsider"
+              ]
+            },
+            {
+              "formula": "floor(((min(5, (floor(@cl/2))))d8)/2)",
+              "types": [
+                "dark",
+                "vs neutral"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous ([[1d4]] rounds); see text(1d4 round)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will partial — see description",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call up unholy power to smite your enemies. The power takes the form of a cold, cloying miasma of greasy darkness. Only good and neutral (not evil) creatures are harmed by the spell.</p><p>The spell deals 1d8 points of shadow damage per two caster levels (maximum 5d8) to a good creature (or 1d6 per caster level, maximum 10d6, to a good outsider) and causes it to be sickened for 1d4 rounds. A successful Will save reduces damage to half and negates the sickened effect. The effects cannot be negated by Cleanse or Curada, but Cross is effective.</p><p>The spell deals only half damage to creatures who are neither evil nor good, and they are not sickened. Such a creature can reduce the damage by half again (down to one-quarter) with a successful Will save.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/u/unholy-blight/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p><hr /><p>This spell rolls all versions of damage, do not use the auto apply damage because of this. Manually apply the relevant damage.</p>"
+    },
+    "descriptors": [
+      "evil"
+    ],
+    "learnedAt": {
+      "class": {
+        "Cleric": 4
+      }
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!HjjckHJR4MgqnEAP",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

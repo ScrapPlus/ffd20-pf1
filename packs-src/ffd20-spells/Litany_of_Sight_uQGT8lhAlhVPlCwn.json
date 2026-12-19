@@ -1,0 +1,55 @@
+{
+  "_id": "uQGT8lhAlhVPlCwn",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "wyj6osq73CzmDKro",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Litany of Sight",
+  "system": {
+    "actions": [
+      {
+        "_id": "llOEHmZQ3oYhQkWb",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This litany reveals the unseen to you. You can see invisible creatures and objects within 30 feet. While subject to this spell, the target cannot be the target of another spell that has the word “<strong>litany</strong>” in the title.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/l/litany-of-sight/\">Link to Spell on FFd20</a> This version updated on 03/24/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Paladin": 3
+      }
+    },
+    "level": 3,
+    "school": "multi",
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!uQGT8lhAlhVPlCwn",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "lit"
+      ]
+    }
+  }
+}

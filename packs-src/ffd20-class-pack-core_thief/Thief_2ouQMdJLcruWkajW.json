@@ -1,0 +1,193 @@
+{
+  "_id": "2ouQMdJLcruWkajW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/classes/Thief.png",
+  "name": "Thief",
+  "system": {
+    "armorProf": [
+      "lgt"
+    ],
+    "bab": "med",
+    "classSkills": {
+      "acr": true,
+      "apr": true,
+      "blf": true,
+      "clm": true,
+      "crf": true,
+      "dev": true,
+      "dip": true,
+      "dis": true,
+      "esc": true,
+      "int": true,
+      "kdu": true,
+      "klo": true,
+      "lin": true,
+      "per": true,
+      "sen": true,
+      "slt": true,
+      "ste": true,
+      "swm": true,
+      "umd": true
+    },
+    "description": {
+      "value": "<p><em>Life is an endless adventure for those who live by their wits. Ever just one step ahead of danger, thieves bank on their cunning, skill, and charm to bend fate to their favor. Never knowing what to expect, they prepare for everything, becoming masters of a wide variety of skills, training themselves to be adept manipulators, agile acrobats, shadowy stalkers, or masters of any of dozens of other professions or talents. Thieves and gamblers, fast talkers and diplomats, bandits and bounty hunters, and explorers and investigators all might be considered thieves, as well as countless other professions that rely upon wits, prowess, or luck. Although many thieves favor cities and the innumerable opportunities of civilization, some embrace lives on the road, journeying far, meeting exotic people, and facing fantastic danger in pursuit of equally fantastic riches. In the end, any who desire to shape their fates and live life on their own terms might come to be called thieves.</em></p><p><strong>Role:</strong> Thieves excel at moving about unseen and catching foes unaware, and tend to avoid head-to-head combat. Their varied skills and abilities allow them to be highly versatile, with great variations in expertise existing between different thieves. Most, however, excel in overcoming hindrances of all types, from unlocking doors and disarming traps to outwitting magical hazards and conning dull-witted opponents.</p><p><strong>Alignment:</strong> Any</p><p><strong>Hit Die:</strong> d8</p><p><strong>Starting Wealth:</strong> 4d6 × 10 gil (average 140 gil.) In addition, each character begins play with an outfit worth 10 gil or less.</p><p><strong>Class Skills</strong><br>The thief's class skills (and the key ability for each skill) are Acrobatics (Dex), Appraise (Int), Bluff (Cha), Climb (Str), Craft (Int), Diplomacy (Cha), Disable Device (Dex), Disguise (Cha), Escape Artist (Dex), Intimidate (Cha), Knowledge (dungeoneering) (Int), Knowledge (local) (Int), Linguistics (Int), Perception (Wis), Perform (Cha), Profession (Wis), Sense Motive (Wis), Sleight of Hand (Dex), Stealth (Dex), Swim (Str), and Use Magic Device (Cha).</p><p><strong>Skill Points Per Level:</strong> 8 + Int modifier</p><p><em><strong>Class Main Ability Scores:<br></strong></em>The thief mainly focuses on DEX for martial combat, INT for their class features, and DEX, WIS, and CHA for optional class features.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/\">Link to Class on FFd20</a> This version updated on 04/09/2023</p><hr><h2>Table: Thief</h2><table><thead><tr><th>Level</th><th>Base Attack Bonus</th><th>Fort Save</th><th>Ref Save</th><th>Will Save</th><th>Special</th></tr></thead><tbody><tr><td>Type</td><td>3/4</td><td>Bad</td><td>Good</td><td>Bad</td><td>—</td></tr><tr><td>1st</td><td>+0</td><td>+0</td><td>+2</td><td>+0</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#finesse-training\">Finesse Training</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#mark\">Mark</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#trapfinding\">Trapfinding</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#sneak-attack\">Sneak Attack</a> (+1d6), <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#limit-breaks\">Limit Breaks</a></td></tr><tr><td>2nd</td><td>+1</td><td>+0</td><td>+3</td><td>+0</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#thief-talents\">Thief Talent</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#evasion\">Evasion</a></td></tr><tr><td>3rd</td><td>+2</td><td>+1</td><td>+3</td><td>+1</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#danger-sense\">Danger Sense</a> (+1), <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#finesse-training\">Finesse Training</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#measure-the-mark\">Measure the Mark</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#sneak-attack\">Sneak Attack</a> (+2d6)</td></tr><tr><td>4th</td><td>+3</td><td>+1</td><td>+4</td><td>+1</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#debilitating-injury\">Debilitating Injury</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#thief-talents\">Thief Talent</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#uncanny-dodge\">Uncanny Dodge</a></td></tr><tr><td>5th</td><td>+3</td><td>+1</td><td>+4</td><td>+1</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#improved-theft\">Improved Theft</a> (+2), <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#sneak-attack\">Sneak Attack</a> (+3d6), <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#thiefs-edge\">Thief's Edge</a></td></tr><tr><td>6th</td><td>+4</td><td>+2</td><td>+5</td><td>+2</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#danger-sense\">Danger Sense</a> (+2), <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#thief-talents\">Thief Talent</a></td></tr><tr><td>7th</td><td>+5</td><td>+2</td><td>+5</td><td>+2</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#skilled-liar\">Skilled Liar</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#sneak-attack\">Sneak Attack</a> (+4d6)</td></tr><tr><td>8th</td><td>+6/+1</td><td>+2</td><td>+6</td><td>+2</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#thief-talents\">Thief Talent</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#improved-uncanny-dodge\">Improved Uncanny Dodge</a></td></tr><tr><td>9th</td><td>+6/+1</td><td>+3</td><td>+6</td><td>+3</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#danger-sense\">Danger Sense</a> (+3), <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#improved-theft\">Improved Theft</a> (+4), <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#distraction\">Distraction</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#sneak-attack\">Sneak Attack</a> (+5d6)</td></tr><tr><td>10th</td><td>+7/+2</td><td>+3</td><td>+7</td><td>+3</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#thief-talents\">Thief Talent</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#mug\">Mug</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#thiefs-edge\">Thief's Edge</a></td></tr><tr><td>11th</td><td>+8/+3</td><td>+3</td><td>+7</td><td>+3</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#finesse-training\">Finesse Training</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#sneak-attack\">Sneak Attack</a> (+6d6)</td></tr><tr><td>12th</td><td>+9/+4</td><td>+4</td><td>+8</td><td>+4</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#danger-sense\">Danger Sense</a> (+4), <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#thief-advanced-talents\">Thief Advanced Talent</a></td></tr><tr><td>13th</td><td>+9/+4</td><td>+4</td><td>+8</td><td>+4</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#improved-theft\">Improved Theft</a> (+6), <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#skirmisher\">Skirmisher</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#sneak-attack\">Sneak Attack</a> (+7d6)</td></tr><tr><td>14th</td><td>+10/+5</td><td>+4</td><td>+9</td><td>+4</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#thief-advanced-talents\">Thief Advanced Talent</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#steal-life\">Steal Life</a></td></tr><tr><td>15th</td><td>+11/+6/+1</td><td>+5</td><td>+9</td><td>+5</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#danger-sense\">Danger Sense</a> (+5), <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#theft-mastery\">Theft Mastery</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#sneak-attack\">Sneak Attack</a> (+8d6), <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#thiefs-edge\">Thief's Edge</a></td></tr><tr><td>16th</td><td>+12/+7/+2</td><td>+5</td><td>+10</td><td>+5</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#thief-advanced-talents\">Thief Advanced Talent</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#master-of-all\">Master of All</a></td></tr><tr><td>17th</td><td>+12/+7/+2</td><td>+5</td><td>+10</td><td>+5</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#improved-theft\">Improved Theft</a> (+8), <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#hide-in-plain-sight\">Hide in Plain Sight</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#sneak-attack\">Sneak Attack</a> (+9d6)</td></tr><tr><td>18th</td><td>+13/+8/+3</td><td>+6</td><td>+11</td><td>+6</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#danger-sense\">Danger Sense</a> (+6), <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#thief-advanced-talents\">Thief Advanced Talent</a></td></tr><tr><td>19th</td><td>+14/+9/+4</td><td>+6</td><td>+11</td><td>+6</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#finesse-training\">Finesse Training</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#masterful-talent\">Masterful Talent</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#shadow-step\">Shadow Step</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#sneak-attack\">Sneak Attack</a> (+10d6)</td></tr><tr><td>20th</td><td>+15/+10/+5</td><td>+6</td><td>+12</td><td>+6</td><td><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#thief-advanced-talents\">Thief Advanced Talent</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#master-strike\">Master Strike</a>, <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#thiefs-edge\">Thief's Edge</a></td></tr></tbody></table><p>All of the following are class features of the thief.</p><h3>Weapon and Armor Proficiency</h3><p>Thieves are proficient with all simple weapons, plus the chakram, hand crossbow, rapier, sap, shortbow, and shortsword. Thieves are proficient with light armor, but not with any type of shields.</p><h3>Limit Breaks (Su)</h3><p>At 1st level, the thief receives the Limit Breaks (Perfect Dodge and Shroud in Darkness).</p><p><em>Perfect Dodge (Su):</em> This Limit Break makes the thief extremely agile. Any melee or ranged attack roll automatically misses unless a natural roll of 20 is rolled, and even then, the critical threat is unconfirmed unless another natural roll of 20 is rolled. This ability only dodges a number of attacks equal to the thief's Dexterity modifier per round. This lasts for a duration of 1 round + 1 round per four thief levels after 1st. This limit break requires only a swift action.</p><p><em>Shroud in Darkness (Su):</em> This Limit Break makes the thief invisible for a duration of 1 round + 1 round per four thief levels after 1st. While invisible, the thief can make attacks as normal and remain invisible. The thief also receives a + 1d6 sneak attack bonus + an additional 1d6 per four thief levels after 1st while under this Limit Break. This limit break requires only a swift action.</p><h3>Sneak Attack (Ex)</h3><p>If a thief can catch an opponent when he is unable to defend himself effectively from her attack, she can strike a vital spot for extra damage. The thief's attack deals extra damage anytime her target would be denied a Dexterity bonus to AC (whether the target actually has a Dexterity bonus or not), or when the thief flanks her target. This extra damage is 1d6 at 1st level, and increases by 1d6 every 2 thief levels thereafter. Ranged attacks can count as sneak attacks only if the target is within 30 feet. This additional damage is precision damage and is not multiplied on a critical hit. With a weapon that deals nonlethal damage (such as a sap, unarmed strike, or whip), a thief can make a sneak attack that deals nonlethal damage instead of lethal damage. She cannot use a weapon that deals lethal damage to deal nonlethal damage in a sneak attack—not even with the usual -4 penalty. The thief must be able to see the target well enough to pick out a vital spot and must be able to reach such a spot. A thief cannot sneak attack while striking a creature with total concealment.</p><h3>Trapfinding (Ex)</h3><p>A thief adds half her level to Perception skill checks made to locate traps and to Disable Device skill checks (minimum +1). A thief can use Disable Device to disarm magic traps. A magic trap generally has a DC of 25 + the level of the spell used to create it. A thief who beats a trap's DC by 10 or more with a Disable Device check can study a trap, figure out how it works, and bypass it (with her party) without disarming it.</p><h3>Finesse Training (Ex)</h3><p>At 1st level, a thief gains <a href=\"https://www.d20pfsrd.com/feats/combat-feats/weapon-finesse-combat-final/\">Weapon Finesse</a> as a bonus feat. In addition, starting at 3rd level, she can select any one type of weapon that can be used with Weapon Finesse (such as rapiers or daggers). Once this choice is made, it cannot be changed. Whenever she makes a successful melee attack with the selected weapon, she adds her Dexterity modifier (this bonus is halved if she has a level in another non-prestige class and this is not her favored class) instead of her Strength modifier to the damage roll. If any effect would prevent the thief from adding her Strength modifier to the damage roll, she does not add her Dexterity modifier. The thief can select a second weapon at 11th level and a third at 19th level.</p><p>When attacking with a <a href=\"https://paizo.com/paizo/faq/v5748nruor1h3#v5748eaic9tb7\">two-handed weapon</a> the thief adds 1.5x their DEX to damage, whereas an off-hand weapon only adds 0.5x DEX to damage.</p><h3>Mark (Ex)</h3><p>At 1st level, a thief can study an opponent she can see as a move action. The thief then gains a +1 bonus on Bluff, Knowledge, Perception, Sense Motive, and Survival checks attempted against that opponent, and a +1 bonus on weapon attack and damage rolls against it. The DCs of thief class abilities against that opponent increase by 1. A thief can only maintain these bonuses against one opponent at a time; these bonuses remain in effect until either the opponent is dead or the thief studies a new target.</p><p>If a thief deals sneak attack damage to a target, she can study that target as an immediate action, allowing her to apply her mark bonuses against that target (including to the normal weapon damage roll).</p><p>At 5th, 10th, 15th, and 20th levels, the bonuses on weapon attack rolls, damage rolls, and skill checks and to thief DCs against a mark increase by 1. In addition, at each such interval, the thief is able to maintain these bonuses against an additional mark at the same time. The thief may discard this connection to a mark as a free action, allowing her to study another target in its place.</p><p>At 7th level, a thief can study an opponent as a <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Move-Actions\">move</a> or <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Swift-Actions\">swift action</a>.</p><h3>Evasion (Ex)</h3><p>At 2nd level, a thief can avoid even magical and unusual attacks with great agility. If she makes a successful Reflex saving throw against an attack that normally deals half damage on a successful save, she instead takes no damage. Evasion can be used only if the thief is wearing light armor, or no armor. A helpless thief (such as one who is unconscious or paralyzed) does not gain the benefit of evasion.</p><h3>Thief Talents</h3><p>As a thief gains experience, she learns a number of talents that aid her and confound her foes. Starting at 2nd level, a thief gains one thief talent. She gains an additional thief talent for every 2 levels of thief attained after 2nd level. A thief cannot select an individual talent more than once. Talents marked with an asterisk add effects to a thief's sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the attack roll is made.</p><ul><li>A complete list of thief talents can be found here: <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/thief-talents/\">Thief Talents</a></li></ul><h3>Measure the Mark (Ex)</h3><p>At 3rd level, when a thief makes a Sleight of Hand check to take something from a creature, the target makes its Perception check before the thief makes her Sleight of Hand check, and the thief knows the Perception check result. She can decide whether or not to make the check based on the results of the target's Perception check. If the thief elects not to make the check, she can make a Bluff check, opposed by the target's Sense Motive, to prevent the target from noticing the attempt.</p><h3>Danger Sense (Ex)</h3><p>At 3rd level, a thief gains a +1 bonus on Reflex saves to avoid traps and a +1 dodge bonus to AC against attacks made by traps. In addition, she gains a +1 bonus on Perception checks to avoid being surprised by a foe. These bonuses increase by 1 every three thief levels thereafter (to a maximum of +6 at 18th level). This ability counts as trap sense for the purpose of any feat or class prerequisite. The bonuses gained from this ability stack with those gained from trap sense (from another class).</p><h3>Debilitating Injury (Ex)</h3><p>At 4th level, whenever a thief deals sneak attack damage to a foe, she can also debilitate the target of her attack, causing it to take a penalty for 1 round (this is in addition to any penalty caused by a thief talent or other special ability). The thief can choose to apply any one of the following penalties when the damage is dealt.</p><ul><li><em>Bewildered:</em> The target becomes bewildered, taking a -2 penalty to AC. The target takes an additional -2 penalty to AC against all attacks made by the thief. At 10th level and 16th level, the penalty to AC against attacks made by the thief increases by -2 (to a maximum of -6).</li><li><em>Disoriented:</em> The target takes a -2 penalty on attack rolls. In addition, the target takes an additional -2 penalty on all attack rolls it makes against the thief. At 10th level and 16th level, the penalty on attack rolls made against the thief increases by -2 (to a maximum of -6).</li><li><em>Hampered:</em> All of the target's speeds are reduced by half (to a minimum of 5 feet). In addition, the target cannot take a 5-foot step.</li></ul><p>These penalties do not stack with themselves, but additional attacks that deal sneak attack damage extend the duration by 1 round. A creature cannot suffer from more than one penalty from this ability at a time. If a new penalty is applied, the old penalty immediately ends. Any form of healing applied to a target suffering from one of these penalties also removes the penalty.</p><h3>Uncanny Dodge (Ex)</h3><p>Starting at 4th level, a thief can react to danger before her senses would normally allow her to do so. She cannot be caught flat-footed, nor does she lose her Dexterity bonus to AC if the attacker is invisible. She still loses her Dexterity bonus to AC if immobilized. A thief with this ability can still lose her Dexterity bonus to AC if an opponent successfully uses the feint action against her. If a thief already has uncanny dodge from a different class, she automatically gains improved uncanny dodge (see below) instead.</p><h3>Improved Theft (Ex)</h3><p>At 5th level, a thief gains a +2 competence bonus on Steal combat maneuvers and any Sleight of Hand skill checks. She gains an additional +2 bonus for every four levels after 5th.</p><h3>Thief's Edge (Ex)</h3><p>At 5th level, a thief has mastered a single skill beyond that skill's normal boundaries, gaining results that others can only dream about. She gains the skill unlock powers for that skill as appropriate for her number of ranks in that skill. At 10th, 15th, and 20th levels, she chooses an additional skill and gains skill unlock powers for that skill as well.</p><ul><li>For more information on skill unlocks, go here: <a href=\"https://www.finalfantasyd20.com/skills/skill-unlocks/\">Skill Unlocks</a></li></ul><h3>Skilled Liar (Ex)</h3><p>At 7th level, whenever a thief uses Bluff to attempt to deceive someone, she gains a bonus on the opposed roll equal to 1/2 her thief level (minimum +1).</p><h3>Improved Uncanny Dodge (Ex)</h3><p>A thief of 8th level can no longer be flanked; she can react to opponents on opposite sides of her as easily as she can react to a single attacker. This defense denies creatures the flanking bonus by flanking her, unless the attacker has at least four more thief levels than the target does.</p><h3>Distraction (Ex)</h3><p>At 9th level, whenever a thief is detected while using Stealth, she can immediately attempt a Bluff skill check opposed by the Sense Motive skill of the creature that spotted her. If this check succeeds, the target assumes that the noise was something innocent and disregards the detection. This only functions if the creature cannot see the thief. This ability can only be used once during a given Stealth attempt. If the same creature detects the thief's presence again, the ability has no effect.</p><h3>Mug (Ex)</h3><p>At 10th level, once per round, when the thief deals sneak attack damage, she can make a free Steal combat maneuver to take an item from her target. This ability can only be used against creatures that have yet to act in combat. If the attack is successful, the target takes a -5 penalty on the Perception check to notice the theft.</p><h3>Thief Advanced Talents</h3><p>At 12th level and every two thief levels thereafter, a thief can choose one of the following advanced talents in place of a thief talent.</p><ul><li>A complete list of thief advanced talents can be found here: <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/thief-talents/#thief-advanced-talents\">Thief Advanced Talents</a></li></ul><h3>Skirmisher (Ex)</h3><p>At 13th level, whenever a thief moves more than 10 feet in a round and makes an attack action, the attack deals sneak attack damage as if the target was flat-footed. If the thief makes more than one attack this turn, this ability only applies to the first attack. Foes with uncanny dodge are immune to this ability.</p><h3>Steal Life (Su)</h3><p>At 14th level, the thief touches a living creature and deals 1d8 points of shadow damage + 1 per thief level (to a maximum of 10). The thief gains a number of temporary hit points equal to the amount of damage dealt. These temporary hit points last for 1 hour. A creature targeted by this ability cannot be targeted by this ability again for 24 hours.</p><h3>Theft Mastery (Ex)</h3><p>At 15th level, the thief can take 10 on Sleight of Hand skill checks even if stress and distractions would normally prevent her from doing so.</p><h3>Master of All (Ex)</h3><p>At 16th level, a thief can reroll any skill check as long as it is a class skill in which she is trained. She must take the second result, even if it is worse. She can use this ability no more than once per minute.</p><h3>Hide in Plain Sight (Ex)</h3><p>At 17th level, the thief can use the Stealth skill even while being observed.</p><h3>Shadow Step (Su)</h3><p>At 19th level, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a>, the thief can step into an area of dim light or darkness, which transports him along a coiling path of shadowstuff to another dim or dark location within 30 feet.</p><h3>Masterful Talent (Ex)</h3><p>At 19th level, the thief has been a pickpocket, an actor, a merchant, a scout, a confessor, a friend, an assassin, and a dozen more things besides. The thief gains a +4 bonus on all of her skills.</p><h3>Master Strike (Ex)</h3><p>Upon reaching 20th level, a thief becomes incredibly deadly when dealing sneak attack damage. Each time the thief deals sneak attack damage, she can choose one of the following three effects: the target can be put to sleep for 1d4 hours, paralyzed for 2d6 rounds, or slain. Regardless of the effect chosen, the target receives a Fortitude save to negate the additional effect. The DC of this save is equal to 10 + half of the thief's level + her Intelligence modifier. Once a creature has been the target of a master strike, regardless of whether or not the save is made, that creature is immune to that thief's master strike for 24 hours. Creatures that are immune to sneak attack damage are also immune to this ability.</p><h2>Favored Class Bonuses</h2><p>Instead of receiving an additional skill rank or hit point whenever they gain a level in a favored class, some races have the option of choosing from a number of other bonuses, depending upon their favored classes. The following options are available to the listed race who have thief as their favored class, and unless otherwise stated, the bonus applies each time you select the listed favored class reward.</p><ul><li><a href=\"https://www.finalfantasyd20.com/races/base-races/aegyl/\"><strong>Aegyl</strong></a><strong>:</strong> Add +1/3 on critical hit confirmation rolls made while using sneak attack (maximum bonus of +5). This does not stack with the Critical Focus feat.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/amaljaa/\"><strong>Amal'j'aa</strong></a><strong>:</strong> The thief gains +1/6 of a new thief talent.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/al-bhed/\"><strong>Al Bhed</strong></a><strong>:</strong> The thief gains +1/6 of a new thief talent.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/bangaa/\"><strong>Bangaa</strong></a><strong>:</strong> Add a +1 bonus on the thief's sneak attack damage rolls during the surprise round or before the target has acted in combat.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/burmecian/\"><strong>Burmecian</strong></a><strong>:</strong> Add a +1/2 bonus on Escape Artist checks.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/dwarf/\"><strong>Dwarf</strong></a><strong>:</strong> Add a +1/2 bonus on Disable Device checks regarding stone traps and a +1/2 bonus to trap sense regarding stone traps.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/elvaan/\"><strong>Elvaan</strong></a><strong>:</strong> Add +1/3 on critical hit confirmation rolls made while using sneak attack (maximum bonus of +5). This does not stack with the Critical Focus feat.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/galka/\"><strong>Galka</strong></a><strong>:</strong> Add +1 to the thief's CMD when resisting a grapple or reposition attempt.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/garif/\"><strong>Garif</strong></a><strong>:</strong> Add +1/3 on critical hit confirmation rolls made while using sneak attack (maximum bonus of +5). This does not stack with the Critical Focus feat.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/genome/\"><strong>Genome</strong></a><strong>:</strong> Add +1/2 on Stealth skill checks.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/goblin/\"><strong>Goblin</strong></a><strong>: </strong>Add +1 to the thief's CMD when resisting a grapple or reposition attempt.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/gria/\"><strong>Gria</strong></a><strong>: </strong>Add +1 to the number of times per day the thief can cast a cantrip or 1st-level spell gained from the minor magic or major magic talent. The number of times this bonus is selected for the major magic talent cannot exceed the number of times it is selected for the minor magic talent. The thief must possess the associated thief talent to select these options.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/half-breed/\"><strong>Half-Breed</strong></a><strong>:</strong> Add a +1/2 bonus on Bluff checks to feint and Diplomacy checks to gather information.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/hume/\"><strong>Hume</strong></a><strong>:</strong> The thief gains +1/6 of a new thief talent.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/hypello/\"><strong>Hypello</strong></a><strong>:</strong> Add a +1/2 bonus on Perception checks while in a forest or swamp.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/immortal/\"><strong>Immortal</strong></a><strong>:</strong> The thief gains +1/6 of a new thief talent.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/kobold/\"><strong>Kobold</strong></a><strong>: </strong>Add a +1/2 bonus on Stealth checks and Perception checks made in dim light or darkness.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/loporrit/\"><strong>Loporrit</strong></a><strong>: </strong>Add a +1/2 bonus on stealth checks and perception checks made in dim light or darkness.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/mandragora/\"><strong>Mandragora</strong></a><strong>:</strong> Add +1/3 on critical hit confirmation rolls made while using sneak attack (maximum bonus of +5). This does not stack with the Critical Focus feat.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/mithra/\"><strong>Mithra</strong></a><strong>:</strong> Add a +1/2 bonus on stealth checks and perception checks made in dim light or darkness.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/moogle/\"><strong>Moogle</strong></a><strong>:</strong> The thief gains a +1/2 bonus on Disable Device and Use Magic Device checks related to glyphs, symbols, scrolls, and other magical writings.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/moomba/\"><strong>Moomba</strong></a><strong>:</strong> Add a +1/2 bonus on stealth checks and perception checks made in dim light or darkness.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/namazu/\"><strong>Namazu</strong></a><strong>:</strong> Add a +1/2 bonus on stealth checks and perception checks made in dim light or darkness.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/nu-mou/\"><strong>Nu Mou</strong></a><strong>:</strong> The thief gains a +1/2 bonus on Disable Device and Use Magic Device checks related to glyphs, symbols, scrolls, and other magical writings.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/palico/\"><strong>Palico</strong></a><strong>:</strong> Add a +1/2 bonus on stealth checks and perception checks made in dim light or darkness.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/pupu/\"><strong>PuPu</strong></a><strong>:</strong> The thief gains +1/6 of a new thief talent.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/seeq/\"><strong>Seeq</strong></a><strong>:</strong> Add +1/3 on critical hit confirmation rolls made while using sneak attack (maximum bonus of +5). This does not stack with the Critical Focus feat.</li><li><a href=\"https://www.finalfantasyd20.com/races/core-races/tarutaru/\"><strong>Tarutaru</strong></a><strong>:</strong> The thief gains a +1/2 bonus on Disable Device and Use Magic Device checks related to glyphs, symbols, scrolls, and other magical writings.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/tonkin/\"><strong>Tonkin</strong></a><strong>:</strong> Add +1/3 on critical hit confirmation rolls made while using sneak attack (maximum bonus of +5). This bonus does not stack with Critical Focus.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/varg/\"><strong>Varg</strong></a><strong>:</strong> Add a +1/2 bonus on Stealth checks.</li><li><a href=\"https://www.finalfantasyd20.com/races/base-races/viera/\"><strong>Viera</strong></a><strong>:</strong> The thief gains 1/6 of a new thief talent.</li><li><a href=\"https://www.finalfantasyd20.com/races/beastman-tribes/yagudo/\"><strong>Yagudo</strong></a><strong>:</strong> Add a +1/2 bonus on Stealth checks and Perception checks made in dim light or darkness.</li></ul>"
+    },
+    "links": {
+      "classAssociations": [
+        {
+          "level": 1,
+          "name": "Mark",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.MqfXY4KaCHkMkj9X"
+        },
+        {
+          "level": 1,
+          "name": "Sneak Attack",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.OuNQJedBz8jy1vcS"
+        },
+        {
+          "level": 1,
+          "name": "Trapfinding",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.1XjcaSBBM1cN1OmW"
+        },
+        {
+          "level": 1,
+          "name": "Finesse Training",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.yHGZSM32hb9r4V4L"
+        },
+        {
+          "level": 1,
+          "name": "Limit Break: Second Wind",
+          "uuid": "Compendium.ffd20-pf1.ffd20-traits.Item.6DZK1PHIk1xja2c1"
+        },
+        {
+          "level": 1,
+          "name": "Limit Break: Perfect Dodge",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.Xt6bsOCYAlwsku4M"
+        },
+        {
+          "level": 1,
+          "name": "Limit Break: Shroud in Darkness",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.d9w4OIH3g4zqDLzD"
+        },
+        {
+          "level": 2,
+          "name": "Thief Talents",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.ENvQ2zmywOko2uwP"
+        },
+        {
+          "level": 2,
+          "name": "Evasion",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.paEkXBhWD8ZHJP6U"
+        },
+        {
+          "level": 3,
+          "name": "Measure the Mark",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.9a7ewYRerpp3oONq"
+        },
+        {
+          "level": 3,
+          "name": "Danger Sense",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.TqV7cBAqR4NsaSvD"
+        },
+        {
+          "level": 4,
+          "name": "Uncanny Dodge",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.JejDUmCcmjjePHnR"
+        },
+        {
+          "level": 4,
+          "name": "Debilitating Injury",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.6Odq5fPUnLrIcwFe"
+        },
+        {
+          "level": 5,
+          "name": "Thief's Edge",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.MfjO9J4E0bBgLlVM"
+        },
+        {
+          "level": 5,
+          "name": "Improved Theft",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.yef9bHRaJjejqfFZ"
+        },
+        {
+          "level": 7,
+          "name": "Skilled Liar",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.9wQcmiSe5dFzUW9Q"
+        },
+        {
+          "level": 8,
+          "name": "Improved Uncanny Dodge",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.m67QvBSNOjmPdzxT"
+        },
+        {
+          "level": 9,
+          "name": "Distraction",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.IctLoUNFDvCvoXJ2"
+        },
+        {
+          "level": 10,
+          "name": "Mug",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.t7Ru0VuqLRm3jxqB"
+        },
+        {
+          "level": 11,
+          "name": "Ambush",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.uxuIbDUbC88dHFEM"
+        },
+        {
+          "level": 13,
+          "name": "Skirmisher",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.b2kycUjveajGCI3w"
+        },
+        {
+          "level": 15,
+          "name": "Theft Mastery",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.JLQCAPlFhZ3FZRRI"
+        },
+        {
+          "level": 17,
+          "name": "Hide in Plain Sight",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.U1PM142TXAqsOmPk"
+        },
+        {
+          "level": 19,
+          "name": "Shadow Step",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.20fY1rIwxBkwC8t4"
+        },
+        {
+          "level": 20,
+          "name": "Master Strike",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_thief.Item.u7JfmaFqygj4KFRu"
+        }
+      ]
+    },
+    "savingThrows": {
+      "ref": {
+        "value": "high"
+      }
+    },
+    "skillsPerLevel": 8,
+    "weaponProf": [
+      "simple",
+      "chakram",
+      "hand crossbow",
+      "rapier",
+      "sap",
+      "shortbow",
+      "shortsword"
+    ]
+  },
+  "type": "class",
+  "effects": [],
+  "_key": "!items!2ouQMdJLcruWkajW",
+  "flags": {
+    "ffd20-pf1": {
+      "classType": "core",
+      "parentClass": "Thief"
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "_id": "VRIUmjmA7v0Pe2W1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/gems/materia-red.PNG",
+  "name": "Leviathan Materia",
+  "system": {
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 12,
+    "description": {
+      "value": "<p>Type summon; Rarity rare<br />Price (Materia Level) 30,000 gil (L1); 50,000 gil (L2); 80,000 gil (L3)<br />Attachable Slot weapon or armor<br />Aura moderate elemental (water); Caster Level 12th<br />Activation 1 full-round action to summon Leviathan</p> <p>This materia changes the user's weapon damage to water damage or gain an elemental resistance to the Water element. This also allows the user to summon Leviathan for a short period of time using the caster level of the item as the Summoner class level for purposes of determining HD of the Avatar. When attuned with the Use Magic Device skill, the user can cast greater Water spells.</p> <h5>ARMOR BONUS</h5> <ul> <li>Level 1: This grants the user water resistance 5.</li> <li>Level 2: This grants the user water resistance 10.</li> <li>Level 3: This grants the user water resistance 15.</li> </ul> <h5>WEAPON BONUS</h5> <ul> <li>Level 1: This changes the user's weapon damage to water damage.</li> <li>Level 2: This changes the user's weapon damage to water damage and adds an extra 1d6 points of water damage to the weapon's damage.</li> <li>Level 3: This changes the user's weapon damage to water damage and adds an extra 2d6 points of water damage to the weapon's damage.</li> </ul> <h5>SPELLS</h5> <ul> <li>Level 1: <a href=\"https://www.finalfantasyd20.com/magic/spells/w/water-iii/\">Water III</a></li> <li>Level 2: <a href=\"https://www.finalfantasyd20.com/magic/spells/w/watera/\">Watera</a></li> <li>Level 3: <a href=\"https://www.finalfantasyd20.com/magic/spells/w/waterga/\">Waterga</a></li> </ul> <h5>SUMMONS</h5> <ul> <li>Level 1: Summon Leviathan for 3 rounds (1/day).</li> <li>Level 2: Summon Leviathan for 6 rounds (2/day).</li> <li>Level 3: Summon Leviathan for 9 rounds (3/day).</li> </ul>"
+    },
+    "equipmentSubtype": "",
+    "hp": {
+      "base": 10
+    },
+    "price": 15000,
+    "proficient": true,
+    "slot": "weaponarmor",
+    "subType": "materia",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!VRIUmjmA7v0Pe2W1",
+  "flags": {
+    "ffd20-pf1": {
+      "materia": true,
+      "materiaSlot": "weaponarmor"
+    }
+  }
+}

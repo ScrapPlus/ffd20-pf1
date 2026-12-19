@@ -1,0 +1,30 @@
+{
+  "_id": "ZXrrOeAzo9Bq2xao",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Savage Jaw",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Bite attack</p> <p> </p> <p>By spending one round of rage, the berserker can gain the grab ability with his bite attack until the start of his next turn.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ZXrrOeAzo9Bq2xao",
+  "flags": {}
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "rlCPKdaIaOIxwvVQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Bar-Status",
+  "system": {
+    "actions": [
+      {
+        "_id": "skI4FqDF9fzSfOgt",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A soft white aura surrounds the individual you touch. The subject gains a +4 resistance bonus on saving throws against status effects.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/bar-status/\">Bar-Status</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!rlCPKdaIaOIxwvVQ",
+  "flags": {}
+}

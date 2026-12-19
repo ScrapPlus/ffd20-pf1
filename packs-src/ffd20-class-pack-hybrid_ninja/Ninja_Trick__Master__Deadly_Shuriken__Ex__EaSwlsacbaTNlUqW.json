@@ -1,0 +1,54 @@
+{
+  "_id": "EaSwlsacbaTNlUqW",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ImDh3G8COWIp3KOB",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/09_NIN/shukuchi.png",
+  "name": "Ninja Trick, Master: Deadly Shuriken (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "28BHEk7Hqmj4OSFm",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Most Tricks need some manual adjustment. Check changes and details before making any adjustments.</p>",
+      "value": "<p>Starting at 2nd level, a ninja gains one ninja trick. She gains one additional ninja trick for every 2 levels attained after 2nd. Unless otherwise noted, a ninja cannot select an individual ninja trick more than once. Talents marked with an asterisk add effects to a ninja's sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the attack roll is made.</p><hr /><h3 id=\"master-tricks\">Master Tricks</h3><p>At 12th level, and every two levels thereafter, a ninja can select one of the following master tricks in place of a ninja trick.</p><hr /><h3>Deadly Shuriken (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>—</p><p>As a full-round action, a ninja with this master trick can take careful aim and pool all of her attack potential into a single, deadly shuriken throw. When she does this, she throws a single shuriken at a single target, but makes as many attack rolls as she can, based on her base attack bonus. She makes the attack rolls in order from highest bonus to lowest, as if she were making a full attack. If any of the attack rolls hit the target, the attack hits. For each additional successful attack roll beyond the first, the ninja increases the damage by 1d6. <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#precision-damage\">Precision Damage</a> and extra damage from weapon special abilities (such as flaming) are added with damage modifiers and are not increased by this trick. If one or more rolls are critical threats, she confirms the critical once using her highest base attack bonus –5. For each critical threat beyond the first, she reduces this penalty by 1 (to a maximum of 0).</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-18",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/ninja-tricks/"
+      }
+    ],
+    "subType": "misc",
+    "tags": [
+      "Ninja Trick"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!EaSwlsacbaTNlUqW",
+  "flags": {}
+}

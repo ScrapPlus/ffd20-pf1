@@ -1,0 +1,63 @@
+{
+  "_id": "hconPe7I70wUjsJq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Y08JxOinv0UTbZSi",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-ninja.svg",
+  "name": "Kurayami-Ni",
+  "system": {
+    "actions": [
+      {
+        "_id": "oKJiL70qGAZFQyhQ",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds (D)(1 round/level)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-ninja.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "[[(min((floor(@cl/2)),5))]] creatures within 20 feet of each other (one creature/two levels, max of 5)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>As <a href=\"https://www.finalfantasyd20.com/magic/spells/k/kurayami-ichi/\">Kurayami-Ichi</a>, except it affects one creature per two levels (maximum of 5) within 20 feet of each other.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/k/kurayami-ni/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p><hr /><p>The target of this ninjutsu receives the Blind status effect. The victim suffers the effects of being Blind for the duration of the ninjutsu or until cured.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/k/kurayami-ichi/\">Link to Spell on FFd20</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Ninja": 2
+      }
+    },
+    "level": 2,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!hconPe7I70wUjsJq",
+  "flags": {}
+}

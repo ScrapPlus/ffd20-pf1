@@ -1,0 +1,69 @@
+{
+  "_id": "RxJ4EqpHHHWrznKs",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Deed: Dazing Shot",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "RXrlLvRSQ7WAajTl",
+        "actionType": "save",
+        "activation": {
+          "type": "full"
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "DC is + [[@abilities.wis.mod]] if a second point was spent."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "reach",
+          "units": "seeText"
+        },
+        "save": {
+          "dc": "10 + floor(@classes.gunner.level /2) + @abilities.wis.mod",
+          "description": "Negate slowed casting.",
+          "type": "fort"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 19th level, the gunner's shots can put spellcasters in a temporary stupor. As a full-round action, the gunner can spend a point of grit to take aim and fire a single non-scatter firearm at an enemy. If the attack hits, the enemy takes damage as normal, and must make a Fortitude save or else have his spells take longer to cast for a round. The affected enemy's spell's casting time increases by one step for the duration of this effect. Swift action spells become move actions, move actions become standard actions, and standard actions become 1 round casting times. Spells with higher casting times are not affected. This also applies to spell-like abilities. The DC to avoid this is 10 + half of the gunner's level + his Wisdom modifier. If the gunner spends 1 extra point of grit, he adds twice his Wisdom modifier to the DC. For every 5 points that the enemy fails their save, increase the duration of the effect by one round. The affected enemy can spend a full-round action to shake the effect off, thereby ending it early.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Deed"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!RxJ4EqpHHHWrznKs",
+  "flags": {}
+}

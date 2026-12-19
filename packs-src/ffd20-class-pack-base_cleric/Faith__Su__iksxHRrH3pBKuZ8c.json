@@ -1,0 +1,64 @@
+{
+  "_id": "iksxHRrH3pBKuZ8c",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith (Su)",
+  "system": {
+    "actions": [
+      {
+        "_id": "hevBONRrGJTCiMJ1",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Boost Caster Level",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      },
+      {
+        "_id": "QYrdwE4Fxt4oaEfn",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Boost DC",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p>A cleric's power is drawn from his faith, a deep and powerful belief in a deity. At 1st level, the cleric's faith manifests itself in a pool of points which fuel his powers. The cleric's faith pool is equal to half his cleric level plus his Charisma modifier (minimum 1). When casting a spell, he can expend 1 point of faith to increase his effective caster level by 1 or increase the DC of the spell by 1. The cleric regains all expended faith when he regains MP each day.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "Max(1,@abilities.cha.mod)+floor(@classes.cleric.level/2)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!iksxHRrH3pBKuZ8c",
+  "flags": {}
+}

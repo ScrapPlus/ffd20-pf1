@@ -1,0 +1,29 @@
+{
+  "_id": "7gDYQnedOa5FnoJ8",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Cantrips",
+  "system": {
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Blue mages learn a number of cantrips, or 0-<wbr />level spells. These spells are cast like any other spell, but they do not consume MP and may be used again. Blue mages begin with 4 0-<wbr />level spells and gain an additional 0-<wbr />level spell every three levels after 1st level.</p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#cantrips\">Link to Cantrips on FFd20</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!7gDYQnedOa5FnoJ8",
+  "flags": {}
+}

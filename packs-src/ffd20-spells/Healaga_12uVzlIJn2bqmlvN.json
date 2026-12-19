@@ -1,0 +1,75 @@
+{
+  "_id": "12uVzlIJn2bqmlvN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Healaga",
+  "system": {
+    "actions": [
+      {
+        "_id": "vO8BYgrc2RKJGYiV",
+        "actionType": "heal",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "area": "40-ft.-radius burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(3 * @ablMod) + min(15, @cl)",
+              "types": [
+                "hit points"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "40",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/h/heal/\">heal</a>, except it heals living allies equal to your caster level (maximum 15) plus triple your Wisdom modifier.</p> <p> </p> <p>This spell heals creatures with a burst of healing. It heals all living allies within the area of effect equal to your caster level (maximum 5) plus your Wisdom modifier.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/healaga/\">Healaga</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/heal/\">Heal</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!12uVzlIJn2bqmlvN",
+  "flags": {}
+}

@@ -1,0 +1,70 @@
+{
+  "_id": "5x8LmHMsGwx4E0pg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "modules/ffd20-pf1/images/Status%20Icons/Lightsday.png",
+  "name": "Holybolt",
+  "system": {
+    "actions": [
+      {
+        "_id": "Qj1HlWRkrfPieVA3",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6+5",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/images/Status%20Icons/Lightsday.png",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates holy elemental shooting out a holybolt towards a target within 30 feet. The caster must make a ranged touch attack, and if it hits, the target takes 1d6+5 points of holy damage.</p> <hr /> <p>Learned From Silver Dragon Hatchling, Silver Dragon Wyrmling, Minor Holy Elemental and Holy Elemental</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/holybolt/\">Holybolt</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 1
+      }
+    },
+    "school": "lit",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!5x8LmHMsGwx4E0pg",
+  "flags": {}
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "1fYQKOcOmNTc62eG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Call Weapon",
+  "system": {
+    "actions": [
+      {
+        "_id": "zIt21att9Q183Gw2",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "one melee weapon wielded by an ally"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>When you cast this spell, a gust of wind wraps around a weapon wielded by an ally within 30 feet to cause it to fly across the space between you and into your open hand. This extra energy persists in the weapon for the rest of the round, granting you a +2 circumstance bonus on attack rolls and weapon damage rolls made during the same round you cast this spell. If the ally targeted for this spell is unwilling to give up her weapon, the spell fails. An unconscious or dying ally is considered a “willing” target so long as the weapon to be called is still in contact with the ally's body.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/call-weapon/\">Call Weapon</a></p>"
+    },
+    "descriptors": [
+      "Wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Red Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!1fYQKOcOmNTc62eG",
+  "flags": {}
+}

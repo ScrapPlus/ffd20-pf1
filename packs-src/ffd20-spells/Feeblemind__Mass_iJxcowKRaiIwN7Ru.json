@@ -1,0 +1,60 @@
+{
+  "_id": "iJxcowKRaiIwN7Ru",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Feeblemind, Mass",
+  "system": {
+    "actions": [
+      {
+        "_id": "ueXvQFVajsz7KYAB",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates — see description",
+          "type": "will"
+        },
+        "target": {
+          "value": "one or more creatures, no two of which can be more than 30 ft. apart"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/f/feeblemind/\">Feeblemind</a>, except as noted above.</p> <p> </p> <p>Target creature's Intelligence and Charisma scores each drop to 1. The affected creature is unable to use Intelligence- or Charisma-based skills, cast spells, perform songs, understand language, or communicate coherently. Still, it knows who its friends are and can follow them and even protect them. The subject remains in this state until an <a href=\"https://www.finalfantasyd20.com/magic/spells/e/esuna-greater\">Esuna, Greater</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/e/esunaga-greater\">Esunaga, Greater</a> or <a href=\"https://www.finalfantasyd20.com/magic/spells/b/basuna\">Basuna</a> spell is used to cancel the effect of the feeblemind. A creature that can cast spells, such as a black mage or a white mage, takes a -4 penalty on its saving throw.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/feeblemind-mass/\">Feeblemind, Mass</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/feeblemind/\">Feeblemind</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 9,
+        "Necromancer": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!iJxcowKRaiIwN7Ru",
+  "flags": {}
+}

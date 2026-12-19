@@ -1,0 +1,48 @@
+{
+  "_id": "esQ8TVLF1lvjfCdJ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "icons/svg/skull.svg",
+  "name": "Roulette",
+  "system": {
+    "actions": [
+      {
+        "_id": "6fxMpyArSqrc057X",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "Allies, enemies, and self within a 60-ft.-radius centered on you",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/skull.svg",
+        "measureTemplate": {
+          "size": "60",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "60"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates a Hecteyes by summoning a hand of death that cycles through your allies, yourself, and your foes alike. Choose a creature within 60 feet at random, that creature dies. This spell cannot be reflected back at the caster. Everyone's numbers must be decided before you make the roll. Roll a die based on the size of the group within the radius and if it happens on fall upon their number, that target dies. If the number happens to be in between two picked numbers, flip a coin to determines who dies.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "descriptors": [
+      "death"
+    ],
+    "learnedAt": null,
+    "level": 9,
+    "school": "drk"
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!esQ8TVLF1lvjfCdJ",
+  "flags": {}
+}

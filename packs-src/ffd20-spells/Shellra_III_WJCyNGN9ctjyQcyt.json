@@ -1,0 +1,64 @@
+{
+  "_id": "WJCyNGN9ctjyQcyt",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Shellra III",
+  "system": {
+    "actions": [
+      {
+        "_id": "z5m5keDZGLB9MzL3",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "20 ft.-radius burst",
+        "duration": {
+          "units": "spec",
+          "value": "3 rounds + [[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/s/shellra/\">Shellra</a>, except the targets gain a +6 resistance bonus to Saving Throws versus spells, spell-like abilities, and supernatural abilities for the duration of the spell.</p> <p> </p> <p>Allies within the area of effect are protected by a shield that helps protect against magical attacks. The targets gain a +2 resistance bonus to Saving Throws versus spells, spell-like abilities, and supernatural abilities for the duration of the spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/shellra-iii/\">Shellra III</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/shellra/\">Shellra</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 7,
+        "White Mage": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!WJCyNGN9ctjyQcyt",
+  "flags": {}
+}

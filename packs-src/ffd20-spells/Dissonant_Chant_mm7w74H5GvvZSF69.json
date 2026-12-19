@@ -1,0 +1,57 @@
+{
+  "_id": "mm7w74H5GvvZSF69",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Dissonant Chant",
+  "system": {
+    "actions": [
+      {
+        "_id": "7wZSyT5YFpdeV6I3",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "100-ft.-radius emanation",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "100",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "close"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You create a distracting and discordant chant. Affected creatures that attempt spellcasting or other activities that require concentration must make Concentration checks (DC equal to this spell's DC + the level of the spell being cast). The DCs of activities that already require Concentration checks, such as casting defensively, increase by 4. Creatures within the area gain a +4 bonus on saving throws against language-dependent effects.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dissonant-chant/\">Dissonant Chant</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!mm7w74H5GvvZSF69",
+  "flags": {}
+}

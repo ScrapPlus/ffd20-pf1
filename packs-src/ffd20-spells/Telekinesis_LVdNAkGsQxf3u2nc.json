@@ -1,0 +1,64 @@
+{
+  "_id": "LVdNAkGsQxf3u2nc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Telekinesis",
+  "system": {
+    "actions": [
+      {
+        "_id": "GuqHtUP22XYkV00q",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "concentration (up to [[1*@cl]] rounds) or instantaneous; see text"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Will negates (object) or none; see text",
+          "type": "will"
+        },
+        "target": {
+          "value": "see text"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You move objects or creatures by concentrating on them. Depending on the version selected, the spell can provide a gentle, sustained force, perform a variety of <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Combat-Maneuvers\">combat maneuvers</a>, or exert a single short, violent thrust.</p> <p>Sustained Force: A sustained force moves an object weighing no more than 25 pounds per <a href=\"https://www.d20pfsrd.com/magic#TOC-Caster-Level\">caster level</a> (maximum 375 pounds at 15th level) up to 20 feet per round. A creature can negate the effect on an object it possesses with a successful <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Will\">Will</a> save or with <a href=\"https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Spell-Resistance\">spell resistance</a>. This version of the spell can last 1 round per caster level, but it ends if you cease concentration. The weight can be moved vertically, horizontally, or in both directions. An object cannot be moved beyond your range. The spell ends if the object is forced beyond the range. If you cease concentration for any reason, the object falls or stops.</p> <p>An object can be telekinetically manipulated as if with one hand. For example, a lever or rope can be pulled, a key can be turned, an object rotated, and so on, if the force required is within the weight limitation. You might even be able to untie simple knots, though delicate activities such as these require DC 15 <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> checks.</p> <p>Combat Maneuver: Alternatively, once per round, you can use telekinesis to perform a <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Bull-Rush\">bull rush</a>, <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Disarm\">disarm</a>, <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Grapple\">grapple</a> (including <a href=\"https://www.d20pfsrd.com/gamemastering/conditions#TOC-Pinned\">pin</a>), or <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Trip\">trip</a>. Resolve these attempts as normal, except that they don't provoke <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Attacks-of-Opportunity\">attacks of opportunity</a>, you use your caster level in place of your <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Combat-Maneuver-Bonus\">Combat Maneuver Bonus</a>, and you add your <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> modifier in place of your <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Strength-Str-\">Strength</a> or <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Dexterity-Dex-\">Dexterity</a> modifier. No save is allowed against these attempts, but spell resistance applies normally. This version of the spell can last 1 round per caster level, but it ends if you cease concentration.</p> <p>Violent Thrust: Alternatively, the spell energy can be spent in a single round. You can hurl one object or creature per caster level (maximum 15) that are within range and all within 10 feet of each other toward any target within 10 feet per level of all the objects. You can hurl up to a total weight of 25 pounds per caster level (maximum 375 pounds at 15th level).</p> <p>You must succeed on <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Attack-Roll\">attack rolls</a> (one per creature or object thrown) to hit the target with the items, using your <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Attack-Bonus\">base attack bonus</a> + your Intelligence modifier. Weapons cause standard damage (with no <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Strength-Str-\">Strength</a> bonus; note that arrows or bolts deal damage as daggers of their size when used in this manner). Other objects cause damage ranging from 1 point per 25 pounds (for less dangerous objects) to 1d6 points of damage per 25 pounds (for hard, dense objects). Objects and creatures that miss their target land in a square adjacent to the target.</p> <p>Creatures who fall within the weight capacity of the spell can be hurled, but they are allowed Will saves (and <a href=\"https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Spell-Resistance\">spell resistance</a>) to negate the effect, as are those whose held possessions are targeted by the spell.</p> <p>If a telekinesed creature is hurled against a solid surface, it takes damage as if it had fallen 10 feet (1d6 points).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/telekinesis/\">Telekinesis</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 5,
+        "Time Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "nel",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!LVdNAkGsQxf3u2nc",
+  "flags": {}
+}

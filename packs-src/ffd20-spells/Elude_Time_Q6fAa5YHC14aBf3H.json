@@ -1,0 +1,56 @@
+{
+  "_id": "Q6fAa5YHC14aBf3H",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Elude Time",
+  "system": {
+    "actions": [
+      {
+        "_id": "Z2WI6AGWYAAIP2jX",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "up to [[1*@cl]] minutes; see text"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You place yourself in a state of suspended animation, similar to temporal stasis. At the time of casting, you choose when the stasis will expire, up to the maximum duration of the spell. Until the duration ends, time ceases to flow for you, and all bodily functions cease. No force or effect can harm you until the spell expires or is removed, such as by a successful dispel spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/elude-time/\">Elude Time</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Q6fAa5YHC14aBf3H",
+  "flags": {}
+}

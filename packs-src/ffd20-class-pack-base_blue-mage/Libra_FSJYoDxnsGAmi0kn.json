@@ -1,0 +1,58 @@
+{
+  "_id": "FSJYoDxnsGAmi0kn",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Libra",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "e1I9SkqihYeKF8p0",
+        "actionType": "save",
+        "activation": {
+          "type": "move"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "save": {
+          "dc": "10+floor((@classes.blueMage.level)/2)+@abilities.int.mod",
+          "description": "Will to negate",
+          "type": "will"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 10th level, the blue mage can analyze a creature to find how much (current) hit points, (current) magic points, damage reduction, any resistances, and any weaknesses it possesses. A creature can resist the effects by making a Will save (DC 10 + half of the blue mage's level + her Intelligence modifier). This ability has a range of 60 feet and requires a move action which doesn't provoke attacks of opportunity.</p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#armored-mage\">Link to Armored Mage on FFd20</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!FSJYoDxnsGAmi0kn",
+  "flags": {}
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "lUQ8OBpxbPVikz4U",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith Talent, Adv: Retribution (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "QydHTi5Vwhdkcgem",
+        "activation": {
+          "type": "aoo"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p><hr><p>Retribution (Ex)</p><p>The cleric can take retribution on those who dare to strike an agent of his faith. Whenever an enemy makes a successful melee attack against the cleric or an adjacent ally devoted to the same faith as the cleric, the enemy provokes an attack of opportunity from the cleric. The cleric receives a +2 morale bonus on the attack of opportunity. The cleric can use this ability once per round.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!lUQ8OBpxbPVikz4U",
+  "flags": {}
+}

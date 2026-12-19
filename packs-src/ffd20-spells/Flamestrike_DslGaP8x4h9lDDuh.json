@@ -1,0 +1,80 @@
+{
+  "_id": "DslGaP8x4h9lDDuh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Flamestrike",
+  "system": {
+    "actions": [
+      {
+        "_id": "VCAF5JJNOZbP1qIj",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "cylinder (10-ft. radius, 40-ft. high)",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d6",
+              "types": [
+                "half fire/half holy"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "10",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A flamestrike evokes a vertical column of holy fire. The spell deals 1d6 points of damage per caster level (maximum 15d6). Half the damage is fire damage and the other half is holy damage.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/flamestrike/\">Flamestrike</a></p>"
+    },
+    "descriptors": [
+      "fire"
+    ],
+    "learnedAt": {
+      "class": {
+        "White Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!DslGaP8x4h9lDDuh",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "litele"
+      ]
+    }
+  }
+}

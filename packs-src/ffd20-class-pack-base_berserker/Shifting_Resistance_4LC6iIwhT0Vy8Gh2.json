@@ -1,0 +1,31 @@
+{
+  "_id": "4LC6iIwhT0Vy8Gh2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Shifting Resistance",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker",
+        "Werewolf"
+      ]
+    },
+    "description": {
+      "value": "<p>Starting at 2nd level, the werewolf gains DR/silver equal to half her beastmaster level (minimum 1) when in hybrid or wolf transformation. The werewolf also gains immunity to lycanthropy. At 9th level the DR/silver becomes DR/silver and magic.</p> <p>This ability replaces uncanny dodge.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!4LC6iIwhT0Vy8Gh2",
+  "flags": {}
+}

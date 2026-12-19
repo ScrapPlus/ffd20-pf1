@@ -1,0 +1,47 @@
+{
+  "_id": "zUtnYeU6gdJGV0DN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Sense Alignment (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "e1uLTdWwsZJNljfq",
+        "activation": {
+          "type": "move"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, at will, a cleric can, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a>, concentrate on a single item or individual within 30 feet and determine what the alignment is, with a successful Sense Motive skill check. The DC for an item is equal to 10 + the caster level of the item. The DC for an individual is equal to 10 + the CR of the creature.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!zUtnYeU6gdJGV0DN",
+  "flags": {}
+}

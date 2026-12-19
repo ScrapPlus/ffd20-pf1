@@ -1,0 +1,66 @@
+{
+  "_id": "dSI2DnG1LpeISoHF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Dragon Jump",
+  "system": {
+    "actions": [
+      {
+        "_id": "5TCO1KPz6afZ0AQb",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The subject gets a +10 enhancement bonus on Acrobatics checks made to attempt high jumps or long jumps.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dragon-jump/\">Dragon Jump</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 1,
+        "Geomancer": 1,
+        "Red Mage": 1,
+        "White Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!dSI2DnG1LpeISoHF",
+  "flags": {}
+}

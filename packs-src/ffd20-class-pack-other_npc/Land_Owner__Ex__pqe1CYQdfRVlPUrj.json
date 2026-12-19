@@ -1,0 +1,52 @@
+{
+  "_id": "pqe1CYQdfRVlPUrj",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fPCyDvZI1CYRysvq",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Land Owner (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "LHdK4YUQYXhibT04",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Influencer"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"land-owner\"><strong>Land Owner (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>)</strong></h3><p>At 10th level, the influencer has garnered enough prestige to be granted a small plot of land to do with as he pleases. He may choose from: Alchemic Shop, Blacksmith, Church, or Inn. These are stationed within his home town. Once per day, he may use the services of this building, granting him one of the listed effects:</p><p><strong>Alchemic Shop:</strong> An immediate use of one tier 1 alchemical item, these items cannot be taken away from the store. Alchemical supplies bought from this establishment are 5% cheaper.</p><p><strong>Blacksmith:</strong> Free repairs of the influencers equipment, or that of one of his companions. He may also select up to 5 weapons to be sharpened, giving them the effects of the <a href=\"https://www.d20pfsrd.com/equipmenT/goods-and-services/hunting-camping-survival-gear/#TOC-Whetstone\">whetstone</a>.</p><p><strong>Church: </strong>A single heal that affects the entire party for 3d6 points of healing, or removing 1 status effect from a single party member, or restoring 3 points of ability damage or drain from 1 ability score, or reviving a party member at a 10% discount for the spellcasting service.</p><p><strong>Inn:</strong> A free nights rest that grants 2x recovery as if using a <a href=\"https://www.finalfantasyd20.com/magical-items/miscellaneous-items/\">sleeping bag</a>. This extends to his adventuring party up to a maximum of 5 people.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-20",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/npc-classes/influencer/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "1",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!pqe1CYQdfRVlPUrj",
+  "flags": {}
+}

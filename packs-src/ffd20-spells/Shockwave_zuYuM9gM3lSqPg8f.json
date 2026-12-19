@@ -1,0 +1,59 @@
+{
+  "_id": "zuYuM9gM3lSqPg8f",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "icons/svg/stone-path.svg",
+  "name": "Shockwave",
+  "system": {
+    "actions": [
+      {
+        "_id": "N5Mnr3Am5yi0nHSY",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "creatures within a 30-ft.-radius spread centered on you",
+        "damage": {
+          "parts": [
+            {
+              "formula": "8d6",
+              "types": [
+                "earth"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/stone-path.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the ground-shaking shockwave of a behemoth. Creatures within the area of effect take 8d6 points of earth damage, inflicted with the Weighted status effect, and are pushed back 5 feet per 10 damage sustained. A successful Reflex save reduces the damage by half, negates the status effect, and stops being pushed back.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "descriptors": [
+      "earth"
+    ],
+    "learnedAt": null,
+    "level": 4,
+    "school": "ele"
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!zuYuM9gM3lSqPg8f",
+  "flags": {}
+}

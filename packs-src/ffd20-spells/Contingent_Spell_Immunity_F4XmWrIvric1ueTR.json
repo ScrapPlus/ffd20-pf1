@@ -1,0 +1,65 @@
+{
+  "_id": "F4XmWrIvric1ueTR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Contingent Spell Immunity",
+  "system": {
+    "actions": [
+      {
+        "_id": "Fb3qZZZpMFQm5xUs",
+        "activation": {
+          "cost": 10,
+          "type": "minute",
+          "unchained": {
+            "cost": 10,
+            "type": "minute"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] days, until discharged (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "harmless": true,
+          "type": "fort"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This powerful, protective spell is similar in effect to the contingency spell. When he casts this spell, the caster must designate a spell against which it will be effective. The spell must be on his spell list and he must possess the spell in the form of a scroll, though he need not have created it himself. The spell can be no higher than 4th level. If the recipient of this spell is affected by the designated spell while under the influence of contingent spell immunity, the spell's effects are completely negated as if by Spell Resistance. Contingent spell immunity protects from one use of the spell per 5 levels of the caster before discharging. A single target may only benefit from one casting of contingent spell immunity. A second casting of this spell negates all previous castings.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/contingent-spell-immunity/\">Contingent Spell Immunity</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!F4XmWrIvric1ueTR",
+  "flags": {}
+}

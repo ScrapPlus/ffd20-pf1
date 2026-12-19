@@ -1,0 +1,33 @@
+{
+  "_id": "9lB5heBrckGDrtYu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Augmentations: Superior Arcforged Armor",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite: Engineer 16. Arcforged Armor engineer trick</p> <p>The automaton increases its damage reduction by 5/-. This stacks with the increase granted by the Arcforged Armor trick.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!9lB5heBrckGDrtYu",
+  "flags": {}
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "Xbt1WZnkiUrUG6IS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Forms: Animal Rage",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Animal Rage (Ex): While raging, the berserker gains two claw attacks and a bite attack. These attacks are considered primary attacks and are made at the berserker's full base attack bonus. The claws deal 1d6 points of slashing damage (1d4 if Small) plus the berserker's Strength modifier. The bite deals 1d4 points of damage (1d3 if Small) plus the berserker's Strength modifier. If he already has claw and bite attacks, he deals damage as if the berserker were one size larger (this does not stack with other effects which increase the effective size of natural attacks).</p> <p>Greater Animal Rage (Ex): At 11th level, while raging, the berserker also gains a gore attack. This attack is considered a primary attack and is made at the berserker's full base attack bonus. The gore attack deal 1d8 points of damage (1d6 if Small) plus the berserker's Strength modifier. If he already a gore attack, he deals damage as if the berserker were one size larger (this does not stack with other effects which increase the effective size of natural attacks).</p> <p>Mighty Animal Rage (Ex): At 20th level, while raging, the berserker increases by one size larger, gaining all the benefits and penalties of being a larger size. In addition, all natural attacks deal damage as if they were one size larger (larger than the current size when raging).</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Xbt1WZnkiUrUG6IS",
+  "flags": {}
+}

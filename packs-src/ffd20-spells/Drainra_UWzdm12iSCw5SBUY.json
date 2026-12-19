@@ -1,0 +1,79 @@
+{
+  "_id": "UWzdm12iSCw5SBUY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Drainra",
+  "system": {
+    "actions": [
+      {
+        "_id": "pAszE1caL4C5Cl78",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "creatures within a 15-ft.-radius spread centered on you",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(9, (floor(@cl/2))))d6",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "15",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You siphon life from all nearby enemies within 15-ft.-radius spread. All creatures must make a Fortitude save or take 1d6 points of shadow damage per two caster levels (maximum of 9d6). If the save fails, the caster also gains health equal to half the damage dealt.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/drainra/\">Drainra</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 7,
+        "Necromancer": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!UWzdm12iSCw5SBUY",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

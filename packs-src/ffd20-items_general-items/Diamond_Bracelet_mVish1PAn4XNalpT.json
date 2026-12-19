@@ -1,0 +1,51 @@
+{
+  "_id": "mVish1PAn4XNalpT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/finger/ring-crown-crystal.webp",
+  "name": "Diamond Bracelet",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "gozxozt9",
+        "formula": "4",
+        "target": "wis",
+        "type": "enh"
+      },
+      {
+        "_id": "cprz17xq",
+        "formula": "4",
+        "target": "int",
+        "type": "enh"
+      }
+    ],
+    "cl": 4,
+    "description": {
+      "value": "<p>This bracelet grants a +4 enhancement bonus to Wisdom and Intelligence, and prevents the wearer from being inflicted with Poison status.</p> <p>Aura: moderate enhancing</p> <p>CL: 12th</p> <p>Spell Needed: Lesser Moogle's Wisdom, Lesser Tarutaru's Cunning, Bar-status</p> <p> </p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 56000,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!mVish1PAn4XNalpT",
+  "flags": {}
+}

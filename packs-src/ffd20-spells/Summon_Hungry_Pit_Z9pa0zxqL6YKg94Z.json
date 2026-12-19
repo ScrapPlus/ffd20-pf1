@@ -1,0 +1,60 @@
+{
+  "_id": "Z9pa0zxqL6YKg94Z",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Summon Hungry Pit",
+  "system": {
+    "actions": [
+      {
+        "_id": "x33B91T6CZJeG4Fc",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 round + [[1*@cl]] rounds"
+        },
+        "effect": "10-ft.-by-10-ft. hole, 10 ft. deep/2 levels",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Reflex negates; Reflex half; see text"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions as <em>summon pit</em>, except that the pit has the ability to squeeze and crush any creature trapped within it and has a maximum depth of 100 feet. Creatures who fall into the hole take falling damage as normal. In addition, anyone within the pit, not just those on the bottom, takes 4d6 points of bludgeoning damage each round as the pit contracts and then returns to its normal size (a successful Reflex save halves this damage). The ever-shifting walls of the pit are quite difficult to scale and have a Climb DC of 35.</p> <p><a title=\"Summon Hungry Pit\" href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-hungry-pit/\" target=\"_blank\">Summon Hungry Pit</a></p> <p><a title=\"Summon Pit\" href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-pit/\" target=\"_blank\">Summon Pit</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Z9pa0zxqL6YKg94Z",
+  "flags": {}
+}

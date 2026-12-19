@@ -1,0 +1,33 @@
+{
+  "_id": "9YUPOqkMtgLlAgPo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Technique: Forge Fighter",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>The engineer can use crafting tools such as hammers, wrenches, and screwdrivers as weapons without suffering the normal -4 penalty for utilizing improvised weapons.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!9YUPOqkMtgLlAgPo",
+  "flags": {}
+}

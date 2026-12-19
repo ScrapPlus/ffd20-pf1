@@ -1,0 +1,41 @@
+{
+  "_id": "jvvg9dTms4Ei83Xp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/hand/gauntlet-armored-black.webp",
+  "name": "Shadow Glove",
+  "system": {
+    "aura": {
+      "school": "drk"
+    },
+    "cl": 4,
+    "description": {
+      "unidentified": "<p>A pair of dark, almost black leather gloves.</p>",
+      "value": "<p>These gloves grant your melee/ranged attacks a chance to inflict Dimmed status (Fortitude DC 12) for 1d4 rounds. Firearms, gunblades, bows, crossbows, and slings bestow the enfeebling energy upon their ammunition.</p> <p>Aura: faint enfeebling/dark </p> <p>Cl 4th</p> <p>Spell Needed Dark</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 4000,
+    "proficient": true,
+    "slot": "hands",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Dark Leather Gloves"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!jvvg9dTms4Ei83Xp",
+  "flags": {}
+}

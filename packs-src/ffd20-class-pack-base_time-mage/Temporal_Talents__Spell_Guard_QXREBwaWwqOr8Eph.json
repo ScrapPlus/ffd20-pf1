@@ -1,0 +1,33 @@
+{
+  "_id": "QXREBwaWwqOr8Eph",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Temporal Talents: Spell Guard",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Whenever the time mage casts a spell with a casting time of 1 standard action, he may instead cast it as a full round action. The time mage channels some of the energy of the spell into a defensive shield around him, giving him a deflection bonus to his AC equal to the level of the spell being cast. This bonus lasts until the beginning of the time mage's next turn.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Temporal Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!QXREBwaWwqOr8Eph",
+  "flags": {}
+}

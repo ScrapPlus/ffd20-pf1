@@ -1,0 +1,57 @@
+{
+  "_id": "ktyFmHHWiakdwmfB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Army's Paeon II",
+  "system": {
+    "actions": [
+      {
+        "_id": "FDiNNEBfG8MwlLcO",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one ally"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This song functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/a/armys-paeon/\">Army's Paeon</a>, except it provides Fast Healing 4.</p> <p> </p> <p>You play a soft-spoken song of healing, bestowing one ally with HP regeneration. Each round this song is in effect, the target gains Fast Healing 2.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/armys-paeon-ii/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ktyFmHHWiakdwmfB",
+  "flags": {}
+}

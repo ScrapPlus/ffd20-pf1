@@ -1,0 +1,78 @@
+{
+  "_id": "t2oit20Vw93yEZ0l",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Gloom",
+  "system": {
+    "actions": [
+      {
+        "_id": "0At75oTsbeqcNH87",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 10))d6",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude half/ends the effect — see description",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target of this spell is enveloped in darkness, burning for 1d6 points of shadow damage per caster level per round (maximum 10d6) and inflicts the Dimmed status effect. A successful Fortitude save reduces the damage by half and negates the status effect. If the target fails the initial saving throw, it gets another chance to save every round to end the effect until the duration is ended.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/gloom/\">Gloom</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 5,
+        "Necromancer": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!t2oit20Vw93yEZ0l",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "_id": "m3uZy4YQNm1TiHtj",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Bloodlust",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "og4m95ey",
+        "formula": "@abilities.cha.mod",
+        "target": "init",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>At 8th level, a berserker's eagerness for bloodshed makes him quicker to act in a fight. He adds his Charisma modifier to initiative checks and always acts during the surprise round. If the berserker is surprised during the surprise round, he acts last in that round and then determines initiative order normally for the remainder of combat.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!m3uZy4YQNm1TiHtj",
+  "flags": {}
+}

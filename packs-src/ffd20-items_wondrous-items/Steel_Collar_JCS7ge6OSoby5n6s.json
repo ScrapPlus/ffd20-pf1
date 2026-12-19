@@ -1,0 +1,47 @@
+{
+  "_id": "JCS7ge6OSoby5n6s",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/waist/belt-armored-buckle-steel.webp",
+  "name": "Steel Collar",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 14,
+    "contextNotes": [
+      {
+        "target": "strChecks",
+        "text": "This collar grants a +6 enhancement bonus to Strength but only while at 25% health or less."
+      }
+    ],
+    "description": {
+      "unidentified": "<p>A metal collar for protecting ones neck.</p>",
+      "value": "<p>This collar grants a +6 enhancement bonus to Strength but only while at 25% health or less.</p> <p>Aura: Moderate enhancing</p> <p>CL: 14th</p> <p>Spell Needed: Galka's Strength</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 18000,
+    "proficient": true,
+    "slot": "neck",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Metal Collar"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!JCS7ge6OSoby5n6s",
+  "flags": {}
+}

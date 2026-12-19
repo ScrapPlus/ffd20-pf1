@@ -1,0 +1,53 @@
+{
+  "_id": "Sxr12329WXR9cPAz",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Kenki Pool",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "XamYQWPD9lQRLu8N",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "-1"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Samurai"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, a samurai gains access to kenki, using it to focus his attacks. A samurai begins the day with no kenki, but can gain kenki in the following ways (a samurai cannot gain kenki from each of these more than once per round. Prerequisite: A samurai must be at least in combat to gain kenki):</p> <ul> <li>Spirited Initiative: Whenever the samurai rolls initiative, he gains 1 kenki.</li> <li>Warrior's Guard: Whenever the samurai takes damage from an attack originating from a creature's (including spells, spell-like abilities, and supernatural abilities) melee or ranged attack (including any action which required an attack roll to deal damage), he gains 1 kenki. A samurai does not gain kenki from attacks made against them while he is flat-footed or unaware.</li> </ul> <p>His kenki goes up or down throughout the day, but usually cannot go higher than his samurai level + his Charisma modifier (minimum 1), though some feats, abilities, and magic items may affect this maximum. If a samurai spends 1 minute or longer outside of combat, he loses all kenki he possesses. Kenki is used to power the samurai's resolve, weaponskills, and other class features.</p> <p> </p> <p>Add all Kenki abilites as charges under links.</p> <p>Make sure that if they add charges they are labled as negitive as they add to the pool, and anything that uses charges is positive.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "-1",
+      "maxFormula": "@classes.samurai.level+@abilities.cha.mod",
+      "per": "charges",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Sxr12329WXR9cPAz",
+  "flags": {}
+}

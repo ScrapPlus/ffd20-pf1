@@ -1,0 +1,950 @@
+{
+  "id": "ffd20-pf1",
+  "title": "FFd20 for Pathfinder 1e",
+  "description": "Final Fantasy d20 content (classes, archetypes, races, spells, feats, traits, gear, materia, bestiary) converted from the FFd20 Content module to run on the Pathfinder 1e system, with FFd20 spell schools, elements, conditions and skills registered.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf1",
+        "type": "system",
+        "compatibility": {
+          "minimum": "12"
+        }
+      }
+    ]
+  },
+  "authors": [
+    {
+      "name": "Shou"
+    },
+    {
+      "name": "Ritsu Voices"
+    },
+    {
+      "name": "Greywolfdragon"
+    },
+    {
+      "name": "Pepewai"
+    },
+    {
+      "name": "Tatsu"
+    },
+    {
+      "name": "Tortuun"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "FFD20 Classes - Base",
+      "packs": [
+        "ffd20-class-pack-base_astrologian",
+        "ffd20-class-pack-base_berserker",
+        "ffd20-class-pack-base_blue-mage",
+        "ffd20-class-pack-base_chemist",
+        "ffd20-class-pack-base_chocobo-knight",
+        "ffd20-class-pack-base_cleric",
+        "ffd20-class-pack-base_dark-knight",
+        "ffd20-class-pack-base_engineer",
+        "ffd20-class-pack-base_gambler",
+        "ffd20-class-pack-base_geomancer",
+        "ffd20-class-pack-base_gunner",
+        "ffd20-class-pack-base_holy-knight",
+        "ffd20-class-pack-base_illusionist",
+        "ffd20-class-pack-base_medic",
+        "ffd20-class-pack-base_necromancer",
+        "ffd20-class-pack-base_summoner",
+        "ffd20-class-pack-base_time-mage"
+      ],
+      "color": "#777777"
+    },
+    {
+      "name": "FFD20 Classes - Core",
+      "packs": [
+        "ffd20-class-pack-core_archer",
+        "ffd20-class-pack-core_bard",
+        "ffd20-class-pack-core_beastmaster",
+        "ffd20-class-pack-core_black-mage",
+        "ffd20-class-pack-core_dragoon",
+        "ffd20-class-pack-core_knight",
+        "ffd20-class-pack-core_monk",
+        "ffd20-class-pack-core_red-mage",
+        "ffd20-class-pack-core_thief",
+        "ffd20-class-pack-core_warrior",
+        "ffd20-class-pack-core_white-mage"
+      ],
+      "color": "#777777"
+    },
+    {
+      "name": "FFD20 Classes - Hybrid",
+      "packs": [
+        "ffd20-class-pack-hybrid_black-belt",
+        "ffd20-class-pack-hybrid_dancer",
+        "ffd20-class-pack-hybrid_druid",
+        "ffd20-class-pack-hybrid_fencer",
+        "ffd20-class-pack-hybrid_gunbreaker",
+        "ffd20-class-pack-hybrid_ninja",
+        "ffd20-class-pack-hybrid_samurai",
+        "ffd20-class-pack-hybrid_scholar",
+        "ffd20-class-pack-hybrid_sword-saint"
+      ],
+      "color": "#777777"
+    },
+    {
+      "name": "FFD20 Classes - Other",
+      "packs": [
+        "ffd20-class-pack-other_class-mounts",
+        "ffd20-class-pack-other_class-mounts-example",
+        "ffd20-class-pack-other_class-pets",
+        "ffd20-class-pack-other_class-pets-example",
+        "ffd20-class-pack-other_npc"
+      ],
+      "color": "#777777"
+    },
+    {
+      "name": "FFD20 Races",
+      "packs": [
+        "ffd20-races-base",
+        "ffd20-races-beastman",
+        "ffd20-races-core"
+      ],
+      "color": "#777777"
+    },
+    {
+      "name": "FFD20 Character Building",
+      "packs": [
+        "ffd20-feats",
+        "ffd20-spells",
+        "ffd20-traits",
+        "ffd20-skills"
+      ],
+      "color": "#996300"
+    },
+    {
+      "name": "FFD20 Conditions",
+      "packs": [
+        "ffd20-buffs_and_effects"
+      ],
+      "color": "#792291"
+    },
+    {
+      "name": "FFD20 Equipment",
+      "packs": [
+        "ffd20-items_alchemical-items",
+        "ffd20-items_general-items",
+        "ffd20-items_materia",
+        "ffd20-items_rings",
+        "ffd20-items_weapons-and-ammo",
+        "ffd20-items_wondrous-items"
+      ],
+      "color": "#777777"
+    },
+    {
+      "name": "FFD20 Roll Tables",
+      "packs": [
+        "ffd20-roll-tables"
+      ],
+      "color": "#777777"
+    },
+    {
+      "name": "FFD20 Bestiary",
+      "packs": [
+        "ffd20-bestiary_animals",
+        "ffd20-bestiary_constructs",
+        "ffd20-bestiary_humanoids",
+        "ffd20-bestiary_magical-beasts",
+        "ffd20-bestiary_monstrous-humanoids",
+        "ffd20-bestiary_npcs",
+        "ffd20-bestiary_oozes",
+        "ffd20-bestiary_outsiders",
+        "ffd20-bestiary_plants",
+        "ffd20-bestiary_undead",
+        "ffd20-bestiary_vermin"
+      ],
+      "color": "#777777"
+    }
+  ],
+  "packs": [
+    {
+      "name": "ffd20-bestiary_animals",
+      "label": "FFD20 - Animals",
+      "system": "pf1",
+      "path": "packs/ffd20-bestiary_animals",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-bestiary_constructs",
+      "label": "FFD20 - Constructs",
+      "system": "pf1",
+      "path": "packs/ffd20-bestiary_constructs",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-bestiary_humanoids",
+      "label": "FFD20 - Humanoids",
+      "system": "pf1",
+      "path": "packs/ffd20-bestiary_humanoids",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-bestiary_magical-beasts",
+      "label": "FFD20 - Magical Beasts",
+      "system": "pf1",
+      "path": "packs/ffd20-bestiary_magical-beasts",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-bestiary_monstrous-humanoids",
+      "label": "FFD20 - Monstrous Humanoids",
+      "system": "pf1",
+      "path": "packs/ffd20-bestiary_monstrous-humanoids",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-bestiary_npcs",
+      "label": "FFD20 - NPCs",
+      "system": "pf1",
+      "path": "packs/ffd20-bestiary_npcs",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-bestiary_oozes",
+      "label": "FFD20 - Oozes",
+      "system": "pf1",
+      "path": "packs/ffd20-bestiary_oozes",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-bestiary_outsiders",
+      "label": "FFD20 - Outsiders",
+      "system": "pf1",
+      "path": "packs/ffd20-bestiary_outsiders",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-bestiary_plants",
+      "label": "FFD20 - Plants",
+      "system": "pf1",
+      "path": "packs/ffd20-bestiary_plants",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-bestiary_undead",
+      "label": "FFD20 - Undead",
+      "system": "pf1",
+      "path": "packs/ffd20-bestiary_undead",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-bestiary_vermin",
+      "label": "FFD20 - Vermin",
+      "system": "pf1",
+      "path": "packs/ffd20-bestiary_vermin",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-buffs_and_effects",
+      "label": "FFd20 Buffs and Effects",
+      "system": "pf1",
+      "path": "packs/ffd20-buffs_and_effects",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-base_astrologian",
+      "label": "FFD20 CPB - Astrologian",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-base_astrologian",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-base_berserker",
+      "label": "FFD20 CPB - Berserker",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-base_berserker",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-base_blue-mage",
+      "label": "FFD20 CPB - Blue Mage",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-base_blue-mage",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-base_chemist",
+      "label": "FFD20 CPB - Chemist",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-base_chemist",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-base_chocobo-knight",
+      "label": "FFD20 CPB - Chocobo Knight",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-base_chocobo-knight",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-base_cleric",
+      "label": "FFD20 CPB - Cleric",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-base_cleric",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-base_dark-knight",
+      "label": "FFD20 CPB - Dark Knight",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-base_dark-knight",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-base_engineer",
+      "label": "FFD20 CPB - Engineer",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-base_engineer",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-base_gambler",
+      "label": "FFD20 CPB - Gambler",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-base_gambler",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-base_geomancer",
+      "label": "FFD20 CPB - Geomancer",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-base_geomancer",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-base_gunner",
+      "label": "FFD20 CPB - Gunner",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-base_gunner",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-base_holy-knight",
+      "label": "FFD20 CPB - Holy Knight",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-base_holy-knight",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-base_illusionist",
+      "label": "FFD20 CPB - Illusionist",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-base_illusionist",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-base_medic",
+      "label": "FFD20 CPB - Medic",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-base_medic",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-base_necromancer",
+      "label": "FFD20 CPB - Necromancer",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-base_necromancer",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-base_summoner",
+      "label": "FFD20 CPB - Summoner",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-base_summoner",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-base_time-mage",
+      "label": "FFD20 CPB - Time Mage",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-base_time-mage",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-core_archer",
+      "label": "FFD20 CPC - Archer",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-core_archer",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-core_bard",
+      "label": "FFD20 CPC - Bard",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-core_bard",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-core_beastmaster",
+      "label": "FFD20 CPC - Beastmaster",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-core_beastmaster",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-core_black-mage",
+      "label": "FFD20 CPC - Black Mage",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-core_black-mage",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-core_dragoon",
+      "label": "FFD20 CPC - Dragoon",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-core_dragoon",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-core_knight",
+      "label": "FFD20 CPC - Knight",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-core_knight",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-core_monk",
+      "label": "FFD20 CPC - Monk",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-core_monk",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-core_red-mage",
+      "label": "FFD20 CPC - Red Mage",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-core_red-mage",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-core_thief",
+      "label": "FFD20 CPC - Thief",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-core_thief",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-core_warrior",
+      "label": "FFD20 CPC - Warrior",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-core_warrior",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-core_white-mage",
+      "label": "FFD20 CPC - White Mage",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-core_white-mage",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-hybrid_black-belt",
+      "label": "FFD20 CPH - Black Belt",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-hybrid_black-belt",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-hybrid_dancer",
+      "label": "FFD20 CPH - Dancer",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-hybrid_dancer",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-hybrid_druid",
+      "label": "FFD20 CPH - Druid",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-hybrid_druid",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-hybrid_fencer",
+      "label": "FFD20 CPH - Fencer",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-hybrid_fencer",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-hybrid_gunbreaker",
+      "label": "FFD20 CPH - Gunbreaker",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-hybrid_gunbreaker",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-hybrid_ninja",
+      "label": "FFD20 CPH - Ninja",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-hybrid_ninja",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-hybrid_samurai",
+      "label": "FFD20 CPH - Samurai",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-hybrid_samurai",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-hybrid_scholar",
+      "label": "FFD20 CPH - Scholar",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-hybrid_scholar",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-hybrid_sword-saint",
+      "label": "FFD20 CPH - Sword Saint",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-hybrid_sword-saint",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-other_npc",
+      "label": "FFD20 CPO - NPC",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-other_npc",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-other_class-mounts",
+      "label": "FFD20 CPO - Class Mounts",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-other_class-mounts",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-other_class-mounts-example",
+      "label": "FFD20 CPO - Class Mounts Examples",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-other_class-mounts-example",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-other_class-pets",
+      "label": "FFD20 CPO - Class Pets",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-other_class-pets",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-class-pack-other_class-pets-example",
+      "label": "FFD20 CPO - Class Pets Examples",
+      "system": "pf1",
+      "path": "packs/ffd20-class-pack-other_class-pets-example",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-feats",
+      "label": "FFD20 Feats",
+      "system": "pf1",
+      "path": "packs/ffd20-feats",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-traits",
+      "label": "FFD20 Traits",
+      "system": "pf1",
+      "path": "packs/ffd20-traits",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-macros",
+      "label": "FFd20 Macros",
+      "system": "pf1",
+      "path": "packs/ffd20-macros",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-roll-tables",
+      "label": "FFd20 Roll Tables",
+      "system": "pf1",
+      "path": "packs/ffd20-roll-tables",
+      "type": "RollTable",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-spells",
+      "label": "FFD20 Spells",
+      "system": "pf1",
+      "path": "packs/ffd20-spells",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-items_alchemical-items",
+      "label": "FFD20 Items - Alchemical ",
+      "system": "pf1",
+      "path": "packs/ffd20-items_alchemical-items",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-items_general-items",
+      "label": "FFD20 Items - General Items",
+      "system": "pf1",
+      "path": "packs/ffd20-items_general-items",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-items_materia",
+      "label": "FFD20 Items - Materia",
+      "system": "pf1",
+      "path": "packs/ffd20-items_materia",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-items_rings",
+      "label": "FFD20 Items - Rings",
+      "system": "pf1",
+      "path": "packs/ffd20-items_rings",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-items_weapons-and-ammo",
+      "label": "FFD20 Items - Weapons and Ammo",
+      "system": "pf1",
+      "path": "packs/ffd20-items_weapons-and-ammo",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-items_wondrous-items",
+      "label": "FFD20 Items - Wondrous Items",
+      "system": "pf1",
+      "path": "packs/ffd20-items_wondrous-items",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-races-core",
+      "label": "FFD20 Races - Core",
+      "system": "pf1",
+      "path": "packs/ffd20-races-core",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-races-base",
+      "label": "FFD20 Races - Base",
+      "system": "pf1",
+      "path": "packs/ffd20-races-base",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-races-beastman",
+      "label": "FFD20 Races - Beastman",
+      "system": "pf1",
+      "path": "packs/ffd20-races-beastman",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "ffd20-skills",
+      "label": "FFD20 Skills",
+      "system": "pf1",
+      "path": "packs/ffd20-skills",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "license": "LICENSE.md",
+  "flags": {
+    "upstream": {
+      "content": "https://github.com/Ritsuna/FFd20_content",
+      "contentVersion": "12.4.3",
+      "system": "https://github.com/Ritsuna/Foundry_FFD20"
+    }
+  }
+}

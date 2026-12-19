@@ -1,0 +1,34 @@
+{
+  "_id": "adwBUvKsSLJ9oKTm",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Elemental Shield",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Black Mage",
+        "Magus"
+      ]
+    },
+    "description": {
+      "value": "<p>At 2nd level, a black mage can use his knowledge of the elements and shield allies for a brief duration. As an immediate action, a black mage can shield himself and allies within 30 feet from elemental damage, gaining Elemental Resistance equal to the elemental shield number to all elements (earth, fire, ice, lightning, water, and wind) for the round. A black mage may use elemental shield a number of times per day equal to 3 + his Intelligence modifier (minimum of 1).</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Defencive"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!adwBUvKsSLJ9oKTm",
+  "flags": {}
+}

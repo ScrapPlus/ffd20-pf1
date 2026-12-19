@@ -1,0 +1,81 @@
+{
+  "_id": "By9IqOJoifwe5Afs",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/thrown/shuriken-double-red.webp",
+  "name": "Blaster Edge",
+  "system": {
+    "actions": [
+      {
+        "_id": "MdEU9U6ON8FzxDlY",
+        "ability": {
+          "attack": "dex",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "rwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 8, @size)",
+              "types": [
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/thrown/shuriken-double-red.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This weapon is a bladed projectile fired from an arm strapped, crossbow like, firing weapon. When fired, the projectile slashes the target and returns back to the weapon at the end of the user's turn as if it has the returning enhancement. If the user has multiple attacks, the projectile does not return, but can attack other targets in range with its additional attacks as long as they are within 30 feet of the first target. The same target cannot be attacked multiple times in succession, but can be targeted again after the projectile has made another attack against another target. The weapon itself is strapped to the users arm, and this does not take up a hand to wield, but still requires at least two hands to properly aim the weapon. If the user is holding an item in either hand, the user takes a -1 penalty on attack</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 25,
+    "proficient": true,
+    "showInQuickbar": false,
+    "subType": "exotic",
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "ranged",
+    "weight": {
+      "value": 7
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!By9IqOJoifwe5Afs",
+  "flags": {}
+}

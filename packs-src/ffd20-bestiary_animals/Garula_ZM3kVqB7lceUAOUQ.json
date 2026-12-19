@@ -1,0 +1,760 @@
+{
+  "_id": "ZM3kVqB7lceUAOUQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/bestiary/Garula.png",
+  "items": [
+    {
+      "_id": "yk1pUCm13DmFrxKV",
+      "_stats": {
+        "compendiumSource": "Item.KmWIfJW52hQufuDm",
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/item-bag.svg",
+      "name": "Animal",
+      "system": {
+        "creatureTypes": [
+          "animal"
+        ],
+        "description": {
+          "value": "<p>Base Animal Race type.</p>"
+        }
+      },
+      "type": "race",
+      "effects": [],
+      "_key": "!actors.items!ZM3kVqB7lceUAOUQ.yk1pUCm13DmFrxKV",
+      "flags": {}
+    },
+    {
+      "_id": "Q5rpICG03iWhVfve",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.racial-hd.Item.WJqmmfXscPVpcISH",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/blue_29.jpg",
+      "name": "Animal",
+      "system": {
+        "bab": "med",
+        "classSkills": {
+          "acr": true,
+          "clm": true,
+          "fly": true,
+          "per": true,
+          "ste": true,
+          "swm": true
+        },
+        "description": {
+          "value": "<p>An animal is a living, nonhuman creature, usually a vertebrate with no magical abilities and no innate capacity for language or culture. Animals usually have additional information on how they can serve as companions.</p> <h2>Features</h2> <p>An animal has the following features (unless otherwise noted).</p> <ul> <li>d8 Hit Die.</li> <li>Base attack bonus equal to 3/4 total Hit Dice (medium progression).</li> <li>Good <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> and <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Reflex\">Reflex</a> saves.</li> <li>Skill points equal to 2 + <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Int</a> modifier (minimum 1) per Hit Die. The following are class skills for animals: <a href=\"https://www.d20pfsrd.com/skills/acrobatics\">Acrobatics</a>, <a href=\"https://www.d20pfsrd.com/skills/climb\">Climb</a>, <a href=\"https://www.d20pfsrd.com/skills/fly\">Fly</a>, <a href=\"https://www.d20pfsrd.com/skills/perception\">Perception</a>, <a href=\"https://www.d20pfsrd.com/skills/stealth\">Stealth</a>, and <a href=\"https://www.d20pfsrd.com/skills/swim\">Swim</a>.</li> </ul> <h2>Traits</h2> <p>An animal possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li><a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> score of 1 or 2 (no creature with an <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> score of 3 or higher can be an animal).</li> <li><a href=\"https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Low-Light-Vision\">Low-light vision</a>.</li> <li>Alignment: Always neutral.</li> <li>Treasure: None.</li> <li>Proficient with its natural weapons only. A non-combative herbivore treats its natural weapons as secondary attacks. Such attacks are made with a -5 penalty on the creature's attack rolls, and the animal receives only 1/2 its <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Strength-Str-\">Strength</a> modifier as a damage adjustment.</li> <li>Proficient with no armor unless trained for war. (See <a href=\"https://www.d20pfsrd.com/extras/pathfinder-faq#TOC-War-Trained-11-25-09-\">FAQ</a>s and <a href=\"https://www.d20pfsrd.com/skills/handle-animal\">Handle Animal Skill</a>.)</li> <li>Animals breathe, eat, and sleep.</li> </ul>"
+        },
+        "hp": 49,
+        "level": 13,
+        "savingThrows": {
+          "fort": {
+            "value": "high"
+          },
+          "ref": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 2,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!ZM3kVqB7lceUAOUQ.Q5rpICG03iWhVfve",
+      "flags": {}
+    },
+    {
+      "_id": "puWTxuWYYUvQ5e18",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.8snLqsJN4LLL00Nq",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/toughness.jpg",
+      "name": "Toughness",
+      "system": {
+        "changes": [
+          {
+            "_id": "bl5pemy2",
+            "formula": "max(3, @attributes.hd.total)",
+            "target": "mhp",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>You have enhanced physical stamina.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain +3 hit points. For every Hit Die you possess beyond 3, you gain an additional +1 hit point. If you have more than 3 Hit Dice, you gain +1 hit points whenever you gain a Hit Die (such as when you gain a level).</p></p>"
+        },
+        "tags": [
+          "General",
+          "Defensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!ZM3kVqB7lceUAOUQ.puWTxuWYYUvQ5e18",
+      "flags": {}
+    },
+    {
+      "_id": "KRz1oYitmUP3NEqh",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.fVRnBIHR4Jq6btvm",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/great-fortitude.jpg",
+      "name": "Great Fortitude",
+      "system": {
+        "changes": [
+          {
+            "_id": "0rubibb4",
+            "formula": "2",
+            "target": "fort",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>You are resistant to poisons, diseases, and other maladies.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +2 bonus on all Fortitude saving throws.</p></p>"
+        },
+        "tags": [
+          "General",
+          "Saving Throw",
+          "Defensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!ZM3kVqB7lceUAOUQ.KRz1oYitmUP3NEqh",
+      "flags": {}
+    },
+    {
+      "_id": "Qag38uwX4L5VOuUC",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.dn2KgHFQRbuoNRx0",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/improved-bull-rush.jpg",
+      "name": "Improved Bull Rush",
+      "system": {
+        "description": {
+          "value": "                <i>You are skilled at pushing your foes around.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Str 13, Power Attack, base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You do not provoke an attack of opportunity when performing a bull rush combat maneuver. In addition, you receive a +2 bonus on checks made to bull rush a foe. You also receive a +2 bonus to your Combat Maneuver Defense whenever an opponent tries to bull rush you.</p></p>\n            <br />\n                <p><b>Normal</b></p>\n                <p><p> You provoke an attack of opportunity when performing a bull rush combat maneuver.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Combat Maneuver",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!ZM3kVqB7lceUAOUQ.Qag38uwX4L5VOuUC",
+      "flags": {}
+    },
+    {
+      "_id": "VNJwYFbs7aiRWQUy",
+      "_stats": {
+        "compendiumSource": "Compendium.pf-content.pf-feats.RmhtvELGu73iR8yh",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/red_31.jpg",
+      "name": "Multiattack",
+      "system": {
+        "description": {
+          "value": "<em>This creature is particularly skilled at making attacks with its natural weapons.</em><br/><br/><b>Prerequisites</b><br/>Three or more natural attacks.<br/><br/><b>Benefits</b><br/>The creature's secondary attacks with natural weapons take only a -2 penalty."
+        },
+        "tags": [
+          "Combat",
+          "Monster"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!ZM3kVqB7lceUAOUQ.VNJwYFbs7aiRWQUy",
+      "flags": {}
+    },
+    {
+      "_id": "89IIqzgCiHGI4K2h",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.n250dFlbykAIAg5Z",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/weapon-focus.jpg",
+      "name": "Weapon Focus (Slam)",
+      "system": {
+        "description": {
+          "value": "                <i>Choose one type of weapon. You can also choose unarmed strike or grapple (or ray, if you are a spellcaster) as your weapon for the purposes of this feat.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Proficiency with selected weapon, base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain a +1 bonus on all attack rolls you make using the selected weapon.</p></p>\n            <br />\n                <p><b>Special</b></p>\n                <p><p> You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new type of weapon.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Weapon",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!ZM3kVqB7lceUAOUQ.89IIqzgCiHGI4K2h",
+      "flags": {}
+    },
+    {
+      "_id": "GqKnkxjRPwKVDGAb",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.n250dFlbykAIAg5Z",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/weapon-focus.jpg",
+      "name": "Weapon Focus (Stomp)",
+      "system": {
+        "description": {
+          "value": "                <i>Choose one type of weapon. You can also choose unarmed strike or grapple (or ray, if you are a spellcaster) as your weapon for the purposes of this feat.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Proficiency with selected weapon, base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain a +1 bonus on all attack rolls you make using the selected weapon.</p></p>\n            <br />\n                <p><b>Special</b></p>\n                <p><p> You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new type of weapon.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Weapon",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!ZM3kVqB7lceUAOUQ.GqKnkxjRPwKVDGAb",
+      "flags": {}
+    },
+    {
+      "_id": "9VgCwvU4SYuvhu83",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.n250dFlbykAIAg5Z",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/weapon-focus.jpg",
+      "name": "Weapon Focus (Gore)",
+      "system": {
+        "description": {
+          "value": "                <i>Choose one type of weapon. You can also choose unarmed strike or grapple (or ray, if you are a spellcaster) as your weapon for the purposes of this feat.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Proficiency with selected weapon, base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain a +1 bonus on all attack rolls you make using the selected weapon.</p></p>\n            <br />\n                <p><b>Special</b></p>\n                <p><p> You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new type of weapon.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Weapon",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!ZM3kVqB7lceUAOUQ.9VgCwvU4SYuvhu83",
+      "flags": {}
+    },
+    {
+      "_id": "A3QHFk6K88OW4UoI",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-tusk-bloody.jpg",
+      "name": "Gore",
+      "system": {
+        "actions": [
+          {
+            "_id": "IXcqnhGdq1TkPlu2",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackBonus": "1",
+            "attackName": "Gore",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "2d4",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-tusk-bloody.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee",
+              "value": "10"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!ZM3kVqB7lceUAOUQ.A3QHFk6K88OW4UoI",
+      "flags": {}
+    },
+    {
+      "_id": "LONrZ5O55nEieLAI",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-paw.jpg",
+      "name": "Slam",
+      "system": {
+        "actions": [
+          {
+            "_id": "NDHPnsLZ5vIceTgi",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackBonus": "1",
+            "attackName": "Slam",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d8",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-paw.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee",
+              "value": "10"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!ZM3kVqB7lceUAOUQ.LONrZ5O55nEieLAI",
+      "flags": {}
+    },
+    {
+      "_id": "XZuobQ6jfQsPvkXk",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-tusk-bloody.jpg",
+      "name": "Gore (Charging)",
+      "system": {
+        "actions": [
+          {
+            "_id": "kMTbcvRbQJ7w65T5",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 2
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "full"
+            },
+            "attackBonus": "1",
+            "attackName": "Gore",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "(2d4) * 2",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-tusk-bloody.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee",
+              "value": "10"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!ZM3kVqB7lceUAOUQ.XZuobQ6jfQsPvkXk",
+      "flags": {}
+    },
+    {
+      "_id": "UqpLPZ79Fei2GQnw",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-hoof.jpg",
+      "name": "2 Stomps",
+      "system": {
+        "actions": [
+          {
+            "_id": "WWnQEtug0QcwofG5",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 0.5
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackBonus": "1",
+            "attackName": "Stomp",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "2d6",
+                  "types": [
+                    "bludgeoning"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "extraAttacks": {
+              "formula": {
+                "label": "Stomp #{0}"
+              },
+              "manual": [
+                {
+                  "formula": "1",
+                  "name": "Stomp"
+                }
+              ],
+              "type": "custom"
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-hoof.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee",
+              "value": "10"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!ZM3kVqB7lceUAOUQ.UqpLPZ79Fei2GQnw",
+      "flags": {}
+    },
+    {
+      "_id": "GktCLZVzkLWS1YLQ",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-tusk-bloody.jpg",
+      "name": "Impaled Pounce (Ex)",
+      "system": {
+        "description": {
+          "value": "<p>A garula can make a full attack when it makes a charge attack, he also deals double damage with his tusks.</p>"
+        },
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!ZM3kVqB7lceUAOUQ.GktCLZVzkLWS1YLQ",
+      "flags": {}
+    },
+    {
+      "_id": "aA3poz8IG1PT54QV",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-hoof.jpg",
+      "name": "Trample (Ex)",
+      "system": {
+        "actions": [
+          {
+            "_id": "R6fSeqZOvfWvAnf5",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "full"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d8+19",
+                  "types": [
+                    "bludgeoning"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-hoof.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee"
+            },
+            "save": {
+              "dc": "25",
+              "description": "Reflex half",
+              "type": "ref"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>As a full-round action, a creature with the <a href=\"https://www.d20pfsrd.com/feats/combat-feats/trample-combat\">trample</a> ability can attempt to <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Overrun\">overrun</a> any creature that is at least one size category Smaller than itself. This works just like the <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Overrun\">overrun</a> <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Combat-Maneuvers\">combat maneuver</a>, but the trampling creature does not need to make a check, it merely has to move over opponents in its path. Targets of a <a href=\"https://www.d20pfsrd.com/feats/combat-feats/trample-combat\">trample</a> take an amount of damage equal to the trampling creature's slam damage + 1-1/2 times its <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Strength-Str-\">Str</a> modifier. Targets of a <a href=\"https://www.d20pfsrd.com/feats/combat-feats/trample-combat\">trample</a> can make an <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Attacks-of-Opportunity\">attack of opportunity</a>, but at a -4 penalty. If targets forgo an <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Attacks-of-Opportunity\">attack of opportunity</a>, they can attempt to avoid the trampling creature and receive a <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Reflex\">Reflex</a> save to take half damage. The save DC against a creature's <a href=\"https://www.d20pfsrd.com/feats/combat-feats/trample-combat\">trample</a> attack is 10 + 1/2 the creature's <a href=\"https://www.d20pfsrd.com/basics-ability-scores/glossary#TOC-Hit-Dice-HD-\">HD</a> + the creature's <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Strength-Str-\">Str</a> modifier (the exact DC is given in the creature's descriptive text). A trampling creature can only deal trampling damage to each target once per round, no matter how many times its movement takes it over a target creature.</p> <p>Format: trample (2d6+9, DC 20); Location: Special Attacks.</p>"
+        },
+        "proficient": true,
+        "subType": "racialAbility",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!ZM3kVqB7lceUAOUQ.aA3poz8IG1PT54QV",
+      "flags": {}
+    },
+    {
+      "_id": "K4e8iDqYtVLLqzq5",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/item-bag.svg",
+      "name": "Racial Skill Modifiers",
+      "system": {
+        "changes": [
+          {
+            "_id": "mzuochkl",
+            "formula": "2",
+            "target": "skill.clm",
+            "type": "racial"
+          }
+        ],
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!ZM3kVqB7lceUAOUQ.K4e8iDqYtVLLqzq5",
+      "flags": {}
+    }
+  ],
+  "name": "Garula",
+  "prototypeToken": {
+    "height": 2,
+    "sight": {
+      "enabled": true
+    },
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/bestiary/Garula.png"
+    },
+    "width": 2
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 6
+      },
+      "con": {
+        "value": 20
+      },
+      "int": {
+        "value": 2
+      },
+      "str": {
+        "value": 30
+      },
+      "wis": {
+        "value": 13
+      }
+    },
+    "attributes": {
+      "cmdNotes": "32 vs. bull rush, 34 vs. trip",
+      "naturalAC": 13,
+      "quadruped": true,
+      "speed": {
+        "land": {
+          "base": 40
+        }
+      },
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "name": "Primary"
+          },
+          "quaternary": {
+            "name": "Quaternary"
+          },
+          "secondary": {
+            "name": "Secondary"
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "autoSpellLevels": false,
+            "name": "Spell-likes"
+          },
+          "tertiary": {
+            "name": "Tertiary"
+          }
+        }
+      }
+    },
+    "details": {
+      "biography": {
+        "value": "<p><a href=\"https://www.finalfantasyd20.com/bestiary/animals/garula-family/garula/\">Garula</a></p> <p>Large quadrupedal mammal that forms herds around a matriarch. This gentle giant can be found all around the plains. Gentle by nature, the Garula only attacks when provoked.</p>"
+      },
+      "cr": {
+        "base": 9
+      }
+    },
+    "skills": {
+      "per": {
+        "rank": 11
+      }
+    },
+    "traits": {
+      "di": [
+        "ice"
+      ],
+      "eres": {
+        "custom": "Earth 10"
+      },
+      "senses": {
+        "custom": "Low-light vision, scent",
+        "ll": {
+          "enabled": true
+        }
+      },
+      "size": "lg"
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!ZM3kVqB7lceUAOUQ",
+  "flags": {}
+}

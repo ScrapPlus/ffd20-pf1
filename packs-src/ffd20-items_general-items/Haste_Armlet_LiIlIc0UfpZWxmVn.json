@@ -1,0 +1,37 @@
+{
+  "_id": "LiIlIc0UfpZWxmVn",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/finger/ring-band-engraved-scrolls-grey.webp",
+  "name": "Haste Armlet",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 6,
+    "description": {
+      "value": "<p>This armlet grants the wearer the Auto-Haste ability while at 25% health or less. Dispel will only turn it off for 1 round.</p> <p>Aura: moderate enhancing</p> <p>CL: 6th</p> <p>Spell Needed: Haste</p> <p> </p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 16000,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!LiIlIc0UfpZWxmVn",
+  "flags": {}
+}

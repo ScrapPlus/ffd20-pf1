@@ -1,0 +1,31 @@
+{
+  "_id": "LPy9cliHtYttoI42",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Food/Han_lemon_icon1.png",
+  "name": "Han Lemon",
+  "system": {
+    "description": {
+      "unidentified": "<p>A foul, bitter fruit</p>",
+      "value": "<p>This sour lemon causes a chocobo to eventually become more enduring, granting it a permanent +1 hit point (to a maximum of double its hit points).</p> <p>time apply: 7 days</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 700,
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 7
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!LPy9cliHtYttoI42",
+  "flags": {}
+}

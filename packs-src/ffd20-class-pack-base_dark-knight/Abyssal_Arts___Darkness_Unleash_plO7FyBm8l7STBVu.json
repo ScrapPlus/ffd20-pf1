@@ -1,0 +1,32 @@
+{
+  "_id": "plO7FyBm8l7STBVu",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "EsRyv0LVSLwGbhz1",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/dark_arts.png",
+  "name": "Abyssal Arts - Darkness Unleash",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>As a standard action, the dark knight unleashes a pool of darkness from him that covers the ground releasing black swords to impale all creatures who stand within it that does not provoke attacks of opportunity. To use this ability, the dark knight sacrifices hit points equal to 1/4th of his current HP. Those within a 15-ft.-radius from the dark knight takes damage equal to the hit points sacrificed. A successful Reflex save (DC 10 + half of the dark knight's level + his Charisma modifier) halves this damage.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/abyssal-arts/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "floor(@classes.darkKnight.level /2) + @abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!plO7FyBm8l7STBVu",
+  "flags": {}
+}

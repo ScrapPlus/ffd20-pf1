@@ -1,0 +1,76 @@
+{
+  "_id": "sr3LL5vU7sZleFLJ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Shadowfire Ray",
+  "system": {
+    "actions": [
+      {
+        "_id": "xRIKmlKe56N82ilS",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d6",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A blast of shadowy flames blazes from your hands. You can fire one ray, plus one additional ray for every 4 caster levels beyond 11th (to a maximum of three rays at 19th level). Each ray requires a ranged <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Touch-Attacks\">touch attack</a> to hit and deals 1d6 points of damage per <a href=\"https://www.d20pfsrd.com/magic#TOC-Caster-Level\">caster level</a> (maximum 15d6). Half the damage is fire damage, and the other half is shadow damage. The rays can be fired at the same target or at different targets, but all rays must be fired simultaneously and aimed at targets within 30 feet of each other.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/shadowfire-ray/\">Shadowfire Ray</a></p>"
+    },
+    "descriptors": [
+      "fire"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 6,
+        "Necromancer": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!sr3LL5vU7sZleFLJ",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "drk",
+        "ele"
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "3vIotDeYL44yYJ5M",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gambit: Twist the Pattern",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "Aa9x15zsw4Be5Hka",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "Gambit"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending a luck point, as a swift action, a gambler can take 10 as a swift action or take 20 as a full-round action on one singular skill check that can normally be performed in one round even if he is distracted. He can grant this benefit to a creature within 100 feet if the skill normally allows the creature to take 10 or take 20.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/gambler-gambits/\">All Gambits</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Gambit",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!3vIotDeYL44yYJ5M",
+  "flags": {}
+}

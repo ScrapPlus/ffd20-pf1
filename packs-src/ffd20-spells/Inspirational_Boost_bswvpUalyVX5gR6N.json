@@ -1,0 +1,55 @@
+{
+  "_id": "bswvpUalyVX5gR6N",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fhzn37nr08JeKq1c",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Inspirational Boost",
+  "system": {
+    "actions": [
+      {
+        "_id": "L7FZQLVjXp1nRNZL",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>As you finish, the song's chant allows you to segue easily into bolstering your allies. While this spell is in effect, the morale bonus granted by your inspire courage bardic music increases by 1. The effect lasts until your inspire courage effect ends or this song ends, whichever comes first. If you don't begin to use your inspire courage ability before the beginning of your next turn, the song's effect ends.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/i/inspirational-boost/\">Inspirational Boost</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!bswvpUalyVX5gR6N",
+  "flags": {}
+}

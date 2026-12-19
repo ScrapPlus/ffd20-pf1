@@ -1,0 +1,75 @@
+{
+  "_id": "OHQBmFvwoMxrRCKv",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "nfu3rnR0dJ8pvZHc",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Semi-Prime",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "kJKpNj8xzCOW3Hfs",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor((@classes.summoner.level +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "target": {
+          "value": "Self"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Summoner"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link this Limit Break to <span style=\"text-decoration: underline;\"><strong><span style=\"text-decoration: underline;\">Limit Break: Second Wind</span></strong></span> under in links&gt;charges</p>",
+      "value": "<p><em>Semi-Prime (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\"><em>Su</em></a><em>): </em>This Limit Break allows the dominant to partially transform into his Avatar, improving his abilities. For the duration of 1 round + 1 round per four summoner levels after 1st, for every attack the dominant makes, he may make a separate attack at the same iterative attack bonus against the same target, using his chosen Avatar’s basic attack instead of his own (such as Ramuh’s Lightning Staff, or Odin’s Longsword). These additional attacks can be made any time a dominant rolls an attack roll that would result in direct damage, and he only gains 1 attack, even if the Avatar would typically have two (such as two claws, or two hooves). This includes attacks of opportunity, as well as haste effects that grant an additional attack. Attack rolls that would not directly result in damage do not allow for these extra attacks. Additionally, the dominant gains access to their Avatar’s additional movement speeds (such as swim or flying speeds) during this time. </p><p>This limit break requires only a swift action.</p>"
+    },
+    "showInQuickbar": true,
+    "sources": [
+      {
+        "date": "2026-04-29",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/archetypes/dominant/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break",
+      "Avatar"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!OHQBmFvwoMxrRCKv",
+  "flags": {}
+}

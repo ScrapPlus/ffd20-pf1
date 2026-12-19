@@ -1,0 +1,59 @@
+{
+  "_id": "Cbjze3kSnpmaEYoo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Misfortune: Fray",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "o0BK1rp5ZfgRHCnT",
+        "actionType": "save",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "max(1,[[@abilites.cha.mod]])"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor(@classes.gambler.level/2)+@abilities.cha.mod",
+          "type": "fort"
+        },
+        "tag": "Misfortune"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending a luck point, this subtle misfortune breaks down and destroys fibrous materials like cloth, ropes, webs, and vines. Attended objects and magical effects are entitled to a Fortitude save to resist the effect. Otherwise, the targeted object (or 5 ft square of fibrous material) takes 5 points of damage per round, bypassing DR, for the duration of the effect, as misfortune spirits pick it apart.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/archetypes/lady-luck/\">Lady Luck features</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Misfortune",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Cbjze3kSnpmaEYoo",
+  "flags": {}
+}

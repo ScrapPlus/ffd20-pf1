@@ -1,0 +1,55 @@
+{
+  "_id": "2JVhVbTyqENjrb3D",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "icons/svg/regen.svg",
+  "name": "Healing Ruby",
+  "system": {
+    "actions": [
+      {
+        "_id": "mDwdhDgwG8R7JRXW",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d8+5",
+              "types": [
+                "Healing"
+              ]
+            }
+          ]
+        },
+        "effect": "One living creature within 30 feet is healed for 2d8+5 damage and receives Fast Healing 2.",
+        "img": "icons/svg/regen.svg",
+        "name": "Use",
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the healing ability of Carbuncle. One living creature within 30 feet is healed for 2d8+5 damage and receives Fast Healing 2.</p><p> </p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "learnedAt": null,
+    "level": 2,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!2JVhVbTyqENjrb3D",
+  "flags": {}
+}

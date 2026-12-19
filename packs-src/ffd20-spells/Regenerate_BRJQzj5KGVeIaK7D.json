@@ -1,0 +1,62 @@
+{
+  "_id": "BRJQzj5KGVeIaK7D",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Regenerate",
+  "system": {
+    "actions": [
+      {
+        "_id": "ByzRBbUTyiX2iQhX",
+        "actionType": "heal",
+        "activation": {
+          "cost": 3,
+          "type": "round"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "harmless": true,
+          "type": "fort"
+        },
+        "target": {
+          "value": "living creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The subject's severed body members (fingers, toes, hands, feet, arms, legs, tails, or even heads of multi-headed creatures), broken bones, and ruined organs grow back. After the spell is cast, the physical regeneration is complete in 1 round if the severed members are present and touching the creature. It takes 2d10 rounds otherwise.</p> <p>Regenerate also cures 4d8 points of damage + 1 point per caster level, rids the subject of exhaustion and fatigue, and eliminates all nonlethal damage the subject has taken. It has no effect on nonliving creatures (including undead).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/regenerate/\">Regenerate</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 8,
+        "White Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!BRJQzj5KGVeIaK7D",
+  "flags": {}
+}

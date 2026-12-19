@@ -1,0 +1,71 @@
+{
+  "_id": "fr0nzzqz2unBP4Pu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/tools/fasteners/pin-round.webp",
+  "name": "Bag o’ Tricks: Cigarette",
+  "system": {
+    "actions": [
+      {
+        "_id": "vFZh6bSEIKTAdWFD",
+        "actionType": "heal",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(2*@classes.thief.level)+@abilites.con.mod",
+              "types": [
+                "Healing"
+              ]
+            }
+          ]
+        },
+        "img": "icons/tools/fasteners/pin-round.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Take one point of con damage"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Thief",
+        "Solid Snake"
+      ]
+    },
+    "description": {
+      "value": "<p>This item allows the solid snake to smoke and heal himself for a number of hit points equal to double his thief level + his Constitution modifier, but requires a full-round action. Afterwards, the solid snake takes 1 point of Constitution damage.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Equipment"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!fr0nzzqz2unBP4Pu",
+  "flags": {}
+}

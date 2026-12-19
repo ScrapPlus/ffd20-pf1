@@ -1,0 +1,81 @@
+{
+  "_id": "5SV8rP7mEaTVB33M",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "icons/svg/fire.svg",
+  "name": "Megaflash",
+  "system": {
+    "actions": [
+      {
+        "_id": "DO7Bfg4rsc92QvFU",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "creatures within a 30-ft.-radius burst centered on you",
+        "damage": {
+          "parts": [
+            {
+              "formula": "12d6",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous/[[1d6]] rounds"
+        },
+        "img": "icons/svg/fire.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the bursting flames of the Phoenix. Creatures within the area of effect take 12d6 points of fire damage and are inflicted with Blind status for 1d6 rounds. A successful Reflex save reduces the damage by half and negates the status effect.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "learnedAt": null,
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "fire"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!5SV8rP7mEaTVB33M",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

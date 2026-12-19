@@ -1,0 +1,56 @@
+{
+  "_id": "CIR1ZYnLPM4BTe71",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Dexterous Etude",
+  "system": {
+    "actions": [
+      {
+        "_id": "dR0gsHqFLJOPljaz",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "one ally"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You play a song of agility, enhancing one ally's Dexterity to great effect. Each round this song is in effect, the target gains a +2 morale bonus to Dexterity.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dexterous-etude/\">Dexterous Etude</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!CIR1ZYnLPM4BTe71",
+  "flags": {}
+}

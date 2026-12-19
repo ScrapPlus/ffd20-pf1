@@ -1,0 +1,51 @@
+{
+  "_id": "QwEpUIRyGtAjNPqs",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "icons/svg/item-bag.svg",
+  "name": "Eerie Howl",
+  "system": {
+    "actions": [
+      {
+        "_id": "fYE6x9g07vMW4hkt",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d4",
+              "types": [
+                "Rounds"
+              ]
+            }
+          ]
+        },
+        "img": "icons/svg/item-bag.svg",
+        "measureTemplate": {
+          "size": "10",
+          "type": "circle"
+        },
+        "name": "Use",
+        "uses": {
+          "autoDeductChargesCost": "5"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the howl of a bandersnatch. Creatures within the area of effect are inflicted with Disable status (Fortitude save to negate) for 1d4 rounds.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "learnedAt": null,
+    "level": 5,
+    "school": "enf"
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!QwEpUIRyGtAjNPqs",
+  "flags": {}
+}

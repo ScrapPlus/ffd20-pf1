@@ -1,0 +1,58 @@
+{
+  "_id": "I1kKJsUq1jWON1GY",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "aRkG5IzZh9Id8RHf",
+  "img": "icons/svg/card-hand.svg",
+  "name": "Archery Talents: Weak Point (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "yAMTee02MgqTpYpK",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "turn"
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Archer"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"archery-talents\">Archery Talents (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>As an archer gains experience, he learns a number of talents that aid him against his foes. Starting at 2nd level, an archer gains one archery talent. He gains an additional archery talent for every 2 levels of archer attained after 2nd level. Unless otherwise stated, an archer cannot select an individual talent more than once. Talents marked with an asterisk(*) cannot be combined with other asterisked talents, and each of these talents can only be used once per round each.</p><ul><li>A complete list of archery talents can be found here: <a href=\"http://finalfantasyd20.com/classes/core-classes/archer/archery-talents/\">Archery Talents</a></li></ul><h3>Weak Point (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Keen Shot archery talent</p><p>Once per encounter, the archer can use a swift action to ignore the Damage Reduction of a single target within his line of sight for the rest of his turn.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-09",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/archer/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "1",
+      "per": "hour",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!I1kKJsUq1jWON1GY",
+  "flags": {}
+}

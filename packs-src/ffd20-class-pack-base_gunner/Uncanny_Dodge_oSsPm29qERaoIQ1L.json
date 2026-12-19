@@ -1,0 +1,39 @@
+{
+  "_id": "oSsPm29qERaoIQ1L",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Uncanny Dodge",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "She cannot be caught flat-footed, nor does she lose her Dexterity bonus to AC if the attacker is invisible. She still loses her Dexterity bonus to AC if immobilized. A thief with this ability can still lose her Dexterity bonus to AC if an opponent successfully uses the feint action against her."
+      }
+    ],
+    "description": {
+      "value": "<p>Starting at 6th level, a Gunner can react to danger before her senses would normally allow her to do so. She cannot be caught flat-<wbr />footed, nor does she lose her Dexterity bonus to AC if the attacker is invisible. She still loses her Dexterity bonus to AC if immobilized. A Gunner with this ability can still lose her Dexterity bonus to AC if an opponent successfully uses the feint action against her. If a Gunner already has uncanny dodge from a different class, she automatically gains improved uncanny dodge instead.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Defense"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!oSsPm29qERaoIQ1L",
+  "flags": {}
+}

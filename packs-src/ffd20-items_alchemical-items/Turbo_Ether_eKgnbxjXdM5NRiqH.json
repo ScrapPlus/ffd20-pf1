@@ -1,0 +1,75 @@
+{
+  "_id": "eKgnbxjXdM5NRiqH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/potions/major-blue.jpg",
+  "name": "Turbo Ether",
+  "system": {
+    "actions": [
+      {
+        "_id": "pEJsDZgdsHe8cz04",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/items/potions/major-blue.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 17,
+    "description": {
+      "unidentified": "<p>A wide bottle of blue-colored energy drink</p>",
+      "value": "<p>Price 25,000 gil; Slot -; CL 17th; Weight 0.1 lb; Aura strong healing</p> <h5>DESCRIPTION</h5> <p>A wide bottle of blue-colored energy drink infused with magical powers, able to fully refresh the mind and fully calm the spirit.</p> <h5>EFFECTS</h5> <p>Once imbibed, the user restores to full magic points. </p> <h5>CONSTRUCTION REQUIREMENTS</h5> <p>Cost 12,500 gil; Feats <a href=\"https://www.finalfantasyd20.com/feats/item-creation-feats/craft-alchemical-item/\">Craft Alchemical Item</a>; Spells <a href=\"https://www.finalfantasyd20.com/magic/spells/f/full-cure/\">Full-Cure</a></p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 25000,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Strange Potion"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!eKgnbxjXdM5NRiqH",
+  "flags": {}
+}

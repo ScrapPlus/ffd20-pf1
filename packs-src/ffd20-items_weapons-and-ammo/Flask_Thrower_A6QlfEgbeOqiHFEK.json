@@ -1,0 +1,69 @@
+{
+  "_id": "A6QlfEgbeOqiHFEK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/weapons/flask-thrower.png",
+  "name": "Flask Thrower",
+  "system": {
+    "actions": [
+      {
+        "_id": "ugob87eyjtdzsaby",
+        "ability": {
+          "attack": "dex",
+          "critMult": 0
+        },
+        "actionType": "rwak",
+        "activation": {
+          "type": "attack"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "type": "standard"
+        },
+        "img": "systems/pf1/icons/items/weapons/flask-thrower.png",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "20"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p><strong>Source</strong> <em>Adventurer's Armory 2 pg. 8</em>, <em>Gnomes of Golarion pg. 22</em></p><h3><img src=\"https://www.aonprd.com/images/PathfinderSocietySymbol.gif\" title=\"PFS Legal\">Statistics</h3><p><strong>Cost</strong> 25 gp <strong>Weight</strong> 4 lbs.</p><p><strong>Damage</strong> - (small), - (medium); <strong>Critical</strong> -; <strong>Range</strong> 20 ft.; <strong>Type</strong> -; <strong>Special</strong> see text</p><p><strong>Category</strong> Ranged; <strong>Proficiency</strong> Exotic</p><p><strong>Weapon Groups</strong> Thrown</p><h3>Description</h3><p>This staff has a cradle at the end, designed to hold alchemical weapons such as acid. A flask thrower significantly extends the range of thrown substances that deal splash damage, such as acid, alchemist's fire, or holy water, as well as that of tools such as tanglefoot bags, thunderstones, or caltrops.</p>"
+    },
+    "hardness": 5,
+    "hp": {
+      "base": 5
+    },
+    "price": 25,
+    "proficient": true,
+    "subType": "exotic",
+    "uses": {
+      "value": 0
+    },
+    "weaponGroups": [
+      "thrown"
+    ],
+    "weaponSubtype": "ranged",
+    "weight": {
+      "value": 4
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!A6QlfEgbeOqiHFEK",
+  "flags": {}
+}

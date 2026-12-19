@@ -1,0 +1,1792 @@
+{
+  "_id": "IMeX3lu2Hg0cNpAl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/bestiary/Ice_Elemental.png",
+  "items": [
+    {
+      "_id": "BsyMNBkffn1Cz0f3",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/yellow_40.jpg",
+      "name": "Outsider",
+      "system": {
+        "bab": "high",
+        "classSkills": {
+          "blf": true,
+          "crf": true,
+          "kpl": true,
+          "per": true,
+          "sen": true,
+          "ste": true
+        },
+        "description": {
+          "value": "<p>An outsider is at least partially composed of the essence (but not necessarily the material) of some plane other than the Material Plane. Some creatures start out as some other type and become outsiders when they attain a higher (or lower) state of spiritual existence.</p> <h2>Features</h2> <p>An outsider has the following features.</p> <ul> <li>d10 Hit Dice.</li> <li>Base attack bonus equal to total Hit Dice (fast progression).</li> <li>Two good saving throws, usually <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Reflex\">Reflex</a> and Will.</li> <li>Skill points equal to 6 + Int modifier (minimum 1) per Hit Die. The following are class skills for outsiders: <a href=\"https://www.d20pfsrd.com/skills/bluff\">Bluff</a>, <a href=\"https://www.d20pfsrd.com/skills/craft\">Craft</a>, <a href=\"https://www.d20pfsrd.com/skills/knowledge\">Knowledge</a> (planes), <a href=\"https://www.d20pfsrd.com/skills/perception\">Perception</a>, <a href=\"https://www.d20pfsrd.com/skills/sense-motive\">Sense Motive</a>, and <a href=\"https://www.d20pfsrd.com/skills/stealth\">Stealth</a>. Due to their varied nature, outsiders also receive 4 additional class skills determined by the creature's theme.</li> </ul> <h2>Traits</h2> <p>An outsider possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li>Darkvision 60 feet.</li> <li>Unlike most living creatures, an outsider does not have a dual nature—its soul and body form one unit. When an outsider is slain, no soul is set loose. Spells that restore souls to their bodies, such as <a href=\"https://www.d20pfsrd.com/magic/all-spells/r/raise-dead\">raise dead</a>, <a href=\"https://www.d20pfsrd.com/magic/all-spells/r/reincarnate\">reincarnate</a>, and <a href=\"https://www.d20pfsrd.com/magic/all-spells/r/resurrection\">resurrection</a>, don't work on an outsider. It takes a different magical effect, such as <a href=\"https://www.d20pfsrd.com/magic/all-spells/l/limited-wish\">limited wish</a>, <a href=\"https://www.d20pfsrd.com/magic/all-spells/w/wish\">wish</a>, <a href=\"https://www.d20pfsrd.com/magic/all-spells/m/miracle\">miracle</a>, or <a href=\"https://www.d20pfsrd.com/magic/all-spells/t/true-resurrection\">true resurrection</a> to restore it to life. An outsider with the native subtype can be raised, reincarnated, or resurrected just as other living creatures can be.</li> <li>Proficient with all simple and martial weapons and any weapons mentioned in its entry.</li> <li>Proficient with whatever type of armor (light, medium, or heavy) it is described as wearing, as well as all lighter types. Outsiders not indicated as wearing armor are not proficient with armor. Outsiders are proficient with shields if they are proficient with any form of armor.</li> <li>Outsiders breathe, but do not need to eat or sleep (although they can do so if they wish). Native outsiders breathe, eat, and sleep.</li> </ul>"
+        },
+        "hd": 10,
+        "hp": 52,
+        "level": 10,
+        "savingThrows": {
+          "ref": {
+            "value": "high"
+          },
+          "will": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 6,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.BsyMNBkffn1Cz0f3",
+      "flags": {
+        "ffd20-pf1": {
+          "mp": {
+            "auto": "no",
+            "manual": 19
+          }
+        }
+      }
+    },
+    {
+      "_id": "AcT1I8DaqzbvPKxB",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/cleave.jpg",
+      "name": "Cleave",
+      "system": {
+        "description": {
+          "value": "                <i>You can strike two adjacent foes with a single swing.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Str 13, Power Attack, base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> As a standard action, you can make a single attack at your full base attack bonus against a foe within reach. If you hit, you deal damage normally and can make an additional attack (using your full base attack bonus) against a foe that is adjacent to the first and also within reach. You can only make one additional attack per round with this feat. When you use this feat, you take a -2 penalty to your Armor Class until your next turn.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.AcT1I8DaqzbvPKxB",
+      "flags": {}
+    },
+    {
+      "_id": "9Fz0GWgEu1rYeyBd",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/dodge.jpg",
+      "name": "Dodge",
+      "system": {
+        "changes": [
+          {
+            "_id": "9onhsept",
+            "formula": "1",
+            "target": "ac",
+            "type": "dodge"
+          }
+        ],
+        "description": {
+          "value": "                <i>Your training and reflexes allow you to react swiftly to avoid an opponents' attacks.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Dex 13.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain a +1 dodge bonus to your AC. A condition that makes you lose your Dex bonus to AC also makes you lose the benefits of this feat.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Defensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.9Fz0GWgEu1rYeyBd",
+      "flags": {}
+    },
+    {
+      "_id": "sEatZ0urk5YWQUK2",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/improved-initiative.jpg",
+      "name": "Improved Initiative",
+      "system": {
+        "changes": [
+          {
+            "_id": "ign7okhi",
+            "formula": "4",
+            "target": "init",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>Your quick reflexes allow you to react rapidly to danger.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +4 bonus on initiative checks.</p></p>"
+        },
+        "tags": [
+          "Combat"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.sEatZ0urk5YWQUK2",
+      "flags": {}
+    },
+    {
+      "_id": "vU3uhbwG33Tr18Bw",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/iron-will.jpg",
+      "name": "Iron Will",
+      "system": {
+        "changes": [
+          {
+            "_id": "vafl2kz4",
+            "formula": "2",
+            "target": "will",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>You are more resistant to mental effects.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +2 bonus on all Will saving throws.</p></p>"
+        },
+        "tags": [
+          "General",
+          "Saving Throw"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.vU3uhbwG33Tr18Bw",
+      "flags": {}
+    },
+    {
+      "_id": "MafS6lDwJX6wHcbu",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/power-attack.jpg",
+      "name": "Power Attack",
+      "system": {
+        "description": {
+          "value": "                <i>You can make exceptionally deadly melee attacks by sacrificing accuracy for strength.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Str 13, base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You can choose to take a -1 penalty on all melee attack rolls and combat maneuver checks to gain a +2 bonus on all melee damage rolls. This bonus to damage is increased by half (+50%) if you are making an attack with a two-handed weapon, a one handed weapon using two hands, or a primary natural weapon that adds 1-1/2 times your Strength modifier on damage rolls. This bonus to damage is halved (-50%) if you are making an attack with an off-hand weapon or secondary natural weapon. When your base attack bonus reaches +4, and every 4 points thereafter, the penalty increases by -1 and the bonus to damage increases by +2. You must choose to use this feat before making an attack roll, and its effects last until your next turn. The bonus damage does not apply to touch attacks or effects that do not deal hit point damage.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.MafS6lDwJX6wHcbu",
+      "flags": {}
+    },
+    {
+      "_id": "Ee8fjUHgAwgWgc6y",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/toughness.jpg",
+      "name": "Toughness",
+      "system": {
+        "changes": [
+          {
+            "_id": "bl5pemy2",
+            "formula": "max(3, @attributes.hd.total)",
+            "target": "mhp",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>You have enhanced physical stamina.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain +3 hit points. For every Hit Die you possess beyond 3, you gain an additional +1 hit point. If you have more than 3 Hit Dice, you gain +1 hit points whenever you gain a Hit Die (such as when you gain a level).</p></p>"
+        },
+        "tags": [
+          "General",
+          "Defensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.Ee8fjUHgAwgWgc6y",
+      "flags": {}
+    },
+    {
+      "_id": "Y5LKvi0LnjotP2cY",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Slam",
+      "system": {
+        "actions": [
+          {
+            "_id": "lyzOFuB7lWAX8H8A",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Slam",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "2d6",
+                  "types": [
+                    "physical"
+                  ]
+                },
+                {
+                  "formula": "1d10",
+                  "types": [
+                    "ice"
+                  ]
+                }
+              ]
+            },
+            "extraAttacks": {
+              "manual": [
+                {
+                  "formula": "0",
+                  "name": "Slam"
+                }
+              ],
+              "type": "custom"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.Y5LKvi0LnjotP2cY",
+      "flags": {}
+    },
+    {
+      "_id": "4wGfTE14zisE017i",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Cold Wave",
+      "system": {
+        "actions": [
+          {
+            "_id": "xn25eGUdzAf5atRK",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "10d4",
+                  "types": [
+                    "ice"
+                  ]
+                }
+              ]
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "measureTemplate": {
+              "size": "45",
+              "type": "cone"
+            },
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "personal"
+            },
+            "save": {
+              "dc": "17",
+              "description": "Reflex half - see description",
+              "type": "ref"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Once every 1d4 rounds as a standard action, an ice elemental creating an area of extreme cold extending outward within a 45 ft.-cone-burst. It drains heat, dealing 10d4 points of ice damage, then 1d2 points of Dexterity damage for 5 rounds unless they make a Reflex save (DC 17) for half damage and no stat lost. Blue mages may learn this ability as a 4th level spell (Knowledge: Planes DC 23).</p>"
+        },
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.4wGfTE14zisE017i",
+      "flags": {}
+    },
+    {
+      "_id": "H3hj45TXK6PZSIY3",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Ice Block",
+      "system": {
+        "actions": [
+          {
+            "_id": "Ni1S4wWJ5KECaPHB",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "3d6",
+                  "types": [
+                    "ice"
+                  ]
+                }
+              ]
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "ft",
+              "value": "75"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude half - see description",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Once every 1d2 rounds as a standard action, an ice elemental creating an ice encasing around the victims feet in solid ice 5 inch thick within 75 ft. The target of this spell receives the Immobilize status effect and takes 3d6 points of ice damage, if the victim makes the save (Fort DC 17) they take half damage and resist the immobilize status effect. The victim is unable to move for the duration of the spell, until cured, removed with fire, or by smashing through it.</p> <p>The ice has hardness 0 and 15 hit points; if broken, the creature is freed. A creature can break the ice as a full-round action with a successful Strength check (DC 20) or Escape Artist skill check (DC 25). Blue mages may learn this ability as a 3rd level spell (Knowledge: Planes DC 21).</p>"
+        },
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.H3hj45TXK6PZSIY3",
+      "flags": {}
+    },
+    {
+      "_id": "ar2b2iZeVV7RFbpe",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Ice Glide",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<p>A burrowing ice elemental can pass through nonmagical ice and snow as easily as a fish swims through water. Its burrowing leaves behind no tunnel or hole, nor does it create any ripple or other sign of its presence. A control water spell cast on an area containing a burrowing ice elemental flings the elemental back 30 feet, stunning the creature for 1 round unless it succeeds on a DC 15 Fortitude save.</p>"
+        },
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.ar2b2iZeVV7RFbpe",
+      "flags": {}
+    },
+    {
+      "_id": "4lT7NHUYUgv0Dh7n",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Icewalking",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<p>This ability works like spider climb spell, but the surfaces the elemental climbs must be icy. The elemental can move across icy surfaces without penalty and does not need to make Acrobatics checks to run or charge on ice.</p>"
+        },
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.4lT7NHUYUgv0Dh7n",
+      "flags": {}
+    },
+    {
+      "_id": "7i1Kgxd4l2EVD09Y",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Numbing Cold",
+      "system": {
+        "abilityType": "su",
+        "description": {
+          "value": "<p>When an ice elemental deals ice damage to a creature, that creature must succeed on a Fortitude save or be staggered for 1 round. The save DC is listed in the elemental's stat block and is Constitution-based.</p>"
+        },
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.7i1Kgxd4l2EVD09Y",
+      "flags": {}
+    },
+    {
+      "_id": "ghmxfhRCHfAteepJ",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Snow Vision",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<p>An ice elemental can see perfectly well in snowy conditions and does no take any penalties on Perception checks while in snow.</p>"
+        },
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.ghmxfhRCHfAteepJ",
+      "flags": {}
+    },
+    {
+      "_id": "j0RcB8fCxFFkEhUN",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Numbing Cold",
+      "system": {
+        "actions": [
+          {
+            "_id": "AaqAbUxrTvV5GhAE",
+            "actionType": "spellsave",
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "save": {
+              "dc": "20",
+              "description": "Fortitude negates",
+              "type": "fort"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>When an ice elemental deals ice damage to a creature, that creature must succeed on a Fortitude save or be staggered for 1 round. The save DC is listed in the elemental's stat block and is Constitution-based.</p>"
+        },
+        "proficient": true,
+        "subType": "racialAbility",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.j0RcB8fCxFFkEhUN",
+      "flags": {}
+    },
+    {
+      "_id": "aLoCcwZme0gngm3S",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Blizzard",
+      "system": {
+        "actions": [
+          {
+            "_id": "JsbiIiinsqXcwfzz",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6 + @ablMod + min(5, @cl)",
+                  "types": [
+                    "ice"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d4 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude partial (object)",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You direct a blast of ice at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of ice damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +5) and inflicts the Frozen status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p>Frozen: Ice forms upon the character's legs and wings (if any), encasing him in solid ice. Characters that are inflicted with this status effect are frozen to the spot, unable to move. While frozen, the character takes 1d6 points of ice damage each round it has the frozen status. The ice has hardness 0 and 15 hit points; if broken, the creature is freed. They can, however, break loose by spending 1 round and making a DC 10 Strength check or a DC 15 Escape Artist check. Any fire spells and effects that deal fire damage can melt the ice and remove the status effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard/\">Blizzard</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1,
+            "Red Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.aLoCcwZme0gngm3S",
+      "flags": {}
+    },
+    {
+      "_id": "WzTbh3ubL7Yuk4LP",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Blizzard II",
+      "system": {
+        "actions": [
+          {
+            "_id": "LYw7ywwc1kGJdPXl",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "3d6 + @ablMod + min(10, @cl)"
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d6 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude partial (object)",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard/\">Blizzard</a>, except it deals 3d6 points of ice damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +10) and inflicts the Frozen status effect for 1d6 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p>You direct a blast of ice at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of ice damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +5) and inflicts the Frozen status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard-ii/\">Blizzard II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard/\">Blizzard</a></p>"
+        },
+        "descriptors": [
+          "Ice"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Red Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.WzTbh3ubL7Yuk4LP",
+      "flags": {}
+    },
+    {
+      "_id": "R5rLGZ5jlqSCGNb5",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Blizzard III",
+      "system": {
+        "actions": [
+          {
+            "_id": "cc0HHVZFpuTb7rqv",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "5d6 + @ablMod + min(15, @cl)",
+                  "types": [
+                    "ice"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d4 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude partial (object)",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard/\">Blizzard</a>, except it deals 5d6 points of ice damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +15) and inflicts the Frozen status effect for 1d8 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p>You direct a blast of ice at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of ice damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +5) and inflicts the Frozen status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard-iii/\">Blizzard III</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard/\">Blizzard</a></p>"
+        },
+        "descriptors": [
+          "Ice"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.R5rLGZ5jlqSCGNb5",
+      "flags": {}
+    },
+    {
+      "_id": "lBPeFzgmc2cOQsOx",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Blizzard IV",
+      "system": {
+        "actions": [
+          {
+            "_id": "Y7gAwoCtSYY49wOQ",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "7d6 + @blMod + min(@cl, 20)",
+                  "types": [
+                    "ice"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d10 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude partial (object)",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard/\">Blizzard</a>, except it deals 7d6 points of ice damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +20) and inflicts the Frozen status effect for 1d10 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p>You direct a blast of ice at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of ice damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +5) and inflicts the Frozen status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard-iv/\">Blizzard IV</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard/\">Blizzard</a></p>"
+        },
+        "descriptors": [
+          "Ice"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 4
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 4,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.lBPeFzgmc2cOQsOx",
+      "flags": {}
+    },
+    {
+      "_id": "2M9E0PMlIy5RlYcC",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Blizzara",
+      "system": {
+        "actions": [
+          {
+            "_id": "ErHWbHvZl9gztpnJ",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "(min(10, @cl))d6",
+                  "types": [
+                    "ice"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "measureTemplate": {
+              "size": "20",
+              "type": "circle"
+            },
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "long"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex half",
+              "type": "ref"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>A blizzara spell is the area of effect version of the blizzard spell. A blast of freezing ice explodes dealing 1d6 points of ice damage per caster level (maximum 10d6) to every creature within the area.</p> <p> </p> <p>You direct a blast of ice at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of ice damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +5) and inflicts the Frozen status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzara/\">Blizzara</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard/\">Blizzard</a></p>"
+        },
+        "descriptors": [
+          "Ice"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 3,
+            "Red Mage": 3
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 3,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.2M9E0PMlIy5RlYcC",
+      "flags": {}
+    },
+    {
+      "_id": "B6WG663MbUh2pB6X",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Ice Spikes",
+      "system": {
+        "actions": [
+          {
+            "_id": "FnW52vISxkxJpeCO",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "touch"
+            },
+            "save": {
+              "description": "Will negates",
+              "harmless": true
+            },
+            "target": {
+              "value": "creature touched"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>An icy aura covers the subject touched by this spell. Anytime creatures attacking with natural weapons, unarmed strikes, or handheld weapons successfully strike the subject of this spell take 1d6 points of ice damage.</p> <p><a title=\"Ice Spikes\" href=\"https://www.finalfantasyd20.com/magic/spells/i/ice-spikes/\" target=\"_blank\">Ice Spikes</a></p>"
+        },
+        "descriptors": [
+          "Ice"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 4,
+            "Red Mage": 4
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 4,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.B6WG663MbUh2pB6X",
+      "flags": {
+        "ffd20-pf1": {
+          "multischool": [
+            "encele"
+          ]
+        }
+      }
+    },
+    {
+      "_id": "YLFUeLVexoadvlBE",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Ice Storm",
+      "system": {
+        "actions": [
+          {
+            "_id": "jPmroH4uzBpS5IrL",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "area": "cylinder (20-ft. radius, 40 ft. high)",
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] rounds (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "measureTemplate": {
+              "size": "20",
+              "type": "circle"
+            },
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "long"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Great magical hailstones pound down upon casting this spell, dealing 3d6 points of bludgeoning damage and 2d6 points of ice damage to every creature in the area. This damage only occurs once, when the spell is cast. For the remaining duration of the spell, heavy snow and sleet rains down in the area. Creatures inside this area take a -4 penalty on Perception skill checks and the entire area is treated as difficult terrain. At the end of the duration, the snow and hail disappear, leaving no after-effects (other than the damage dealt).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/i/ice-storm/\">Ice Storm</a></p>"
+        },
+        "descriptors": [
+          "Ice"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 4,
+            "Geomancer": 4
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 4,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!IMeX3lu2Hg0cNpAl.YLFUeLVexoadvlBE",
+      "flags": {
+        "ffd20-pf1": {
+          "multischool": [
+            "enfele"
+          ]
+        }
+      }
+    }
+  ],
+  "name": "Huge Ice Elemental",
+  "prototypeToken": {
+    "height": 3,
+    "sight": {
+      "enabled": true
+    },
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/bestiary/Ice_Elemental.png"
+    },
+    "width": 3
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 8
+      },
+      "con": {
+        "value": 20
+      },
+      "dex": {
+        "value": 16
+      },
+      "int": {
+        "value": 15
+      },
+      "str": {
+        "value": 24
+      },
+      "wis": {
+        "value": 14
+      }
+    },
+    "attributes": {
+      "cmdNotes": "can't be tripped",
+      "naturalAC": 8,
+      "quadruped": false,
+      "savingThrows": {
+        "fort": {
+          "base": 3
+        },
+        "ref": {
+          "base": 7
+        },
+        "will": {
+          "base": 7
+        }
+      },
+      "speed": {
+        "burrow": {
+          "base": null
+        },
+        "land": {
+          "base": 20
+        },
+        "swim": {
+          "base": 60
+        }
+      },
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 10,
+              "value": 0
+            },
+            "class": "outsider",
+            "inUse": true,
+            "kind": "arcane",
+            "name": "Primary",
+            "range": {
+              "close": 50,
+              "long": 800,
+              "medium": 200
+            },
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spells": {
+              "spell0": {
+                "max": 0,
+                "value": 0
+              },
+              "spell1": {
+                "max": 0,
+                "value": 0
+              },
+              "spell2": {
+                "max": 0,
+                "value": 0
+              },
+              "spell3": {
+                "max": 0,
+                "value": 0
+              },
+              "spell4": {
+                "max": 0,
+                "value": 0
+              },
+              "spell5": {
+                "max": 0,
+                "value": 0
+              },
+              "spell6": {
+                "max": 0,
+                "value": 0
+              },
+              "spell7": {
+                "max": 0,
+                "value": 0
+              },
+              "spell8": {
+                "max": 0,
+                "value": 0
+              },
+              "spell9": {
+                "max": 0,
+                "value": 0
+              }
+            }
+          },
+          "secondary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "range": {
+              "close": 25,
+              "long": 400,
+              "medium": 100
+            },
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spells": {
+              "spell0": {
+                "max": 0,
+                "value": 0
+              },
+              "spell1": {
+                "max": 0,
+                "value": 0
+              },
+              "spell2": {
+                "max": 0,
+                "value": 0
+              },
+              "spell3": {
+                "max": 0,
+                "value": 0
+              },
+              "spell4": {
+                "max": 0,
+                "value": 0
+              },
+              "spell5": {
+                "max": 0,
+                "value": 0
+              },
+              "spell6": {
+                "max": 0,
+                "value": 0
+              },
+              "spell7": {
+                "max": 0,
+                "value": 0
+              },
+              "spell8": {
+                "max": 0,
+                "value": 0
+              },
+              "spell9": {
+                "max": 0,
+                "value": 0
+              }
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "cl": {
+              "base": 0,
+              "total": 10,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "range": {
+              "close": 50,
+              "long": 800,
+              "medium": 200
+            },
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared",
+            "spells": {
+              "spell0": {
+                "max": 0,
+                "value": 0
+              },
+              "spell1": {
+                "max": 0,
+                "value": 0
+              },
+              "spell2": {
+                "max": 0,
+                "value": 0
+              },
+              "spell3": {
+                "max": 0,
+                "value": 0
+              },
+              "spell4": {
+                "max": 0,
+                "value": 0
+              },
+              "spell5": {
+                "max": 0,
+                "value": 0
+              },
+              "spell6": {
+                "max": 0,
+                "value": 0
+              },
+              "spell7": {
+                "max": 0,
+                "value": 0
+              },
+              "spell8": {
+                "max": 0,
+                "value": 0
+              },
+              "spell9": {
+                "max": 0,
+                "value": 0
+              }
+            }
+          },
+          "tertiary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "range": {
+              "close": 25,
+              "long": 400,
+              "medium": 100
+            },
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spells": {
+              "spell0": {
+                "max": 0,
+                "value": 0
+              },
+              "spell1": {
+                "max": 0,
+                "value": 0
+              },
+              "spell2": {
+                "max": 0,
+                "value": 0
+              },
+              "spell3": {
+                "max": 0,
+                "value": 0
+              },
+              "spell4": {
+                "max": 0,
+                "value": 0
+              },
+              "spell5": {
+                "max": 0,
+                "value": 0
+              },
+              "spell6": {
+                "max": 0,
+                "value": 0
+              },
+              "spell7": {
+                "max": 0,
+                "value": 0
+              },
+              "spell8": {
+                "max": 0,
+                "value": 0
+              },
+              "spell9": {
+                "max": 0,
+                "value": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "details": {
+      "cr": {
+        "base": 7
+      },
+      "notes": {
+        "value": "<p>Burrow (ice and snow only) 20 ft</p>"
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "cs": false,
+        "mod": 2,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "cs": true,
+        "mod": -1,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "cs": false,
+        "mod": 7,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "cs": true,
+        "mod": 2,
+        "subSkills": {},
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "cs": false,
+        "mod": -1,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "cs": false,
+        "mod": -1,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "cs": false,
+        "mod": 17,
+        "rank": 14,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "cs": false,
+        "mod": -1,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "cs": false,
+        "mod": -1,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "cs": false,
+        "mod": 2,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "cs": false,
+        "mod": 12,
+        "rank": 13,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "cs": false,
+        "mod": 2,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "cs": false,
+        "mod": 2,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "cs": false,
+        "mod": 2,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "cs": false,
+        "mod": 2,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "cs": false,
+        "mod": 2,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "cs": false,
+        "mod": 2,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "cs": false,
+        "mod": 2,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "cs": false,
+        "mod": 2,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "cs": true,
+        "mod": 15,
+        "rank": 10,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "cs": false,
+        "mod": 2,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "cs": false,
+        "mod": 2,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "cs": true,
+        "mod": 15,
+        "rank": 10,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "cs": false,
+        "mod": -1,
+        "subSkills": {},
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "cs": false,
+        "mod": 2,
+        "subSkills": {},
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "cs": true,
+        "mod": 2,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "cs": false,
+        "mod": 2,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "cs": true,
+        "mod": 8,
+        "rank": 10,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "cs": false,
+        "mod": 2,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "cs": false,
+        "mod": 15,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "cs": false,
+        "mod": -1,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "cs": false,
+        "mod": 3,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "cs": false,
+        "mod": 2,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "cs": false,
+        "mod": 2,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "cs": false,
+        "mod": 3,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "cs": false,
+        "mod": 2,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "ci": [
+        "bleed",
+        "paralyzed",
+        "poisoned",
+        "sleep"
+      ],
+      "di": [
+        "ice",
+        "critical hits",
+        "precision-based attacks"
+      ],
+      "dr": {
+        "custom": "5/-"
+      },
+      "dv": [
+        "fire"
+      ],
+      "eres": {
+        "custom": "Strong vs wind"
+      },
+      "senses": {
+        "custom": "Darkvision 60 ft., snow vision, Languages Auroran + 2 more"
+      },
+      "size": "huge"
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!IMeX3lu2Hg0cNpAl",
+  "flags": {}
+}

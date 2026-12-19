@@ -1,0 +1,58 @@
+{
+  "_id": "wI5hrlJkIbWZ8ek6",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Fight as One",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "By3MUZd7UalKQWEx",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.chocoboKnight.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "limitBreakFightAsOne"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the chocobo knight and his mount to fight as if they were one mind and one body. They both receive a +2 morale bonus on Attack rolls, Saving Throws, and Skill checks + an additional +2 bonus per four chocobo knight levels after 1st. The mount can full-attack after a charge. This lasts for a duration of 1 round + 1 round per four chocobo knight levels after 1st.</p><p>This limit break requires only a swift action.</p><hr><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_chocobo-knight.rAioBMvkQTvu4JWI]{Limit Break: Fight as One Buff}</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wI5hrlJkIbWZ8ek6",
+  "flags": {}
+}

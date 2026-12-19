@@ -1,0 +1,40 @@
+{
+  "_id": "DHEusScxN71fppAo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gunnery Talent: Shot in the Dark",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "skill.ste",
+        "text": "No penalties to stealth checks while prone."
+      }
+    ],
+    "description": {
+      "value": "<p><strong>Prerequisite: </strong>Weakness Shot talent</p> <p>The gunner gains <a href=\"https://www.d20pfsrd.com/feats/combat-feats/prone-shooter-combat/\">Prone Shooter</a> as a bonus feat. In addition, the gunner takes no penalties to Stealth checks while making ranged attacks from a prone position.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Gunnery Talent",
+      "Prone"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!DHEusScxN71fppAo",
+  "flags": {}
+}

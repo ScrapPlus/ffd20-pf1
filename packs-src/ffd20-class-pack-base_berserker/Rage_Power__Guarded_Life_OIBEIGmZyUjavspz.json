@@ -1,0 +1,30 @@
+{
+  "_id": "OIBEIGmZyUjavspz",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Guarded Life",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>While raging, if the berserker is reduced below 0 hit points, 1 hit point of lethal damage per berserker level is converted to nonlethal damage. If the berserker is at negative hit points due to lethal damage, he immediately stabilizes.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!OIBEIGmZyUjavspz",
+  "flags": {}
+}

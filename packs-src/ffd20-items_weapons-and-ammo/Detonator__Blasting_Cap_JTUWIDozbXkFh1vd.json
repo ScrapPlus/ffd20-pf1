@@ -1,0 +1,33 @@
+{
+  "_id": "JTUWIDozbXkFh1vd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Detonator, Blasting Cap",
+  "system": {
+    "description": {
+      "value": "<p>A detonator activates an explosive, causing it to explode. The device consists of an electrically activated blasting cap and some sort of device that delivers the electrical charge to set off the blasting cap. Connecting a detonator to an explosive requires a Craft (explosives) check (DC 15). Failure means that the explosive fails to go off as planned. Failure by 10 or more means the explosive goes off as the detonator is being installed.</p><ul><li>Blasting Cap: This is a detonator without a built-in controller. It can be wired into any electrical device, such as a light switch or a car's ignition switch, with a Craft: Explosives check (DC 10). When the electrical device is activated, the detonator goes off.</li></ul>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 20,
+    "proficient": true,
+    "size": "tiny",
+    "slot": "other",
+    "subType": "other",
+    "uses": {
+      "value": 0
+    },
+    "weight": {
+      "value": 0.5
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!JTUWIDozbXkFh1vd",
+  "flags": {}
+}

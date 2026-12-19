@@ -1,0 +1,79 @@
+{
+  "_id": "hDoEGMS9sYChIYl2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "wyj6osq73CzmDKro",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Light",
+  "system": {
+    "actions": [
+      {
+        "_id": "k2kNh4ITChmwkXSp",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6 + @ablMod + min(5, @cl)",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; 1d4 rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude partial (object) — see below",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You direct a blast of holy energy at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of holy damage + your Wisdom modifier + 1 point per caster level (maximum +5) and inflicts the Dazzled status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/l/light/\">Light</a></p>"
+    },
+    "descriptors": [
+      "Holy"
+    ],
+    "learnedAt": {
+      "class": {
+        "White Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "lit",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!hDoEGMS9sYChIYl2",
+  "flags": {}
+}

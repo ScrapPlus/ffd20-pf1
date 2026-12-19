@@ -1,0 +1,32 @@
+{
+  "_id": "DJApd2rz3xmcHLnK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mod: Tactically Adapted",
+  "system": {
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Cost:</strong> 2,000 gil</p> <p>When this modification is added to a weapon, choose a weapon quality from the following list to gain: blocking, brace, disarm, distracting, nonlethal, performance, or trip. This modification can be selected more than once.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunsmith Modification"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!DJApd2rz3xmcHLnK",
+  "flags": {}
+}

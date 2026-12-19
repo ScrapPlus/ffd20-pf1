@@ -1,0 +1,85 @@
+{
+  "_id": "8SSoDglvm1Bm9iBH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/swords/greatsword-crossguard-barbed.webp",
+  "name": "Gunblade (Magitek)",
+  "system": {
+    "actions": [
+      {
+        "_id": "ul4jJqxKgcyifMEm",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 10, @size)",
+              "types": [
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/swords/greatsword-crossguard-barbed.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        },
+        "tag": "gunbladeStandard"
+      }
+    ],
+    "description": {
+      "unidentified": "<p>A strange chunk of metal with engravings.</p>",
+      "value": "<p>This high-tech gun arm is a long sword with the hilt of a firearm however, the barrel is attached to the outside of the blade instead of inside. This gunblade utilizes powerful magitek bullets to fire at range and is often used by high ranking officers. This weapon is a combination of sword and rifle, requiring a swift action to reload.</p>"
+    },
+    "hardness": 8,
+    "hp": {
+      "base": 10
+    },
+    "price": 675,
+    "proficient": true,
+    "showInQuickbar": false,
+    "unidentified": {
+      "name": "Technological device"
+    },
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "",
+    "weight": {
+      "value": 8
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!8SSoDglvm1Bm9iBH",
+  "flags": {}
+}

@@ -1,0 +1,80 @@
+{
+  "_id": "6JsXSkDPQd4sqdu2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Detonate III",
+  "system": {
+    "actions": [
+      {
+        "_id": "kiHfkhoXEE1XetnM",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "area": "15-ft radius",
+        "damage": {
+          "parts": [
+            {
+              "formula": "min(@cl, 15) + (5 * @ablMod)",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "15",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Reflex halves",
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature afflicted with Burning status effect"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/d/detonate/\">detonate</a>, but the area of effect increases to 15-ft.-radius and deals fire damage equal to your caster level (maximum 15) plus five times your Intelligence modifier instead.</p> <p> </p> <p>The target for this spell requires the Burning status effect to be in effect. Once you cast this spell, the Burning status effect is removed and a blast of flame erupts from the creature, hitting all creatures within a 5-ft.-radius. Creatures within the area of effect take fire damage equal to your caster level (maximum 5) plus your Intelligence modifier, a Reflex save for half damage.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/detonate-iii/\">Detonate III</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/detonate/\">Detonate</a></p>"
+    },
+    "descriptors": [
+      "fire"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!6JsXSkDPQd4sqdu2",
+  "flags": {}
+}

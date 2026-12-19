@@ -1,0 +1,71 @@
+{
+  "_id": "6OcPwpzuWlqdyEzp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/death_blossom.png",
+  "name": "Death Blossom",
+  "system": {
+    "actions": [
+      {
+        "_id": "3xwR6P6Rg47FTsTt",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "20-ft.-radius burst from self",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 10))d6",
+              "types": [
+                "half non-elemental/half piercing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/death_blossom.png",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You leap in the air and scatter magical shuriken around you, dealing 1d6 half non-elemental half piercing damage per ninja level (maximum of 10d6) to all creatures within 20-ft.-burst of you. A Reflex save can half this damage.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/death-blossom\">Death Blossom</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Ninja": 4
+      }
+    },
+    "level": 4,
+    "school": "nel",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!6OcPwpzuWlqdyEzp",
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "yRIQX6w5Ym4aRpC1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gunbreaker Talents: Close Combat Shot",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites: Ranged Combat Training gunbreaker talent, Gunbreaker 10</p> <p>The gunbreaker's ranged attack no longer provoke attacks of opportunity from being in an enemy's threatened square.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunbreaker Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!yRIQX6w5Ym4aRpC1",
+  "flags": {}
+}

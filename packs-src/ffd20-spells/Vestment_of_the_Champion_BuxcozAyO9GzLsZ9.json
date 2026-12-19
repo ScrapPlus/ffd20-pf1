@@ -1,0 +1,62 @@
+{
+  "_id": "BuxcozAyO9GzLsZ9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "WORyR1H3LhXUM6Qn",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Vestment of the Champion",
+  "system": {
+    "actions": [
+      {
+        "_id": "p0UnGjCp44cohPNv",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] minutes"
+        },
+        "effect": "+[[(min((floor(@cl /3)),5))]] enhancement bonus",
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "target": {
+          "value": "armor or shield touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You imbue a suit of armor or a shield with an enhancement bonus of +1 per three caster levels (maximum +5 at 15th level). If the armor or shield is worn or carried by anyone other than you, the spell has no effect, but resumes its effect when you are wearing or carrying it again.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/v/vestment-of-the-champion/\">Vestment of the Champion</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 2,
+        "Paladin": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "preparation": {
+      "max": 15
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "spellbook": "primary"
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!BuxcozAyO9GzLsZ9",
+  "flags": {}
+}

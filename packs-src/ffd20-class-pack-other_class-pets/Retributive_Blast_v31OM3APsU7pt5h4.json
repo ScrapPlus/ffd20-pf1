@@ -1,0 +1,63 @@
+{
+  "_id": "v31OM3APsU7pt5h4",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Retributive Blast",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "e1LNNPp0375dFkkP",
+        "actionType": "save",
+        "activation": {
+          "type": "full"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "15d8",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "measureTemplate": {
+          "size": "50",
+          "type": "cone"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10 + (@classes.avatarAbilities.level/2) + @abilities.con.mod",
+          "description": "Reflex Half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>At 20th level, every 1d4+1 rounds as a full-round action, Alexander charges a holy cannon then blasts creatures in a 50-ft.-cone. Creatures within the area of effect take 15d8 points of holy damage unless they make a successful Reflex save (DC 10 + half of the summoner's level + Alexander's Constitution modifier) for half damage.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!v31OM3APsU7pt5h4",
+  "flags": {}
+}

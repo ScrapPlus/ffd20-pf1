@@ -1,0 +1,58 @@
+{
+  "_id": "REq5wkuT4I2kkoI8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Bravera",
+  "system": {
+    "actions": [
+      {
+        "_id": "zdgz4LJaIVuv2lXF",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "20-ft.-radius burst",
+        "duration": {
+          "units": "spec",
+          "value": "1 round/two levels (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/b/bravery/\">Bravery</a>, except it affects all creatures in a 20-ft.-radius burst.</p> <p> </p> <p>This spell grants the touched subject an increase to all physical damage, melee and range, by +1 per two caster levels.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/bravera/\">Bravera</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/bravery/\">Bravery</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!REq5wkuT4I2kkoI8",
+  "flags": {}
+}

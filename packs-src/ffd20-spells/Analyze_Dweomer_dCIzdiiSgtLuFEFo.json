@@ -1,0 +1,56 @@
+{
+  "_id": "dCIzdiiSgtLuFEFo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Analyze Dweomer",
+  "system": {
+    "actions": [
+      {
+        "_id": "qaEKkQQd7Oqd6Bei",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 * @cl]] round"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "none or Will negates, see description",
+          "type": "will"
+        },
+        "target": {
+          "value": "one object or creature per caster level"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You can observe magical auras. Each round, you may examine a single creature or object that you can see as a free action. In the case of a magic item, you learn its functions (including any curse effects), how to activate its functions (if appropriate), and how many charges are left (if it uses charges). In the case of an object or creature with active spells cast upon it, you learn each spell, its effect, and its caster level.</p> <p> </p> <p>An attended object may attempt a Will save to resist this effect if its holder so desires. If the save succeeds, you learn nothing about the object except what you can discern by looking at it. An object that makes its save cannot be affected by any other analyze dweomer spells for 24 hours.</p> <p> </p> <p>Analyze dweomer does not function when used on an artifact.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/analyze-dweomer/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!dCIzdiiSgtLuFEFo",
+  "flags": {}
+}

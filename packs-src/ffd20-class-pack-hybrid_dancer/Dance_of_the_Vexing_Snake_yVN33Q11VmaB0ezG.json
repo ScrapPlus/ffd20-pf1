@@ -1,0 +1,39 @@
+{
+  "_id": "yVN33Q11VmaB0ezG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Dance of the Vexing Snake",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "skill.acr",
+        "text": "Can use Acrobatics to move at the dancer's normal movement when traversing threatened squares."
+      }
+    ],
+    "description": {
+      "value": "<p>At 5th level, while performing a battle dance, a dancer can dodge her opponent's blows with her sudden, unpredictable maneuvers. She can use the Acrobatics skill to tumble at her normal speed without penalty.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Movement"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!yVN33Q11VmaB0ezG",
+  "flags": {}
+}

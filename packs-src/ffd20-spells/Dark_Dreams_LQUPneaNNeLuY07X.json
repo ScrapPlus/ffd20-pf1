@@ -1,0 +1,71 @@
+{
+  "_id": "LQUPneaNNeLuY07X",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "icons/svg/sleep.svg",
+  "name": "Dark Dreams",
+  "system": {
+    "actions": [
+      {
+        "_id": "vZhgn0eTXKwfkfkj",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "10d6",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "img": "icons/svg/sleep.svg",
+        "measureTemplate": {
+          "color": "#8080c0",
+          "size": "30",
+          "type": "cone"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Reflex Half, Negate Sleep"
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the nightmarish breath of Cuchulainn. Creatures caught in this breath take 10d6 points of damage, and must make a Reflex save, or fall asleep.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "descriptors": [
+      "dark"
+    ],
+    "learnedAt": null,
+    "level": 7,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!LQUPneaNNeLuY07X",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

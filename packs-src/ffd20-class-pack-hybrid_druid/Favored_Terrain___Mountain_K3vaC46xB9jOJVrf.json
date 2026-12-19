@@ -1,0 +1,81 @@
+{
+  "_id": "K3vaC46xB9jOJVrf",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "10bk6u37eMRb5JJx",
+  "img": "icons/svg/ice-aura.svg",
+  "name": "Favored Terrain - Mountain",
+  "system": {
+    "changes": [
+      {
+        "_id": "hi6ZZDlM",
+        "formula": "@item.level*2",
+        "target": "init",
+        "type": "untyped"
+      },
+      {
+        "_id": "7Bztvo2h",
+        "formula": "@item.level*2",
+        "target": "skill.kge",
+        "type": "untyped"
+      },
+      {
+        "_id": "1N09yYjw",
+        "formula": "@item.level*2",
+        "target": "skill.per",
+        "type": "untyped"
+      },
+      {
+        "_id": "9ebF2mtm",
+        "formula": "@item.level*2",
+        "target": "skill.ste",
+        "type": "untyped"
+      },
+      {
+        "_id": "niB34ffk",
+        "formula": "@item.level*2",
+        "target": "skill.sur",
+        "type": "untyped"
+      },
+      {
+        "_id": "DGaHuBJT",
+        "formula": "if(gt(@classes.druid.level,5),floor(@classes.druid.level/5))",
+        "target": "skills",
+        "type": "untyped"
+      },
+      {
+        "_id": "JFE155pj",
+        "formula": "if(gt(@classes.druid.level,7),floor(@classes.druid.level/4))",
+        "target": "nac",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "attack",
+        "text": "+[[if(gt(@classes.druid.level,5),floor(@classes.druid.level/5))]] insight bonus to attack rolls against creatures in this terrain."
+      },
+      {
+        "target": "allSavingThrows",
+        "text": "+[[if(gt(@classes.druid.level,5),floor(@classes.druid.level/5))]] insight bonus to saving throws against creatures in this terrain."
+      },
+      {
+        "target": "allSavingThrows",
+        "text": "+[[if(gte(@classes.druid.level,11),@item.level*2)]] on all saves against extraordinary, spell-like and supernatural abilities."
+      }
+    ],
+    "description": {
+      "instructions": "<p>Change level to the number of times boosted</p>",
+      "value": "<h2 id=\"class-features\">Class Features</h2><p>All of the following are class features of the druid.</p><h3 id=\"favored-terrain\">Favored Terrain (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Starting at 3rd level, a druid may select a type of terrain from the table below. The druid gains a +2 bonus on Initiative checks and Knowledge (geography), Perception, Stealth, and Survival skill checks when he is in this terrain. While on one of her favored terrains, the druid suffers no impairment to movement from difficult terrain (this does not extend to abilities that duplicates the effects of difficult terrain).</p><p>At 7th level and every four druid levels thereafter, the druid may select an additional favored terrain. In addition, at each such interval, the skill bonus and initiative bonus in any one favored terrain (including the one just selected, if so desired), increases by +2.</p><p>If a specific terrain falls into more than one category of favored terrain, the druid’s bonuses do not stack; he simply uses whichever bonus is higher.</p><h2 id=\"table-favored-terrains\" class=\"tablepress-table-name tablepress-table-name-id-261\">Table: Favored Terrains</h2><table id=\"tablepress-261\" class=\"tablepress tablepress-id-261 normal small-width\" aria-labelledby=\"tablepress-261-name\"><thead><tr class=\"row-1\"><th class=\"column-1\">Favored Terrains</th></tr></thead><tbody><tr class=\"row-2\"><td class=\"column-1\">Cold (ice, glaciers, snow, and tundra)</td></tr><tr class=\"row-3\"><td class=\"column-1\">Desert (sand and wastelands)</td></tr><tr class=\"row-4\"><td class=\"column-1\">Forest (coniferous and deciduous)</td></tr><tr class=\"row-5\"><td class=\"column-1\">Jungle</td></tr><tr class=\"row-6\"><td class=\"column-1\">Mountain (including hills)</td></tr><tr class=\"row-7\"><td class=\"column-1\">Plains</td></tr><tr class=\"row-8\"><td class=\"column-1\">Planes (pick one, other than Material Plane)</td></tr><tr class=\"row-9\"><td class=\"column-1\">Swamp</td></tr><tr class=\"row-10\"><td class=\"column-1\">Underground (caves and dungeons)</td></tr><tr class=\"row-11\"><td class=\"column-1\">Urban (buildings, streets, and sewers)</td></tr><tr class=\"row-12\"><td class=\"column-1\">Water (above and below the surface)</td></tr></tbody></table>"
+    },
+    "level": 1,
+    "subType": "feat"
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!K3vaC46xB9jOJVrf",
+  "flags": {}
+}

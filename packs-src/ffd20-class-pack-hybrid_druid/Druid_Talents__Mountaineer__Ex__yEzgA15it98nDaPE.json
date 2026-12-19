@@ -1,0 +1,51 @@
+{
+  "_id": "yEzgA15it98nDaPE",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "qIIf2oMC8r9dn2j9",
+  "img": "icons/svg/paralysis.svg",
+  "name": "Druid Talents: Mountaineer (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Druid"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "skill.clm",
+        "text": "The druid gains a +2 bonus on Climb checks on natural stone surfaces and a +4 bonus on Fortitude saves to avoid high-altitude fatigue and altitude sickness."
+      },
+      {
+        "target": "fort",
+        "text": "The druid gains a +2 bonus on Climb checks on natural stone surfaces and a +4 bonus on Fortitude saves to avoid high-altitude fatigue and altitude sickness."
+      }
+    ],
+    "description": {
+      "value": "<h2 id=\"class-features\">Class Features</h2><p>All of the following are class features of the druid.</p><h3 id=\"druidic-talents\">Druidic Talents (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>Also, at 2nd level, a druid gains a set of talents that will boost her power and spells. Starting at 2nd level and every two druid levels thereafter, a druid gains a druidic talent. Unless specified otherwise, a druid cannot select an individual talent more than once.</p><hr /><hr /><p class=\"column-1\">Mountaineer (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</p><p class=\"column-2\">Favored Terrain (mountains) class feature</p><p class=\"column-3\">The druid gains a +2 bonus on Climb checks on natural stone surfaces and a +4 bonus on Fortitude saves to avoid high-altitude fatigue and altitude sickness. If she spends 24 hours at a dangerous altitude, she treats that altitude as if it were one category lower. If she spends at least 1 week at that altitude, she is immune to altitude fatigue or sickness. If she goes to a lower altitude for more than 1 week, she loses this acclimation.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-07-03",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/druid/druidic-talents/"
+      }
+    ],
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!yEzgA15it98nDaPE",
+  "flags": {}
+}

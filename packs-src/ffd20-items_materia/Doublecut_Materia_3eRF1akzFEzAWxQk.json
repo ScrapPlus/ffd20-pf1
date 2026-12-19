@@ -1,0 +1,45 @@
+{
+  "_id": "3eRF1akzFEzAWxQk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/gems/materia-purple.PNG",
+  "name": "Doublecut Materia",
+  "system": {
+    "cl": 12,
+    "description": {
+      "value": "<p>Type independent; Rarity rare<br />Price (Materia Level) 30,000 gil (L1); 50,000 gil (L2); 80,000 gil (L3)<br />Attachable Slot weapon<br />Aura moderate enhancing; Caster Level 12th<br />Activation &mdash;</p> <p>When affixed to a weapon currently being used, this materia grants the user the ability to make extra attacks with a full-<wbr />attack action.</p> <h5>WEAPON BONUS</h5> <ul> <li>Level 1: This grants the user an extra attack in a full-round attack action with a -2 penalty to this attack and all other attacks in the round. This doesn't stack with <a href=\"https://www.finalfantasyd20.com/magic/spells/h/haste/\">haste</a> or any other similar effects that grants additional attacks nor does it stack with any other class feature that grants additional attacks either.</li> <li>Level 2: This grants the user two extra attacks in a full-round attack action with a -4 penalty to this attack and all other attacks in the round. This doesn't stack with <a href=\"https://www.finalfantasyd20.com/magic/spells/h/haste/\">haste</a> or any other similar effects that grants additional attacks nor does it stack with any other class feature that grants additional attacks either.</li> <li>Level 3: This grants the user three extra attacks in a full-round attack action with a -6 penalty to this attack and all other attacks in the round. This doesn't stack with <a href=\"https://www.finalfantasyd20.com/magic/spells/h/haste/\">haste</a> or any other similar effects that grants additional attacks nor does it stack with any other class feature that grants additional attacks either.</li> </ul>"
+    },
+    "equipmentSubtype": "ability",
+    "hp": {
+      "base": 10
+    },
+    "price": 15000,
+    "proficient": true,
+    "slot": "weapon",
+    "sources": [
+      {
+        "date": "2025-03-13",
+        "pages": "https://www.finalfantasyd20.com/magical-items/materia/independent-materia/ability-boost-materia/",
+        "title": "FFd20 Website"
+      }
+    ],
+    "subType": "materia",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!3eRF1akzFEzAWxQk",
+  "flags": {
+    "ffd20-pf1": {
+      "materia": true,
+      "materiaType": "ability",
+      "materiaSlot": "weapon"
+    }
+  }
+}

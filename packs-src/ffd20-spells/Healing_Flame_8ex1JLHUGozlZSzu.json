@@ -1,0 +1,78 @@
+{
+  "_id": "8ex1JLHUGozlZSzu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "icons/svg/fire.svg",
+  "name": "Healing Flame",
+  "system": {
+    "actions": [
+      {
+        "_id": "n4WwEtcSztZjVdXc",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "6d6",
+              "types": [
+                "fire",
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/fire.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Fortitude half",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates Phoenix's ability to manifest a sacred flame from a foe, dealing damage and draining health. The target takes 6d6 points of (half fire/holy) damage and the caster is healed for that much. A successful Fortitude reduces the damage by half and the caster does not gain any hit points.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "learnedAt": null,
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "fire"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!8ex1JLHUGozlZSzu",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enflit"
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "_id": "uyYzHGSjKjsxSn3W",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ESpqdWEkW4HH9cSb",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/dissipation.png",
+  "name": "Improved Surge",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "o8uJiW7aVkLN6jYy",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/dissipation.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "improvedSurge"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Scholar"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"improved-surge\">Improved Surge (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 13th level, a scholar can use her eldritch surge ability to reroll an attack roll associated with a spell or scholar exploit, or to reroll all of the damage dice associated with a spell or scholar exploit. In the case of attack rolls, this ability must be used after the die is rolled but before the results are revealed. The scholar must take the results of the reroll, even if they are lower.</p><p><span style=\"font-family:Signika, sans-serif\">She becomes fatigued upon using this ability. If she is already fatigued, she becomes exhausted. If she's already exhausted, or something would prevent her from becoming fatigued or exhausted, she cannot use this ability.</span></p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!uyYzHGSjKjsxSn3W",
+  "flags": {}
+}

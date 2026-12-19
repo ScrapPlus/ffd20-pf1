@@ -1,0 +1,73 @@
+{
+  "_id": "OANTfj40QI3WUfyv",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mystic Dance: Violent Flourish",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "FzeppIyAMPbcQYIv",
+        "actionType": "save",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "types": [
+                "bludgeoning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "@abilities.cha.mod + floor(@classes.dancer.level/2) + 10",
+          "description": "Negate stun.",
+          "type": "fort"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>A dancer can perform a dance that stuns a creature with a melee attack. This dance functions like Stunning Fist, using her dancer level as her monk level and her Charisma modifier instead of Wisdom for the DC save. This ability doesn't provoke attacks of opportunity.</p>"
+    },
+    "showInQuickbar": true,
+    "subType": "classFeat",
+    "tags": [
+      "Mystic Dance",
+      "Stun"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@resources.kiPool.value",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!OANTfj40QI3WUfyv",
+  "flags": {}
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "fSj7mBTKB4daoGk6",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Great Leadership",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 10, Battlecry rage power</p> <p> </p> <p>The berserker can inspire one or more allies to greater prowess in combat. This functions like the inspire greatness bardic performance, using his berserker level in place of his bard level, and requires the berserker to spend one round of rage each round to maintain the effect, in addition to maintaining the berserker's own rage.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!fSj7mBTKB4daoGk6",
+  "flags": {}
+}

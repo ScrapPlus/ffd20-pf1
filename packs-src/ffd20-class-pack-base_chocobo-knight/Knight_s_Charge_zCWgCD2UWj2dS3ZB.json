@@ -1,0 +1,25 @@
+{
+  "_id": "zCWgCD2UWj2dS3ZB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Knight's Charge",
+  "system": {
+    "abilityType": "ex",
+    "description": {
+      "value": "<p>At 3rd level, a chocobo knight learns to make more accurate charge attacks while mounted. The chocobo knight receives a +4 bonus on melee attack rolls on a charge while mounted (instead of the normal +2). In addition, the chocobo knight does not suffer any penalty to his AC after making a charge attack while mounted.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!zCWgCD2UWj2dS3ZB",
+  "flags": {}
+}

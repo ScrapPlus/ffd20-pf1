@@ -1,0 +1,81 @@
+{
+  "_id": "pKC10IkTHpram7YB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/currency/coins-engraved-copper.webp",
+  "name": "Gil Toss 1-gil coin",
+  "system": {
+    "actions": [
+      {
+        "_id": "hqybiBFYU4OyvezC",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(2, 4, @size)",
+              "types": [
+                "bludgeoning",
+                "piercing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/commodities/currency/coins-engraved-copper.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "units": "melee",
+          "value": "20"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Gil Toss 1-gil coin weapon.</p> <p>The coins retain their normal appearance but can be used as simple thrown weapons with a range increment of 20 feet and a critical multiplier of &times;2. The transmuted coins are treated as ammunition for the purposes of drawing them. Like firearm bullets, the coins deal bludgeoning and piercing damage, and attacks with them are resolved as touch attacks within the first range increment. Regardless of whether a transmuted coin hits or misses the target, it is destroyed after the attack. Only the gambler can make attacks with the coins, though other creatures can safely handle them without discharging the ability.</p> <p>All coin bullets deal an additional 1 point of damage per two gambler levels (to a maximum of an extra 10 points of damage at 20th level). Current bonus damage is: [[floor((@classes.gambler.level) / 2)]]</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1,
+    "proficient": true,
+    "properties": {
+      "thr": true
+    },
+    "showInQuickbar": false,
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!pKC10IkTHpram7YB",
+  "flags": {}
+}

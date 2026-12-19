@@ -1,0 +1,75 @@
+{
+  "_id": "nk2rmpYDw1fdjrFN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Pillar of Life",
+  "system": {
+    "actions": [
+      {
+        "_id": "pCxkx8qGJXrGNxHL",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d8 + min(@cl, 20)",
+              "types": [
+                "hit point"
+              ]
+            },
+            {
+              "formula": "(min(@cl, 10))d6",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds"
+        },
+        "effect": "5-ft.-square pillar of positive energy, 20 ft. high",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "2.5",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You conjure a pillar of healing energy in a single 5-foot square within range that radiates light as if it were a torch. Living creatures adjacent to the pillar can spend a standard action to touch the pillar and heal 2d8 points of damage + 1 point per caster level (maximum +20). Creatures can move into the square containing the pillar, but if an undead creature moves into the pillar it takes 1d6 points of holy damage per caster level (maximum 10d6). Undead creatures vulnerable to bright light take 1d8 points of holy damage per caster level (maximum 10d8).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/pillar-of-life/\">Pillar of Life</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!nk2rmpYDw1fdjrFN",
+  "flags": {}
+}

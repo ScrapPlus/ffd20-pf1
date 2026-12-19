@@ -1,0 +1,26 @@
+{
+  "_id": "ej5Ko8eWjxElA71B",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/upgrade.svg",
+  "name": "Dancer: Fan Dance",
+  "system": {
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "has DR [[5+5*@item.level]]/-"
+      }
+    ],
+    "description": {
+      "value": "<p>Buff granted by the Dancer ability Fan Dance.</p>\n<p>Level 1: DR 10/-</p>\n<p>Level 2: DR 15/-</p>\n<p>Level 3 DR 20/-</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!ej5Ko8eWjxElA71B",
+  "flags": {}
+}

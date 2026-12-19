@@ -1,0 +1,55 @@
+{
+  "_id": "GAwsOHX9DEmjjQkm",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/waist/belt-buckle-gold-blue.webp",
+  "name": "Champion Belt",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "8ut0c4a1",
+        "formula": "6",
+        "target": "str",
+        "type": "enh"
+      },
+      {
+        "_id": "zqlvveel",
+        "formula": "6",
+        "target": "con",
+        "type": "enh"
+      }
+    ],
+    "cl": 18,
+    "description": {
+      "unidentified": "<p>A elegant belt, but practical.</p>",
+      "value": "<p>This belt grants a +6 enhancement bonus to Strength and Constitution, and prevents the wearer from being inflicted with Poison and Curse status. </p> <p>Aura: strong enhancing</p> <p>CL: 18th</p> <p>Spells Needed: Galka's Strength, Dwarf's Endurance, Bar-Status</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 122000,
+    "proficient": true,
+    "slot": "belt",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Elegant Belt"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!GAwsOHX9DEmjjQkm",
+  "flags": {}
+}

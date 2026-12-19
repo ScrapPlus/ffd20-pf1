@@ -1,0 +1,77 @@
+{
+  "_id": "Ql07Fk5zu7ThbQiA",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "VZ1cUspPMdlqQLgG",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/chi.png",
+  "name": "Ki Power: Master Disguise ( Su )",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "fDg0bfkf5dcCFZCx",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "minute",
+          "value": "10*@classes.ninja.level"
+        },
+        "name": "Use (Basic disguise)",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      {
+        "_id": "FKNqDX83nSiSRQSz",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "minute",
+          "value": "@classes.ninja.level"
+        },
+        "name": "Use (Specific person)",
+        "save": {
+          "dc": "10+floor(@classes.ninja.level/2)+@abilities.wis.mod",
+          "description": "Creatures that are familiar with the individual receive a Will saving throw to see through the illusion",
+          "type": "will"
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "description": {
+      "instructions": "<p>All ki powers need to be linked under <strong>Ki Pool</strong> Links &gt; Charges</p>",
+      "value": "<p>As a ninja continues her training, she learns ki powers that allow her to confuse her foes and grant her supernatural abilities. Starting at 3rd level and every other level thereafter, a ninja learns a new ki power from the list below. Some ki powers have prerequisites. Unless otherwise noted, a ninja cannot select an individual ki power more than once.</p><hr /><h3>Sudden Disguise ( <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su </a>)</h3><p>—</p><p>As a swift action, a ninja can change her appearance for 1 minute per level. This ability functions as <a href=\"http://www.finalfantasyd20.com/magic/spells/d/disguise-self\">Disguise Self </a>. Each use of this ability uses up 1 ki point.</p><h3>└- Master Disguise ( <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su </a>)</h3><p>Sudden Disguise ki power</p><p>A ninja with this ki power can take on the appearance of other creatures and individuals. Whenever the ninja uses the sudden disguise ki power, the duration increases to 10 minutes per level. Alternatively, the ninja can use the sudden disguise ki power to take on the appearance of a specific individual that the ninja has seen before for 1 minute per level. Creatures that are familiar with the individual receive a Will saving throw to see through the illusion. The DC of this saving throw is 10 + half of the ninja’s level + her Wisdom modifier. This illusion also changes the ninja’s speech, if she has heard the individual talk and can speak his language.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-26",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/ki-powers/"
+      }
+    ],
+    "subType": "misc",
+    "tags": [
+      "Ninja Ki Power"
+    ],
+    "uses": {
+      "per": "day"
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Ql07Fk5zu7ThbQiA",
+  "flags": {}
+}

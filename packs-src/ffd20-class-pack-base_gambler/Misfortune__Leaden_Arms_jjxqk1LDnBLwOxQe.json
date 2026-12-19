@@ -1,0 +1,60 @@
+{
+  "_id": "jjxqk1LDnBLwOxQe",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Misfortune: Leaden Arms",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "wQMqmVzjngqUlLkg",
+        "actionType": "save",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "max(1,[[@abilites.cha.mod]])"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor(@classes.gambler.level/2)+@abilities.cha.mod",
+          "description": "Resists",
+          "type": "fort"
+        },
+        "tag": "Misfortune"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending 2 luck points, the target of this misfortune must make a Fortitude save or be restricted to one fewer attacks of opportunity per round than normal (for most creatures, this results in them being unable to take any attacks of opportunity).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/archetypes/lady-luck/\">Lady Luck features</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Misfortune",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!jjxqk1LDnBLwOxQe",
+  "flags": {}
+}

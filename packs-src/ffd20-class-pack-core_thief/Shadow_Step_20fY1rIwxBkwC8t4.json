@@ -1,0 +1,48 @@
+{
+  "_id": "20fY1rIwxBkwC8t4",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/shade_shift.png",
+  "name": "Shadow Step",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "fVIs3tzUD5I8iHte",
+        "activation": {
+          "type": "move"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/shade_shift.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Thief"
+      ]
+    },
+    "description": {
+      "value": "<p>At 19th level, as a move action, the thief can step into the shadows and appear out of a shadow within 30 feet.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!20fY1rIwxBkwC8t4",
+  "flags": {}
+}

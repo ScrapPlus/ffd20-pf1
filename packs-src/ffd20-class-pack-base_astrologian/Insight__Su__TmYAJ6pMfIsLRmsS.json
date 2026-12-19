@@ -1,0 +1,63 @@
+{
+  "_id": "TmYAJ6pMfIsLRmsS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Insight (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "nhheXapkZK64xZIF",
+        "activation": {
+          "type": "immediate"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal"
+        },
+        "target": {
+          "value": "Self"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, as an immediate action, the astrologian can immediately gain a bonus to her Reflex saving throws equal to her astrologian level. She can use this ability a number of times per day equal to 3 + her Wisdom modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Saving Throw"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@abilities.wis.mod + 3",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!TmYAJ6pMfIsLRmsS",
+  "flags": {}
+}

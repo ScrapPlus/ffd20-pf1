@@ -1,0 +1,33 @@
+{
+  "_id": "LlrkcfKvNsehx2IC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Art of Destruction",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Magus"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st, 5th, 9th, 13th, and 17th level, the magus increases the destructive scale for a number of his spells. He selects one of the following area-types each time he gains this class ability. Any time he casts a damaging area-effect spell, he gains the listed benefit. He may take the same area-type multiple times, its effects stack.</p> <ul> <li><em>Burst: </em>Increase radius by 5 feet.</li> <li><em>Cone: </em>Increase cone-radius by 10 feet.</li> <li><em>Cylinder: </em>Increase radius by 5 ft and Height by 10 ft.</li> <li><em>Line: </em>Increase the lines length by 20 feet or its Width by 5 ft.</li> <li><em>Wall: </em>Increase length by 10 ft and Height by 5 ft.</li> </ul> <p> </p> <p>This ability replaces black magery.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!LlrkcfKvNsehx2IC",
+  "flags": {}
+}

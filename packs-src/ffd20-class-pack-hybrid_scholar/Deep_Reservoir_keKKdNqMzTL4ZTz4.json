@@ -1,0 +1,42 @@
+{
+  "_id": "keKKdNqMzTL4ZTz4",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ESpqdWEkW4HH9cSb",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/aetherflow.png",
+  "name": "Deep Reservoir",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Scholar"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link as charges under <strong>Arcane Reservoir</strong></p><p>Alter Arcane Reservoir with the new upper limit and the change to the mp regain</p>",
+      "value": "<h3 id=\"deep-reservoir\">Deep Reservoir (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 19th level, the scholar has enough power to blast things all day long. Her arcane reservoir increases by 10, and she gains 5 additional points each day when regaining her MP.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@classes.scholar.level",
+      "per": "day",
+      "rechargeFormula": "3+floor(@classes.scholar.level/2)",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!keKKdNqMzTL4ZTz4",
+  "flags": {}
+}

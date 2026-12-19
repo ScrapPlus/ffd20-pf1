@@ -1,0 +1,29 @@
+{
+  "_id": "TVLJB23xL29CxFHx",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Elemental Resistance",
+  "system": {
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>The berserker gains resistance to one element type (earth, fire, ice, lightning, water, or wind) equal to 1/2 his berserker level (minimum 1). At 8th level, he gains limited immunity to the same type of element, as protection from elements. He can absorb 2 points of damage per level, and he applies his elemental resistance first. The element type is chosen when this rage power is selected, and it can't be changed. This rage power can be selected more than once; each time, it applies to a different element type.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!TVLJB23xL29CxFHx",
+  "flags": {}
+}

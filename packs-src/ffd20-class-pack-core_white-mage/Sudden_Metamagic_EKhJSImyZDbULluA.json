@@ -1,0 +1,63 @@
+{
+  "_id": "EKhJSImyZDbULluA",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "v98zhxJunCbPnEPi",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Sudden Metamagic",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "yqTNU5rubWY7WGQU",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal"
+        },
+        "tag": "suddenMetamagic"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 13th level, the white mage may select up to one target per point of Wisdom bonus to exclude from any area-of-effect spell cast, or double the number of targets affected by a spell. In the first application, the targets are engulfed in the effect, but do not suffer any of the effects. This is a target-based exclusion; other opponents sharing the excluded target's space are still affected by the spell. In the second case, when a spell description specifies an effect of \"one creature per level,\" the white mage may instead affect up to two creatures per level.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Spells",
+      "Metamagic"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!EKhJSImyZDbULluA",
+  "flags": {}
+}

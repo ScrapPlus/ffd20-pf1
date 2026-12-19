@@ -1,0 +1,61 @@
+{
+  "_id": "eGXv9HQpbeDrLbUh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Firearm Killing Blow",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "PIr11CNAoNTb9Ms3",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>When the gunner reduces a creature to 0 or fewer hit points with a firearm attack while in the heat of combat, he regains 1 grit point. Destroying an unattended object, reducing a helpless or unaware creature to 0 or fewer hit points, or reducing a creature that has fewer Hit Dice than half the gunner's character level to 0 or fewer hit points does not restore any grit.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Grit"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!eGXv9HQpbeDrLbUh",
+  "flags": {}
+}

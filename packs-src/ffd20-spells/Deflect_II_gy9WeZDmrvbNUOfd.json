@@ -1,0 +1,58 @@
+{
+  "_id": "gy9WeZDmrvbNUOfd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Deflect II",
+  "system": {
+    "actions": [
+      {
+        "_id": "m96vAQy8SENpsGdU",
+        "activation": {
+          "type": "immediate",
+          "unchained": {
+            "type": "reaction"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 round or until discharged"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/d/deflect\">Deflect</a>, except that you gain a deflect bonus to AC equal to 6 + 1 per two caster levels against the next attack made against you before the end of your next turn.</p> <p> </p> <p>You project a field of invisible force, creating a short-lived protective barrier. You gain a +4 deflection bonus to your AC against a single attack; this bonus increases by +1 per three caster levels. You can cast this spell even when it's not your turn; however, you must cast it before your opponent makes his attack roll to gain the benefit.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/deflect-ii/\">Deflect II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/deflect\">Deflect</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Red Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!gy9WeZDmrvbNUOfd",
+  "flags": {}
+}

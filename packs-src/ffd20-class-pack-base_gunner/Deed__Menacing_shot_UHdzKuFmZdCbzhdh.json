@@ -1,0 +1,54 @@
+{
+  "_id": "UHdzKuFmZdCbzhdh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Deed: Menacing shot",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "CBYHTq86qogYTY03",
+        "actionType": "save",
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor(classes.gunner.level /2) + @abilities.wis.mod",
+          "description": "Negate Fear",
+          "type": "will"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 15th level, the gunner can spend 1 grit point, shoot a firearm into the air, and affect all living creatures within a 30-<wbr />foot-<wbr />radius burst as if they were subject to the fear spell. The DC of this effect is equal to 10 + half of the gunner's level + the gunner's Wisdom modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Deed"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!UHdzKuFmZdCbzhdh",
+  "flags": {}
+}

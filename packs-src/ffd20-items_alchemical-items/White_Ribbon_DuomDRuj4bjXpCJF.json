@@ -1,0 +1,94 @@
+{
+  "_id": "DuomDRuj4bjXpCJF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/cloth/cloth-scraps-plain.webp",
+  "name": "White Ribbon",
+  "system": {
+    "actions": [
+      {
+        "_id": "DxChqc3xkJ22LQXk",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackName": "Ranged Touch attack",
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6+6",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/cloth/cloth-scraps-plain.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "13",
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "lit"
+    },
+    "cl": 5,
+    "description": {
+      "unidentified": "<p>A simple white ribbon.</p>",
+      "value": "<p>Inflicts Light II (3d6+6 holy damage; DC 13 Fortitude partial save).</p> <p>usage contact</p> <p>Aura faint elemental ( light)</p> <p>CL: 5th </p> <p>Spell Needed: Light II</p> <p>'a white ribbon tied in a bow'</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 500,
+    "subType": "alchContact",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!DuomDRuj4bjXpCJF",
+  "flags": {}
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "DNoTZolkDqJr94im",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Link - Bone Minion",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Bone Commander"
+      ]
+    },
+    "description": {
+      "value": "<p>A bone commander and its bone minions share a mental link allows for communication across any distance (as long as they are on the same plane). If the bone commander is destroyed, the bone minions are destroyed as well.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!DNoTZolkDqJr94im",
+  "flags": {}
+}

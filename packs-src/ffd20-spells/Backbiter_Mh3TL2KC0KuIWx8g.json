@@ -1,0 +1,64 @@
+{
+  "_id": "Mh3TL2KC0KuIWx8g",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Backbiter",
+  "system": {
+    "actions": [
+      {
+        "_id": "wA2dfFkk9gwpLjCi",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds or until discharged"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "notes": {
+          "effect": [
+            "only Magic weapons targeted by this spell receive a Will save."
+          ]
+        },
+        "save": {
+          "description": "Will negates — see description",
+          "type": "will"
+        },
+        "target": {
+          "value": "one weapon"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The weapon you indicate during the spell's casting briefly shimmers with a black aura that disappears in an eyeblink. You cast this spell on any melee weapon. The next time that weapon is used to make a melee attack, its shaft twists around so that the weapon strikes the wielder instead. The weapon hits automatically, and no attack roll is made. The wielder gets no warning or knowledge of the spell's effect on his weapon, and although he makes the attack, the self-dealt damage can't be consciously reduced (though damage reduction applies) or changed to nonlethal damage. Once the weapon attacks its wielder (whether successfully or not), the spell is discharged. Magic weapons targeted by this spell receive a Will save. An item in a creature's possession uses its own Will save bonus or its wielder's bonus, whichever is higher.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/backbiter/\">Backbiter</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 1
+      }
+    },
+    "school": "nec",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Mh3TL2KC0KuIWx8g",
+  "flags": {}
+}

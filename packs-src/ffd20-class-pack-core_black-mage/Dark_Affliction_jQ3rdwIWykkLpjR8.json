@@ -1,0 +1,33 @@
+{
+  "_id": "jQ3rdwIWykkLpjR8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Dark Affliction",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Black Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 3rd level, when the black mage casts any black magic enfeebling spells, the target of said spell takes a penalty to saving throws against any further of the same status effect equal to the spell level of the spell for any similar subsequent effects or spells for 1 round, even from effects or spells made by allies. This effect does not stack with itself.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!jQ3rdwIWykkLpjR8",
+  "flags": {}
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "exUPSGFYvFQCNwkR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "dCEfutyXA1V94wWQ",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Turn Undead",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Whenever the white mage uses her lay on hands ability to inflict damage on undead, any undead touched must make a Will save (DC 10 + half of the white mage's level + her Wisdom modifier) against this ability or it flees from the white mage for a duration of 1 round + her Wisdom modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "White Mage Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!exUPSGFYvFQCNwkR",
+  "flags": {}
+}

@@ -1,0 +1,41 @@
+{
+  "_id": "IKXIu9KHBXQwIa6a",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/wrist/bracer-straight-steel-black.webp",
+  "name": "Moon Bracer",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 10,
+    "description": {
+      "unidentified": "<p>These grey bracers seem to have some pattern to them that seems faint.</p>",
+      "value": "<p>This bracer grants the wearer the Auto-Protect III ability. The wearer has the Protect status constantly. Dispel will only turn it off for 1 round.</p> <p>Aura moderate enhancing</p> <p>CL: 10th</p> <p>Spell Needed: Protect III</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 100000,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Grey Bracers"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!IKXIu9KHBXQwIa6a",
+  "flags": {}
+}

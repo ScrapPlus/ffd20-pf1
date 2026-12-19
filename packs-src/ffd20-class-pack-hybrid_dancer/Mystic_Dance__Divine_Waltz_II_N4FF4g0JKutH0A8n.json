@@ -1,0 +1,72 @@
+{
+  "_id": "N4FF4g0JKutH0A8n",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mystic Dance: Divine Waltz II",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "sr7c4texnrRKoRSm",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@classes.dancer.level, 15))d8",
+              "types": [
+                "HP"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "measureTemplate": {
+          "color": "#008000",
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite(s):</strong> Dancer 10, Divine Waltz<br /><br />A dancer can perform a dance that heals all allies within 30 feet. Allies with range are affected by a <a href=\"https://www.finalfantasyd20.com/magic/spells/c/curaga\">Curaga</a> spell, using her dancer level as her caster level.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Mystic Dance"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@resources.kiPool.value",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!N4FF4g0JKutH0A8n",
+  "flags": {}
+}

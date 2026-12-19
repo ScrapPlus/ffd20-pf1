@@ -1,0 +1,47 @@
+{
+  "_id": "o20uSX1P1ADiFAsK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/chest/breastplate-layered-leather-black.webp",
+  "name": "Bag o’ Tricks: Body Armor",
+  "system": {
+    "associations": {
+      "classes": [
+        "Thief",
+        "Solid Snake"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "5hndb9n7",
+        "formula": "4",
+        "target": "aac",
+        "type": "base"
+      },
+      {
+        "_id": "z3p0fsaq",
+        "formula": "(floor(([[@classes.thief.level]]-1) / 4))",
+        "target": "aac",
+        "type": "enh"
+      }
+    ],
+    "description": {
+      "value": "<p>This item bestows a +4 armor bonus to AC for the snake, with no armor check penalty or max Dexterity, with a 10% spell failure chance, that counts as light armor. In addition, it gains a +1 enchantment for every four thief levels after 1st.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Equipment"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!o20uSX1P1ADiFAsK",
+  "flags": {}
+}

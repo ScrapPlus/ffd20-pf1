@@ -1,0 +1,46 @@
+{
+  "_id": "qKwIqfMUcrP97hVN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/wrist/bracer-ornate-gold-purple.webp",
+  "name": "Gold Armlet",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "lmwzzdie",
+        "formula": "15",
+        "target": "mmp",
+        "type": "untyped"
+      }
+    ],
+    "cl": 12,
+    "description": {
+      "unidentified": "<p>A golden armlet.</p>",
+      "value": "<p>This armlet grants a +15 MP to the wearer's maximum MP pool.</p>\n<p>Aura moderate enhancing</p>\n<p>CL:12</p>\n<p>Spell Needed: Restora</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 75000,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!qKwIqfMUcrP97hVN",
+  "flags": {}
+}

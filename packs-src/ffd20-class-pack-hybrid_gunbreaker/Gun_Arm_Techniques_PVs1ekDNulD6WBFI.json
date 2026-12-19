@@ -1,0 +1,56 @@
+{
+  "_id": "PVs1ekDNulD6WBFI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gun Arm Techniques",
+  "system": {
+    "actions": [
+      {
+        "_id": "1CPAsV9NmadjLYij",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "special"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "gunArmTechniques"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>At 3rd level and every three gunbreaker levels thereafter, the gunbreaker chooses to go down a path to enhance his ability with his gun arms. These are special techniques that can only be used with a gun arm a number of times per day equal to 3 + his Wisdom modifier. The gunbreaker must meet the prerequisites to choose a gun arm technique and must have enough magicked ammo to choose and use the technique.</p> <ul> <li>A complete list of gun arm techniques can be found here: <a href=\"https://www.finalfantasyd20.com/classes/hybrid-classes/gunbreaker/gun-arm-techniques/\">Gun Arm Techniques</a></li> </ul>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gun Arm Techniques"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!PVs1ekDNulD6WBFI",
+  "flags": {}
+}

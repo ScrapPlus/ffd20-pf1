@@ -1,0 +1,78 @@
+{
+  "_id": "RprUyuKOTY6WkOi5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Avatar Overdrive (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "nVkg2Rwk5HM2ztMT",
+        "actionType": "heal",
+        "activation": {
+          "type": "swift"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(@classes.cleric.level)d6",
+              "types": [
+                "Healing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.cleric.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Set Buff @UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_cleric.MOMJdPwgMKRRSAUM]{Limit Break: Avatar Overdrive} to [[floor((@classes.cleric.level+3)/4)]]"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "seeText"
+        },
+        "target": {
+          "value": "Avatar"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the yevonite to increase her avatar's power, healing it 1d6 damage per cleric level and granting it a +1 bonus to attack and damage rolls. This bonus increases by +1 every four cleric levels after 1st.  This limit break is a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a> to activate and lasts for a duration of 1 round plus 1 round per four cleric levels after 1st.</p><p>Apply @UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_cleric.MOMJdPwgMKRRSAUM]{Limit Break: Avatar Overdrive} to avatar</p><p>These abilities replace the deific order's limit breaks.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/archetypes/yevonite/\">Link to Ability on FFd20</a> This version updated on 02/05/2024</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!RprUyuKOTY6WkOi5",
+  "flags": {}
+}

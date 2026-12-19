@@ -1,0 +1,99 @@
+{
+  "_id": "90qwin2QFPzAjTJZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/tools/instruments/drum-brown-red.webp",
+  "name": "Earth Drum",
+  "system": {
+    "actions": [
+      {
+        "_id": "62CdF8yOIcLdMWlD",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackName": "Ranged Touch attack",
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6+6",
+              "types": [
+                "earth"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/tools/instruments/drum-brown-red.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Fortitude partial"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "13",
+          "type": "fort"
+        },
+        "tag": "earthDrum",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 5,
+    "description": {
+      "unidentified": "<p>A small drum, to small to be of any use.</p>",
+      "value": "<p>Inflicts Stone II (3d6+5 earth damage; DC 13 Fortitude partial save). </p> <p>Usage: contact</p> <p>Aura: faint elemental (earth) </p> <p>CL: 5th </p> <p>Spell Needed: Stone II</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 500,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Small Drum"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!90qwin2QFPzAjTJZ",
+  "flags": {}
+}

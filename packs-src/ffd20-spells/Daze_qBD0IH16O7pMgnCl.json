@@ -1,0 +1,77 @@
+{
+  "_id": "qBD0IH16O7pMgnCl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Daze",
+  "system": {
+    "actions": [
+      {
+        "_id": "pB74gGb0GFGi2Yxh",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one humanoid creature of 4 HD or less"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell clouds the mind of a humanoid creature with 4 or fewer Hit Dice so that it takes no actions. Humanoids of 5 or more HD are not affected. A dazed subject is not stunned, so attackers get no special advantage against it. After a creature has been dazed by this spell, it is immune to the effects of this spell for 1 minute.</p><p><strong>Dazed Condition:</strong> The creature is unable to act normally. A dazed creature can take no actions, but has no penalty to AC.</p>"
+    },
+    "descriptors": [
+      "mindAffecting"
+    ],
+    "learnedAt": {
+      "class": {
+        "Astrologian": 0,
+        "Black Mage": 0,
+        "Blue Mage": 0,
+        "Illusionist": 0,
+        "Red Mage": 0,
+        "Summoner": 0,
+        "Time Mage": 0,
+        "White Mage": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2025-03-18",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/d/daze/"
+      }
+    ],
+    "subschool": [
+      "compulsion"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!qBD0IH16O7pMgnCl",
+  "flags": {}
+}

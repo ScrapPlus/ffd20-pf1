@@ -1,0 +1,63 @@
+{
+  "_id": "elYGZieCcFcRIndb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "icons/svg/fire.svg",
+  "name": "Gates of Hades",
+  "system": {
+    "actions": [
+      {
+        "_id": "j8G0W5xloISYuSjT",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "20-ft.-radius",
+        "damage": {
+          "parts": [
+            {
+              "formula": "8d6",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1d6+2]] rounds"
+        },
+        "img": "icons/svg/fire.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "100"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        },
+        "uses": {
+          "autoDeductChargesCost": "4"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the fiery explosion of Cerberus. Creatures within the area of effect take 8d6 points of fire damage and inflicts the Burning status effect. A successful Reflex save reduces the damage by half and negates the status effect.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "descriptors": [
+      "fire"
+    ],
+    "learnedAt": null,
+    "level": 4,
+    "school": "ele"
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!elYGZieCcFcRIndb",
+  "flags": {}
+}

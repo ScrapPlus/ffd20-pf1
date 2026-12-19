@@ -1,0 +1,30 @@
+{
+  "_id": "zyyIVorjXKFQLKqM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Pushback",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Knockback rage power</p> <p> </p> <p>When a creature attempts a bull rush, drag, grapple, overrun, reposition, or trip combat maneuver against the berserker and fails the check, he can attempt a bull rush combat maneuver against that creature as an immediate action or by spending an attack of opportunity.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!zyyIVorjXKFQLKqM",
+  "flags": {}
+}

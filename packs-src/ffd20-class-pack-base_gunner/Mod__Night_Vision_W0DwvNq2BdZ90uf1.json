@@ -1,0 +1,33 @@
+{
+  "_id": "W0DwvNq2BdZ90uf1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mod: Night Vision",
+  "system": {
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Cost:</strong> 4,500 gil</p> <p><strong>Prerequisite: </strong>Gunner, 9th level</p> <p>This optic illuminates even the darkest night for the gunner and grants darkvision 30'. This cannot be used with Reflex Sight.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunsmith Modification",
+      "Darkvision"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!W0DwvNq2BdZ90uf1",
+  "flags": {}
+}

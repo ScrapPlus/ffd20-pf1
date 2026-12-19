@@ -1,0 +1,48 @@
+{
+  "_id": "gOvpZ889pIIepwMW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Multi-Jump (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "qvFLoh0Bl3WS0bGS",
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "description": {
+      "value": "<h3>Multi-Jump (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 13th level, a dragoon learns to use the momentum of his dive attacks to chain additional high jumps. Upon delivering a successful dive attack, instead of landing, the dragoon may activate his Super Jump ability (thus expending a daily usage) to attempt another high jump into a dive attack at a -20 Acrobatics penalty (this penalty stacks with additional uses of this ability). Any dive attacks attempted using this ability uses the dragoon's subsequent iterative base attack bonus value (as if performing a full-attack action, thus disallowing usage of this ability if the dragoon exceeds his allotment of attacks per turn, including haste effects). The dragoon cannot dive attack a target more than once while using this ability. Any high jumps that are triggered off of this ability do not count towards the dragoon's maximum jumping distance.</p><p>Max Jumps: [[1+floor((@attributes.bab.total)/5)]]</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p><hr><p>Programming note</p><p>Link this to Super Jump under Links&gt;charges to ensure proper super jump daily use.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!gOvpZ889pIIepwMW",
+  "flags": {}
+}

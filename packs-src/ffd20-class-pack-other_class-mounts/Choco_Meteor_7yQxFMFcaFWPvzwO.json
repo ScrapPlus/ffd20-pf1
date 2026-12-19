@@ -1,0 +1,82 @@
+{
+  "_id": "7yQxFMFcaFWPvzwO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/13_BLM/foul.png",
+  "name": "Choco Meteor",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "9aVo68SmOsmQ1hrK",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "10d6",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/13_BLM/foul.png",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "footer": [
+            "Dimmed status effect for [1d4] rounds if fort failed"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "melee",
+          "units": "ft",
+          "value": "800"
+        },
+        "save": {
+          "dc": "18",
+          "description": "Reflex for half",
+          "type": "ref"
+        },
+        "tag": "chocoCure",
+        "target": {
+          "value": "One Foe"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Fire one meteor off towards its targeted location within 800 ft. from him. Summoning a molten meteor into the sky to rain your enemies those within the area of effect take 10d6 points of damage (half fire, half earth) and must make a Reflex save (DC 18) for half. Blue mages may learn this ability as a 5th level spell (Knowledge: Arcana DC 25).</p>"
+    },
+    "showInQuickbar": true,
+    "subType": "racial",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!7yQxFMFcaFWPvzwO",
+  "flags": {}
+}

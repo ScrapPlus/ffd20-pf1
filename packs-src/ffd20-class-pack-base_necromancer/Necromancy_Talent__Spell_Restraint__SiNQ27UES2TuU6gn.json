@@ -1,0 +1,54 @@
+{
+  "_id": "SiNQ27UES2TuU6gn",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent: Spell Restraint*",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "AIY3MhC0CLOVGxhk",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "special"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p>Whenever the necromancer cast a spell with an area described as a radius, he may decide to make the radius smaller. He may reduce the radius down by any number of 5-foot increments, to a minimum of a 5-foot-radius.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!SiNQ27UES2TuU6gn",
+  "flags": {}
+}

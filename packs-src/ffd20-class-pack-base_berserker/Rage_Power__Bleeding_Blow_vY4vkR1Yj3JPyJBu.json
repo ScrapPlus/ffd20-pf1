@@ -1,0 +1,30 @@
+{
+  "_id": "vY4vkR1Yj3JPyJBu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Bleeding Blow",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 8, Powerful Stance rage power</p> <p> </p> <p>While in the powerful stance, the berserker can make an attack that causes his enemies to bleed profusely. Once per round, he can have one of his attacks deal an amount of bleed damage equal to half his bonus damage from powerful stance. This bleed damage bypasses damage reduction. This bleed damage doesn't stack with itself.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!vY4vkR1Yj3JPyJBu",
+  "flags": {}
+}

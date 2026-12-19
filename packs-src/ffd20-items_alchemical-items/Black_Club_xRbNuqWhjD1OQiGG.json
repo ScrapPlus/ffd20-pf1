@@ -1,0 +1,97 @@
+{
+  "_id": "xRbNuqWhjD1OQiGG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/sundries/gaming/playing-cards.webp",
+  "name": "Black Club",
+  "system": {
+    "actions": [
+      {
+        "_id": "9Ly2H8geo0A9MytN",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackName": "Ranged Touch attack",
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6+6",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/sundries/gaming/playing-cards.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "13",
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "tag": "blackClub",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "drk"
+    },
+    "cl": 5,
+    "description": {
+      "unidentified": "<p>A simple card, the ink seems to still be fresh.</p>",
+      "value": "<p>Inflicts Dark II (3d6+6 Shadow damage; DC 13 Fortitude partial save).</p> <p>Usage: contact</p> <p>Aura: faint dark</p> <p>CL: 5th</p> <p>Spell Needed: Dark II</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 500,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "A playing card"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!xRbNuqWhjD1OQiGG",
+  "flags": {}
+}

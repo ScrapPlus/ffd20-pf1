@@ -1,0 +1,37 @@
+{
+  "_id": "nb9648UWfagCWzT6",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/finger/ring-shield-silver.webp",
+  "name": "Protect Ring",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 1,
+    "description": {
+      "value": "<p>Protect Ring</p> <p>This ring grants the wearer the Auto-Protect ability. The wearer has the Protect status constantly. Dispel will only turn it off for 1 round.</p> <p>Aura: moderate enhancing</p> <p>CL: 1st</p> <p>Spell Needed: Protect</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 8000,
+    "proficient": true,
+    "slot": "ring",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Steel Ring"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!nb9648UWfagCWzT6",
+  "flags": {}
+}

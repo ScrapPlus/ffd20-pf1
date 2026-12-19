@@ -1,0 +1,60 @@
+{
+  "_id": "XmgrmQCrQcmUxwxq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Spineshatter Dive (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "JB12jQpIT074AF6l",
+        "actionType": "save",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+@abilities.str.mod+floor(@classes.dragoon.level/2)",
+          "description": "Fort save to be Staggered status effect for 1 round, failure inflicted with the Stunned status effect for 1 round",
+          "type": "fort"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "changeFlags": {
+      "mediumArmorFullSpeed": true
+    },
+    "description": {
+      "value": "<h3>Spineshatter Dive (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 9th level, by spending 1 point of dragon blood as part of his dive attack action, the azure dragoon empowers his ensuing dive attack to also deliver a powerful kinetic jolt, wracking the nerves of his target. If the dive attack hits, the target takes Deadly Lancer damage and must make a Fortitude save (DC 10 + half of the dragoon's level + his Strength modifier) or be inflicted with the Stunned status effect for 1 round. If the target passes the Fortitude save they are instead inflicted with the Staggered status effect for 1 round. A dive attack can only be augmented by one ability at a time.</p><p>This ability replaces wall jumping.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#armor-training\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p><hr><p>Programming note</p><p></p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Azure Dragoon"
+    ],
+    "uses": {
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!XmgrmQCrQcmUxwxq",
+  "flags": {}
+}

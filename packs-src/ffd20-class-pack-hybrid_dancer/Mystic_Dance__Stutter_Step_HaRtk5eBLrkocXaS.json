@@ -1,0 +1,75 @@
+{
+  "_id": "HaRtk5eBLrkocXaS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mystic Dance: Stutter Step",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "t6vufFkv3Rxfl4Ws",
+        "actionType": "save",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "floor(@classes.dancer.level/2)"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "melee",
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "dc": "@abilities.cha.mod + floor(@classes.dancer.level/2) + 10",
+          "description": "Negate the spell/elemental resist down.",
+          "type": "will"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "",
+        "text": ""
+      }
+    ],
+    "description": {
+      "value": "<p><strong>Prerequisite(s):</strong> Box Step<br /><br />A dancer can perform a dance that lowers the magical or elemental (chosen when afflicting a creature) resistances of a creature within 30 feet. A creature within range must make a Will save (DC 10 + half of the dancer's level + her Charisma modifier) or suffer a -2 penalty to spell or elemental resistance plus an additional -2 penalty per four dancer levels after 2nd for a duration of 1 round + 1 round per two dancer levels after 2nd.</p> <p> </p> <p>Elemental Resist Down: [[floor((@classes.dancer.level+2)/4)*-2]]</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Mystic Dance",
+      "Debuff"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@resources.kiPool.value",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!HaRtk5eBLrkocXaS",
+  "flags": {}
+}

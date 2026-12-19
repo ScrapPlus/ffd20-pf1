@@ -1,0 +1,82 @@
+{
+  "_id": "L4A4hjqCjD9LbOXD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/cloth/cloth-bolt-green.webp",
+  "name": "Green Curtain",
+  "system": {
+    "actions": [
+      {
+        "_id": "RcVTzjBhX3wbjfKg",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/cloth/cloth-bolt-green.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Grants immunity to wind damage for [[1d4]] rounds."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 7,
+    "description": {
+      "unidentified": "<p>A simple green sheet of fabric</p>",
+      "value": "<p>Grants immunity to wind damage for 1d6 rounds.</p>\n<p>Aura: moderate elemental (wind)</p>\n<p>CL: 7th</p>\n<p>Spell Needed: Protection from Elements</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1400,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Green fabric"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!L4A4hjqCjD9LbOXD",
+  "flags": {}
+}

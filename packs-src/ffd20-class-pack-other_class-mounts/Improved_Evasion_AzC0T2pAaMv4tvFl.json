@@ -1,0 +1,36 @@
+{
+  "_id": "AzC0T2pAaMv4tvFl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Improved Evasion",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Avatar"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "ref",
+        "text": "When subjected to an attack that allows a Reflex saving throw for half damage, an avatar takes no damage if it makes a successful saving throw and only half damage if the saving throw fails."
+      }
+    ],
+    "description": {
+      "value": "<p>When subjected to an attack that normally allows a Reflex saving throw for half damage, the chocobo takes no damage if it makes a successful saving throw and half damage if the saving throw fails.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!AzC0T2pAaMv4tvFl",
+  "flags": {}
+}

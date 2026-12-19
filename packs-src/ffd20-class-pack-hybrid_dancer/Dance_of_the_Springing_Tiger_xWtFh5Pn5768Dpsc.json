@@ -1,0 +1,57 @@
+{
+  "_id": "xWtFh5Pn5768Dpsc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Dance of the Springing Tiger",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "6RlqEuJrGy0f6OJW",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "skill.acr",
+        "text": "When using this skill with a charge, the DC to succeed is 25, and it grants the dancer a full round attack."
+      }
+    ],
+    "description": {
+      "value": "<p>At 15th level, a dancer, while performing a battle dance, can spring upon an opponent with the ferocity of a tiger. When charging, she can attempt a DC 25 Acrobatics check. If she succeeds, she may make a full attack rather than a standard attack as part of her charge.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Charge"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!xWtFh5Pn5768Dpsc",
+  "flags": {}
+}

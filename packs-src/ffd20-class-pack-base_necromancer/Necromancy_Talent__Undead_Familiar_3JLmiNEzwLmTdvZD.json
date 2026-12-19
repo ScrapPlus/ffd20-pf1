@@ -1,0 +1,54 @@
+{
+  "_id": "3JLmiNEzwLmTdvZD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent: Undead Familiar",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "LAqi3GvVZZcIfK5t",
+        "activation": {
+          "type": "passive",
+          "unchained": {
+            "type": "passive"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p>The necromancer forms a powerful bond with an undead familiar (using a skeleton or zombie template). An undead familiar is a magical pet that enhances the necromancer's skills and senses and can aid him in magic. See this link for more information on familiars: <a href=\"https://www.finalfantasyd20.com/magic/familiars/\">Familiars</a></p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!3JLmiNEzwLmTdvZD",
+  "flags": {}
+}

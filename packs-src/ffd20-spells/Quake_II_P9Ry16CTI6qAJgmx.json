@@ -1,0 +1,79 @@
+{
+  "_id": "P9Ry16CTI6qAJgmx",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "KPnWALo5RSlIEiL7",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Quake II",
+  "system": {
+    "actions": [
+      {
+        "_id": "kevI8TMKDx56pX6a",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 20))d8",
+              "types": [
+                "earth"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Reflex half — Failure Weighted status effect for [[2d4]] rounds",
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like @UUID[Compendium.ffd20-pf1.ffd20-spells.k8DFLksTobKv1iJQ]{Quake}, except it deals 1d8 points of earth damage per caster level (maximum 20d8) and inflicts the Weighted status effect for 2d4 rounds.  </p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/q/quake-ii/\">Link to Spell on FFd20</a> This version updated on 03/27/2023</p><hr /><p>The earth erupts around the targeted creature, exploding into jagged shrapnel dealing 1d6 points of earth damage per caster level (maximum 15d6) and inflicting the Weighted status effect for 1d6 rounds. A successful Fortitude save reduces the damage by half and negates the status effect. </p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/q/quake/\">Link to Spell on FFd20</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "Earth"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!P9Ry16CTI6qAJgmx",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "_id": "zDUxnDQ2eB23OdJV",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "nfu3rnR0dJ8pvZHc",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/summon_iii.png",
+  "name": "Summon Elemental",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "m9A0x335JYZPwlg4",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "minute",
+          "value": "@classes.summoner.level"
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Summoner"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"summon-elemental\"><strong>Summon Elemental (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\"><strong>Su</strong></a><strong>)</strong></h3><p>Starting at 2nd level, a dominant can summon a Minor Elemental matching his Avatar's element, choosing between a <a href=\"https://www.finalfantasyd20.com/gamemastering/bestiary/outsiders/elemental-family/air-elemental/minor-air-elemental/\">Minor Air Elemental</a>, <a href=\"https://www.finalfantasyd20.com/gamemastering/bestiary/outsiders/elemental-family/earth-elemental/minor-earth-elemental/\">Minor Earth Elemental</a>, <a href=\"https://www.finalfantasyd20.com/gamemastering/bestiary/outsiders/elemental-family/fire-elemental/minor-fire-elemental/\">Minor Fire Elemental</a>, <a href=\"https://www.finalfantasyd20.com/gamemastering/bestiary/outsiders/elemental-family/ice-elemental/minor-ice-elemental/\">Minor Ice Elemental</a>, <a href=\"https://www.finalfantasyd20.com/gamemastering/bestiary/outsiders/elemental-family/lightning-elemental/minor-lightning-elemental/\">Minor Lightning Elemental</a>, <a href=\"https://www.finalfantasyd20.com/gamemastering/bestiary/outsiders/elemental-family/holy-elemental/minor-holy-elemental/\">Minor Holy Elemental</a>, <a href=\"https://www.finalfantasyd20.com/gamemastering/bestiary/outsiders/elemental-family/shadow-elemental/minor-shadow-elemental/\">Minor Shadow Elemental</a>, or <a href=\"https://www.finalfantasyd20.com/gamemastering/bestiary/outsiders/elemental-family/water-elemental/minor-water-elemental/\">Minor Water Elemental</a>. Avatars that lack an element, like Odin and Bahamut, gain <a href=\"https://www.finalfantasyd20.com/gamemastering/bestiary/outsiders/elemental-family/arcane-elemental/minor-arcane-elemental/\">Minor Arcane Elemental</a> instead, and Avatars with multiple elements (such as Phoenix) may choose between the two elementals. A dominant can use this ability a number of times per day equal to 3 + his Charisma modifier. Drawing upon this ability uses up the same power as the dominant uses to partial prime. As a result, he can only use this ability when he is not partial-priming. He can use this ability as a standard action and the creatures remain for 1 minute per level (instead of 1 round per level).</p><p>At 5th level, and every three summoner levels thereafter, the power of this ability increases, allowing the dominant to summon more powerful creatures (to a maximum of Elder Elementals at 17th level).</p><p>A dominant cannot have more than one Elemental Summon active in this way at one time. If this ability is used again, any existing elemental immediately vanishes. This feature counts as <a href=\"https://www.finalfantasyd20.com/classes/base-classes/summoner/#summon-monster-i\">Summon Monster I</a> for the purposes of other features or talents that specify it.</p><p>This ability replaces all the summon monster class features.</p>"
+    },
+    "showInQuickbar": true,
+    "sources": [
+      {
+        "date": "2026-04-29",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/archetypes/dominant/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!zDUxnDQ2eB23OdJV",
+  "flags": {}
+}

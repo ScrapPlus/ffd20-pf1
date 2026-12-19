@@ -1,0 +1,38 @@
+{
+  "_id": "T0LoMAZfrt64Lgq5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mod: Comfort Grip",
+  "system": {
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "rangedWeapon",
+        "text": "Attacks from the first and second range increments are vs touch AC."
+      }
+    ],
+    "description": {
+      "value": "<p><strong>Prerequisite: </strong>Gunner, 9th Level</p> <p><strong>Cost: </strong>4,500</p> <p>Attacks with this firearm are resolved against touch AC at the first and second range increments. This cannot be used with Potato Grip. </p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunsmith Modification"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!T0LoMAZfrt64Lgq5",
+  "flags": {}
+}

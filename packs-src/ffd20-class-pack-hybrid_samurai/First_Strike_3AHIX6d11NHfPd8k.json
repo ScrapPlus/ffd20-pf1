@@ -1,0 +1,30 @@
+{
+  "_id": "3AHIX6d11NHfPd8k",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "First Strike",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Samurai"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, whenever the samurai hits an enemy that has yet to act, he deals an additional +1d6 points of precision damage. For every four samurai levels thereafter, this increases by +1d6.</p> <p> </p> <p>Add this to weapons under conditional modifiers</p> <p><img src=\"https://cdn.discordapp.com/attachments/855416304202940416/974114022116966430/unknown.png\" /></p> <p>the code for the damage is <code>floor(@classes.samurai.level/4)d6</code></p> <p>and should have the following options picked: damage, all, precision, normal</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!3AHIX6d11NHfPd8k",
+  "flags": {}
+}

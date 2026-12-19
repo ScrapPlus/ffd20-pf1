@@ -1,0 +1,62 @@
+{
+  "_id": "ir7qPyhBLLpHeDak",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Find the Path",
+  "system": {
+    "actions": [
+      {
+        "_id": "hTZLGIJWH5UxczjO",
+        "activation": {
+          "cost": 3,
+          "type": "round"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[10*@cl]]"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "none or Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "you or creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The recipient of this spell can find the shortest, most direct physical route to a prominent specified destination, such as a city, keep, lake, or dungeon. The locale can be outdoors or underground, as long as it is prominent. For example, a hunter's cabin is not prominent enough, but a logging camp is. Find the path works with respect to locations, not objects or creatures at a locale. The location must be on the same plane as the subject at the time of casting.</p> <p> </p> <p>The spell enables the subject to sense the correct direction that will eventually lead it to its destination, indicating at appropriate times the exact path to follow or physical actions to take. For example, the spell enables the subject to sense what cavern corridor to take when a choice presents itself. The spell ends when the destination is reached or the duration expires, whichever comes first.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/find-the-path/\">Find the Path</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 6,
+        "Druid": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ir7qPyhBLLpHeDak",
+  "flags": {}
+}

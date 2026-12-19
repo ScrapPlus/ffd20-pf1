@@ -1,0 +1,71 @@
+{
+  "_id": "v1uq2axrzgAeuNSC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Curaga",
+  "system": {
+    "actions": [
+      {
+        "_id": "oyQywkNc1aAWmWs5",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30-ft.-radius burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(15, @cl))d8",
+              "types": [
+                "hit points"
+              ]
+            }
+          ]
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will half",
+          "harmless": true,
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/c/cura/\">Cura</a>, except a soft white glow envelopes the area, healing all allies within the area of effect for 1d8 points of damage per caster level (maximum 15d8) and the area of effect increases to 30-ft.-radius burst.</p> <p> </p> <p>A cura spell is the area of effect version of the cure spell. A soft white glow envelopes the area, healing all allies within the area of effect for 1d6 points of damage per caster level (maximum 10d6).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/curaga\">Curaga</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/cura/\">Cura</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 5,
+        "Red Mage": 5,
+        "White Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!v1uq2axrzgAeuNSC",
+  "flags": {}
+}

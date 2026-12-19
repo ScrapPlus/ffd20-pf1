@@ -1,0 +1,58 @@
+{
+  "_id": "wcpDWu4TutBTHovB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mystic Dance: Aspir Samba II",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "OGKwB9ybPaZunDtJ",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "floor(@classes.dancer.level/2)"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite(s):</strong> Aspir Samba<br /><br />A dancer can perform a dance that allows herself and allies to drain magic points with every successful attack. For a duration of 1 round + 1 round per two dancer levels after 2nd, the dancer and her allies that successfully hit the creature affected by this ability deals 2d4 points of MP damage and gains 2d4 MP (any gain over your maximum MP pool is lost) or heals 2d4 HPs if no MP pool.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Mystic Dance",
+      "Buff"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@resources.kiPool.value",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wcpDWu4TutBTHovB",
+  "flags": {}
+}

@@ -1,0 +1,35 @@
+{
+  "_id": "pte9Ol3Vo4zHvbs8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Combat Defenses",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "cmd",
+        "text": "+[[floor(@classes.warrior.level/2)]] versus one of the following maneuvers: Bull Rush, Dirty Trick, Disarm, Drag, Grapple, Overrun, Reposition, Steal, Sunder, Trip. This choice is made at 1st level and can be changed to a different maneuver at each new warrior level."
+      }
+    ],
+    "description": {
+      "value": "<h3>Combat Defenses (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a>)</h3><p>At 1st level, the warrior trains to avoid the folly of what he would inflict on his opponents. He adds half his warrior level (minimum 1) to his CMD versus one of the following maneuvers: <a href=\"https://www.d20pfsrd.com/gamemastering/Combat/#TOC-Bull-Rush\">Bull Rush</a>, <a href=\"https://www.d20pfsrd.com/gamemastering/Combat/#TOC-Dirty-Trick\">Dirty Trick</a>, <a href=\"https://www.d20pfsrd.com/gamemastering/Combat/#TOC-Disarm\">Disarm</a>, <a href=\"https://www.d20pfsrd.com/gamemastering/Combat/#TOC-Drag\">Drag</a>, <a href=\"https://www.d20pfsrd.com/gamemastering/Combat/#TOC-Grapple\">Grapple</a>, <a href=\"https://www.d20pfsrd.com/gamemastering/Combat/#TOC-Overrun\">Overrun</a>, <a href=\"https://www.d20pfsrd.com/gamemastering/Combat/#TOC-Reposition\">Reposition</a>, <a href=\"https://www.d20pfsrd.com/gamemastering/Combat/#TOC-Steal\">Steal</a>, <a href=\"https://www.d20pfsrd.com/gamemastering/Combat/#TOC-Sunder\">Sunder</a>, <a href=\"https://www.d20pfsrd.com/gamemastering/Combat/#TOC-Trip\">Trip</a>.</p><p>This choice is made at 1st level and can be changed to a different maneuver at each new warrior level.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/#combat-defenses\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!pte9Ol3Vo4zHvbs8",
+  "flags": {}
+}

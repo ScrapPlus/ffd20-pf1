@@ -1,0 +1,33 @@
+{
+  "_id": "VaSbOPcX9sksVUpt",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Azure Talent, Adv: Quickened Magic",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>The blue mage can cast one spell per day as if it were modified by the Quicken Spell feat. This does not increase the MP cost or the level of the spell.</p> <p>Link to Azure Talents on FFd20</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Azure Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!VaSbOPcX9sksVUpt",
+  "flags": {}
+}

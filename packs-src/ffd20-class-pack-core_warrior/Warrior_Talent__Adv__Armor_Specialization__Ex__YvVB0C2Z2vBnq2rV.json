@@ -1,0 +1,27 @@
+{
+  "_id": "YvVB0C2Z2vBnq2rV",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Talent, Adv: Armor Specialization (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/warrior-talents/\">Warrior Talents on FFd20</a> This version updated on 09/23/2023</p><hr><h2>Armor Specialization (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h2><h3>—</h3><p>The warrior selects one specific type of armor with which he is proficient, such as chain shirts or scale mail. While wearing the selected type of armor, the warrior adds one-quarter of his warrior level to the armor's armor bonus, up to a maximum bonus of +3 for light armor, +4 for medium armor, or +5 for heavy armor. This increase to the armor bonus doesn't increase the benefit that the warrior gains from feats, class abilities, or other effects that are determined by his armor's base armor bonus. A warrior can choose this option multiple times. Each time he chooses it, he applies its benefit to a different type of armor.</p><hr><p>Programming note</p><p>The value needs to be programmed into the armor as its specific to the armor type.</p><p>Value is floor(@classes.warrior.level/4)</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Warrior Talent, Adv"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!YvVB0C2Z2vBnq2rV",
+  "flags": {}
+}

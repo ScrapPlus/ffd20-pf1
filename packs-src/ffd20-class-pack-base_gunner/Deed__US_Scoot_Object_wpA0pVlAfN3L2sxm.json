@@ -1,0 +1,34 @@
+{
+  "_id": "wpA0pVlAfN3L2sxm",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Deed: US-Scoot Object",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>The gunner makes an attack roll against a Tiny or smaller unattended object within the first range increment of his firearm. A Tiny unattended object has an AC of 5, a Diminutive unattended object has an AC of 7, and a Fine unattended object has an AC of 11. On a hit, the gunner does not damage the object with the shot, but can move it up to 15 feet farther away from the shot's origin. On a miss, he damages the object normally.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Deed",
+      "Utility Shot"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wpA0pVlAfN3L2sxm",
+  "flags": {}
+}

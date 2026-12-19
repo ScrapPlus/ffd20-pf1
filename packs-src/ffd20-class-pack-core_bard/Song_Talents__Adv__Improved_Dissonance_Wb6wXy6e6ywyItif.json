@@ -1,0 +1,52 @@
+{
+  "_id": "Wb6wXy6e6ywyItif",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Song Talents, Adv: Improved Dissonance",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "EJ9TA4gxfMRJ38Kp",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "improvedDissonance"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite:</strong> Dissonance class feature<br />The Perform DC for increased effects is reduced by 2. (For example, a bard using Cackle, the Perform DC would be +3 for the first increased effect, then +8 for the second increased effect, and so on and so forth.)</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Song Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Wb6wXy6e6ywyItif",
+  "flags": {}
+}

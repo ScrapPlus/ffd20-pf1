@@ -1,0 +1,75 @@
+{
+  "_id": "tkIUa5AJ3BKkD72p",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Temporal Stasis",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "RDZTG8na0bU7KZen",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.timeMage.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "nonlethal": true,
+        "notes": {
+          "effect": [
+            "[[(1+floor(([[@classes.timeMage.level]]-1) / 4))*2]] insight bonus to AC and to Reflex saves."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "limitBreakTemporalStasis",
+        "target": {
+          "value": "Self"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the time mage to escape into a temporal stasis where he phases from normal time for a duration of 1 round + 1 round per four time mage levels after 1st. While in this stasis, the time mage cannot perform any action except to end this Limit Break early on his turn as a free action. He is also unaffected by any spells or effects while in temporal stasis. Enemies and allies alike cannot perceive or detect him.</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "showInQuickbar": true,
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!tkIUa5AJ3BKkD72p",
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "L8UniPMdv0Xp9MiO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Unarmed Strike",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, a dancer gains <a href=\"https://www.d20pfsrd.com/feats/combat-feats/improved-unarmed-strike-combat-final/\">Improved Unarmed Strike</a> as a bonus feat. A dancer may attack with fists, elbows, knees, and feet. This means that a dancer may make unarmed strikes with her hands full. A dancer applies her full Strength modifier (not half) on damage rolls for all her unarmed strikes. Usually, a dancer's unarmed strikes deal lethal damage, but she can choose to deal nonlethal damage instead with no penalty on her attack roll. She has the same choice to deal lethal or nonlethal damage while grappling. A dancer's unarmed strike is treated as both a manufactured weapon and a natural weapon for the purpose of spells and effects that modify either manufactured weapons or natural weapons.</p> <p> </p> <p> </p> <table> <thead> <tr> <th>Level</th> <th>Damage (Small)</th> <th>Damage (Medium)</th> <th>Damage (Large)</th> </tr> </thead> <tbody> <tr> <td>1st - 3rd</td> <td>1d4</td> <td>1d6</td> <td>1d8</td> </tr> <tr> <td>4th - 7th</td> <td>1d6</td> <td>1d8</td> <td>2d6</td> </tr> <tr> <td>8th - 11th</td> <td>1d8</td> <td>1d10</td> <td>2d8</td> </tr> <tr> <td>12th - 15th</td> <td>1d10</td> <td>2d6</td> <td>3d6</td> </tr> <tr> <td>16th - 19th</td> <td>2d6</td> <td>2d8</td> <td>3d8</td> </tr> <tr> <td>20th</td> <td>2d8</td> <td>2d10</td> <td>4d8</td> </tr> </tbody> </table>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Feat"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!L8UniPMdv0Xp9MiO",
+  "flags": {}
+}

@@ -1,0 +1,68 @@
+{
+  "_id": "P8cba72YTjxey3Jp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Unseen Strike",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "KrAQJ9SdpvCaV58r",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "((@classes.samurai.level+3)/4)d6"
+            }
+          ]
+        },
+        "duration": {
+          "units": "round",
+          "value": "1+(floor(([[@classes.samurai.level]]-1) / 4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/02_General/limit_break.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "limitBreakFightAsOne"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Samurai"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the samurai to make a fast quick strike against his opponents faster than the eye can see. The samurai makes a number of attacks equal to what he can normally make against any number of opponents within 30 feet (they are considered flat-footed unless they have Uncanny Dodge), if the strike hits, they suffer damage from the samurai's attack plus +1d6 points of damage + an additional 1d6 per four samurai levels after 1st.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!P8cba72YTjxey3Jp",
+  "flags": {}
+}

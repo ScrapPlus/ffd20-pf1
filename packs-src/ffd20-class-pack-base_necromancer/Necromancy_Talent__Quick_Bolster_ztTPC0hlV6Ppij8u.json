@@ -1,0 +1,54 @@
+{
+  "_id": "ztTPC0hlV6Ppij8u",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent: Quick Bolster",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "ZvyydSdTqkPPllUM",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "special"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite:</strong> Bolster class feature</p> <hr /> <p>The necromancer can use his bolster ability as a swift action instead.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ztTPC0hlV6Ppij8u",
+  "flags": {}
+}

@@ -1,0 +1,58 @@
+{
+  "_id": "YS9hBAFcX6UPDiXv",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "dCEfutyXA1V94wWQ",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Improved Enhancements",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "6sMhD2b5EIAyERdg",
+        "activation": {
+          "type": "passive",
+          "unchained": {
+            "type": "passive"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "improvedEnhancements"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>When the white mage casts an enhancement spell, its highly effective on the first round. During the first round that the enhancement spell was casted, the effects are doubled. She may use this ability a number of times per day equal to 3 + her Wisdom modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "White Mage Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!YS9hBAFcX6UPDiXv",
+  "flags": {}
+}

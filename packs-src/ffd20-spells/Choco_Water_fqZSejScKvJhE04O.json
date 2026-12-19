@@ -1,0 +1,73 @@
+{
+  "_id": "fqZSejScKvJhE04O",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "icons/svg/blood.svg",
+  "name": "Choco Water",
+  "system": {
+    "actions": [
+      {
+        "_id": "XyGLnMGPnFOfyQTm",
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Choco Ice",
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6+5",
+              "types": [
+                "water"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1d4]] rounds"
+        },
+        "img": "icons/svg/blood.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates a blue chocobo's ability to blast an opponent with pressured water within 30 ft. Requires a ranged touch attack roll to hit that deals 3d6+5 points of water damage and inflicts the Drenched status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p><p> </p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "descriptors": [
+      "water"
+    ],
+    "learnedAt": null,
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!fqZSejScKvJhE04O",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

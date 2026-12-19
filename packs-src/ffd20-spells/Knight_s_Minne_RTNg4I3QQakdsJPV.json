@@ -1,0 +1,65 @@
+{
+  "_id": "RTNg4I3QQakdsJPV",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Y08JxOinv0UTbZSi",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-musical.svg",
+  "name": "Knight's Minne",
+  "system": {
+    "actions": [
+      {
+        "_id": "yCGcjpQQ4hUAg0cQ",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds (maintained) (1+cha mod)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-musical.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "allies within 30 ft. of you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You play the song of the knight, enhancing one ally's Armor Class to deflect attacks better. Each round this song is in effect, the target gains a +2 deflection bonus to Armor Class. </p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/k/knights-minne/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p><hr /><p>@UUID[Compendium.ffd20-pf1.ffd20-buffs_and_effects.Mylw36O9qMQ1TWwN]</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!RTNg4I3QQakdsJPV",
+  "flags": {
+    "ffd20-pf1": {
+      "srInfo": "harmless"
+    }
+  }
+}

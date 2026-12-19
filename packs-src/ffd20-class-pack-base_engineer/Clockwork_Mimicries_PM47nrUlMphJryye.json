@@ -1,0 +1,34 @@
+{
+  "_id": "PM47nrUlMphJryye",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Clockwork Mimicries",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 16th level, an engineer can use his mechanical mastery to create clockwork mimicries of powerful magic items. Doing so takes 1 hour of uninterrupted work, and allows the engineer to create a wondrous item that functions for a number of hours per day equal to his engineer level. When creating such a clockwork item, the engineer must use materials worth an amount equal to the wondrous item's construction cost. He need not meet any of the item's other creation requirements. An engineer cannot create a mimicry of a consumable wondrous item or a wondrous item with finite charges, and he can have only one mimicry at a time. The clockwork item never functions as a wondrous item for any other creature.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Craft",
+      "Equipment"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!PM47nrUlMphJryye",
+  "flags": {}
+}

@@ -1,0 +1,72 @@
+{
+  "_id": "RP3KoVxzLiyr7XFK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Enlight",
+  "system": {
+    "actions": [
+      {
+        "_id": "EVzJsPIoxP014JSa",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "min(@cl, 5) + @ablMod",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds or until discharge"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "weapon touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Upon casting this spell, the caster infuses the weapon touched with light elemental energy. The next time this weapon strikes a creature, it discharges the light elemental energy. The spell deals an extra 1 point of holy damage per level (to a max of +5) + your Charisma modifier against the target of the attack. The weapon loses this property if its wielder drops it or otherwise loses contact with it.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/enlight/\">Enlight</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Paladin": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!RP3KoVxzLiyr7XFK",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "lit"
+      ]
+    }
+  }
+}

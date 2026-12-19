@@ -1,0 +1,69 @@
+{
+  "_id": "1zDkiSdGa3T0npE9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Entomb",
+  "system": {
+    "actions": [
+      {
+        "_id": "0jizSc0Q7t15lc4k",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "@ablMod + min(5, @cl)"
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature afflicted with Weighted status effect"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target for this spell requires the Weighted status effect to be in effect. Once you cast this spell, the Weighted status effect is removed and the creature is pulled into the ground, taking earth damage equal to your caster level (maximum 5) plus your Intelligence modifier per round until freed. The target can break free by spending 1 round and making a DC 10 Strength check or a DC 15 Escape Artist check.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/entomb/\">Entomb</a></p>"
+    },
+    "descriptors": [
+      "earth"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!1zDkiSdGa3T0npE9",
+  "flags": {}
+}

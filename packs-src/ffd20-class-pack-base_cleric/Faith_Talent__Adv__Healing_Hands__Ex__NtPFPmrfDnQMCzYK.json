@@ -1,0 +1,38 @@
+{
+  "_id": "NtPFPmrfDnQMCzYK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith Talent, Adv: Healing Hands (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "spellEffect",
+        "text": "Whenever a cleric casts a spell that cures hit point damage, he adds +[[@abilities.cha.mod]] as an Insight Bonus to the amount of damage healed."
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p><hr><p>Healing Hands (Ex)</p><p>—</p><p>Whenever a cleric casts a spell that cures hit point damage, he adds his Charisma modifier as an Insight Bonus to the amount of damage healed.</p><hr><p>For automation please add +@abilities.cha.mod to the healing field of any healing spells. A context note has been added to remind those who take this of what it does.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!NtPFPmrfDnQMCzYK",
+  "flags": {}
+}

@@ -1,0 +1,60 @@
+{
+  "_id": "JdttkXxPcPH60LFG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Ghost Sound",
+  "system": {
+    "actions": [
+      {
+        "_id": "ZIrkcTQbpJzWPyCl",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds"
+        },
+        "effect": "illusory sounds",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will disbelief",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Ghost sound allows you to create a volume of sound that rises, recedes, approaches, or remains at a fixed place. You choose what type of sound ghost sound creates when performing it and cannot thereafter change the sound's basic character.</p> <p>The volume of sound created depends on your level. You can produce as much noise as four normal humes per caster level (maximum 40 humes). Thus, talking, singing, shouting, walking, marching, or running sounds can be created. The noise a ghost sound spell produces can be virtually any type of sound within the volume limit. A horde of rats running and squeaking is about the same volume as eight humes running and shouting. A roaring lion is equal to the noise from 16 humes, while a roaring dragon is equal to the noise from 32 humes. Anyone who hears a ghost sound receives a Will save to disbelieve.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/ghost-sound/\">Ghost Sound</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 0,
+        "Illusionist": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "ill",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!JdttkXxPcPH60LFG",
+  "flags": {}
+}

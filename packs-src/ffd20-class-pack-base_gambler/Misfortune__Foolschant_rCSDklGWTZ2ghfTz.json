@@ -1,0 +1,59 @@
+{
+  "_id": "rCSDklGWTZ2ghfTz",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Misfortune: Foolschant",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "BPQmPjNjGzymt7wB",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "max(1,[[@abilites.cha.mod]])"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "make Concentration checks equal to 15 + double the spell's level, or lose the spell"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "Misfortune"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending 2 luck points, this cacophonous, nonsensical misfortune takes the form of an emanation from the lady luck, permeating the extent of its range. For the duration of the effect, all spellcasters within this emanation must make Concentration checks equal to 15 + double the spell's level, or lose the spell. This is a sonic, mind-affecting effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/archetypes/lady-luck/\">Lady Luck features</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Misfortune",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!rCSDklGWTZ2ghfTz",
+  "flags": {}
+}

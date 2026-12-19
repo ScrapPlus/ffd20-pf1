@@ -1,0 +1,52 @@
+{
+  "_id": "2Zk4nB9hvVEYQqZh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Chivalry's Call",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "hVOeiAWuHgxitT9T",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "chivalrysCall"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 8th level, a chocobo knight can appeal to the honor of his comrade, freeing them from outside control. As a swift action, a chocobo knight may expend 3 rounds of his Commander's Aura to allow an ally within the range of his Aura to make another saving throw against a mind affecting effect, using the chocobo knight's total bonus to Will saving throws or their own bonus, whichever is higher.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Aura"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!2Zk4nB9hvVEYQqZh",
+  "flags": {}
+}

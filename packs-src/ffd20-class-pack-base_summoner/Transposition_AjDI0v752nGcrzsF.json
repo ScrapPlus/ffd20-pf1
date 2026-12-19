@@ -1,0 +1,55 @@
+{
+  "_id": "AjDI0v752nGcrzsF",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "d4z3WxTIKTrLhXN2",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/13_BLM/transpose.png",
+  "name": "Transposition",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "Dah5YMy4dRZVcRIF",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Summoner"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link as a charge under <span style=\"font-family: Signika, sans-serif\">Maker's Call</span></p>",
+      "value": "<h3 id=\"transposition\">Transposition (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 9th level, a summoner can use his maker's call ability to swap locations with his avatar. If it is larger than him, he can appear in any square occupied by the avatar. The avatar must occupy the square that was occupied by the summoner if able, or as close as possible if it is not able.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-20",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Avatar",
+      "Movement"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!AjDI0v752nGcrzsF",
+  "flags": {}
+}

@@ -1,0 +1,31 @@
+{
+  "_id": "RXBkqqmNJvdzNved",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Weapons of the Beast: Vicious Bite",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Berserker",
+        "Werewolf"
+      ]
+    },
+    "description": {
+      "value": "<p>Vicious Bite: The werewolf gains a bite attack when she is in her hybrid form, in addition to her wolf form. This is a primary attack that deals 1d6 points of damage plus the werewolf's Strength modifier (for a Medium-sized werewolf). She also gains Improved Trip as a bonus feat, even if she does not meet the prerequisites. At 6th level, she gains the trip ability with her bite attack regardless of her form. At 11th level, she gains Greater Trip as a bonus feat, even if she does not meet the prerequisites. At 16th level, she is considered to be one size category larger for the purpose of her combat maneuver bonus when tripping an opponent.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!RXBkqqmNJvdzNved",
+  "flags": {}
+}

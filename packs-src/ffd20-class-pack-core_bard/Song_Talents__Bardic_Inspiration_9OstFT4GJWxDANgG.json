@@ -1,0 +1,54 @@
+{
+  "_id": "9OstFT4GJWxDANgG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Song Talents: Bardic Inspiration",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "6yPZj6oG7BuLhE5s",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "bardicInspiration"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>The bard can inspire others through stirring words or music. To do so, he uses a swift action on his turn to choose one creature other than himself within 60 feet of him who can hear him. That creature gains one Bardic Inspiration die, a d6. Once within the next 10 minutes, the creature can roll the die and add the number rolled to one ability check, attack roll, or saving throw it makes. The creature can wait until after it rolls the d20 before deciding to use the Bardic Inspiration die, but must decide before the GM says whether the roll succeeds or fails. Once the Bardic Inspiration die is rolled, it is lost. A creature can have only one Bardic Inspiration die at a time. The bard can use this feature a number of times per day equal to his Charisma modifier (a minimum of once). His Bardic Inspiration die changes when he reaches certain levels in this class. The die becomes a d8 at 5th level, a d10 at 10th level, and a d12 at 15th level.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Song Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!9OstFT4GJWxDANgG",
+  "flags": {}
+}

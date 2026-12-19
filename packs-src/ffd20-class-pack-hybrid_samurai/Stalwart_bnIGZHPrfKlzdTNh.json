@@ -1,0 +1,40 @@
+{
+  "_id": "bnIGZHPrfKlzdTNh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Stalwart",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Samurai"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "fort",
+        "text": "If he makes a Fortitude or Will saving throw against an attack that has a reduced effect on a successful save, he avoids the effect entirely. A helpless samurai does not gain the benefit of the stalwart ability."
+      },
+      {
+        "target": "will",
+        "text": "If he makes a Fortitude or Will saving throw against an attack that has a reduced effect on a successful save, he avoids the effect entirely. A helpless samurai does not gain the benefit of the stalwart ability."
+      }
+    ],
+    "description": {
+      "value": "<h3>At 11th level, a samurai can use mental and physical resiliency to avoid certain attacks. If he makes a Fortitude or Will saving throw against an attack that has a reduced effect on a successful save, he avoids the effect entirely. A helpless samurai does not gain the benefit of the stalwart ability.</h3>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!bnIGZHPrfKlzdTNh",
+  "flags": {}
+}

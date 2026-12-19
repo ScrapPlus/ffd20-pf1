@@ -1,0 +1,33 @@
+{
+  "_id": "RBWfGd85kroy0EN3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Gadget: Thunder Stunner",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>This gadget looks like a blunderbuss, but it has a much-shortened barrel and can be operated with one hand. In actuality it's a device that focuses and enhances the effects of thunderstones. Loading a single thunderstone requires a standard action. When fired as an attack action, the thunder stunner fires a loud, concussive cone of force up to 15 feet. Creatures caught in this cone must make a Fortitude save or be deafened for 1 hour and stunned for 1d4 rounds. Creatures that succeed on this save are merely staggered for 1 round.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!RBWfGd85kroy0EN3",
+  "flags": {}
+}

@@ -1,0 +1,64 @@
+{
+  "_id": "SdHuYA15bRf6qg7K",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Bed of Iron",
+  "system": {
+    "actions": [
+      {
+        "_id": "UI5XK63S69xv87nn",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "hour",
+          "value": "8"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "harmless": true,
+          "type": "fort"
+        },
+        "target": {
+          "value": "[[@cl]] creatures touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell makes even the clunkiest armor feel soft as silk to the wearer.</p><p>The subjects of this spell are able to sleep comfortably in medium or heavy armor without suffering from <a href=\"https://www/.d20pfsrd/.com/gamemastering/conditions#TOC-Fatigued\">fatigue</a> the following day.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 1,
+        "Paladin": 1,
+        "Red Mage": 1
+      }
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2025-03-24",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/b/bed-of-iron/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!SdHuYA15bRf6qg7K",
+  "flags": {}
+}

@@ -1,0 +1,69 @@
+{
+  "_id": "R35pig899APTVFfe",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Regen IV",
+  "system": {
+    "actions": [
+      {
+        "_id": "GZPP2Dx1LqFDlZ5z",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "3 rounds + [[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/r/regen/\">Regen</a>, except the target receives Fast Healing 8.</p> <p> </p> <p>A soft green glow pulses around the subject, healing him over time. For the duration of the spell, the target receives Fast Healing 2 (heals 2 hit points a round).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/regen-iv/\">Regen IV</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/regen/\">Regen</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 7,
+        "White Mage": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!R35pig899APTVFfe",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "heal",
+        "enh"
+      ]
+    }
+  }
+}

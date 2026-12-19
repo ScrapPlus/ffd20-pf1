@@ -1,0 +1,63 @@
+{
+  "_id": "kbypFg7j1muI2hZD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Heroism, Greater",
+  "system": {
+    "actions": [
+      {
+        "_id": "JX8AT9ywMbJ7jdJl",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/h/heroism/\">heroism</a>, except the creature gains a +4 <a href=\"https://www.d20pfsrd.com/basics-ability-scores/glossary#TOC-Morale-Bonus\">morale bonus</a> on attack rolls, saves, and skill checks, immunity to fear effects, and <a href=\"https://www.d20pfsrd.com/gamemastering/combat/#TOC-Temporary-Hit-Points\">temporary hit points</a> equal to your caster level (maximum 20).</p> <p> </p> <p>This spell imbues a single creature with great bravery and morale in battle. The target gains a +2 <a href=\"https://www.d20pfsrd.com/basics-ability-scores/glossary#TOC-Morale-Bonus\">morale bonus</a> on attack rolls, saves, and skill checks.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/heroism-greater/\">Heroism, Greater</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/heroism/\">Heroism</a></p>"
+    },
+    "descriptors": [
+      "mindAffecting"
+    ],
+    "learnedAt": {
+      "class": {
+        "Astrologian": 6,
+        "White Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "charm"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!kbypFg7j1muI2hZD",
+  "flags": {}
+}

@@ -1,0 +1,48 @@
+{
+  "_id": "IpSFesBoVE9z5fLa",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ImDh3G8COWIp3KOB",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/09_NIN/shukuchi.png",
+  "name": "Ninja Trick: Undetected Sabotage (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "skill.dev",
+        "text": "Whenever a ninja with this trick uses Disable Device to sabotage or disable a device, she can make a Stealth check with a bonus equal to her level. Anyone who inspects the device does not notice the sabotage and assumes the object works unless he beats the ninja’s check with an opposed Perception skill check."
+      }
+    ],
+    "description": {
+      "instructions": "<p>Most Tricks need some manual adjustment. Check changes and details before making any adjustments.</p>",
+      "value": "<p>Starting at 2nd level, a ninja gains one ninja trick. She gains one additional ninja trick for every 2 levels attained after 2nd. Unless otherwise noted, a ninja cannot select an individual ninja trick more than once. Talents marked with an asterisk add effects to a ninja's sneak attack. Only one of these talents can be applied to an individual attack, and the decision must be made before the attack roll is made.</p><hr /><h3>Undetected Sabotage (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>—</p><p>Whenever a ninja with this trick uses Disable Device to sabotage or disable a device, she can make a Stealth check with a bonus equal to her level. Anyone who inspects the device does not notice the sabotage and assumes the object works unless he beats the ninja’s check with an opposed Perception skill check.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-18",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/ninja-tricks/"
+      }
+    ],
+    "subType": "misc",
+    "tags": [
+      "Ninja Trick"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!IpSFesBoVE9z5fLa",
+  "flags": {}
+}

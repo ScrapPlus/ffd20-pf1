@@ -1,0 +1,33 @@
+{
+  "_id": "V8KsdSdk2NEFQj1r",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Temporal Talents: Erase from Time",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>As a melee touch attack, by spending a mote of time, the time mage can temporarily remove a creature from time altogether. The target creature must make a Fortitude save (DC 10 + half of the time mage's level + his Intelligence modifier) or is inflicted with the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#banished\">banished</a> status effect, vanishing completely for a number of rounds equal to half the time mage's level. No magic can detect the creature during this time, as it exists outside of time and space&mdash;in effect, the creature ceases to exist for the duration of this ability. At the end of the duration, the creature reappears unharmed in the space it last occupied (or the nearest possible space, if the original space is now occupied).</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Temporal Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!V8KsdSdk2NEFQj1r",
+  "flags": {}
+}

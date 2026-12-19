@@ -1,0 +1,72 @@
+{
+  "_id": "Y4oZn6EdL6znlcrd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mystic Dance: Curing Waltz",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "RYESLa3O65TTNse1",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6+@abilities.cha.mod+min(5,@classes.dancer.level)",
+              "types": [
+                "Health"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>A dancer can perform a dance that heals an ally within 30 feet. Ally within range is affected by a <a href=\"https://www.finalfantasyd20.com/magic/spells/c/cure\">Cure</a> spell, using her Charisma instead of Wisdom for the bonus.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Mystic Dance",
+      "Spell"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@resources.kiPool.value",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Y4oZn6EdL6znlcrd",
+  "flags": {}
+}

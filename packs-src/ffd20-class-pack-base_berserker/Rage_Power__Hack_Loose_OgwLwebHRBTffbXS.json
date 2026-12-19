@@ -1,0 +1,30 @@
+{
+  "_id": "OgwLwebHRBTffbXS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Hack Loose",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>When the berserker strikes a creature in melee that is grappling another creature (including a creature that has swallowed a target whole), the grappled or swallowed creature can attempt a grapple combat maneuver check as an immediate action to break free. The berserker's attack must deal at least 5 points of damage from a single attack to a Medium or smaller creature, plus an additional 5 points for every size larger than Medium, in order to allow a grappled creature to break free. The trapped creature gains a +1 bonus on this check for every 5 additional points of damage beyond this threshold. The berserker can use this rage power to grant himself the opportunity to break free from a creature grappling him.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!OgwLwebHRBTffbXS",
+  "flags": {}
+}

@@ -1,0 +1,59 @@
+{
+  "_id": "uNgBRRZpzkmhq4zW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Bind",
+  "system": {
+    "actions": [
+      {
+        "_id": "X0hXh69nMRtf8fYj",
+        "activation": {
+          "type": "full"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] days (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The subject of this spell is bound to the area where the spell is cast. The subject can now be Warped to the area within the duration.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/bind/\">Bind</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 7,
+        "Black Mage": 7,
+        "White Mage": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!uNgBRRZpzkmhq4zW",
+  "flags": {}
+}

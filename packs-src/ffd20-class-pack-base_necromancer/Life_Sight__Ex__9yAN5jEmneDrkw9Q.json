@@ -1,0 +1,51 @@
+{
+  "_id": "9yAN5jEmneDrkw9Q",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/skills/shadow_12.jpg",
+  "name": "Life Sight (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "lHGqsiHNIlVkjrVn",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "img": "systems/pf1/icons/skills/shadow_12.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<h3>Life Sight (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 7th level, the necromancer gains a form of blindsight that can detect living and undead creatures. The necromancer can only distinguish if the target is living or undead; constructs, oozes and equipment carried by the targets cannot be seen. The targets appear as semi-colorful silhouettes, and can be seen up to a range of 60 feet. Activating or deactivating this ability is a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action </a>, and turns the necromancer's eyes black or dull grey. Spells that blind the necromancer have a 50% chance of negating this form of blindsight; blindfolds and shades have do not block life sight, but do block normal vision as usual.</p><p>At 13th level the range increases from 60 feet to 120 feet.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/#life-sight\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!9yAN5jEmneDrkw9Q",
+  "flags": {}
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "CzDKR9X553wZizrq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NUfIn4LDYA5Nya0d",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Warden's Paean",
+  "system": {
+    "actions": [
+      {
+        "_id": "hKN9an4JCILxmN5g",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature within 30 feet"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This poetic melody bestows the effect of <a href=\"https://www.finalfantasyd20.com/magic/spells/e/esuna/\">esuna</a> onto the target creature within 30 feet at the beginning of each round. The target does not receive the benefits of this song on any round they are not within 30 feet of you. Once <a href=\"https://www.finalfantasyd20.com/magic/spells/e/esuna/\">esuna</a> has affected that target creature, removing 1 status effect, they cannot benefit from this song again until it is recast, you may choose a different target each round this song is in effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/wardens-paean/\">Warden's Paean</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!CzDKR9X553wZizrq",
+  "flags": {}
+}

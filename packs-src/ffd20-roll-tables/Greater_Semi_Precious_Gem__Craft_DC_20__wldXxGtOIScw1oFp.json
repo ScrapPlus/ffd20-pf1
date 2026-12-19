@@ -1,0 +1,66 @@
+{
+  "_id": "wldXxGtOIScw1oFp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "description": "if the roll to determine the type of gem is an odd roll, the gem is unworked, which means its value is equal to half the total value of a normal gem of that type, but it can made into a worked gem with a successful Craft (jewelry) check of the appropriate DC based on the gem's grade",
+  "displayRoll": true,
+  "formula": "1d100",
+  "img": "modules/ffd20-pf1/assets/gems/gem_45.PNG",
+  "name": "Greater Semi-Precious Gem (Craft DC 20)",
+  "replacement": true,
+  "results": [
+    {
+      "_id": "tldebc5HIFser2Ud",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        25
+      ],
+      "text": "Aquamarine  @price[250+2d4*50]",
+      "type": "text",
+      "weight": 25,
+      "_key": "!tables.results!wldXxGtOIScw1oFp.tldebc5HIFser2Ud"
+    },
+    {
+      "_id": "CyGyHmgsZ5YXKF27",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        26,
+        50
+      ],
+      "text": "Opal @price[250+2d4*50]",
+      "type": "text",
+      "weight": 25,
+      "_key": "!tables.results!wldXxGtOIScw1oFp.CyGyHmgsZ5YXKF27"
+    },
+    {
+      "_id": "7BMVlwLqHElkhYwf",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        51,
+        75
+      ],
+      "text": "Pearl, black @price[250+2d4*50]",
+      "type": "text",
+      "weight": 25,
+      "_key": "!tables.results!wldXxGtOIScw1oFp.7BMVlwLqHElkhYwf"
+    },
+    {
+      "_id": "szH4hghHJEpvZoKv",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        76,
+        100
+      ],
+      "text": "Topaz @price[250+2d4*50]",
+      "type": "text",
+      "weight": 25,
+      "_key": "!tables.results!wldXxGtOIScw1oFp.szH4hghHJEpvZoKv"
+    }
+  ],
+  "sort": 0,
+  "_key": "!tables!wldXxGtOIScw1oFp"
+}

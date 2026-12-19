@@ -1,0 +1,66 @@
+{
+  "_id": "KmTUaayh2SVQu30U",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/TankRollAction/ultimatum.png",
+  "name": "Aura of Obedience",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "zsaZcHtM1UlOfl5N",
+        "actionType": "save",
+        "activation": {
+          "type": "special"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/TankRollAction/ultimatum.png",
+        "name": "Use Command",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor((@classes.darkKnight.level)/2)+@abilities.cha.mod",
+          "description": "Resist Command",
+          "type": "will"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "skill.int",
+        "text": "He receives a +4 morale bonus on Intimidate checks made against living creatures within 10 feet."
+      },
+      {
+        "target": "skill.int",
+        "text": "In addition, if he demoralizes a living creature within 10 feet, and exceeds the DC by 10 or more, he may issue one command to the target, as per the spell. The target can resist this effect with successful Will save, with a DC of [[10 + floor(@classes.darkKnight.level/2) + @abilities.cha.mod]]. A creature cannot be commanded in this way more than once per day."
+      }
+    ],
+    "description": {
+      "value": "<p>At 4th level, a dark knight radiates an aura that cows the weak into following his commands. He receives a +4 morale bonus on Intimidate checks made against living creatures within 10 feet.</p><p>In addition, if he demoralizes a living creature within 10 feet, and exceeds the DC by 10 or more, he may issue one command to the target, as per the spell. The target can resist this effect with successful Will save, with a DC of 10 + half the dark knight's level + his Charisma modifier. A creature cannot be commanded in this way more than once per day.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!KmTUaayh2SVQu30U",
+  "flags": {}
+}

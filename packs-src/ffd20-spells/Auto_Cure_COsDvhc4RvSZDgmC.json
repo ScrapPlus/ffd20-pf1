@@ -1,0 +1,64 @@
+{
+  "_id": "COsDvhc4RvSZDgmC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Auto-Cure",
+  "system": {
+    "actions": [
+      {
+        "_id": "9rNE3vqUTeXeakKG",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6 + @ablMod + min(@cl, 15)",
+              "types": [
+                "hit points"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The creature touched with this spell is imbued with a <a href=\"https://www.finalfantasyd20.com/magic/spells/c/cure-iii/\">Cure III</a> spell. When struck by a physical or magical attack, the healing spell goes off immediately. It only lasts for one use.</p> <p> </p> <p>A soft white glow surrounds a wounded living creature, healing for 5d6 points of damage + your casting modifier (Wisdom or Charisma) + 1 point per caster level (maximum +15). Since undead are powered by negative energy, this spell deals damage to them instead of curing their wounds. An undead creature can apply Spell Resistance, and can attempt a Will save to take half damage.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 6,
+        "White Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/auto-cure/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!COsDvhc4RvSZDgmC",
+  "flags": {}
+}

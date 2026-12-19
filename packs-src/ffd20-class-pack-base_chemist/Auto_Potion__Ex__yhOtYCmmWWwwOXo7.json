@@ -1,0 +1,47 @@
+{
+  "_id": "yhOtYCmmWWwwOXo7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Auto-Potion (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "YXYkCwCJCfKVTTmz",
+        "activation": {
+          "type": "immediate"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Chemist"
+      ]
+    },
+    "description": {
+      "value": "<h3>Auto-Potion (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 11th level, the chemist can take an <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#immediate\">immediate action</a> when hit, after the damage is calculated but before any status effects, by a melee attack or ranged attack to drink a <a href=\"https://www.finalfantasyd20.com/magical-items/alchemical-items/cure-potion/\">Cure Potion</a> , <a href=\"https://www.finalfantasyd20.com/magical-items/alchemical-items/hi-potion/\">Hi-Potion</a> , <a href=\"https://www.finalfantasyd20.com/magical-items/alchemical-items/x-potion/\">X-Potion</a> , or <a href=\"https://www.finalfantasyd20.com/magical-items/alchemical-items/mega-potion/\">Mega Potion</a> . He must have a free hand to use this ability but does not provoke an attack of opportunity. He can only use this ability once a round.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#auto-potion\">Link to Ability on FFd20 </a>This version updated on 02/15/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!yhOtYCmmWWwwOXo7",
+  "flags": {}
+}

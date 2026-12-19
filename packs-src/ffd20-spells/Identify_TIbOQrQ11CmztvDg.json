@@ -1,0 +1,57 @@
+{
+  "_id": "TIbOQrQ11CmztvDg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fhzn37nr08JeKq1c",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Identify",
+  "system": {
+    "actions": [
+      {
+        "_id": "fEcdLCqDcOZOAAFp",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "cone-shaped emanation",
+        "duration": {
+          "units": "spec",
+          "value": "[[3 * @cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "60",
+          "type": "cone"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions as detect magic, except that it gives you a +10 enhancement bonus on Spellcraft checks made to identify the properties and command words of magic items in your possession. This spell does not allow you to identify artifacts.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/i/identify/\">Identify</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!TIbOQrQ11CmztvDg",
+  "flags": {}
+}

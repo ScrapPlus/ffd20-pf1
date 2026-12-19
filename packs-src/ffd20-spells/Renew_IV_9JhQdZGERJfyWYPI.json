@@ -1,0 +1,71 @@
+{
+  "_id": "9JhQdZGERJfyWYPI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Renew IV",
+  "system": {
+    "actions": [
+      {
+        "_id": "pw5CT1ujqsO9p56z",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "20-ft.-radius burst",
+        "duration": {
+          "units": "spec",
+          "value": "3 rounds + [[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates;",
+          "harmless": true,
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/r/renew/\">Renew</a>, except the targets receive Fast Healing 8 for the duration of the spell.</p> <p> </p> <p>Allies within the area of effect are enveloped in a soft green glow that pulses, providing them with healing over time. The targets receive Fast Healing 2 (heals 2 hit points a round).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/renew-iv/\">Renew IV</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/renew/\">Renew</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 9,
+        "White Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!9JhQdZGERJfyWYPI",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "heal",
+        "enh"
+      ]
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "_id": "FMk1Wh5z2pdvCDsJ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Deck Fighting (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "aBKyEUJJ",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<h3>Deck Fighting (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>A sea wolf is used to fighting on crowded decks, and isn't fazed by fighting multiple opponents at once. At 2nd level, he gains <a href=\"https://www.d20pfsrd.com/feats/combat-feats/cleave-combat/\">Cleave</a> as a bonus feat. He may use this feat even if he does not meet the prerequisites. A sea wolf does not take the normal -2 penalty to his AC when using the Cleave feat. If the sea wolf already has this feat, he may take another Combat feat that he meets the prerequisites for.</p><p>This ability replaces a warrior talent gained at 2nd level.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/archetypes/sea-wolf/#deck-fighting\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p><hr><p>Programming note</p><p>Ensure that @UUID[Compendium.pf1.feats.Item.Zeq6RWYv5otvg8q7]{Cleave} is taken or another combat feat. this feature accounts for the feat count ajustment.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!FMk1Wh5z2pdvCDsJ",
+  "flags": {}
+}

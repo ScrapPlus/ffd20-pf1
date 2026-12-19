@@ -1,0 +1,78 @@
+{
+  "_id": "XEmQFxv8W3GLla1e",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Sun Metal",
+  "system": {
+    "actions": [
+      {
+        "_id": "4d39r3hiae0hI7xO",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d4",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds (see text)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude negates (object)",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one melee weapon"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target weapon ignites into flame that does not hurt the weapon or the wielder, but damages those hit by the weapon. When the weapon's wielder hits with this weapon, it deals an additional 1d4 points of fire damage. This damage is not multiplied in the case of a critical hit. This effect immediately ends if the weapon is submerged in water. This effect does not stack with the flaming or flaming burst weapon special ability or any other effect that grants the weapon extra fire damage. It does not function on weapons with the frost or icy burst weapon special ability or any other effect that grants a weapon extra cold damage.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/sun-metal/\">Sun Metal</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Paladin": 1
+      }
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "fire"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!XEmQFxv8W3GLla1e",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "ele"
+      ]
+    }
+  }
+}

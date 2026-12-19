@@ -1,0 +1,55 @@
+{
+  "_id": "ybi7EURPAWmWN4yW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Time Regression",
+  "system": {
+    "actions": [
+      {
+        "_id": "n4N1EJCGJ7IoW8rG",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You can regress apparent time 1 round into the past. In effect, you “replay” the previous round of activity. The spell regresses time to the point along the time stream just prior to your previous turn, undoing the effects of everyone else's actions in the meantime. Once you have used time regression, only you retain knowledge of what happened during the round that is being replayed; however, you can communicate that knowledge verbally to your companions, if desired. During the round that you live through a second time, you can act on knowledge you previously gained by already living through the immediate future. In all likelihood, you'll probably not choose to cast time regression during your second pass through the time stream, instead taking completely new actions. Altering the time stream in such a fashion is mentally taxing and you suffer 2 points of ability damage to Charisma, Intelligence, and Wisdom. This damage cannot be ignored through any special effects or abilities, but can be healed as any other ability damage.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/time-regression/\">Time Regression</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ybi7EURPAWmWN4yW",
+  "flags": {}
+}

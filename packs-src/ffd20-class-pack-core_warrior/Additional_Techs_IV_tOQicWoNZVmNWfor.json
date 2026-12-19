@@ -1,0 +1,69 @@
+{
+  "_id": "tOQicWoNZVmNWfor",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Additional Techs IV",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "AjiTMd1sn6RkvfxF",
+        "activation": {
+          "type": "full"
+        },
+        "description": "<p>As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#full-round\">full-round action</a>, a warrior can combine a full-attack with a single move at the cost of 2 stamina. He must forgo an attack at his highest bonus but may take the remaining attacks at any point during his movement. In addition, a warrior that dual-wields or uses a double weapon also must forgo the first off-hand attack he can make. This movement provokes attacks of opportunity as normal. This cannot be combined with backswing.</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Rapid Attack (Ex)",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "2"
+        }
+      },
+      {
+        "_id": "X0sawI6V7m4hvwey",
+        "activation": {
+          "type": "standard"
+        },
+        "description": "<p>By spending 1 stamina as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, the warrior makes a single attack against each adjacent enemy.</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Wild Swing (Ex)",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "description": {
+      "value": "<h3><strong>Additional Techs IV (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>)</strong></h3><p>At 9th level, the warrior can make use of the following warrior techniques:</p><ul><li><strong>Rapid Attack (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>):</strong> As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#full-round\">full-round action</a>, a warrior can combine a full-attack with a single move at the cost of 2 stamina. He must forgo an attack at his highest bonus but may take the remaining attacks at any point during his movement. In addition, a warrior that dual-wields or uses a double weapon also must forgo the first off-hand attack he can make. This movement provokes attacks of opportunity as normal. This cannot be combined with backswing.</li><li><strong>Wild Swing (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>):</strong> By spending 1 stamina as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, the warrior makes a single attack against each adjacent enemy.</li></ul><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/#additional-techs-iv\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p><hr><p>Programming note</p><p>This ability use the Stamina pool granted by @UUID[Compendium.ffd20-pf1.ffd20-class-pack-core_warrior.IDSRC6TtlpYtwKzi]{Warrior Techniques} and should be linked to it under its links&gt;charges.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!tOQicWoNZVmNWfor",
+  "flags": {}
+}

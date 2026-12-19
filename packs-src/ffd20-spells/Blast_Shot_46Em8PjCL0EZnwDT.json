@@ -1,0 +1,70 @@
+{
+  "_id": "46Em8PjCL0EZnwDT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Blast Shot",
+  "system": {
+    "actions": [
+      {
+        "_id": "2KB8BNyWKi9V9v4J",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackName": "Blast Shot",
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6+5",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "effect": "A hot shot that explodes on impact.",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "One creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates a fire elemental shooting out a firebolt towards a target within 30 feet. The caster must make a ranged touch attack, and if it hits, the target takes 1d6+5 points of fire damage.</p> <hr /> <p><strong>Learned From</strong> Minor Fire Elemental, Fire Elemental, Hatchling Red Dragon, and Wyrmling Red Dragon.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blast-shot/\">Blast Shot</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 1
+      }
+    },
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!46Em8PjCL0EZnwDT",
+  "flags": {}
+}

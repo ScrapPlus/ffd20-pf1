@@ -1,0 +1,33 @@
+{
+  "_id": "gz7LBrNOZn7ZsQ0g",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Erratic Charge",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 17th level, a chocobo knight learns to ride through the thick of combat, striking and then moving away with blinding speed. Whenever the chocobo knight is mounted and takes the charge action, he can first move 10 feet and make a melee attack. This first attack is not a charge, but a regular melee attack, and the movement counts toward the total allowed movement for the round. After making this attack, the chocobo knight must still move in a straight line to reach the target of his charge, and he takes a -5 penalty on the attack roll for the attack at the end of his charge.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Combat"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!gz7LBrNOZn7ZsQ0g",
+  "flags": {}
+}

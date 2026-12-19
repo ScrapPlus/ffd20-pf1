@@ -1,0 +1,336 @@
+{
+  "_id": "x9CNZJaI2Znlez73",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/bestiary/spider-tarantula.webp",
+  "items": [
+    {
+      "_id": "DD9GraQ7GQFGEoRV",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.racial-hd.Item.g3gX00gTvJU478ju",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/green_05.jpg",
+      "name": "Vermin",
+      "system": {
+        "bab": "med",
+        "description": {
+          "value": "<p>This type includes insects, arachnids, other arthropods, worms, and similar invertebrates.</p> <h2>Features</h2> <p>Vermin have the following features.</p> <ul> <li>d8 Hit Die.</li> <li>Base attack bonus equal to 3/4 total Hit Dice (medium progression).</li> <li>Good <em>Fortitude</em> saves.</li> <li>Skill points equal to 2 + Int modifier (minimum 1) per Hit Die. Most vermin, however, are mindless and gain no skill points or feats. Vermin have no class skills.</li> </ul> <h2>Traits</h2> <p>Vermin possess the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li>Mindless: No <em>Intelligence</em> score, and immunity to all mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms). A vermin-like creature with an <em>Intelligence</em> score is usually either an animal or a magical beast, depending on its other abilities.</li> <li><em>Darkvision</em> 60 feet.</li> <li>Proficient with its natural weapons only.</li> <li>Proficient with no armor.</li> <li>Vermin breathe, eat, and sleep.</li> </ul>"
+        },
+        "hp": 13,
+        "level": 3,
+        "savingThrows": {
+          "fort": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 2,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!x9CNZJaI2Znlez73.DD9GraQ7GQFGEoRV",
+      "flags": {}
+    },
+    {
+      "_id": "KxvTTgveqvQn5Vjg",
+      "_stats": {
+        "compendiumSource": "Actor.VKyFPn10pCpDxdi9.Item.qug5Jc4pthMcWb3d",
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/book.svg",
+      "name": "Spider Traits",
+      "system": {
+        "changes": [
+          {
+            "_id": "crLfkQQK",
+            "formula": "4",
+            "target": "skill.per",
+            "type": "racial"
+          },
+          {
+            "_id": "j8XT4fPM",
+            "formula": "4",
+            "target": "skill.ste",
+            "type": "racial"
+          },
+          {
+            "_id": "Td2gnLGl",
+            "formula": "8",
+            "target": "skill.clm",
+            "type": "racial"
+          }
+        ],
+        "contextNotes": [
+          {
+            "target": "skill.per",
+            "text": "+[[4]] when in webs"
+          },
+          {
+            "target": "skill.ste",
+            "text": "+[[4]] when in webs"
+          }
+        ],
+        "subType": "racial",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!x9CNZJaI2Znlez73.KxvTTgveqvQn5Vjg",
+      "flags": {}
+    },
+    {
+      "_id": "CDHUfGYP3fNK9tpX",
+      "_stats": {
+        "compendiumSource": "Actor.VKyFPn10pCpDxdi9.Item.ulHeoaHACs9lkxKj",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/blood_07.jpg",
+      "name": "Bite",
+      "system": {
+        "actions": [
+          {
+            "_id": "PSqAO4xIUEnwDnDo",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1.5
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "attackName": "Bite",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "img": "systems/pf1/icons/skills/blood_07.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5",
+                "damageMult": 1
+              }
+            },
+            "notes": {
+              "effect": [
+                "frequency 1/round for 4 rounds; effect 1d2 Strength damage; cure 1 save."
+              ]
+            },
+            "range": {
+              "units": "melee"
+            },
+            "save": {
+              "dc": "12",
+              "description": "Save on injury",
+              "type": "fort"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!x9CNZJaI2Znlez73.CDHUfGYP3fNK9tpX",
+      "flags": {}
+    },
+    {
+      "_id": "bQrQ6E2CPPTXLkOh",
+      "_stats": {
+        "compendiumSource": "Actor.VKyFPn10pCpDxdi9.Item.Gi5I574eWpNJwC0N",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/yellow_03.jpg",
+      "name": "Critical Attack (Ex)",
+      "system": {
+        "actions": [
+          {
+            "_id": "VqIPWnhwVwy8ahTQ",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1.5
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Bite",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "floor(1d6*1.5)",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "img": "systems/pf1/icons/skills/blood_07.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5",
+                "damageMult": 1
+              }
+            },
+            "notes": {
+              "effect": [
+                "frequency 1/round for 6 rounds; effect 1d3 Strength damage and staggered; cure 2 saves."
+              ],
+              "footer": [
+                "Reuseable in [[1d4]] rounds"
+              ]
+            },
+            "range": {
+              "units": "melee"
+            },
+            "save": {
+              "dc": "17",
+              "description": "Save on injury",
+              "type": "fort"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Once every 1d4 rounds as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, the tarantula can inflict more pain than normal. If they succeed at hitting with their bite attack, the damage is 1d6 x 1.5 for total damage.</p>"
+        },
+        "proficient": true,
+        "subType": "racialAbility",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!x9CNZJaI2Znlez73.bQrQ6E2CPPTXLkOh",
+      "flags": {}
+    },
+    {
+      "_id": "qJwJpPErlaErqapA",
+      "_stats": {
+        "compendiumSource": "Actor.VKyFPn10pCpDxdi9.Item.tbuME5SeYAHYVgIO",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/webs.jpg",
+      "name": "Web",
+      "system": {
+        "actions": [
+          {
+            "_id": "lD2cVd98fnJtIYwE",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rwak",
+            "activation": {
+              "type": "standard"
+            },
+            "img": "systems/pf1/icons/items/inventory/webs.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "effect": [
+                "Web has 3 hp"
+              ]
+            },
+            "save": {
+              "dc": "12",
+              "description": "Reflex save",
+              "type": "ref"
+            }
+          }
+        ],
+        "attackNotes": [
+          ""
+        ],
+        "proficient": true,
+        "subType": "racialAbility",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!x9CNZJaI2Znlez73.qJwJpPErlaErqapA",
+      "flags": {}
+    }
+  ],
+  "name": "Tarantula",
+  "prototypeToken": {
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/bestiary/spider-tarantula.webp"
+    }
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 2
+      },
+      "con": {
+        "value": 12
+      },
+      "dex": {
+        "value": 17
+      },
+      "int": {
+        "value": null
+      },
+      "str": {
+        "value": 11
+      }
+    },
+    "attributes": {
+      "quadruped": false,
+      "speed": {
+        "climb": {
+          "base": 30
+        }
+      }
+    },
+    "details": {
+      "biography": {
+        "value": "<h1>Tarantula</h1><p>A medium spider of black and greens.</p><h3>Tarantula (CR 1)</h3><p>XP 400<br>N Medium Vermin<br>Init: +3; Senses Darkvision 60 ft., Tremorsense 60 ft.; Perception +4</p><h5>DEFENSE</h5><p>AC 14, touch 13, flat-footed 11 (+3 dex, +1 natural)<br>hp 16 [27] (3d8+3)<br>Fort +4, Ref +4, Will +1<br>Immune mind-affecting effects</p><h5>OFFENSE</h5><p>Speed 30 ft., Climb 30 ft.<br>Melee Bite +2 (1d6 plus poison)<br>Special Attack Critical Attack, Web (+5 ranged, DC 12, hp 3)</p><h5>STATISTICS</h5><p>Str 11, Dex 17, Con 12, Int -, Wis 10, Cha 2<br>Base Atk +2; CMB +2; CMD 15 (27 vs. trip)<br>Skills Climb +16, Perception +4 (+8 in webs), Stealth +7 (+11 in web); Racial Modifiers +4 Perception (+8 in webs), +4 Stealth (+8 in web), +16 Climb</p><h5>SPECIAL ABILITIES</h5><h3>Critical Attack (Ex)</h3><p>Once every 1d4 rounds as a standard action, the tarantula can inflict more pain than normal. If they succeed at hitting with their bite attack, the damage is 1d6 x 1.5 for total damage.</p><h3>Poison (Ex)</h3><p>Bite - injury; save Fort DC 12; frequency 1/round for 4 rounds; effect 1d2 Strength damage; cure 1 save.</p><p>Description</p><p>A large and poisonous spider that will devour anything it can bring down, even creatures larger than itself. Humans have been known to fall prey to this carnivorous arachnid. The tarantula's silk is incredibly strong and can support its huge body as it swings through the shadowy caves it likes to call home. Once stuck in its stick threads, prey is caught fast and escape is impossible. They rarely appear in near towns, preferring dark and dank places which are rarely popular with people. But if you are passing through a cave or ruin, keep one eye on the darkness overhead…</p>"
+      },
+      "cr": {
+        "base": 1
+      }
+    },
+    "traits": {
+      "ci": [
+        "mind-affecting effects"
+      ],
+      "senses": {
+        "dv": {
+          "value": 60
+        },
+        "ts": {
+          "value": 60
+        }
+      }
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!x9CNZJaI2Znlez73",
+  "flags": {}
+}

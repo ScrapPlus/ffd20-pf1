@@ -1,0 +1,51 @@
+{
+  "_id": "EKxIReh25ncz2gSw",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Blood of the Dragon (Ex) - Tail Sweep (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "sp1aLjsSE37e0A1x",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "description": {
+      "value": "<h2><em>Tail Sweep (Ex)</em>: </h2><p>At 8th level, by spending 1 point of dragon blood as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, the dragoon can make a trip combat maneuver with his polearm or spear against creatures within an area that he threatens. The affected area must consist of at least three contiguous squares. Additionally, the dragoon receives a bonus to this combat maneuver check equal to half his dragoon level. This action does not provoke attacks of opportunity, and does not cause the dragoon to fall prone should he fail his check by 10 or more.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p><hr><p>Programming note</p><p>Link this to Blood of the Dragon (Ex) under Links&gt;charges to ensure proper Blood of the Dragon daily use.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!EKxIReh25ncz2gSw",
+  "flags": {}
+}

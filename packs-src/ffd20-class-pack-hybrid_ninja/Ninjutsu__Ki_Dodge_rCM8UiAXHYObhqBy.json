@@ -1,0 +1,50 @@
+{
+  "_id": "rCM8UiAXHYObhqBy",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "TgKcLQ7Kdsr8SejQ",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Ninjutsu: Ki Dodge",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "6WUfH8On0UvS4Sqz",
+        "activation": {
+          "type": "immediate"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "ninjutsuKiDodge"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "description": {
+      "value": "<p>As an immediate action, a ninja with this ninjutsu can spend 1 point from her ki pool to cause an attack against her to miss when it might otherwise hit. When a ninja activates this ninjutsu, her outline shifts and wavers, granting her concealment (20% miss chance) against all attacks for 1 round.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!rCM8UiAXHYObhqBy",
+  "flags": {}
+}

@@ -1,0 +1,68 @@
+{
+  "_id": "QNIGxsFk9WAxFBKn",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/bhavacakra.png",
+  "name": "Bhavacakra",
+  "system": {
+    "actions": [
+      {
+        "_id": "PAohxv2gYpUT1trU",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "msak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/bhavacakra.png",
+        "name": "Use",
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You charge energy into your hand and make a melee touch attack against a target. If successful, you slam the conjured energy into the target's essence and deal 1d6 non-elemental damage per ninja level. (maximum of 15d6).</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/bhavacakra/\">Bhavacakra</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Ninja": 5
+      }
+    },
+    "level": 5,
+    "school": "nel",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!QNIGxsFk9WAxFBKn",
+  "flags": {}
+}

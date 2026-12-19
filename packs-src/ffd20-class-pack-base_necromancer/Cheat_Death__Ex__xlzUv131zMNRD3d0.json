@@ -1,0 +1,36 @@
+{
+  "_id": "xlzUv131zMNRD3d0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Cheat Death (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "fort",
+        "text": "Whenever anyone attempts a coup de grace on the necromancer, he automatically makes the subsequent Fortitude save"
+      }
+    ],
+    "description": {
+      "value": "<h3>Cheat Death (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 7th level, the necromancer's mastery over death and dying has progressed to the point where he can deny a foe the ability to send him into death's embrace in a single, cowardly blow. Whenever anyone attempts a coup de grace on the necromancer, he automatically makes the subsequent Fortitude save. The attacker still deals just as much damage as he normally would, and the necromancer could still die from that damage. Similarly, when he takes massive damage (50 or more points of damage from a single attack), the necromancer automatically succeeds on the Fortitude save to survive the associated trauma, although he can be killed by sheer damage dealt.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/#cheat-death\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!xlzUv131zMNRD3d0",
+  "flags": {}
+}

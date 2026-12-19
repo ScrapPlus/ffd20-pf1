@@ -1,0 +1,80 @@
+{
+  "_id": "iIcBEGuKhrvGpQUJ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/containers/bags/sack-simple-leather-tan.webp",
+  "name": "Fairy Dust",
+  "system": {
+    "actions": [
+      {
+        "_id": "nFu5Phjw1MF2dp1H",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/containers/bags/sack-simple-leather-tan.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Grants Fly for 5 minutes."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "fairyDust",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 5,
+    "description": {
+      "unidentified": "<p>A pouch containing golden dust from a fey creature that lets off a tingling sound when fluttering through their air.</p>",
+      "value": "<p>Price 1,500 gil; Slot -; CL 5th; Weight 0.1 lb; Aura faint enhancing/elemental (wind)</p> <p> </p> <p>DESCRIPTION</p> <p>A pouch containing golden dust from a fey creature that lets off a tingling sound when fluttering through their air.</p> <p> </p> <p>EFFECTS</p> <p>When sprinkled on a creature, for 5 minutes the creature gains the ability to fly via magic at a speed of 20 feet (or 15 feet if it wears medium or heavy armor, or if it carries a medium or heavy load), going upwards halves the speed whereas going down doubles the speed, such as the Fly spell. </p> <p> </p> <p>CONSTRUCTION REQUIREMENTS</p> <p>Cost 750 gil; Feats Craft Alchemical Item; Spells Fly</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1500,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Bag of dust"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!iIcBEGuKhrvGpQUJ",
+  "flags": {}
+}

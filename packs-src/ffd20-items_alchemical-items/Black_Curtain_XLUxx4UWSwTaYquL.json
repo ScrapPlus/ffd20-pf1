@@ -1,0 +1,82 @@
+{
+  "_id": "XLUxx4UWSwTaYquL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/cloth/cloth-bolt-purple.webp",
+  "name": "Black Curtain",
+  "system": {
+    "actions": [
+      {
+        "_id": "ucP1OhvBKW7fRs05",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/cloth/cloth-bolt-purple.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Grants immunity to shadow damage for [[1d4]] rounds."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "drk"
+    },
+    "cl": 7,
+    "description": {
+      "unidentified": "<p>A simple black sheet of fabric</p>",
+      "value": "<p>Grants immunity to shadow damage for 1d4 rounds.</p>\n<p>Aura: moderate dark</p>\n<p>CL: 7th</p>\n<p>Spell Needed: Protection from Elements</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1400,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "black fabric"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!XLUxx4UWSwTaYquL",
+  "flags": {}
+}

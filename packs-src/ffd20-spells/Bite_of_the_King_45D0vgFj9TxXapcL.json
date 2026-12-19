@@ -1,0 +1,76 @@
+{
+  "_id": "45D0vgFj9TxXapcL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Bite of the King",
+  "system": {
+    "actions": [
+      {
+        "_id": "rf3MzzmdzjB1eyQ1",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d8+12",
+              "types": [
+                "bludgeoning"
+              ]
+            },
+            {
+              "formula": "12",
+              "types": [
+                "earth"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one living creature of a size that does not exceed caster's"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Your mouth opens impossibly wide and engulfs your foe. You swallow loudly and your mouth returns to normal size, leaving no trace of your foe behind. When you cast this spell, you can send a creature to a pocket “stomach” dimension with a successful melee touch attack. The target you touch must make a successful Fortitude save. If it fails its saving throw, the creature is sent to the stomach dimension. The victim takes 2d8+12 points of bludgeoning damage and 12 points of earth damage per round while in the stomach dimension. The victim can cut its way out by using a light slashing or piercing weapon to deal 35 points of damage to the stomach dimension (AC 21). A creature that successfully exits appears to cut its way free from thin air, appearing in a space adjacent to you. Each time you cast this spell, you create a separate temporary stomach dimension.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/bite-of-the-king/\">Bite of the King</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 8
+      }
+    },
+    "level": 8,
+    "school": "nec",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!45D0vgFj9TxXapcL",
+  "flags": {}
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "kvAW1GF7jPmR3EIb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Stunning Finale",
+  "system": {
+    "actions": [
+      {
+        "_id": "QfmYfLgd8YrKwjGk",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "immediate"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Fortitude partial — see description",
+          "type": "fort"
+        },
+        "target": {
+          "value": "up to 3 creatures, no two of which can be more than 30 ft. apart"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You must have a bardic performance in effect to perform this song. With a flourish, you immediately end your bardic performance, assaulting the senses of the targets with your finale. Each target is stunned for 1 round. On a successful Saving Throw, a target is staggered for 1 round.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/stunning-finale/\">Stunning Finale</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!kvAW1GF7jPmR3EIb",
+  "flags": {}
+}

@@ -1,0 +1,86 @@
+{
+  "_id": "THcOZEQqDrglrW6Q",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Mud Gun",
+  "system": {
+    "actions": [
+      {
+        "_id": "UJAEhTj8VCAhQ3L9",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6+2",
+              "types": [
+                "earth"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1d4]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Fortitude partial (see description)",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates a desert sahuagin spitting a mud projectile out of it mouth towards a target within 30 feet. The caster must make a ranged touch attack, and if it hits, the target takes 1d6+2 points of earth damage and must make a Fortitude save or be inflicted with Weighted status effect for 1d4 rounds.</p> <hr /> <p>Learned From minor earth elemental, earth elemental, brown dragon hatchling, brown dragon wyrmling, &amp; desert sahuagin</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/mud-gun/\">Mud Gun</a></p>"
+    },
+    "descriptors": [
+      "earth"
+    ],
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 1
+      }
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!THcOZEQqDrglrW6Q",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "4kO00KVgXWk0vccO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Full-Cure",
+  "system": {
+    "actions": [
+      {
+        "_id": "uATy6mlDyEY9tsSO",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "living creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Your touch heals the target to full health, healing all damage.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/full-cure/\">Full-Cure</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 7,
+        "White Mage": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!4kO00KVgXWk0vccO",
+  "flags": {}
+}

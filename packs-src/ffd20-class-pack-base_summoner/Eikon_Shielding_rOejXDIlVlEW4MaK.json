@@ -1,0 +1,53 @@
+{
+  "_id": "rOejXDIlVlEW4MaK",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "nfu3rnR0dJ8pvZHc",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/radiant_shield.png",
+  "name": "Eikon Shielding",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Summoner"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "lILCfq72",
+        "formula": "2",
+        "target": "sac",
+        "type": "untyped"
+      },
+      {
+        "_id": "i3OUAs4w",
+        "formula": "2",
+        "target": "allSavingThrows",
+        "type": "circumstance"
+      }
+    ],
+    "description": {
+      "value": "<h3 id=\"eikon-shielding\"><strong>Eikon Shielding</strong> <strong>(</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\"><strong>Su</strong></a><strong>)</strong></h3><p>At 5th level, the dominant receives a +2 shield bonus to his Armor Class and a +2 circumstance bonus on his saving throws. This bonus does not apply if the dominant is grappled, helpless, paralyzed, stunned, or unconscious.</p><p>This ability replaces guardian presence.</p>"
+    },
+    "showInQuickbar": true,
+    "sources": [
+      {
+        "date": "2026-04-29",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/archetypes/dominant/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!rOejXDIlVlEW4MaK",
+  "flags": {}
+}

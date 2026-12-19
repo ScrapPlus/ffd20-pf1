@@ -1,0 +1,30 @@
+{
+  "_id": "LNDq3hG9iLksBYZB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Shove Aside",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>Whenever the berserker charges, he may push past one of his allies. That ally does not block the path of the charge as long as the ally is not adjacent to the target of the charge. This does not move the ally's position; it simply allows the berserker to move past.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!LNDq3hG9iLksBYZB",
+  "flags": {}
+}

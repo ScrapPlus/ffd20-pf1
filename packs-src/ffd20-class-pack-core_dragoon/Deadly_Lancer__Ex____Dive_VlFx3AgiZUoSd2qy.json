@@ -1,0 +1,47 @@
+{
+  "_id": "VlFx3AgiZUoSd2qy",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Deadly Lancer (Ex) - Dive",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "yCuT74Qk71Y34B68",
+        "activation": {
+          "type": "full"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Dive",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "description": {
+      "value": "<h3>Deadly Lancer (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 1st level, a dragoon has learned the technique of utilizing the impact of his jump attacks to devastate his enemies. This can manifest as either a long jump, a high jump, or a dive attack.</p><p><em>Dive: </em>While airborne (from a high jump or flying), the dragoon can perform a dive attack against a target of lower altitude as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#full-round\">full-round action</a>. A high jump is normally considered part of a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a>, but can also be used as part of the <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#full-round\">full-round action</a> to perform a dive attack.</p><p>For every 10 feet of altitude the dragoon possesses, his dive attack gains 5 feet of horizontal range originating from his location whereby he may select a target within. Upon selecting a target, the dragoon dives his target and makes an attack (this cannot be a combat maneuver), receiving a +1 circumstance attack bonus for every 10 feet of altitude difference between him and the target. If the attack hits, the dragoon deals normal damage + long jump Deadly Lancer damage + an additional 1d6 of damage for every 10 feet of altitude difference. The bonus damage dice and attack bonus derived from the altitude difference is capped by the dragoon's level (ex: a 5th level dragoon cannot exceed a +5 attack bonus and 5d6 points of extra damage from altitude differences), and is not multiplied on a critical hit or any class feature that multiplies damage.</p><p>After a successful dive attack, the dragoon lands into an open square within 10 feet of his target, with the altitude difference being subtracted from the dragoon's starting altitude for the purposes of calculating falling damage.</p><p>If the dive attack misses, the dragoon lands in the nearest eligible square as if he charged on foot and takes falling damage. Treat the dragoon's starting altitude as the point from which he fell for the purposes of calculating falling damage (1d6 points of damage per 10 feet fallen, to a maximum of 20d6). The dragoon cannot use the Fly skill to negate this falling damage.</p><p>Any movement that is part of a dive attack does not provoke attacks of opportunity. Any distance traveled that is part of a dive attack does not contribute to the dragoon's maximum jump distance.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#deadly-lancer\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!VlFx3AgiZUoSd2qy",
+  "flags": {}
+}

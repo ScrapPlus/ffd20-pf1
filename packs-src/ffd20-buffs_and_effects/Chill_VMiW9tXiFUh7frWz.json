@@ -1,0 +1,34 @@
+{
+  "_id": "VMiW9tXiFUh7frWz",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Chill",
+  "system": {
+    "changes": [
+      {
+        "_id": "uetywax5",
+        "formula": "1d6",
+        "target": "wdamage",
+        "type": "enh"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "meleeWeapon",
+        "text": "Bonus damage is ice.  Target must make a Fortitude save vs the Blue Mage's Chill spell or be staggered."
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates biting cold of a ice lizard's bite. The caster can imbue his weapon or natural weapon to inflict an additional 1d6 points of ice damage on a hit, and any creature that takes this additional ice damage must make a Fortitude save or be staggered for 1 round by the numbing chill.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!VMiW9tXiFUh7frWz",
+  "flags": {}
+}

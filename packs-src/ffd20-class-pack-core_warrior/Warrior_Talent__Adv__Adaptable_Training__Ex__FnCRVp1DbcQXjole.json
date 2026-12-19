@@ -1,0 +1,35 @@
+{
+  "_id": "FnCRVp1DbcQXjole",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Talent, Adv: Adaptable Training (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "changes": [
+      {
+        "_id": "6QuGeTw1",
+        "formula": "@classes.warrior.level",
+        "target": "bonusSkillRanks",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/warrior-talents/\">Warrior Talents on FFd20</a> This version updated on 09/23/2023</p><hr><h2>Adaptable Training (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h2><h3>—</h3><p>The warrior can use his base attack bonus in place of his ranks in one skill of his choice from the following list: Acrobatics, Climb, Disguise, Escape Artist, Intimidate, Knowledge (engineering), Profession (soldier), Ride, or Swim. The warrior need not be wearing armor or using a shield to use this option. When using adaptable training, the warrior substitutes his total base attack bonus (including his base attack bonus gained through levels in other classes) for his ranks in this skill, but adds the skill's usual ability score modifier and any other bonuses or penalties that would modify that skill. Once a skill has been selected, it cannot be changed and the warrior can immediately retrain all of his ranks in the selected skill at no additional cost in money or time. In addition, the warrior adds all skills chosen with this option to his list of class skills. A warrior can choose this option up to four times.</p><hr><p>Programming note</p><p>This Talent is programmed to just add your warrior level to ranks, so please keep in mind and make sure one of the listed skills is kept at max rank.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Warrior Talent, Adv"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!FnCRVp1DbcQXjole",
+  "flags": {}
+}

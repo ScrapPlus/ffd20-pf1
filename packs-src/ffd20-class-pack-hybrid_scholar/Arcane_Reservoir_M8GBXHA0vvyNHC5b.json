@@ -1,0 +1,54 @@
+{
+  "_id": "M8GBXHA0vvyNHC5b",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ESpqdWEkW4HH9cSb",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/aetherflow.png",
+  "name": "Arcane Reservoir",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "otozpu3DajiEcC0S",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Boost Spell"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Scholar"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link other abilities that use Arcane Reservoir under this one</p>",
+      "value": "<h3 id=\"arcane-reservoir\">Arcane Reservoir (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>Beginning of 2nd level, a scholar has an innate pool of magical energy that she can draw upon to fuel her scholar exploits and enhance her spells. The scholar's arcane reservoir can hold a maximum amount of magical energy equal to 3 + the scholar's level. Each day, after resting 8 hours, the scholar's arcane reservoir fills with raw magical energy, gaining a number of points equal to 3 + half of her scholar's level. She can also regain these points through the consume MP class feature and some scholar exploits. The arcane reservoir can never hold more points than the maximum amount noted above; points gained in excess of this total are lost.</p><p>Points from the scholar reservoir are used to fuel many of the scholar's powers. In addition, the scholar can expend 1 point from her arcane reservoir as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a> whenever she casts a spell. If she does, she can choose to increase the caster level by 1 or increase the spell's DC by 1. She can expend no more than 1 point from her reservoir on a given spell in this way.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@classes.scholar.level",
+      "per": "day",
+      "rechargeFormula": "3+floor(@classes.scholar.level/2)",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!M8GBXHA0vvyNHC5b",
+  "flags": {}
+}

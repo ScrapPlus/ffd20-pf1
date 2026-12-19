@@ -1,0 +1,83 @@
+{
+  "_id": "LEv3QJqUL9YcSRpp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Poison Needles",
+  "system": {
+    "actions": [
+      {
+        "_id": "af5txOB5Jsiqf2hr",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d4",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1d4]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates shooting out a green needles from their fingertip like a Hornet towards the opponent. The caster must make a range touch attack, and if it hits, the target takes 2d4 points of non-elemental damage and must make a Fortitude save or be inflicted with the Poison status effect doing 1d4 points of non-elemental damage per round.</p> <hr /> <p>Learned From Wasp Family</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/poison-needles/\">Poison Needles</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 1
+      }
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!LEv3QJqUL9YcSRpp",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "nel"
+      ]
+    }
+  }
+}

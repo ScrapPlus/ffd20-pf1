@@ -1,0 +1,33 @@
+{
+  "_id": "PCxOZFR8UEmnqPE3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gunbreaker Talents, Adv: Advanced Form-Switch",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites: Improved Form-Switch gunbreaker talent</p> <p>The gunbreaker can use Form-Switch as a swift action instead or freely during a full attack. This allows him to make as many additional off-hand attack as he has the feats for, though he must switch forms for each off-hand attack.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunbreaker Talents, Advanced"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!PCxOZFR8UEmnqPE3",
+  "flags": {}
+}

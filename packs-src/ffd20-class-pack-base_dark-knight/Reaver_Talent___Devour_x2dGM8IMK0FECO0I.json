@@ -1,0 +1,49 @@
+{
+  "_id": "x2dGM8IMK0FECO0I",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/TankRollAction/anticipation.png",
+  "name": "Reaver Talent - Devour",
+  "system": {
+    "actions": [
+      {
+        "_id": "h36WGmfDJnmWRwj8",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/TankRollAction/anticipation.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At a cost of 1 stamina point, as a standard action, the reaver tears into an enemy, consuming its life force to heal the reaver. The reaver makes a standard attack at his highest attack bonus, if it hits, it deals normal damage and heals the reaver for half of the damage dealt.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/archetypes/reaver/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "misc",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!x2dGM8IMK0FECO0I",
+  "flags": {}
+}

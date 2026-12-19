@@ -1,0 +1,58 @@
+{
+  "_id": "hBn8QYYRYLiVvQkn",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Celerity, Lesser",
+  "system": {
+    "actions": [
+      {
+        "_id": "iTUMvE1jd6SGmOpK",
+        "activation": {
+          "type": "immediate",
+          "unchained": {
+            "type": "reaction"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "self"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You borrow a slice of time from the future, pulling it into the present so that you can act. Upon casting this spell, you can immediately take a move action. After performing this action, you are dazed until the end of your next turn.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/celerity-lesser/\">Celerity, Lesser</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!hBn8QYYRYLiVvQkn",
+  "flags": {}
+}

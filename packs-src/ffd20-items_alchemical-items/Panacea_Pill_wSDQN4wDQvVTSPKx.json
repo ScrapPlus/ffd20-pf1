@@ -1,0 +1,75 @@
+{
+  "_id": "wSDQN4wDQvVTSPKx",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/gems/pearl-natural.webp",
+  "name": "Panacea Pill",
+  "system": {
+    "actions": [
+      {
+        "_id": "tCDBobO3jBaqzUi1",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/gems/pearl-natural.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "personal",
+          "value": "10"
+        },
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 17,
+    "description": {
+      "unidentified": "<p>A strange milky pill.</p>",
+      "value": "<p>Cures 1 magical negative status effect of any level.</p>\n<p>Usage: contact</p>\n<p>Aura: strong healing</p>\n<p>CL: 17th</p>\n<p>Spell Needed: Basuna</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 7650,
+    "subType": "alchIngested",
+    "unidentified": {
+      "name": "Strange pill"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!wSDQN4wDQvVTSPKx",
+  "flags": {}
+}

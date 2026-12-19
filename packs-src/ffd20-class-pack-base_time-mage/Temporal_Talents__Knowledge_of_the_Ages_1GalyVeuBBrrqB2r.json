@@ -1,0 +1,33 @@
+{
+  "_id": "1GalyVeuBBrrqB2r",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Temporal Talents: Knowledge of the Ages",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>The time mage can search through time to recall some bit of forgotten lore or information. By spending a mote of time, the time mage can retry any Knowledge skill check he had made within the past minute, gaining an insight bonus on the check equal to his Intelligence modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Temporal Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!1GalyVeuBBrrqB2r",
+  "flags": {}
+}

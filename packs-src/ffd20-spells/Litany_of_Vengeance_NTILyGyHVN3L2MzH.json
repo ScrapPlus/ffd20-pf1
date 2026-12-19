@@ -1,0 +1,55 @@
+{
+  "_id": "NTILyGyHVN3L2MzH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "wyj6osq73CzmDKro",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Litany of Vengeance",
+  "system": {
+    "actions": [
+      {
+        "_id": "eKeq0MsMHeSvK2Bt",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This litany causes your enemy to feel the pain of blows more sharply. Anyone who hits the target with an attack gains a +5 sacred bonus to that attack's damage. While subject to this spell, the target cannot be the target of another spell that has the word “litany” in the title.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/l/litany-of-vengeance/\">Link to Spell on FFd20</a> This version updated on 03/24/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Paladin": 4
+      }
+    },
+    "level": 4,
+    "school": "multi",
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!NTILyGyHVN3L2MzH",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "lit"
+      ]
+    }
+  }
+}

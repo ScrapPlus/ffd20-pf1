@@ -1,0 +1,77 @@
+{
+  "_id": "ctyuTTt64FXZuuhi",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Sect Powers: Moonbeam (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "RUPz7YOs8fdsVsnb",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Moonbeam!",
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6+floor(@classes.astrologian.level/2)",
+              "types": [
+                "ice"
+              ]
+            }
+          ]
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "melee",
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "dc": "10+(floor(@classes.astrologian.level/2))+@abilities.wis.mod",
+          "description": "Negate blindness.",
+          "type": "fort"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/sect-powers/\">Sect Powers</a></p> <p>Moonbeam (Su)</p> <p>At 8th level, while under the Nocturnal Sect, the astrologian can fire a ray of moonlight as a ranged touch attack at any creature within 30 feet. This ray deals 1d6 points of ice damage + 1 for every 2 astrologian levels she possesses. In addition, the target must succeed at a Fortitude save (DC 10 + half of the astrologian's level + her Wisdom modifier) or become blinded for 1 round.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Sect Power",
+      "Nocturnal"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ctyuTTt64FXZuuhi",
+  "flags": {}
+}

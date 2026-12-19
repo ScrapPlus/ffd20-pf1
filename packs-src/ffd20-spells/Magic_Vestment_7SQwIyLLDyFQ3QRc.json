@@ -1,0 +1,66 @@
+{
+  "_id": "7SQwIyLLDyFQ3QRc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Magic Vestment",
+  "system": {
+    "actions": [
+      {
+        "_id": "2J7eJC52r1fzXTo9",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] hours (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates (object)",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "armor or shield touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You imbue a suit of armor or a shield with an enhancement bonus of +1 per four caster levels (maximum +5 at 20th level). An outfit of regular clothing counts as armor that grants no AC bonus for the purpose of this spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/magic-vestment/\">Magic Vestment</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 3,
+        "Red Mage": 3,
+        "White Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!7SQwIyLLDyFQ3QRc",
+  "flags": {}
+}

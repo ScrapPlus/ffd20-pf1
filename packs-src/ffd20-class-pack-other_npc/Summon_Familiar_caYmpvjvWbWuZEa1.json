@@ -1,0 +1,39 @@
+{
+  "_id": "caYmpvjvWbWuZEa1",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fPCyDvZI1CYRysvq",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Summon Familiar",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Lil’ Witch"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Make sure to take add the feat</p>",
+      "value": "<h3 id=\"summon-familiar\"><strong>Summon Familiar</strong></h3><p>At 2nd level, a lil' witch gains the @UUID[Compendium.ffd20-pf1.ffd20-feats.Item.BSU7txx1ZeYS9f7f]{Familiar} feat as a bonus feat.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-20",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/npc-classes/lil-witch/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!caYmpvjvWbWuZEa1",
+  "flags": {}
+}

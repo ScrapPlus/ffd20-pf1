@@ -1,0 +1,72 @@
+{
+  "_id": "ZZkX53sNokEPyjR0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Blood of the Dragon (Ex) - Dragon Sight (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "A1cWR2x8CpyKRV7p",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "@classes.dragoon.level"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "target": {
+          "value": "ally within 20 feet"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "changeFlags": {
+      "mediumArmorFullSpeed": true
+    },
+    "changes": [
+      {
+        "_id": "5R289XoC",
+        "formula": "floor(((@classes.dragoon.level)+3)/4)",
+        "target": "mDexA",
+        "type": "untyped"
+      },
+      {
+        "_id": "1KCJojVs",
+        "formula": "0-floor(((@classes.dragoon.level)+3)/4)",
+        "target": "acpA",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<h3>Dragon Sight (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 11th level, by spending 1 point of dragon blood as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, the azure dragoon creates a magical tether between himself and an ally within 20 feet, granting both of them a +1 insight bonus to attack and damage rolls for every 3 levels the dragoon possesses. If either the dragoon or his tethered ally starts or ends their turn more than 20 feet apart from the other, the tether breaks, immediately ending the bonuses for both of them. This effect lasts for a number of rounds equal to the dragoon's level.</p><p>This ability modifies dragon sight.</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-core_dragoon.biXDRSha8s0d0dEe]{Blood of the Dragon (Ex) - Dragon Sight (Ex) Buff}</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#armor-training\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p><hr><p>Programming note</p><p>Ensure that the level of the buff is updated to be correct when you level up</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ZZkX53sNokEPyjR0",
+  "flags": {}
+}

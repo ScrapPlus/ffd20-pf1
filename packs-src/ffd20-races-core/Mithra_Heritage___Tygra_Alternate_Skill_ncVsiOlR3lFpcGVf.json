@@ -1,0 +1,46 @@
+{
+  "_id": "ncVsiOlR3lFpcGVf",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Mithra Heritage - Tygra Alternate Skill",
+  "system": {
+    "changes": [
+      {
+        "_id": "XP5ufZMz",
+        "formula": "2",
+        "target": "skill.dev",
+        "type": "racial"
+      },
+      {
+        "_id": "BYgn70jm",
+        "formula": "2",
+        "target": "skill.knowledge.technology",
+        "type": "racial"
+      },
+      {
+        "_id": "eohpyduE",
+        "formula": "2",
+        "target": "skill.pilot",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<p>Replacing the Natural Hunter trait from the base heritage, please remember that any trait that replace Natural Hunter would replace this, or is unable to be swapped.</p><h2>Tygra Alternate Skill Modifiers:</h2><p>+2 racial bonus on Disable Device, Knowledge (Technology), Pilot</p>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Mithra"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ncVsiOlR3lFpcGVf",
+  "flags": {}
+}

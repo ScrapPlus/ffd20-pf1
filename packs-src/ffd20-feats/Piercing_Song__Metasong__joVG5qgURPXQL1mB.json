@@ -1,0 +1,23 @@
+{
+  "_id": "joVG5qgURPXQL1mB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Piercing Song (Metasong)",
+  "system": {
+    "description": {
+      "value": "<p>Your studies have helped you develop methods to overcome spell resistance.</p> <h5>BENEFIT</h5> <p>When you perform a piercing song against a target with spell resistance, it treats the spell resistance of the target as 5 lower than its actual SR.<br />MP Increase: +1 (a piercing song costs 1 additional MP more than the actual MP cost of the song.) In addition, the perform check DC increases by +1.</p>"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!joVG5qgURPXQL1mB",
+  "flags": {}
+}

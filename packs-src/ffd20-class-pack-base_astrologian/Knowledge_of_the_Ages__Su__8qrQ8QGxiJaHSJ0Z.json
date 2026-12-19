@@ -1,0 +1,56 @@
+{
+  "_id": "8qrQ8QGxiJaHSJ0Z",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Knowledge of the Ages (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "oA9DURVAQZztARAM",
+        "activation": {
+          "type": "free"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "target": {
+          "value": "Self"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 6th level, the astrologian can search through time to recall some bit of forgotten lore or information. She can retry any Knowledge skill check she has made within the past minute, gaining an insight bonus on the check equal to her Wisdom modifier. She can use this ability a number times per day equal to her Wisdom modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Skill Check"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!8qrQ8QGxiJaHSJ0Z",
+  "flags": {}
+}

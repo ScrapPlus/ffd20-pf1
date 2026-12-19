@@ -1,0 +1,90 @@
+{
+  "_id": "3KthKVPdqrik3FyM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/gems/pearl-natural.webp",
+  "name": "White Globe",
+  "system": {
+    "actions": [
+      {
+        "_id": "jff4uFycUKK08Sfh",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack",
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6+10",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/gems/pearl-natural.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "17",
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "lit"
+    },
+    "cl": 10,
+    "description": {
+      "unidentified": "<p>A simple sphear, it almost seems to have light moving inside.</p>",
+      "value": "<p>Inflicts Light III (5d6+10 holy damage; DC 17 Fortitude partial save).</p> <p>Aura: moderate light</p> <p>CL: 10th</p> <p>Spell Needed: Light III</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1500,
+    "subType": "alchContact",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!3KthKVPdqrik3FyM",
+  "flags": {}
+}

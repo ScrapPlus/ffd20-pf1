@@ -1,0 +1,50 @@
+{
+  "_id": "6gaQ5YwEuyNsKjgN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Devotion (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "53IWqPf7UxXrbQWF",
+        "activation": {
+          "type": "special"
+        },
+        "description": "<p>Silent Spell and Still Spell Metamagic boosts spell level by 2</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p>At 14th level, a cleric can apply the Silent Spell and Still Spell feats to a spell he is about to cast. This does not alter the MP cost. He can use this ability once per day at 14th level and one additional time per day for every two cleric levels beyond 14th. Even though this ability does not modify the spell's MP cost, he cannot use this ability to cast a spell whose modified spell level would be above the level of the highest-level spell that he is capable of casting. This ability always applies both feats (the cleric cannot use it to just apply one or the other).</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "floor((@classes.cleric.level-12)/2)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!6gaQ5YwEuyNsKjgN",
+  "flags": {}
+}

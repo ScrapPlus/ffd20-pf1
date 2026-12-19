@@ -1,0 +1,65 @@
+{
+  "_id": "sfWzR2Lr4dcZMBt5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/synastry.png",
+  "name": "Synastry (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "SIqKYey6anJfqfWw",
+        "activation": {
+          "type": "move"
+        },
+        "duration": {
+          "units": "round",
+          "value": "@abilities.wis.mod"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/synastry.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "One ally"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 9th level, the astrologian can create an aetheric bond with an ally. As a move action, the astrologian can choose an ally within 30 feet to bond with and any healing spells the astrologian casts that heals a creature not affected by the bond heals the bonded ally for half of the amount the spell healed for. This ability lasts for a number of rounds equal to the astrologian's Wisdom modifier and is usable a number of times per day equal to her Wisdom modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Healing"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!sfWzR2Lr4dcZMBt5",
+  "flags": {}
+}

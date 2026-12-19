@@ -1,0 +1,71 @@
+{
+  "_id": "mK83dhwIn7z9957Y",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Cactuar's Thousand Needles",
+  "system": {
+    "actions": [
+      {
+        "_id": "jlertXHKkJmCKPWX",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "area": "cone-shaped burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(10,@cl))d4",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "15"
+        },
+        "save": {
+          "description": "Reflex half"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Cactuar, a desert dwelling cactus-like creature that sprays sharp needles in a 15-ft.-cone, dealing 1d4 points of non-elemental damage per level (maximum of 10d4).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/thousand-needles/\">Thousand Needles</a></p>"
+    },
+    "descriptors": [
+      "Non-Elemental"
+    ],
+    "learnedAt": {
+      "class": {
+        "Summoner": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!mK83dhwIn7z9957Y",
+  "flags": {}
+}

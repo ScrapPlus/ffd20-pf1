@@ -1,0 +1,56 @@
+{
+  "_id": "kumLkiBEHguLxRSJ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "WORyR1H3LhXUM6Qn",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Virtuoso Performance",
+  "system": {
+    "actions": [
+      {
+        "_id": "kPx67Jl4vzgvf4Bt",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>While this song is active, you may start a second bardic performance while maintaining another. Starting the second performance costs 2 rounds of bardic performance instead of 1. Maintaining both performances costs a total of 3 rounds of bardic performance for each round they are maintained. When this song ends, one of the performances ends immediately (your choice). Virtuoso performance does not stack with any other method of maintaining simultaneous bardic performances.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/v/virtuoso-performance/\">Virtuoso Performance</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!kumLkiBEHguLxRSJ",
+  "flags": {}
+}

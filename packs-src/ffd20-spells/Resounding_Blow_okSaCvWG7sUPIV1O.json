@@ -1,0 +1,71 @@
+{
+  "_id": "okSaCvWG7sUPIV1O",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Resounding Blow",
+  "system": {
+    "actions": [
+      {
+        "_id": "HeEol3C6Up3NqkT5",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude partial — see description",
+          "type": "fort"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You must have a melee weapon in hand to cast this spell. On a successful melee attack, your weapon resounds with a thunderous clash. The target takes 1d6 points of non-elemental damage. Your weapon is not harmed by this attack. The target is also staggered for 1 round on a successful attack. A successful Fortitude save negates the staggering effect. On a successful critical hit, the target is stunned for 1 round and deafened for 1d6 rounds. A successful Fortitude save negates the stunning and deafening effects. This spell immediately ends if your weapon leaves your hand. Resounding blow stacks with the thundering weapon property.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/resounding-blow/\">Resounding Blow</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 4,
+        "Paladin": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!okSaCvWG7sUPIV1O",
+  "flags": {}
+}

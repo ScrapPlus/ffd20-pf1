@@ -1,0 +1,71 @@
+{
+  "_id": "2l7irlCr8keBLtjw",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Scathe",
+  "system": {
+    "actions": [
+      {
+        "_id": "bf0IPunN8MNMBq2N",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30-ft.-radius spread",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 20))d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A blast of raw magical energy explodes dealing 1d6 points of non-elemental damage per caster level (maximum 20d6) to every creature within the area.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/scathe/\">Scathe</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "nel",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!2l7irlCr8keBLtjw",
+  "flags": {}
+}

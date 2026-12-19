@@ -1,0 +1,41 @@
+{
+  "_id": "XH4PmO59j5OgUolH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/hand/glove-frayed-cloth-grey.webp",
+  "name": "Blind Gloves",
+  "system": {
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 4,
+    "description": {
+      "unidentified": "<p>Black gloves that seem to obsorb light.</p>",
+      "value": "<p>These gloves grant your melee/ranged attacks a chance to inflict Blind status (Fortitude DC 12) for 1d4 rounds. Firearms, gunblades, bows, crossbows, and slings bestow the enfeebling energy upon their ammunition.</p> <p>Aura: faint enfeedling</p> <p>CL: 4th</p> <p>Spell needed Blind</p> <p> </p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 4000,
+    "proficient": true,
+    "slot": "hands",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Gloves"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!XH4PmO59j5OgUolH",
+  "flags": {}
+}

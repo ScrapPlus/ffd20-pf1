@@ -1,0 +1,42 @@
+{
+  "_id": "WVJ2VknQdkXvEsLs",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Haste.png",
+  "name": "Haste",
+  "system": {
+    "changes": [
+      {
+        "_id": "30eeexli",
+        "formula": "1",
+        "target": "attack",
+        "type": "untyped"
+      },
+      {
+        "_id": "q8mq531i",
+        "formula": "1",
+        "target": "ac",
+        "type": "dodge"
+      },
+      {
+        "_id": "9viytobb",
+        "formula": "1",
+        "target": "ref",
+        "type": "dodge"
+      }
+    ],
+    "description": {
+      "value": "<p>A hasted creature gains a +1 bonus on attack rolls and a +1 dodge bonus to AC and <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Reflex\">Reflex</a> saves. Any condition that makes you lose your <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Dexterity-Dex-\">Dexterity</a> bonus to Armor Class (if any) also makes you lose dodge bonuses.</p>"
+    },
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!WVJ2VknQdkXvEsLs",
+  "flags": {}
+}

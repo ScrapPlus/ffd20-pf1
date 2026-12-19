@@ -1,0 +1,66 @@
+{
+  "_id": "vcgQdbq92QQbIvjM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Flare Burst",
+  "system": {
+    "actions": [
+      {
+        "_id": "r0dq75ADXLHBvA0L",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "10-ft.-radius burst",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "10",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions as burst of light, except it affects all creatures in a 10-foot-radius burst from the target point.</p> <p> </p> <p>This cantrip creates a burst of light. If you cause the light to burst in front of a single creature, that creature is dazzled for 1 minute unless it makes a successful Fortitude save. Sightless creatures, as well as creatures already dazzled, are not affected by burst of light.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/flare-burst/\">Flare Burst</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/burst-of-light/\">Burst of Light</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!vcgQdbq92QQbIvjM",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enflit"
+      ]
+    }
+  }
+}

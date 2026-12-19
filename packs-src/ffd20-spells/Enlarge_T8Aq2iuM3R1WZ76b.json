@@ -1,0 +1,57 @@
+{
+  "_id": "T8Aq2iuM3R1WZ76b",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Enlarge",
+  "system": {
+    "actions": [
+      {
+        "_id": "w51ISF5yMVYcgpJo",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell causes instant growth of the caster, doubling its height and multiplying its weight by 8. This increase changes the caster's size category to the next larger one. The caster gains a +2 size bonus to <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Strength-Str-\">Strength</a>, a -2 size penalty to <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Dexterity-Dex-\">Dexterity</a> (to a minimum of 1), and a -1 penalty on attack rolls and <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Armor-Class\">AC</a> due to its increased size.</p> <p>The caster whose size increases to Large has a space of 10 feet and a natural reach of 10 feet. This spell does not change the caster's speed.</p> <p>If insufficient room is available for the desired growth, the caster attains the maximum possible size and may make a <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Strength-Str-\">Strength</a> check (using its increased Strength) to burst any enclosures in the process. If it fails, it is constrained without harm by the materials enclosing it.</p> <p>All equipment worn or carried by the caster is similarly enlarged by the spell. Melee weapons affected by this spell deal more damage (see Table: Medium/Large Weapon Damage). Other magical properties are not affected by this spell. Any enlarged item that leaves the enlarged caster's possession (including a projectile or thrown weapon) instantly returns to its normal size. This means that thrown and projectile weapons deal their normal damage. Magical properties of enlarged items are not increased by this spell.</p> <p>Multiple magical effects that increase size do not stack.</p> <h2>Table: Medium/Large Weapon Damage</h2> <table> <thead> <tr> <th>Medium Weapon Damage</th> <th>Large Weapon Damage</th> </tr> </thead> <tbody> <tr> <td>1d2</td> <td>1d3</td> </tr> <tr> <td>1d3</td> <td>1d4</td> </tr> <tr> <td>1d4</td> <td>1d6</td> </tr> <tr> <td>1d6</td> <td>1d8</td> </tr> <tr> <td>1d8</td> <td>2d6</td> </tr> <tr> <td>1d10</td> <td>2d8</td> </tr> <tr> <td>1d12</td> <td>3d6</td> </tr> <tr> <td>2d4</td> <td>2d6</td> </tr> <tr> <td>2d6</td> <td>3d6</td> </tr> <tr> <td>2d8</td> <td>3d8</td> </tr> <tr> <td>2d10</td> <td>4d8<br /><br /></td> </tr> </tbody> </table> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/enlarge/\">Enlarge</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Red Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!T8Aq2iuM3R1WZ76b",
+  "flags": {}
+}

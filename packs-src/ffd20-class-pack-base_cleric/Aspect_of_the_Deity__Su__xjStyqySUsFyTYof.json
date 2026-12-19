@@ -1,0 +1,53 @@
+{
+  "_id": "xjStyqySUsFyTYof",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Aspect of the Deity (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "IZYJIHb8EOY6uE4p",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p>At 19th level, the cleric can channel an aspect of his deity, growing in power and martial ability. Once per day as a swift action, a cleric can treat his level as his base attack bonus, gains DR 10/—, and can move at his full speed regardless of the armor he is wearing or his encumbrance. This ability lasts for 1 minute.</p><hr><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_cleric.9leeNONZQ8HR7Y3d]{Aspect of the Deity}</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!xjStyqySUsFyTYof",
+  "flags": {}
+}

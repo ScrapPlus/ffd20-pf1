@@ -1,0 +1,36 @@
+{
+  "_id": "U1PM142TXAqsOmPk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/hide.png",
+  "name": "Hide in Plain Sight",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Thief"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "skill.ste",
+        "text": "can use the Stealth skill even while being observed."
+      }
+    ],
+    "description": {
+      "value": "<p>At 17th level, the thief can use the Stealth skill even while being observed.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!U1PM142TXAqsOmPk",
+  "flags": {}
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "4kEqjcFxJqdDJYYc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Spells",
+  "system": {
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>An astrologian casts astromancy spells which are drawn from the <a href=\"https://www.finalfantasyd20.com/magic/spells-by-class/astrologian/\">astrologian spell list</a>. An astrologian begins play with 3 1st level astromancy spells of her choice. The astrologian also selects a number of additional 1st-level spells equal to her Wisdom modifier to add to her list of spells. Each time a character attains a new astrologian level, she gains two spells of her choice to add to her list of spells. The two free spells must be of spell levels she can cast. Like most mages, an astrologian can find or purchase scrolls with spells to add to her repertoire.</p> <p>To learn or cast a spell, the astrologian must have a Wisdom score equal to at least 10 + the spell level (Wis 11 for 1st-<wbr />level spells, Wis 12 for 2nd-<wbr />level spells, and so forth). The Difficulty Class for a saving throw against a astrologian's spell is 10 + the spell level + the astrologian's Wisdom modifier. In addition, an astrologian gains additional MP for having a high attribute (Wisdom&mdash;see Table: Bonus MP per Day (by Spell Level) on the <a href=\"https://www.finalfantasyd20.com/system-rules/mp-system/\">MP System page</a>).</p> <p>Astrologians learn a number of cantrips, or 0-level spells. These spells are cast like any other spell, but they do not consume MP and may be used again. Astrologians begin with 4 0-level spells and gain an additional 0-level spell every three levels after 1st level.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Spells"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!4kEqjcFxJqdDJYYc",
+  "flags": {}
+}

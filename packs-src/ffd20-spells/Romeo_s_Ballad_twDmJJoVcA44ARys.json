@@ -1,0 +1,61 @@
+{
+  "_id": "twDmJJoVcA44ARys",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Romeo's Ballad",
+  "system": {
+    "actions": [
+      {
+        "_id": "bXEsobvCMqyMQOmz",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one enemy"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You play a soft ballad, causing an enemy to be immobilized. Each round this song is in effect, an enemy within 30 feet of the bard suffers the Immobilize status effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/romeos-ballad/\">Romeo's Ballad</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!twDmJJoVcA44ARys",
+  "flags": {}
+}

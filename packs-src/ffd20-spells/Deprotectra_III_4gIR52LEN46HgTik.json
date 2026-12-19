@@ -1,0 +1,63 @@
+{
+  "_id": "4gIR52LEN46HgTik",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Deprotectra III",
+  "system": {
+    "actions": [
+      {
+        "_id": "QV9sm1bE3EPYVeRg",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "20-ft.-radius burst",
+        "duration": {
+          "units": "spec",
+          "value": "3 rounds + [[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/d/deprotectra/\">Deprotectra</a>, except the creatures in the area of effect are inflicted with a -6 penalty to Armor Class for the duration of the spell.</p> <p> </p> <p>Creatures within the area of effect have their physical resistance reduced. Creatures in the area of effect are inflicted with the Deprotect status effect that incurs a -2 penalty to Armor Class for the duration of the spell. Deprotectra counters and dispels Protectra.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/deshell-iv/\">Deprotectra III</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/deprotectra/\">Deprotectra</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 7,
+        "White Mage": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!4gIR52LEN46HgTik",
+  "flags": {}
+}

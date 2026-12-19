@@ -1,0 +1,79 @@
+{
+  "_id": "bqMEo9HfYN5TMDSc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Marrow Drain",
+  "system": {
+    "actions": [
+      {
+        "_id": "TiAoCCIXxtUeR8zf",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d3+1",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the MP siphoning of a skeleton. The target must make a Fortitude save or be drained for 1d3+1 MP which heals the caster's MP pool for the same amount. If the caster lacks an MP pool, its HP is restored instead.</p> <hr /> <p>Learned From Skeleton Family and Soul Family</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/marrow-drain/\">Marrow Drain</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 1
+      }
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!bqMEo9HfYN5TMDSc",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

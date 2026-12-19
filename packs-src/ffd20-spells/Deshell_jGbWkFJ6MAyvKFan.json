@@ -1,0 +1,67 @@
+{
+  "_id": "jGbWkFJ6MAyvKFan",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Deshell",
+  "system": {
+    "actions": [
+      {
+        "_id": "BZZhcdwA6Tc8DGwO",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "3 rounds + [[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target of this spell has their magical resistance reduced. The target is inflicted with a -2 penalty to Saving Throws versus spells, spell-like abilities, and supernatural abilities for the duration of the spell. Deshell counters and dispels Shell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/deshell/\">Deshell</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 1,
+        "White Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!jGbWkFJ6MAyvKFan",
+  "flags": {}
+}

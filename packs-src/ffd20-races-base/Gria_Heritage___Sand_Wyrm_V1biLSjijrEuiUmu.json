@@ -1,0 +1,54 @@
+{
+  "_id": "V1biLSjijrEuiUmu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Gria Heritage - Sand Wyrm",
+  "system": {
+    "changes": [
+      {
+        "_id": "rCybgpsj",
+        "formula": "2",
+        "target": "dex",
+        "type": "racial"
+      },
+      {
+        "_id": "zlQ6fuYh",
+        "formula": "2",
+        "target": "wis",
+        "type": "racial"
+      },
+      {
+        "_id": "GoiL71F5",
+        "formula": "-2",
+        "target": "str",
+        "type": "racial"
+      },
+      {
+        "_id": "g6rsZDeB",
+        "formula": "35",
+        "operator": "set",
+        "target": "landSpeed",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<h1>Variant Gria Heritages</h1><p>Although many grias follow the general model of the gria, many more do not. Those of different lineages may evince dramatically different manifestations of their heritage, both in appearance and in ability. Here are 4 different potential heritages for gria PCs. If you choose to use a specific bloodline instead of the general rules for creating a gria, you should work with your GM to ensure that your character's appearance reflects that bloodline.</p><h2>Ability Score Racial Traits</h2><p>These Gria gain +2 Dexterity, +2 Wisdom, and -2 Strength.</p><h2>Movement</h2><p>Gria have a base speed of 30 feet on land. While gria wings are too small to provide true flight, the same magic that empowers dragons allows gria to achieve limited flight for short periods of time while wearing light or no armor and carrying no more than a light load. A gria can fly with clumsy maneuverability a number of rounds at a time equal to her Constitution bonus. A gria can attempt to fly for longer durations by making Constitution check each additional round of flight (DC 10 + 2 per extra round). A gria's natural fly speed is equal to her base land speed. After flying, a gria must rest a number of rounds equal to twice the number of rounds spent flying before flying again.</p><p>These Gria have:</p><p>Loses the ability to fly, but has a base move speed of 35 feet.</p><h2>Description</h2><p>These Gria were raised in the desert, adopting a desert nomad life.</p>"
+    },
+    "languages": [
+      "common",
+      "draconic"
+    ],
+    "subType": "racial",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!V1biLSjijrEuiUmu",
+  "flags": {}
+}

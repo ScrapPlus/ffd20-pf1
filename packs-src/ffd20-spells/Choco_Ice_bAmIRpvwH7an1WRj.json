@@ -1,0 +1,74 @@
+{
+  "_id": "bAmIRpvwH7an1WRj",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "icons/svg/frozen.svg",
+  "name": "Choco Ice",
+  "system": {
+    "actions": [
+      {
+        "_id": "XyGLnMGPnFOfyQTm",
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Choco Ice",
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6+5",
+              "types": [
+                "ice"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1d4]] rounds"
+        },
+        "effect": "The caster emulates a purple chocobo's ability to blast an opponent with ice within 30 ft. Requires a ranged touch attack roll to hit that deals 3d6+5 points of ice damage and inflicts the Frozen status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.",
+        "img": "icons/svg/frozen.svg",
+        "name": "Use",
+        "save": {
+          "description": "Resists Weighted Status",
+          "type": "fort"
+        },
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates a purple chocobo's ability to blast an opponent with ice within 30 ft. Requires a ranged touch attack roll to hit that deals 3d6+5 points of ice damage and inflicts the Frozen status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p><p> </p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "descriptors": [
+      "Ice"
+    ],
+    "learnedAt": null,
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!bAmIRpvwH7an1WRj",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

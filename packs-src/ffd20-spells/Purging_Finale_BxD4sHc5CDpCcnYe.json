@@ -1,0 +1,56 @@
+{
+  "_id": "BxD4sHc5CDpCcnYe",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Purging Finale",
+  "system": {
+    "actions": [
+      {
+        "_id": "ZFg3D4fSF0XhXIvm",
+        "actionType": "heal",
+        "activation": {
+          "type": "immediate"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "one living creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You must have a bardic performance in effect to perform this song. With a flourish, you immediately end your bardic performance, removing one of the following conditions on a creature within range affected by your bardic performance: cowering, dazzled, exhausted, paralyzed, shaken, or stunned.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/purging-finale/\">Purging Finale</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!BxD4sHc5CDpCcnYe",
+  "flags": {}
+}

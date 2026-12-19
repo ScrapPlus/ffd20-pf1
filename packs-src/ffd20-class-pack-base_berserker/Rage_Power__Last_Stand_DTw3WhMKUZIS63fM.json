@@ -1,0 +1,30 @@
+{
+  "_id": "DTw3WhMKUZIS63fM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Last Stand",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 12, Battlecry rage power</p> <p> </p> <p>By spending one round of rage, a berserker can use a move action to grant all allies within 10 feet the Diehard feat and immunity to fear for a number of rounds equal to the berserker's Charisma modifier (minimum 1). In addition, any ally affected by this ability reduced to 0 or fewer hit points automatically stabilizes and also gains temporary hit points equal to the berserker's class level. These temporary hit points dissipate after 1 minute if not expended.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!DTw3WhMKUZIS63fM",
+  "flags": {}
+}

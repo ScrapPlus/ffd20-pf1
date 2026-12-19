@@ -1,0 +1,52 @@
+{
+  "_id": "meHwyGV2LVcBOB3n",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fPCyDvZI1CYRysvq",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Hands of the Rogue (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Malefactor"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "ifyhSTKq",
+        "formula": "floor((@classes.malefactor.level+3)/6)",
+        "target": "skill.ste",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "cmb",
+        "text": "+[[floor((@classes.malefactor.level+3)/6)]] bonus on Steal combat maneuvers"
+      }
+    ],
+    "description": {
+      "value": "<h3 id=\"hands-of-the-rogue\"><strong>Hands of the Rogue (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>)</strong></h3><p>At 3rd level, the malefactor has become quite adept at taking from others, be it from their person or within sight. The malefactor gains a +1 bonus on Steal combat maneuvers and any Stealth or Sleight of Hand skill checks. These bonuses increase by an additional +1 bonus for every 6 levels after 3rd.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-20",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/npc-classes/malefactor/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!meHwyGV2LVcBOB3n",
+  "flags": {}
+}

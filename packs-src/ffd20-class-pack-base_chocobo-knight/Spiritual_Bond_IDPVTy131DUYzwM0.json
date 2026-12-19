@@ -1,0 +1,33 @@
+{
+  "_id": "IDPVTy131DUYzwM0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Spiritual Bond",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 18th level, the chocobo knight can grant his mount temporary hit points equal to his chocobo knight level once per day. While these temporary hit points last, when his mount is within 30 feet of him, he can choose to take the damage taken by his mount. The chocobo knight cannot take damage using this feature, if under the secondary effect of Rider's Bond.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!IDPVTy131DUYzwM0",
+  "flags": {}
+}

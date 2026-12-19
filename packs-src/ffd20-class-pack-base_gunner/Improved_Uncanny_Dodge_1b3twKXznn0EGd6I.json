@@ -1,0 +1,36 @@
+{
+  "_id": "1b3twKXznn0EGd6I",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Improved Uncanny Dodge",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Thief"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "can no longer be flanked except by those with 4 more thief levels than her."
+      }
+    ],
+    "description": {
+      "value": "<p>A Gunner of 11th level can no longer be flanked; she can react to opponents on opposite sides of her as easily as she can react to a single attacker. This defense denies creatures the flanking bonus by flanking her, unless the attacker has at least four more Gunner levels than the target does.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!1b3twKXznn0EGd6I",
+  "flags": {}
+}

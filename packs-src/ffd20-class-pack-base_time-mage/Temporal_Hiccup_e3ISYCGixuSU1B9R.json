@@ -1,0 +1,72 @@
+{
+  "_id": "e3ISYCGixuSU1B9R",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Temporal Hiccup",
+  "system": {
+    "actions": [
+      {
+        "_id": "sDxueCLMaTpoq2ZM",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "dc": "10+@classes.timeMage.level+@abilities.int.mod",
+          "description": "Will Negates",
+          "type": "will"
+        },
+        "tag": "temporalHiccup",
+        "target": {
+          "value": "Self for 1 charge, ally or enemy for 2 charges"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, a time mage is able to cause a temporal \"hiccup\" to reroll a single action that the time mage rolls (e.g., attack roll, skill check, or saving throw). The ability/skill check cannot take more than 1 round. The time mage may spend an additional use of temporal hiccup to affect an ally or enemy within 30 feet. If affecting an enemy, they receive a Will save (DC 10 + half of the time mage's level + his Intelligence modifier) to be unaffected. A time mage can use this ability a number of times per day equal to 3 + his Intelligence modifier as an immediate action.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "0",
+      "maxFormula": "3+@abilities.int.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!e3ISYCGixuSU1B9R",
+  "flags": {}
+}

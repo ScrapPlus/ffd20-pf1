@@ -1,0 +1,34 @@
+{
+  "_id": "JulEk4lz0VijX5XO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Shaped Area",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Black Mage",
+        "Magus"
+      ]
+    },
+    "description": {
+      "value": "<p>At 19th level, a black mage can alter areas of effect for spells that use one of the following shapes: burst, cone, cylinder, emanation, or spread. The alteration consists of creating spaces within the spell's area or effect that are not subject to the spell. The minimum dimension for these spaces is a 5 ft. cube. Furthermore, any shapeable spells have a minimum dimension of 5 ft. instead of 10 ft. He can use this ability a number of times per day equal to 3 + his Intelligence modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!JulEk4lz0VijX5XO",
+  "flags": {}
+}

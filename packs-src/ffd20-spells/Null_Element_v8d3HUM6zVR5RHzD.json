@@ -1,0 +1,70 @@
+{
+  "_id": "v8d3HUM6zVR5RHzD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "AZbG8xzdXweuBESU",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Null Element",
+  "system": {
+    "actions": [
+      {
+        "_id": "XaAlsmDLgpDpDxoD",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds (D) or until discharged (1 round/level)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You ward your allies against a single elemental-based attack, selecting an element when the spell is cast (earth, fire, holy, ice, lightning, shadow, water, or wind). The next time a target warded by this spell takes elemental damage of the selected type, that damage is negated. This spell only negates one instance of damage, any damage taken after is treated normally.</p><p> This spell was submitted as a part of the SCC for December 2020 by Still Landslide.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/n/null-element/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Red Mage": 3,
+        "White Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!v8d3HUM6zVR5RHzD",
+  "flags": {
+    "ffd20-pf1": {
+      "srInfo": "harmless"
+    }
+  }
+}

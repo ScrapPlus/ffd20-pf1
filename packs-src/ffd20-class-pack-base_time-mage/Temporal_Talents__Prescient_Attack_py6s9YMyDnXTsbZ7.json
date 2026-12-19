@@ -1,0 +1,33 @@
+{
+  "_id": "py6s9YMyDnXTsbZ7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Temporal Talents: Prescient Attack",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>The time mage may spend a mote as an immediate action after hitting a target with a weapon, ranged touch, or touch attack, allowing him to anticipate his opponent's defenses. The target is denied its Dexterity bonus against the time mage's attacks until the end of the time mage's next turn.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Temporal Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!py6s9YMyDnXTsbZ7",
+  "flags": {}
+}

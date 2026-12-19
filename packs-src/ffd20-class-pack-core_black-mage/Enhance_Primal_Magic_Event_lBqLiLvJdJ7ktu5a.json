@@ -1,0 +1,51 @@
+{
+  "_id": "lBqLiLvJdJ7ktu5a",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Enhance Primal Magic Event",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "9w7oOXP8l88d7gsw",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Black Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 5th level, when an arcanist triggers a primal magic event, as a swift action she can increase or decrease its CR by 1. If she makes a concentration check (DC 15 + the primal magic event's CR), she can instead increase or decrease the CR by 2. If she reduces a primal magic event's CR to less than 1, the event is negated. She can choose to use this ability after she determines what primal magic event she triggers, but before she resolves the effects of that event.</p> <p>This ability replaces metamagic enhancement.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/black-mage/archetypes/arcanist/\">Enhance Primal Magic Event on FFD20</a></p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Wild Magic"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!lBqLiLvJdJ7ktu5a",
+  "flags": {}
+}

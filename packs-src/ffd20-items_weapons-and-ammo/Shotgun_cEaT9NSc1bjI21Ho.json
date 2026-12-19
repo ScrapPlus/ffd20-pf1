@@ -1,0 +1,81 @@
+{
+  "_id": "cEaT9NSc1bjI21Ho",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/guns/gun-topbarrel.webp",
+  "name": "Shotgun",
+  "system": {
+    "actions": [
+      {
+        "_id": "iwz1ql3iyoix416k",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 8, @size)",
+              "types": [
+                "bludgeoning",
+                "piercing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "type": "standard"
+        },
+        "img": "icons/weapons/guns/gun-topbarrel.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 10,
+          "units": "ft",
+          "value": "20"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p><strong>Source</strong> <em>Ultimate Equipment pg. 43</em>, <em>Ultimate Combat pg. 140</em></p> <h3>Statistics</h3> <p><strong>Cost</strong> 5,000 gp <strong>Weight</strong> 12 lbs.</p> <p><strong>Damage</strong> 1d6 (small), 1d8 (medium); <strong>Critical</strong> x2; <strong>Range</strong> 20 ft.; <strong>Type</strong> B and P; <strong>Special</strong> scatter</p> <p><strong>Misfire</strong> 1-2; <strong>Capacity</strong> 1</p> <p><strong>Category</strong> Two-Handed; <strong>Proficiency</strong> Exotic</p> <h3>Description</h3> <p>This advanced version of the blunderbuss shoots in a 30-foot cone when firing pellets, and has a 20-foot range increment when firing a bullet (often called a slug). Shotguns can either be simple and functional, or art pieces in their own right, with engravings and inlay on the stocks and breeches. Those used by the upper class are often emblazoned with images of game animals, family crests, or elaborate maker's marks.</p> <p> </p> <p>A shotgun uses metal cartridges (loaded with either a bullet or pellets) as ammunition. <strong>This is an advanced firearm.</strong></p>"
+    },
+    "hardness": 10,
+    "held": "2h",
+    "hp": {
+      "base": 10
+    },
+    "price": 5000,
+    "proficient": true,
+    "subType": "exotic",
+    "uses": {
+      "value": 0
+    },
+    "weaponGroups": [
+      "firearms"
+    ],
+    "weaponSubtype": "ranged",
+    "weight": {
+      "value": 12
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!cEaT9NSc1bjI21Ho",
+  "flags": {}
+}

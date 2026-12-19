@@ -1,0 +1,33 @@
+{
+  "_id": "cRy9q6WplWJG5AkY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Gadget: Spare Hand",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>This long clockwork arm is strapped to the chest and acts as a third arm. Cranking the device's mechanism lets it operate for double the cranking time, and the mechanism can be cranked for up to 1 hour (e.g., cranking for 1 hour would produce 2 hours of operation time). The arm takes up the chest item slot but can aid in a number of tasks, including holding items and wielding shields. The arm provides a +2 mechanical bonus on any skill checks that involve fine work. As a swift action, the arm can retrieve any item from the engineer's person. The arm has hardness 8 and 15 hit points. It weighs 8 pounds.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!cRy9q6WplWJG5AkY",
+  "flags": {}
+}

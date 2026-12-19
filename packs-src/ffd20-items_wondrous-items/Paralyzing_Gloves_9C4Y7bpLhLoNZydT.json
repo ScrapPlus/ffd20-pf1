@@ -1,0 +1,41 @@
+{
+  "_id": "9C4Y7bpLhLoNZydT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/hand/glove-tooled-leather-brown.webp",
+  "name": "Paralyzing Gloves",
+  "system": {
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 6,
+    "description": {
+      "unidentified": "<p>These tight leather gloves look almost too small to wear.</p>",
+      "value": "<p>These gloves grant your melee/ranged attacks a chance to inflict Immobilize status (Will DC 14) for 1d4 rounds. Firearms, gunblades, bows, crossbows, and slings bestow the enfeebling energy upon their ammunition.</p> <p>Aura Moderate enfeebling</p> <p>CL: 6th</p> <p>Spell Needed immobilize</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 18000,
+    "proficient": true,
+    "slot": "hands",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Tight Gloves"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!9C4Y7bpLhLoNZydT",
+  "flags": {}
+}

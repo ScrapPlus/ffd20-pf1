@@ -1,0 +1,30 @@
+{
+  "_id": "f5G5l7fsxd17ctzK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Spell Sunder",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 10</p> <p> </p> <p>By spending one round of rage, the berserker can attempt to sunder an ongoing spell effect by succeeding at a combat maneuver check. For any effect other than one on a creature, the berserker must make his combat maneuver check against a CMD of 15 plus the effect's caster level. To sunder an effect on a creature, the berserker must succeed at a normal sunder combat maneuver against the creature's CMD + 10. If successful, the effect is dispelled.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!f5G5l7fsxd17ctzK",
+  "flags": {}
+}

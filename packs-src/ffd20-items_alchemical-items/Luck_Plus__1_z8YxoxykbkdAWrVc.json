@@ -1,0 +1,74 @@
+{
+  "_id": "z8YxoxykbkdAWrVc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/potions/magic-yellow.jpg",
+  "name": "Luck Plus +1",
+  "system": {
+    "actions": [
+      {
+        "_id": "uTFpgXHR7pr5o4zR",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/items/potions/magic-yellow.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "personal",
+          "value": "10"
+        },
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 17,
+    "description": {
+      "unidentified": "<p>A deep-yellow colored drink that tastes of sour fruits.</p>",
+      "value": "<p>Price 27,500 gil (+1), 55,000 gil (+2), 82,500 gil (+3), 110,000 gil (+4), 137,500 gil (+5); Slot -; CL 17th; Weight 1/2 lb; Aura strong enhancing</p> <h5>DESCRIPTION</h5> <p>A deep-yellow colored drink that tastes of sour fruits.</p> <h5>EFFECTS</h5> <p>Grants the user an inherent bonus from +1 to +5 (depending on the potency of the plus) to their Charisma score, this stacks to a maximum of +5 as well as with other plusses but not other inherent bonuses. After consuming a plus, the user cannot benefit from any plus until 1 week has passed.</p> <h5>CONSTRUCTION REQUIREMENTS</h5> <p>Cost 26,250 gil (+1), 52,500 gil (+2), 78,750 gil (+3), 105,000 gil (+4), 131,250 gil (+5); Feats <a href=\"https://www.finalfantasyd20.com/feats/item-creation-feats/craft-alchemical-item/\">Craft Alchemical Item</a>; Spells <a href=\"https://www.finalfantasyd20.com/magic/spells/o/overwhelming-presence/\">Overwhelming Presence</a></p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 27500,
+    "subType": "alchIngested",
+    "unidentified": {
+      "name": "Strange Drink"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.5
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!z8YxoxykbkdAWrVc",
+  "flags": {}
+}

@@ -1,0 +1,78 @@
+{
+  "_id": "m0FGjd80YysC8h2G",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/skills/green_32.jpg",
+  "name": "Silver Apple",
+  "system": {
+    "actions": [
+      {
+        "_id": "ISMjys9D4RrEgmwo",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/skills/green_32.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Restores stamina points equal to 5 + target's Constitution modifier"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "personal",
+          "value": "10"
+        },
+        "tag": "silverApple",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 3,
+    "description": {
+      "unidentified": "<p>It looks just like a apple, but with silver skin.</p>",
+      "value": "<p>Restores stamina points equal to 5 + target's Constitution modifier.</p> <p>Usage: ingested</p> <p>Aura: faint healing</p> <p>CL: 3rd</p> <p>Spell Needed: Restore</p> <p> </p> <p>'a silver apple' </p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 300,
+    "subType": "alchIngested",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!m0FGjd80YysC8h2G",
+  "flags": {}
+}

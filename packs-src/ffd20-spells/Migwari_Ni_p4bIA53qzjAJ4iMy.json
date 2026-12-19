@@ -1,0 +1,60 @@
+{
+  "_id": "p4bIA53qzjAJ4iMy",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Migwari-Ni",
+  "system": {
+    "actions": [
+      {
+        "_id": "VPGoQhKaqttINWCm",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1d4]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>As <a href=\"https://www.finalfantasyd20.com/magic/spells/m/migwari-ichi/\">Migwari-Ichi</a> but the effect increases to 50%.</p> <hr /> <p>You fortify the vital energies of a target so that when severely struck, their body is able to resist the blow.  During the duration of this ninjutsu, the subject has a 25% chance to negate all critical hits. This stacks with other effects such as Fortification.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/migwari-ni\">Migwari-Ni</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/migwari-ichi\">Migwari-Ichi</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Ninja": 6
+      }
+    },
+    "level": 6,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!p4bIA53qzjAJ4iMy",
+  "flags": {}
+}

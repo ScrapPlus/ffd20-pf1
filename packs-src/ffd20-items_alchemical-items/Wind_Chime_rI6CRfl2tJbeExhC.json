@@ -1,0 +1,90 @@
+{
+  "_id": "rI6CRfl2tJbeExhC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/tools/instruments/chimes-wood-white.webp",
+  "name": "Wind Chime",
+  "system": {
+    "actions": [
+      {
+        "_id": "gQyf4a6InnB3wlbd",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack",
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6+10",
+              "types": [
+                "wind"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/tools/instruments/chimes-wood-white.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "17",
+          "description": "Reflex partial",
+          "type": "ref"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 10,
+    "description": {
+      "unidentified": "<p>A wind chime, the sound hints at something more.</p>",
+      "value": "<p>Inflicts Aero III (5d6+10 wind damage; DC 17 Reflex partial save).</p>\n<p>Aura: moderate elemental (wind)</p>\n<p>CL: 10th</p>\n<p>Spell Needed: Aero III</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1500,
+    "subType": "alchContact",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!rI6CRfl2tJbeExhC",
+  "flags": {}
+}

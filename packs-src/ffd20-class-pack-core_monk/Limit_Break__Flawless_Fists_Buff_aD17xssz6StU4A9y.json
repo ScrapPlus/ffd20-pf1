@@ -1,0 +1,51 @@
+{
+  "_id": "aD17xssz6StU4A9y",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "zIWonj1m6jgjcs35",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Flawless Fists Buff",
+  "system": {
+    "changes": [
+      {
+        "_id": "9FF6owah",
+        "formula": "@classes.monk.level",
+        "target": "attack",
+        "type": "competence"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "effect",
+        "text": "Ignores DR and hardness up to [[@classes.monk.level]]"
+      }
+    ],
+    "description": {
+      "value": "<p>This Limit Break allows the monk to perfectly flow his ki around his body, sharpening both mind and body to a fine edge. For a duration of 1 round + 1 round per four monk levels after 1st, the monk gains a +1 competence bonus to his attack rolls and ignores damage reduction and hardness up to his monk level when using unarmed strikes. For every four monk levels attained after 1st, he gains an additional +1 competence bonus to his attack rolls.</p><p>This limit break requires only a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>.</p><hr /><p>Ignores DR and hardness up to [[@classes.monk.level]]</p>"
+    },
+    "duration": {
+      "end": "turnEnd",
+      "units": "round",
+      "value": "(floor(((@classes.monk.level) +3)/4))"
+    },
+    "level": null,
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/#limit-breaks"
+      }
+    ],
+    "subType": "feat",
+    "tags": [
+      "Limit Break"
+    ]
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!aD17xssz6StU4A9y",
+  "flags": {}
+}

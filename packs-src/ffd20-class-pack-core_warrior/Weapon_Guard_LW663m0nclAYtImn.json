@@ -1,0 +1,35 @@
+{
+  "_id": "LW663m0nclAYtImn",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Weapon Guard",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "allSavingThrows",
+        "text": "+[[floor(((@classes.warrior.level) +3)/4)]] bonus on saves against any effect that target his held weapons."
+      }
+    ],
+    "description": {
+      "value": "<h3>Weapon Guard (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 5th level, a warrior adds his chosen weapon bonus on saves against any effect that target his held weapons.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/#weapon-guard\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!LW663m0nclAYtImn",
+  "flags": {}
+}

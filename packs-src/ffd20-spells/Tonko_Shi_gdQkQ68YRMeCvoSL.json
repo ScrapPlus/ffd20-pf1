@@ -1,0 +1,63 @@
+{
+  "_id": "gdQkQ68YRMeCvoSL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Tonko-Shi",
+  "system": {
+    "actions": [
+      {
+        "_id": "rV3Rb2jX6iAFk9z0",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[(floor(@cl / 3))]] minutes (D)"
+        },
+        "effect": "Will negates (harmless) or Will negates (harmless, object)",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>As <a href=\"https://www.finalfantasyd20.com/magic/spells/v/vanish-superior/\">superior vanish</a>, but only effects self.</p> <hr /> <p>As you complete the spell, your senses dull somewhat. Upon releasing the spell's energy on your desired subject, your senses clear, although the spell's recipient can no longer be perceived.</p> <p>This powerful illusion functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/v/vanish/\">Vanish</a>, except that it masks image, scent, and sound-alike preventing speech and the casting of spells with somatic components (though the subject remains able to detect scents and can hear as normal), concealing the subject from all senses except touch. As with greater vanish, this spell doesn't end if the subject attacks. While invisible, the subject exudes no scent and is undetectable by scent, blindsense, tremorsense, and blindsight.</p> <p>Superior vanish renders the recipient immune to detection by <a href=\"https://www.google.com/url?client=internal-element-cse&amp;cx=008293744137546658687:5ojthtgxuhe&amp;q=https://www.finalfantasyd20.com/magic/spells/s/see-invisibility/&amp;sa=U&amp;ved=2ahUKEwi1z7igxbDnAhVPaq0KHc5qA10QFjAAegQIBRAB&amp;usg=AOvVaw0jVk8_mEWZznAaihTGAz3q\">see invisibility</a>, although creatures under the effect of the spell can be detected by <a href=\"https://www.google.com/url?client=internal-element-cse&amp;cx=008293744137546658687:5ojthtgxuhe&amp;q=https://www.finalfantasyd20.com/magic/spells/t/true-seeing/&amp;sa=U&amp;ved=2ahUKEwiEn9uvxbDnAhVKT6wKHQkpCQEQFjAAegQIBBAB&amp;usg=AOvVaw1epcmR3lAHzr9iLcAGmqrT\">true seeing</a>. Certain mundane conditions (such as leaving footprints) can also render a subject detectable.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/tonko-shi\">Tonko-Shi</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/v/vanish-superior/\">Vanish, Superior</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Ninja": 6
+      }
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!gdQkQ68YRMeCvoSL",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "ill",
+        "enh"
+      ]
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "_id": "PseEk7fORAK5aBnd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "igX5iRyZ4YHwDwck",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-ninja.svg",
+  "name": "Yurn",
+  "system": {
+    "actions": [
+      {
+        "_id": "bjS7YLTL6J94gJC6",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1d4]] rounds"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-ninja.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You blacken the energies of a target creature, causing them to be inflicted with the Cursed status effect for 1d4 rounds. A Fortitude save negates this effect.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/y/yurn\">Link to Spell on FFd20</a> This version updated on 03/27/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Ninja": 4
+      }
+    },
+    "level": 4,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "curse"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!PseEk7fORAK5aBnd",
+  "flags": {}
+}

@@ -1,0 +1,43 @@
+{
+  "_id": "wBVyGYNUhNzvvnwZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Bard-Song-Buff.png",
+  "name": "Focusing Chant",
+  "system": {
+    "changes": [
+      {
+        "_id": "tgawh6ie",
+        "formula": "1",
+        "target": "attack",
+        "type": "circumstance"
+      },
+      {
+        "_id": "6rxzw3k3",
+        "formula": "1",
+        "target": "skills",
+        "type": "circumstance"
+      },
+      {
+        "_id": "u5kchzbv",
+        "formula": "1",
+        "target": "allChecks",
+        "type": "circumstance"
+      }
+    ],
+    "description": {
+      "value": "<p>Gain +1 on attack rolls, skill checks, and ability checks.</p>"
+    },
+    "level": null,
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!wBVyGYNUhNzvvnwZ",
+  "flags": {}
+}

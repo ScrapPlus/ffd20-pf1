@@ -1,0 +1,84 @@
+{
+  "_id": "EL0BZvTaosDSjzLp",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "d4z3WxTIKTrLhXN2",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/13_BLM/transpose.png",
+  "name": "Transpositioning",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "AUnht2wit4vdTHJO",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/13_BLM/transpose.png",
+        "name": "Touch",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "transpositioning",
+        "target": {
+          "value": "One Ally"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      },
+      {
+        "_id": "TxUqjsqRf94O4Y2g",
+        "activation": {
+          "type": "immediate",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Swap",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Summoner"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"transpositioning\">Transpositioning (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 13th level, the summoner may touch a single ally as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>. He may then use an <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#immediate\">immediate action</a> in a later round to instantly teleport to his ally's position while he appears in the summoner's location. Once he touches his ally, this ability to transport locations lasts for a number of rounds equal to half his summoner level. When activating the swapping action, neither the summoner nor his ally is subject to attacks of opportunity, though any other actions may provoke as normal. The summoner must have line of sight to the chosen ally in order to trigger this power. This ability may be used a number of times per day equal to his Charisma modifier, though he may only use it with one ally at a time. If he uses this power with another ally while it is still active with a previous ally, the connection to the previous ally is automatically lost.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-20",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Movement"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "0",
+      "maxFormula": "@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!EL0BZvTaosDSjzLp",
+  "flags": {}
+}

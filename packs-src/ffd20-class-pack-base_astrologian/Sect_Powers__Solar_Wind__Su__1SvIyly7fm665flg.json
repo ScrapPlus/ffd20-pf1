@@ -1,0 +1,77 @@
+{
+  "_id": "1SvIyly7fm665flg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Sect Powers: Solar Wind (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "FvJ3mCBSdtleYxT3",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Solar Wind!",
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6+floor(@classes.astrologian.level/2)",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "footer": [
+            "At 11th level, this attack comes with a bull rush of +[[@classes.astrologian.level+@abilities.wis.mod]]."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "melee",
+          "units": "ft",
+          "value": "30"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/sect-powers/\">Sect Powers</a></p> <p>Solar Wind (Su)</p> <p>At 8th level, while under the Diurnal Sect, the astrologian can unleash a blast of searing wind at a single target within 30 feet as a ranged touch attack with no range increment. The solar wind deals 1d6 points of fire damage + 1 for every 2 astrologian levels she possesses. At 11th level, she can also knock an opponent back, treating the blast as a bull rush combat maneuver that uses her caster level + her Wisdom modifier in place of her CMB.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Sect Power",
+      "Diurnal"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!1SvIyly7fm665flg",
+  "flags": {}
+}

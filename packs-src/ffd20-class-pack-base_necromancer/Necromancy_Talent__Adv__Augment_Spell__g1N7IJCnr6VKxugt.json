@@ -1,0 +1,54 @@
+{
+  "_id": "g1N7IJCnr6VKxugt",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent, Adv: Augment Spell*",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "WyIi7X77zqgm2syi",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "special"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p>Any spell the necromancer knows that has a variable that increases by caster level which has a maximum, that maximum is increased by the equivalent of one additional caster level. Thus, a necromancer with this talent deals a maximum of 1d6+6 shadow damage with dark, and deals a maximum of 11d6 shadow damage with darkra.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!g1N7IJCnr6VKxugt",
+  "flags": {}
+}

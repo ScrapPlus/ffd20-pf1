@@ -1,0 +1,46 @@
+{
+  "_id": "vy3B2wrWMhndeEHh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Hume Trait Alt - Silver Tongued",
+  "system": {
+    "changes": [
+      {
+        "_id": "mukovAv2",
+        "formula": "2",
+        "target": "skill.blf",
+        "type": "racial"
+      },
+      {
+        "_id": "8imoxIN4",
+        "formula": "2",
+        "target": "skill.dip",
+        "type": "racial"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skill.dip",
+        "text": "when they use Diplomacy to shift a creature's attitude, they can shift up to three steps up rather than just two."
+      }
+    ],
+    "description": {
+      "value": "<h2>Alternate Racial Traits</h2><p>The following alternate racial traits may be selected in place of one or more of the standard racial traits above. Consult your GM before selecting any of these new options.</p><h2>Silver Tongued: </h2><p>Humes are often adept at subtle manipulation and putting even sworn foes at ease. Humes with this trait gain a +2 bonus on Diplomacy and Bluff checks. In addition, when they use Diplomacy to shift a creature's attitude, they can shift up to three steps up rather than just two. </p><h5>This racial trait replaces skilled.</h5>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Hume"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!vy3B2wrWMhndeEHh",
+  "flags": {}
+}

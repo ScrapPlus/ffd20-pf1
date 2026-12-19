@@ -1,0 +1,30 @@
+{
+  "_id": "ARDybBxtMbQbwWnu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Strike",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>At 15th level, whenever the berserker scores a natural 20 critical hit on a target, the berserker may spend 1 round of rage to rend his target's flesh apart in a rage strike. The target must make a Fortitude save or die. The DC of this save is equal to 10 + 1/2 the berserker's level + the berserker's Strength modifier.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ARDybBxtMbQbwWnu",
+  "flags": {}
+}

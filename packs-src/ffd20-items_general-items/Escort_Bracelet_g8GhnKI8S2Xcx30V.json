@@ -1,0 +1,45 @@
+{
+  "_id": "g8GhnKI8S2Xcx30V",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/finger/ring-fish-silver.webp",
+  "name": "Escort Bracelet",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "gozxozt9",
+        "formula": "10",
+        "target": "mhp",
+        "type": "enh"
+      }
+    ],
+    "cl": 4,
+    "description": {
+      "value": "<p>This bracelet halves all elemental damage.</p>\n<p>Aura: strong elemental (all)</p>\n<p>CL: 16th</p>\n<p>Spell Needed: Elemental Resistance</p>\n<p> </p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 184000,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!g8GhnKI8S2Xcx30V",
+  "flags": {}
+}

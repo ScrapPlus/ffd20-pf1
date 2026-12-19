@@ -1,0 +1,65 @@
+{
+  "_id": "Jgs31fuZax12bhvo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fhzn37nr08JeKq1c",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Immobilize",
+  "system": {
+    "actions": [
+      {
+        "_id": "7Zu8fPtEnPMR6yo1",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target of this spell receives the Immobilize status effect. The victim is unable to move for the duration of the spell or until cured.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/i/immobilize/\">Immobilize</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 3,
+        "White Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Jgs31fuZax12bhvo",
+  "flags": {}
+}

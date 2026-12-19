@@ -1,0 +1,72 @@
+{
+  "_id": "lNcee3mwg7OJ8Umm",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith Talent: Divine Retribution (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "FvJVYsxz2lH7IpIi",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "special"
+        },
+        "description": "<p>You place a curse on the subject. Choose one of the following.</p><ul><li>-6 decrease to an ability score (minimum 1).</li><li>-4 penalty on attack rolls, saves, ability checks, and skill checks.</li><li>Each turn, the target has a 50% chance to act normally; otherwise, it takes no action.</li></ul><p>You may also invent your own curse, but it should be no more powerful than those described above.</p><p>The curse bestowed by this spell cannot be dispelled, but it can be removed with a <a href=\"https://www.finalfantasyd20.com/magic/spells/c/cross/\">Cross</a> or <a href=\"https://www.finalfantasyd20.com/magic/spells/b/basuna\">Basuna</a> spell.</p>",
+        "duration": {
+          "units": "perm"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "The save DC increases by +2 if his weapon has a ×3 critical multiplier, or by +4 if it is ×4."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "14+@abilities.cha.mod",
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "See Ability text"
+        },
+        "uses": {
+          "autoDeductChargesCost": "3"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p><hr><p>Divine Retribution (Su)</p><p>Faith class feature, Divine Wrath and Divine Judgment faith talents</p><p>When a cleric confirms a critical hit, he may sacrifice 3 faith points to invoke the Bestow Curse spell upon the target as an immediate action (using the cleric's caster level). The save DC increases by +2 if his weapon has a ×3 critical multiplier, or by +4 if it is ×4. The cleric can also use this ability in response to being critically hit, even if the attack incapacitates or kills the cleric.</p><hr><p>Link to Faith under Links&gt;Charges</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "per": "charges",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!lNcee3mwg7OJ8Umm",
+  "flags": {}
+}

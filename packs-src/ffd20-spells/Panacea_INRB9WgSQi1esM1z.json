@@ -1,0 +1,67 @@
+{
+  "_id": "INRB9WgSQi1esM1z",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Panacea",
+  "system": {
+    "actions": [
+      {
+        "_id": "7kvqGg0aR6MIQL0K",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You detoxify any poison (magical and non-magical) status effects in the creature. A cured creature suffers no additional effects from the poison and any temporary effects are ended, but the spell does not reverse instantaneous effects, such as hit point damage, temporarily ability damage, or effects that don't go away on their own.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/panacea/\">Panacea</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 2,
+        "Paladin": 2,
+        "Red Mage": 2,
+        "White Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!INRB9WgSQi1esM1z",
+  "flags": {}
+}

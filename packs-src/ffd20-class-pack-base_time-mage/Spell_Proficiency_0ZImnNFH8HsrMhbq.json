@@ -1,0 +1,33 @@
+{
+  "_id": "0ZImnNFH8HsrMhbq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Spell Proficiency",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Time mages are considered to have the <a href=\"https://www.d20pfsrd.com/feats/combat-feats/precise-shot-combat/\">Precise Shot</a> feat while casting spells, using class features that require ranged touch or using any magical items that require ranged touch.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Feat"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!0ZImnNFH8HsrMhbq",
+  "flags": {}
+}

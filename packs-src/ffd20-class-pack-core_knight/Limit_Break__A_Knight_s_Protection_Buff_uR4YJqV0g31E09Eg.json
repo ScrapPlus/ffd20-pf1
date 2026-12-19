@@ -1,0 +1,28 @@
+{
+  "_id": "uR4YJqV0g31E09Eg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: A Knight’s Protection Buff",
+  "system": {
+    "changes": [
+      {
+        "_id": "hQtfdh9i",
+        "formula": "(floor(((@item.level) +3)/4)*5)",
+        "target": "spellResist",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>This Limit Break covers both the knight and his allies in a protective bubble. For a duration of 1 round + 1 round per four knight levels after 1st, this Limit Break grants the knight and any allies within 30 feet a protective bubble that grants damage reduction 1/- as well as spell resistance 5. Damage reduction increases by 1 and spell resistance increases by 5 per four knight levels after 1st. This DR and SR stacks with any granted by the knight's class features and knight talent. This limit break requires only a swift action.</p><hr><p>DR bonus: [[(floor(((@item.level) +3)/4))]]/-</p><p>Spell Resistance: [[(floor(((@item.level) +3)/4)*5)]]</p><hr><p>Set level to the level of the knight</p>"
+    },
+    "level": 1
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!uR4YJqV0g31E09Eg",
+  "flags": {}
+}

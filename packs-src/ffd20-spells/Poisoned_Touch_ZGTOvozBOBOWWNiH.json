@@ -1,0 +1,78 @@
+{
+  "_id": "ZGTOvozBOBOWWNiH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Poisoned Touch",
+  "system": {
+    "actions": [
+      {
+        "_id": "C0kgL0rGeeeUJ00n",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d3",
+              "types": [
+                "Constitution damage"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; see text"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude negates — see description",
+          "type": "fort"
+        },
+        "target": {
+          "value": "living creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Calling upon the venomous powers of natural predators, you infect the subject with a horrible poison by making a successful melee touch attack. This poison deals 1d3 Constitution damage per round for 6 rounds. Poisoned creatures can make a Fortitude save each round to negate the damage and end the affliction.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/poisoned-touch/\">Poisoned Touch</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 4,
+        "Necromancer": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ZGTOvozBOBOWWNiH",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "necenf"
+      ]
+    }
+  }
+}

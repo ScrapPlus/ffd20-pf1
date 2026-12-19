@@ -1,0 +1,60 @@
+{
+  "_id": "oXOzEenJHWUFA2eL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fhzn37nr08JeKq1c",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Infectga",
+  "system": {
+    "actions": [
+      {
+        "_id": "XBpbM74hOCUCNNB9",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature/2 levels (maximum of 5)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/i/infect/\">Infect</a>, except it affects one creature per two levels (maximum of 5) within 30 feet of each other.</p> <p> </p> <p>The target of this spell receives the Disease status effect. The victim is unable to be healed for the duration of the spell or until cured.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/i/infectga/\">Infectga</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/i/infect/\">Infect</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 5,
+        "Necromancer": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!oXOzEenJHWUFA2eL",
+  "flags": {}
+}

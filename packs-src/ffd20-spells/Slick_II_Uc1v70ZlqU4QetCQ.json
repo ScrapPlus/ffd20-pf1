@@ -1,0 +1,68 @@
+{
+  "_id": "Uc1v70ZlqU4QetCQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Slick II",
+  "system": {
+    "actions": [
+      {
+        "_id": "AAQn2ZipSHj5lT6L",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "area": "20 ft burst",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature afflicted with Frozen status effect"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/s/slick\">Slick</a>, but the area of effect increases to 20-ft.-radius burst and must make a DC 15 Acrobatics check to walk within or through the area of slick ice at half normal speed as well as hampering movement by 10 feet.</p> <p> </p> <p>The target for this spell requires the Frozen status effect to be in effect. Once you cast this spell, the Frozen status effect is removed and a burst of slick ice explodes centered on the target in a 10-ft.-radius burst. Any creature in the area when the spell is cast must make a successful Reflex save or fall. A creature can walk within or through the area of slick ice at half normal speed with a DC 10 Acrobatics check. Failure means it can't move that round (and must then make a Reflex save or fall), while failure by 5 or more means it falls (see the Acrobatics skill for details). Creatures that do not move on their turn do not need to make this check and are not considered flat-footed. In addition, the ice hampers the creatures' movements, reducing movement speed by 5 feet until they escape the ice.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/slick-ii/\">Slick II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/slick/\">Slick</a></p>"
+    },
+    "descriptors": [
+      "Ice"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Uc1v70ZlqU4QetCQ",
+  "flags": {}
+}

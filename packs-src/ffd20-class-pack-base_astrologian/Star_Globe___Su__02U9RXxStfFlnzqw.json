@@ -1,0 +1,51 @@
+{
+  "_id": "02U9RXxStfFlnzqw",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/minor_arcana.png",
+  "name": "Star Globe  (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "Uqd0W25MhZb55dxF",
+        "activation": {
+          "type": "free"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/06_AST/minor_arcana.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>Beginning of 1st level, as a free action, the astrologian is able to summon a star globe. A star globe is a glowing orb in which a deck of tarot cards flows around it. It is the central foci for the astrologian's Draw abilities. Functioning only in the hands of an astrologian, the star globe deals 1d4 + Wisdom modifier points of damage. The astrologian must make a ranged touch attack that has a range of 25 feet + 5 feet per two astrologian levels after 1st. The star globe disappears if the astrologian is unconscious, dead, or if it leaves the astrologian's hands for any length of time.</p> <p> </p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Weapon"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!02U9RXxStfFlnzqw",
+  "flags": {}
+}

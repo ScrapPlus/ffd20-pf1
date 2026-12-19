@@ -1,0 +1,90 @@
+{
+  "_id": "NvKiskJlMfAS0WZS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/staves/staff-obsidian.webp",
+  "name": "Power Staff",
+  "system": {
+    "actions": [
+      {
+        "_id": "s0gMBSVrH8HNFlxG",
+        "ability": {
+          "attack": "dex",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "rwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 6, @size)",
+              "types": [
+                "change me to a element"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/staves/staff-obsidian.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "tag": "powerStaff"
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 1,
+    "description": {
+      "value": "<p>This 2-handed mid-ranked staff allows the wielder to shoot elemental energy at a target. When created or bought, they only deal one elemental type of damage (Earth, Fire, Holy, Ice, Lightning, Shadow, Water, or Wind) and are named as such (Fire Staff, Ice Staff, etc).</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 75,
+    "proficient": true,
+    "showInQuickbar": false,
+    "subType": "power",
+    "unidentified": {
+      "name": "Crystal topped staff",
+      "price": 75
+    },
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "ranged",
+    "weight": {
+      "value": 4
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!NvKiskJlMfAS0WZS",
+  "flags": {}
+}

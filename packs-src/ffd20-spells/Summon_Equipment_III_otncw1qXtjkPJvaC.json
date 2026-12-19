@@ -1,0 +1,57 @@
+{
+  "_id": "otncw1qXtjkPJvaC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Summon Equipment III",
+  "system": {
+    "actions": [
+      {
+        "_id": "8rfOyJvGgdH3FY4b",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 hour (D)"
+        },
+        "effect": "one magical +3 suit of armor, shield, or weapon",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-equipment-i/\">Summon Equipment I</a>, but instead summons a magical +3 suit of armor, shield, or weapon. The summoner may exchange an enhancement bonus for a special ability equivalent to the bonus, but item must have at least a +1 enhancement bonus. The item summoned by this spell appears without any ammunition, cannot be any form of artillery or siege weapon nor can it be bigger than your size.</p> <p><a title=\"Summon Equipment III\" href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-equipment-iii/\">Summon Equipment III</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!otncw1qXtjkPJvaC",
+  "flags": {}
+}

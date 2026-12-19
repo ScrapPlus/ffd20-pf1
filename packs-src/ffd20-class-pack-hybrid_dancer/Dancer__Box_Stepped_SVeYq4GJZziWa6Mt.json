@@ -1,0 +1,28 @@
+{
+  "_id": "SVeYq4GJZziWa6Mt",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/downgrade.svg",
+  "name": "Dancer: Box Stepped",
+  "system": {
+    "changes": [
+      {
+        "_id": "z2u65h7d",
+        "formula": "floor((@item.level +2)/4)*-2",
+        "target": "ac",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>For level, put in the Dancer's level.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!SVeYq4GJZziWa6Mt",
+  "flags": {}
+}

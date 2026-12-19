@@ -1,0 +1,69 @@
+{
+  "_id": "YWKe51t08SkvrgjO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Petrifying Beak",
+  "system": {
+    "actions": [
+      {
+        "_id": "dvrABG51f8Kr2XHA",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "perm"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude negates"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Cockatrice, a bird-like creature able to turn an enemy into stone with its beak. The target must make a Fortitude save or be inflicted with the Petrify status effect. This is permanent until cured.</p> <p><a title=\"Petrifying Beak\" href=\"https://www.finalfantasyd20.com/magic/spells/p/petrifying-beak/\" target=\"_blank\">Petrifying Beak</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!YWKe51t08SkvrgjO",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "enf"
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "_id": "cx1gxeKnqoEFWo2d",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent: Spell Guard",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "eXIyGUj2GlvgNvmt",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p>Whenever the necromancer casts a spell with a casting time of 1 standard action, he may instead cast it as a full round action. The necromancer channels some of the energy of the spell into a defensive shield around him, giving him a deflection bonus to his AC equal to the level of the spell being cast. This bonus lasts until the beginning of the necromancer's next turn.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!cx1gxeKnqoEFWo2d",
+  "flags": {}
+}

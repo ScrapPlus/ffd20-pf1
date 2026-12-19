@@ -1,0 +1,54 @@
+{
+  "_id": "rEMXgmIZI5Th9rt2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Slow.png",
+  "name": "Slow Magic",
+  "system": {
+    "actions": [
+      {
+        "_id": "jQLBhkkaEIPVAsI7",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "one spellcaster, creature, or object",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/Status-Icons/Slow.png",
+        "name": "Use"
+      }
+    ],
+    "description": {
+      "value": "<p>Slow magic is a time mage's version of the dispel magic spell. The spells are identical except where specifically noted. Spells successfully affected by this spell are not dispelled but are instead suppressed for 1d4 + 1 rounds.</p> <p> </p> <p>Magic items and spells with an instantaneous duration are unaffected by slow magic. Slow magic can be used with a counterspell but only against spells with a duration other than instantaneous. The countered spell begins to operate normally after 1d4 + 1 rounds. A suppressed spell can still be detected using detect magic and the time spent suppressed counts against the spell's duration.</p> <hr /> <p>You can use dispel to end one ongoing spell that has been cast on a creature or object, to temporarily suppress the magical abilities of a magic item, or to counter another spellcaster's spell. A dispelled spell ends as if its duration had expired. Some spells, as detailed in their descriptions, can't be defeated by dispel. Dispel can dispel (but not counter) spell-like effects just as it does spells. The effect of a spell with an instantaneous duration can't be dispelled, because the magical effect is already over before the dispel can take effect.</p> <p>You choose to use dispel in one of two ways: a targeted dispel or a counterspell.</p> <p>Targeted Dispel: One object, creature, or spell is the target of the dispel spell. You make one dispel check (1d20 + your caster level) and compare that to the spell with highest caster level (DC = 11 + the spell's caster level). If successful, that spell ends. If not, compare the same result to the spell with the next highest caster level. Repeat this process until you have dispelled one spell affecting the target, or you have failed to dispel every spell.</p> <p>For example, a 7th-level caster casts dispel, targeting a creature affected by stoneskin (caster level 12th) and fly (caster level 6th). The caster level check results in a 19. This check is not high enough to end the stoneskin (which would have required a 23 or higher), but it is high enough to end the fly (which only required a 17). Had the dispel check resulted in a 23 or higher, the stoneskin would have been dispelled, leaving the fly intact. Had the dispel check been a 16 or less, no spells would have been affected.</p> <p>You can also use a targeted dispel to specifically end one spell affecting the target or one spell affecting an area (such as a wall of fire). You must name the specific spell effect to be targeted in this way. If your caster level check is equal to or higher than the DC of that spell, it ends. No other spells or effects on the target are dispelled if your check is not high enough to end the targeted effect.</p> <p>If you target an object or creature that is the effect of an ongoing spell (such as a monster summoned by summon monster), you make a dispel check to end the spell that conjured the object or creature.</p> <p>If the object that you target is a magic item, you make a dispel check against the item's caster level (DC = 11 + the item's caster level). If you succeed, all the item's magical properties are suppressed for 1d4 rounds, after which the item recovers its magical properties. A suppressed item becomes nonmagical for the duration of the effect. An interdimensional opening (such as a bag of holding) is temporarily closed. A magic item's physical properties are unchanged: A suppressed magic sword is still a sword (a masterwork sword, in fact). Artifacts and deities are unaffected by mortal magic such as this.</p> <p>You automatically succeed on your dispel check against any spell that you cast yourself.</p> <p>Counterspell: When dispel is used in this way, the spell targets a spellcaster and is cast as a counterspell. Unlike a true counterspell, however, dispel may not work; you must make a dispel check to counter the other spellcaster's spell.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/slow-magic/\">Slow Magic</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dispel/\">Dispel</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!rEMXgmIZI5Th9rt2",
+  "flags": {}
+}

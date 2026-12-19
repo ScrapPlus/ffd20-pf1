@@ -1,0 +1,75 @@
+{
+  "_id": "QJqzsLBRrRT3lLX3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Reviving Finale",
+  "system": {
+    "actions": [
+      {
+        "_id": "dSlshDPLlURdunoa",
+        "actionType": "heal",
+        "activation": {
+          "type": "immediate"
+        },
+        "area": "20-ft.-radius burst centered on you",
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6",
+              "types": [
+                "hit points"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Will half",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "allies within 20 ft"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You must have a bardic performance in effect to perform this song. With a flourish, you immediately end your bardic performance, and allies within the area of the spell regain 2d6 hit points.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/reviving-finale/\">Reviving Finale</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!QJqzsLBRrRT3lLX3",
+  "flags": {}
+}

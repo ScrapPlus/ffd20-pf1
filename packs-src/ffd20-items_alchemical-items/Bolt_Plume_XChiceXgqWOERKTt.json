@@ -1,0 +1,97 @@
+{
+  "_id": "XChiceXgqWOERKTt",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/materials/feather-white.webp",
+  "name": "Bolt Plume",
+  "system": {
+    "actions": [
+      {
+        "_id": "f9jG3d7CX4YRngEa",
+        "ability": {
+          "attack": "dex",
+          "critMult": 0,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackName": "Ranged Touch attack",
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6+6",
+              "types": [
+                "lightning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/materials/feather-white.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "13",
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "tag": "boltPlume",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 5,
+    "description": {
+      "unidentified": "<p>A fluffy feather.</p>",
+      "value": "<p>Inflicts Thunder II (3d6+6 lightning damage; DC 13 Fortitude partial save). </p> <p>Usage: contact</p> <p>Aura: faint elemental (lightning)</p> <p>CL: 5th </p> <p>Spell Needed: Thunder II</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 500,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Feather"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!XChiceXgqWOERKTt",
+  "flags": {}
+}

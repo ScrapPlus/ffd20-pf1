@@ -1,0 +1,81 @@
+{
+  "_id": "8N0vrvULZFQc7MA1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "AZbG8xzdXweuBESU",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+  "name": "Northern Cross",
+  "system": {
+    "actions": [
+      {
+        "_id": "cRaal7pw6kjxucav",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30-ft.-radius spread",
+        "damage": {
+          "parts": [
+            {
+              "formula": "@cl",
+              "types": [
+                "ice"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] minutes(1 minute/level); see text"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Fortitude partial",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates a White Dragon's icy blizzard bombarding upon its prey. Every target can be trapped in solid ice 1 inch thick per caster level. If the creature fails its save, it is helpless, but can still breathe (the ice blocks line of effect to the target). If the target makes its save, it gains the entangled condition but can otherwise act normally. </p><p>Whether or not the target saves, it takes 1 point of ice damage per caster level each round it is helpless or entangled in the ice. The ice has hardness 0 and 3 hit points per inch of thickness; if broken, the creature is freed. </p><p>A creature can break the ice as a full-round action with a successful Strength check [[10+@cl]] (DC 10 + your caster level) or Escape Artist skill check [[15+@cl]] (DC 15 + your caster level).</p><hr /><p><strong>Learned From</strong> Mephisto, Kaiser Dragon, Tiger, and White Dragon family</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/n/northern-cross/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 8
+      }
+    },
+    "level": 8,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "ice"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!8N0vrvULZFQc7MA1",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

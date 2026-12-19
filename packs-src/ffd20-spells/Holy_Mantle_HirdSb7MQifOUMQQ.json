@@ -1,0 +1,72 @@
+{
+  "_id": "HirdSb7MQifOUMQQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Holy Mantle",
+  "system": {
+    "actions": [
+      {
+        "_id": "admzorpxXYg5HSNN",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched or all creatures within 5 ft.; see text"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A shimmering mantle of light shrouds the subject, light like a torch. The subject of the spell gains a +1 resistance bonus on all saving throws per four caster levels (maximum +5 at 20th level). The subject can end the holy mantle at any time as a swift action to deal 2d8 points of holy damage to all creatures within 5 feet.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/holy-mantle/\">Holy Mantle</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Paladin": 4,
+        "White Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!HirdSb7MQifOUMQQ",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "lit"
+      ]
+    }
+  }
+}

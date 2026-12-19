@@ -1,0 +1,66 @@
+{
+  "_id": "AprTzmgFSSUKuRDs",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "DN20w7ICb6paBl2d",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Forgiven Trait - Spell-Like Ability",
+  "system": {
+    "abilityType": "sp",
+    "actions": [
+      {
+        "_id": "qexGtYUsmkingbkb",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "area": "object touched",
+        "description": "<p><strong>School</strong> <a href=\"https://www.finalfantasyd20.com/magic/#light\">light</a>; <strong>Level</strong> astrologian 3, white mage 3, paladin 3</p><h5>CASTING</h5><p><strong>Casting Time</strong> 1 <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a></p><h5>EFFECT</h5><p><strong>Range</strong> touch<br><strong>Target</strong> object touched<br><strong>Duration</strong> 10 minutes/level (D)<br><strong>Saving Throw</strong> none; <strong>Spell Resistance</strong> no<br></p><h5>DESCRIPTION</h5><p>You touch an object when you cast this spell, causing the object to shed bright light in a 60-foot radius. This illumination increases the light level for an additional 60 feet by one step (darkness becomes dim light, dim light becomes normal light, and normal light becomes bright light).</p><p>Creatures that take penalties in bright light take them while within the 60-foot radius of this magical light. Despite its name, this spell is not the equivalent of daylight for the purposes of creatures that are damaged or destroyed by such light.</p><p>If daylight is cast on a small object that is then placed inside or under a light-proof covering, the spell's effects are blocked until the covering is removed. Daylight brought into an area of magical darkness (or vice versa) is temporarily negated, so that the otherwise prevailing light conditions exist in the overlapping areas of effect.</p><p>Daylight counters or dispels any darkness spell of equal or lower level, such as darkness and blacklight.</p>",
+        "duration": {
+          "dismiss": true,
+          "units": "minute",
+          "value": "@hd"
+        },
+        "name": "Cast Daylight",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "range": {
+          "units": "touch"
+        }
+      }
+    ],
+    "description": {
+      "value": "<h2>Magical Racial Traits</h2><p>Forgiven can use light once per day as a spell-like ability (caster level equal to the forgiven's class level), using their Charisma modifier for spell effects.</p><h3>Note</h3><p>Can either leave this here or add it to a spell-like spellbook</p>"
+    },
+    "racePoints": 3,
+    "sources": [
+      {
+        "date": "2024-09-03",
+        "title": "https://www.finalfantasyd20.com/races/beastman-tribes/forgiven/"
+      }
+    ],
+    "subType": "racial",
+    "tags": [
+      "Forgiven"
+    ],
+    "traitCategory": "magical",
+    "traitType": "beastman",
+    "uses": {
+      "maxFormula": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!AprTzmgFSSUKuRDs",
+  "flags": {}
+}

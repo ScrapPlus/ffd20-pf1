@@ -1,0 +1,54 @@
+{
+  "_id": "76rAa5y04jPGxp3l",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gambit: More Luck Than Skill",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "BtGZ6H7vKWrHWznN",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "turn",
+          "value": "1"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "Gambit"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>The gambler may have some talent in a particular area, but he still depends on his luck to see him through. He can spend a luck point, as a swift action, and add half his gambler level as a luck bonus on all skill checks he makes until the start of his next turn.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/gambler-gambits/\">All Gambits</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Gambit",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!76rAa5y04jPGxp3l",
+  "flags": {}
+}

@@ -1,0 +1,43 @@
+{
+  "_id": "GH9aty6Lgal4BXnk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Tinkering",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "skill.per",
+        "text": "+[[max(1,floor([[@classes.engineer.level]]/2))]] to locate traps"
+      },
+      {
+        "target": "skill.dev",
+        "text": "+[[max(1,floor([[@classes.engineer.level]]/2))]]. An engineer can use Disable Device to disarm magic traps."
+      }
+    ],
+    "description": {
+      "value": "<p>When it comes to tearing apart salvage, engineers are highly adept. By 2nd level, engineers become so used to tinkering with machinery that they come to understand the finer points of trap mechanisms. An engineer adds half of his engineer level to Perception skill checks made to locate traps and to Disable Device skill checks (minimum +1). An engineer can use Disable Device to disarm magic traps.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!GH9aty6Lgal4BXnk",
+  "flags": {}
+}

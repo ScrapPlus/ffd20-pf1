@@ -1,0 +1,74 @@
+{
+  "_id": "1TNhO6XpOI2ppVak",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Anticipate Peril",
+  "system": {
+    "actions": [
+      {
+        "_id": "Ch1wl35fnAgZuXXI",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes or until activated"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A creature affected by anticipate peril gains a preternatural sense of danger. The first time during this spell's duration that the target has to make an initiative check, the creature adds an insight bonus on that initiative check equal to the spell's caster level (maximum +5). Once this bonus applies, the effects of the spell end.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 1,
+        "Time Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2025-03-18",
+        "title": "FFd20",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/anticipate-peril/"
+      }
+    ],
+    "subschool": [
+      "divination"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!1TNhO6XpOI2ppVak",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "crn",
+        "enh"
+      ]
+    }
+  }
+}

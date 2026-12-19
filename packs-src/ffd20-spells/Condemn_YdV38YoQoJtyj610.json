@@ -1,0 +1,60 @@
+{
+  "_id": "YdV38YoQoJtyj610",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Condemn",
+  "system": {
+    "actions": [
+      {
+        "_id": "LGGKPS2qFo5leXpS",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "2d4 rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one evil-aligned creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You invoke punishment of the light onto a creature that must be of any evil alignment. The victim of this spell has 2d4 rounds to be cured before he falls to 0 hit points. The subject falls unconscious once the spell has ended, and may be revived when healed.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/condemn/\">Condemn</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "lit",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!YdV38YoQoJtyj610",
+  "flags": {}
+}

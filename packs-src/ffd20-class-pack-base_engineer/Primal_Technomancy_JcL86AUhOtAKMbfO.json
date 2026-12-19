@@ -1,0 +1,33 @@
+{
+  "_id": "JcL86AUhOtAKMbfO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Primal Technomancy",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Beginning at 19th level, an engineer can choose to use a scroll without consuming it or a wand/materia without expending a charge. Whenever he uses the Use Magic Device skill to activate a scroll or a wand he may add an additional +10 to the DC. If he fails this check the charge or scroll is expended as if he failed to activate the item. If he succeeds the scroll or wand is used but is not expended.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Equipment"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!JcL86AUhOtAKMbfO",
+  "flags": {}
+}

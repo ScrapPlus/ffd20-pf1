@@ -1,0 +1,68 @@
+{
+  "_id": "bOj8mcVD8FZisGBA",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Aquaveil",
+  "system": {
+    "actions": [
+      {
+        "_id": "ykdHm4BFoRID2Br7",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[3 + @cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster creates a magical veil of water to form around them with several protective rings swirling around the veil.</p> <p>While under the effects of this spell, whenever you take damage during the casting of a spell that would normally require you to make <a href=\"https://www.d20pfsrd.com/magic/#Injury\">concentration checks</a> to not lose the spell, you automatically succeed. This only works if you take direct damage, status effects still cause you to make a concentration check as normal.</p> <p>This effect can only occur a number of times equal to your caster level / 4, or until the duration of the spell has ended.</p>"
+    },
+    "descriptors": [
+      "water"
+    ],
+    "learnedAt": {
+      "class": {
+        "Red Mage": 3,
+        "White Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/aquaveil/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!bOj8mcVD8FZisGBA",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "ele"
+      ]
+    }
+  }
+}

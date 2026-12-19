@@ -1,0 +1,65 @@
+{
+  "_id": "ahhj9V7zzN4EUFhy",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Gather Coin",
+  "system": {
+    "actions": [
+      {
+        "_id": "ijMMydIKXq9TpRUX",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "30ft radius, up to [[@cl]]lb ([[50*@cl]] coins) of coins per level",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "seeText"
+        },
+        "target": {
+          "value": "30ft radius, up to [[@cl]]lb ([[50*@cl]] coins) of coins per level"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>With a snap of the fingers, the caster commands any unattended coins from within a 30ft radius of themselves to float toward them, the coins can be directed ontop of another object, in creatures hands, and/or into bags. This cantrip does not move coins in the possession of other creatures. While moving, the coins may clink against one another or other objects, creating a lot of sounds.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 0,
+        "Black Mage": 0,
+        "Geomancer": 0,
+        "Red Mage": 0,
+        "Summoner": 0,
+        "White Mage": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2025-03-18",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/g/gather-coin/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ahhj9V7zzN4EUFhy",
+  "flags": {}
+}

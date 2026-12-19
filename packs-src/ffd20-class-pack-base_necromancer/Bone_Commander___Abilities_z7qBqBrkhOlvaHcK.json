@@ -1,0 +1,93 @@
+{
+  "_id": "z7qBqBrkhOlvaHcK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Bone Commander - Abilities",
+  "system": {
+    "bab": "med",
+    "changes": [
+      {
+        "_id": "lcnjxowa",
+        "formula": "floor((@classes.boneCommanderAbilities.level+3)/5)+floor(@classes.boneCommanderAbilities.level/5)",
+        "target": "nac",
+        "type": "base"
+      }
+    ],
+    "classSkills": {
+      "acr": true,
+      "clm": true,
+      "dis": true,
+      "int": true,
+      "kar": true,
+      "kre": true,
+      "per": true,
+      "sen": true,
+      "spl": true,
+      "ste": true,
+      "swm": true
+    },
+    "description": {
+      "value": "<p>Adjust skill points to negitive int to ensure correct count.</p> <p>The necromancer develops a strong connection to the mystic powers of death and learns to walk a path between the living and the dead. He begins play with a bone commander of his choice: Warrior, Rogue, Sniper, or Wizard. This bone commander is a loyal companion that accompanies the necromancer on his adventures and can communicate in common with a raspy voice. It takes a full-<wbr />round action to summon a bone commander. If the necromancer dies, his bone commander is destroyed, and the necromancer must perform a necromantic ritual that requires 8 hours of uninterrupted concentration and costs 100 gil per necromancer level in material components to summon a new bone commander.</p> <h2></h2> <h2>Table: Bone Commander Base Statistics</h2> <table> <thead> <tr> <th>Class<br />Level</th> <th>Special</th> </tr> </thead> <tbody> <tr> <td>1st</td> <td>Undead traits, armor / weapon proficiency, shared spells, link</td> </tr> <tr> <td>2nd</td> <td>&mdash;</td> </tr> <tr> <td>3rd</td> <td>Evasion</td> </tr> <tr> <td>4th</td> <td>Ability score increase</td> </tr> <tr> <td>5th</td> <td>&mdash;</td> </tr> <tr> <td>6th</td> <td>&mdash;</td> </tr> <tr> <td>7th</td> <td>&mdash;</td> </tr> <tr> <td>8th</td> <td>&mdash;</td> </tr> <tr> <td>9th</td> <td>Ability score increase</td> </tr> <tr> <td>10th</td> <td>&mdash;</td> </tr> <tr> <td>11th</td> <td>&mdash;</td> </tr> <tr> <td>12th</td> <td>&mdash;</td> </tr> <tr> <td>13th</td> <td>&mdash;</td> </tr> <tr> <td>14th</td> <td>Ability score increase</td> </tr> <tr> <td>15th</td> <td>Improved Evasion</td> </tr> <tr> <td>16th</td> <td>&mdash;</td> </tr> <tr> <td>17th</td> <td>&mdash;</td> </tr> <tr> <td>18th</td> <td>&mdash;</td> </tr> <tr> <td>19th</td> <td>&mdash;</td> </tr> <tr> <td>20th</td> <td>Ability score increase</td> </tr> </tbody> </table> <p><em>Class Level:</em> The character's necromancer level. The necromancer's class levels stack with levels of any other classes that are entitled to a bone commander for the purpose of determining the bone commander's statistics.</p> <p> </p> <p><em>HD:</em> This is the total number of eight-<wbr />sided (d8) Hit Dice the bone commander possesses, but it possesses no Constitution score. Bone commanders use their Charisma score in place of their Constitution score.</p> <p><em>BAB:</em> This is the bone commander's base attack bonus. Bone commanders do not gain additional attacks using their natural weapons for a high base attack bonus.</p> <p><em>Fort/Ref/Will:</em> These are the bone commander's base saving throw bonuses. A bone commander has good Will saves.</p> <p><em>Skills:</em> This lists the total skill ranks for the bone commander. Bone commanders can assign skill ranks to any skill listed below. A bone commander cannot have more ranks in a skill than it has Hit Dice.</p> <p>Bone commanders can have ranks in any of the following skills:</p> <p>Acrobatics, Climb, Disguise, Intimidate, Knowledge (arcana), Knowledge (religion), Perception, Sense Motive, Spellcraft, Stealth, and Swim. In addition, at 1st level, the necromancer can choose 4 additional skills to be class skills for his bone commander.</p> <p><em>Feats:</em> This is the total number of feats possessed by a bone commander. Bone commanders can select any feat that they qualify for. Bone commander feats are set once chosen.</p> <p><em>Armor Bonus: </em>The number noted here is an improvement to the bone commander's existing natural armor bonus.</p> <p><em>Primary Ability Bonus:</em> Add this bonus to the bone commander's two primary ability scores. The bone commander's primary ability scores are determined by its base form.</p> <p><em>Secondary Ability Bonus:</em> Add this bonus to the bone commander's secondary ability score. The bone commander's secondary ability score is determined by its base form.</p> <p><em>Ability Score Increase (Ex):</em> The bone commander adds +1 to any one of its ability scores.</p> <p><em>Undead Traits (Ex):</em> The bone commander has darkvision out to a range of 60 feet, has immunity to poison, sleep, disable, immobilize and stunning status effects. Immunity to any effect that requires a Fortitude save (unless the effect also works on objects or is harmless). Not at risk of death from massive damage, but is immediately destroyed when reduced to 0 hit points. Not affected by <a href=\"https://www.finalfantasyd20.com/magic/spells/r/raise/\">Raise</a> spells or abilities. Absorbs any shadow damage, and takes half again as much from holy damage.</p> <p><em>Armor/Weapon Proficiency (Ex):</em> The bone commander is proficient with weapons and armor according to the class they emulate (as noted above).</p> <p><em>Share Spells (Ex):</em> The necromancer may cast a spell with a target of \"You\" on his bone commander (as a touch range spell) instead of on himself. A necromancer may cast spells on his bone commander even if the spells normally do not affect creatures of the companion's type (undead). This ability does not allow the bone commander to share abilities that are not spells, even if they function like spells.</p> <p><em>Link (Ex):</em> A necromancer and his bone commander share a mental link allows for communication across any distance (as long as they are on the same plane). This communication is a free action, allowing the necromancer to give orders to his bone commander at any time. In addition, magic items interfere with the necromancer's connection to his bone commander. As a result, the necromancer and his bone commander share magic item slots. For example, if the necromancer is wearing a ring, his bone commander can wear no more than one ring. In case of a conflict, the items worn by the necromancer remain active, and those used by the bone commander become dormant. The bone commander must possess the appropriate appendages to utilize a magic item.</p> <p><em>Evasion (Ex):</em> If a bone commander is subjected to an attack that normally allows a Reflex save for half damage, it takes no damage if it makes a successful saving throw.</p> <p> </p> <p><em>Improved Evasion (Ex):</em> When subjected to an attack that allows a Reflex saving throw for half damage, a bone commander takes no damage if it makes a successful saving throw and only half damage if the saving throw fails.</p>"
+    },
+    "hd": 0,
+    "hp": 0,
+    "links": {
+      "classAssociations": [
+        {
+          "level": 1,
+          "name": "Undead Traits",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.eaRwpCw86TpNpbdH"
+        },
+        {
+          "level": 1,
+          "name": "Share Spells",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.OVGVkvsE3WioZHxJ"
+        },
+        {
+          "level": 1,
+          "name": "Link",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.62B9XByCHcyWDI7r"
+        },
+        {
+          "level": 1,
+          "name": "Claws",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.yFsr98OcGT7Kq2Il"
+        },
+        {
+          "level": 3,
+          "name": "Evasion",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.Ii63TrRkKnldOngz"
+        },
+        {
+          "level": 4,
+          "name": "Ability score increase",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.cusbbxb74GMmMEiO"
+        },
+        {
+          "level": 15,
+          "name": "Improved Evasion",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.8otNz5tYdWkgFb1v"
+        }
+      ]
+    },
+    "savingThrows": {
+      "will": {
+        "value": "high"
+      }
+    },
+    "subType": "mythic",
+    "tag": "boneCommanderAbilities"
+  },
+  "type": "class",
+  "effects": [],
+  "_key": "!items!z7qBqBrkhOlvaHcK",
+  "flags": {
+    "ffd20-pf1": {
+      "parentClass": "Necromancer"
+    }
+  }
+}

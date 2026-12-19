@@ -1,0 +1,78 @@
+{
+  "_id": "FXvkzdmfw9L1D69i",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Potions/Alchemy_47_middlemagical_flask.png",
+  "name": "Holy Water",
+  "system": {
+    "actions": [
+      {
+        "_id": "BN9VvLjBRGvyFpli",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/Potions/Alchemy_47_middlemagical_flask.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 5,
+    "description": {
+      "unidentified": "<p>Bottle of pure looking water</p>",
+      "value": "<p>Cures Curse status</p>\n<p>Aura: moderate healing</p>\n<p>CL: 5th</p>\n<p>Spell Needed: Cross</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 500,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Pure water"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!FXvkzdmfw9L1D69i",
+  "flags": {}
+}

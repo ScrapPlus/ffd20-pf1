@@ -1,0 +1,30 @@
+{
+  "_id": "wQyUdiGITGwLSua3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Sharpened Accuracy",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 8, Accurate Stance rage power</p> <p> </p> <p>While in the accurate stance, the berserker ignores the miss chance for concealment and treats total concealment as concealment. He also ignores cover penalties except those from total cover.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wQyUdiGITGwLSua3",
+  "flags": {}
+}

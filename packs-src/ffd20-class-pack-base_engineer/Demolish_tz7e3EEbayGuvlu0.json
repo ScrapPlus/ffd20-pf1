@@ -1,0 +1,33 @@
+{
+  "_id": "tz7e3EEbayGuvlu0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Demolish",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 3rd level, an engineer has come to understand the key workings of mechanical devices and constructs so well that he can strike constructs or machinery for an additional +1d6 points of damage as long as he is using a blunt or piercing melee weapon. This increases by +1d6 every three levels after 3rd (6th, 9th, 12th, 15th, and 18th). In addition, the engineer can ignore up to 3 points of hardness/damage reduction against any construct. This increases by 3 every three levels after 3rd.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Offencive"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!tz7e3EEbayGuvlu0",
+  "flags": {}
+}

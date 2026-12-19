@@ -1,0 +1,53 @@
+{
+  "_id": "6kRp626qAxTPID8B",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gambit: Fateful Footing",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "JxlWpqLaEO1lest3",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "Gambit",
+        "target": {
+          "value": "Self"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending a luck point, as a swift action, the gambler alters probabilities, making him extremely dexterous. He gains a +10-ft. enhancement bonus to his base speed and a +2 enhancement bonus to his Dexterity score. In addition, the gambler can also make a single opponent extremely clumsy reducing all its movement rates by 10 feet (to a minimum of 5 feet) and bestowing a -2 penalty to the target's Dexterity score (minimum 1). A successful Will save (DC 10 + half of the gambler's level + his Charisma modifier) negates these penalties for the opponent but not his bonuses. This effect lasts for a number of rounds equal to 1 + his Charisma modifier.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/gambler-gambits/\">All Gambits</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Gambit",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!6kRp626qAxTPID8B",
+  "flags": {}
+}

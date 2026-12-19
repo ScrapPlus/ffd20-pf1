@@ -1,0 +1,1042 @@
+{
+  "_id": "EivvLQvby6uUOY6k",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/races/creature-types/undead.png",
+  "items": [
+    {
+      "_id": "qPiRwhKdRQB98ker",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/affliction_07.jpg",
+      "name": "Undead",
+      "system": {
+        "bab": "med",
+        "classSkills": {
+          "clm": true,
+          "dis": true,
+          "fly": true,
+          "int": true,
+          "kar": true,
+          "kre": true,
+          "per": true,
+          "sen": true,
+          "spl": true,
+          "ste": true
+        },
+        "description": {
+          "value": "<p>Undead are once-living creatures animated by spiritual or supernatural forces.</p> <h2>Features</h2> <p>An undead creature has the following features.</p> <ul> <li>d8 Hit Die.</li> <li>Base attack bonus equal to 3/4 total Hit Dice (medium progression).</li> <li>Good <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Will\">Will</a> Saves.</li> <li>Skill points equal to 4 + Int modifier (minimum 1) per Hit Die. Many undead, however, are mindless and gain no skill points or feats. The following are class skills for undead: <a href=\"https://www.d20pfsrd.com/skills/climb\">Climb</a>, <a href=\"https://www.d20pfsrd.com/skills/disguise\">Disguise</a>, <a href=\"https://www.d20pfsrd.com/skills/fly\">Fly</a>, <a href=\"https://www.d20pfsrd.com/skills/intimidate\">Intimidate</a>, <a href=\"https://www.d20pfsrd.com/skills/knowledge\">Knowledge</a> (arcane), <a href=\"https://www.d20pfsrd.com/skills/knowledge\">Knowledge</a> (religion), <a href=\"https://www.d20pfsrd.com/skills/perception\">Perception</a>, <a href=\"https://www.d20pfsrd.com/skills/sense-motive\">Sense Motive</a>, <a href=\"https://www.d20pfsrd.com/skills/spellcraft\">Spellcraft</a>, and <a href=\"https://www.d20pfsrd.com/skills/stealth\">Stealth</a>.</li> </ul> <h2>Traits</h2> <p>An undead creature possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li>No Constitution score. Undead use their <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores/#Charisma_Cha\">Charisma</a> score in place of their Constitution score when calculating hit points, <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> saves, and any special ability that relies on Constitution (such as when calculating a breath weapon's DC).</li> <li><a href=\"https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Darkvision\">Darkvision</a> 60 feet.</li> <li>Immunity to all mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms).</li> <li>Immunity to death effects, disease, paralysis, poison, sleep effects, and stunning.</li> <li>Not subject to nonlethal damage, <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Ability-Damage-and-Drain-Ex-or-Su-\">ability drain</a>, or energy drain. Immune to <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Ability-Damage-and-Drain-Ex-or-Su-\">damage</a> to its physical ability scores (Constitution, Dexterity, and <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Strength-Str-\">Strength</a>), as well as to exhaustion and fatigue effects.</li> <li>Cannot heal damage on its own if it has no <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> score, although it can be healed. Negative energy (such as an inflict spell) can heal undead creatures. The fast healing special quality works regardless of the creature's <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> score.</li> <li>Immunity to any effect that requires a <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> save (unless the effect also works on objects or is harmless).</li> <li>Not at risk of death from massive damage, but is immediately destroyed when reduced to 0 hit points.</li> <li>Not affected by <a href=\"https://www.d20pfsrd.com/magic/all-spells/r/raise-dead\">raise dead</a> and <a href=\"https://www.d20pfsrd.com/magic/all-spells/r/reincarnate\">reincarnate</a> spells or abilities. Resurrection and <a href=\"https://www.d20pfsrd.com/magic/all-spells/t/true-resurrection\">true resurrection</a> can affect undead creatures. These spells turn undead creatures back into the living creatures they were before becoming undead.</li> <li>Proficient with its natural weapons, all simple weapons, and any weapons mentioned in its entry.</li> <li>Proficient with whatever type of armor (light, medium, or heavy) it is described as wearing, as well as all lighter types. Undead not indicated as wearing armor are not proficient with armor. Undead are proficient with shields if they are proficient with any form of armor.</li> <li>Undead do not breathe, eat, or sleep.</li> </ul>"
+        },
+        "hp": 32,
+        "level": 4,
+        "savingThrows": {
+          "will": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 4,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!EivvLQvby6uUOY6k.qPiRwhKdRQB98ker",
+      "flags": {
+        "ffd20-pf1": {
+          "mp": {
+            "auto": "no"
+          },
+          "classType": "core"
+        }
+      }
+    },
+    {
+      "_id": "86M9dCvJbx2xsJxl",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Undead",
+      "system": {
+        "changes": [
+          {
+            "_id": "089n4o18",
+            "formula": "0",
+            "operator": "set",
+            "target": "con",
+            "type": "racial"
+          },
+          {
+            "_id": "5q4fij31",
+            "formula": "4",
+            "target": "nac",
+            "type": "racial"
+          }
+        ],
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!EivvLQvby6uUOY6k.86M9dCvJbx2xsJxl",
+      "flags": {}
+    },
+    {
+      "_id": "3FldpBpiqf4VH5YO",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/power-attack.jpg",
+      "name": "Power Attack",
+      "system": {
+        "description": {
+          "value": "                <i>You can make exceptionally deadly melee attacks by sacrificing accuracy for strength.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Str 13, base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You can choose to take a -1 penalty on all melee attack rolls and combat maneuver checks to gain a +2 bonus on all melee damage rolls. This bonus to damage is increased by half (+50%) if you are making an attack with a two-handed weapon, a one handed weapon using two hands, or a primary natural weapon that adds 1-1/2 times your Strength modifier on damage rolls. This bonus to damage is halved (-50%) if you are making an attack with an off-hand weapon or secondary natural weapon. When your base attack bonus reaches +4, and every 4 points thereafter, the penalty increases by -1 and the bonus to damage increases by +2. You must choose to use this feat before making an attack roll, and its effects last until your next turn. The bonus damage does not apply to touch attacks or effects that do not deal hit point damage.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!EivvLQvby6uUOY6k.3FldpBpiqf4VH5YO",
+      "flags": {}
+    },
+    {
+      "_id": "36l1xXmwn4qTatlY",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/commodities/claws/claw-bear-brown.webp",
+      "name": "2 Claws",
+      "system": {
+        "actions": [
+          {
+            "_id": "xPRYEto1bAZPEAYu",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d4"
+                }
+              ]
+            },
+            "img": "icons/commodities/claws/claw-bear-brown.webp",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!EivvLQvby6uUOY6k.36l1xXmwn4qTatlY",
+      "flags": {}
+    },
+    {
+      "_id": "xch7PbFusD8e69rY",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/commodities/bones/bone-jaw-teeth-white.webp",
+      "name": "Bite",
+      "system": {
+        "actions": [
+          {
+            "_id": "zYF4Asm3MDjPKalr",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "img": "icons/commodities/bones/bone-jaw-teeth-white.webp",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "effect": [
+                "Paralysis for [[1d4+1]] rounds if failed"
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "save": {
+              "dc": "16",
+              "description": "fort negates",
+              "type": "fort"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!EivvLQvby6uUOY6k.xch7PbFusD8e69rY",
+      "flags": {}
+    },
+    {
+      "_id": "cfvC2s7DQNZmhT0E",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/toughness.jpg",
+      "name": "Toughness",
+      "system": {
+        "changes": [
+          {
+            "_id": "bl5pemy2",
+            "formula": "max(3, @attributes.hd.total)",
+            "target": "mhp",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>You have enhanced physical stamina.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain +3 hit points. For every Hit Die you possess beyond 3, you gain an additional +1 hit point. If you have more than 3 Hit Dice, you gain +1 hit points whenever you gain a Hit Die (such as when you gain a level).</p></p>"
+        },
+        "tags": [
+          "General",
+          "Defensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!EivvLQvby6uUOY6k.cfvC2s7DQNZmhT0E",
+      "flags": {}
+    },
+    {
+      "_id": "44XG5j8UhUjQPME9",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/spells/link-spirit-1.jpg",
+      "name": "Leech",
+      "system": {
+        "actions": [
+          {
+            "_id": "EqBQcNqZlmEtS9L4",
+            "actionType": "save",
+            "activation": {
+              "type": "standard"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "2d6",
+                  "types": [
+                    "dark"
+                  ]
+                }
+              ]
+            },
+            "img": "systems/pf1/icons/spells/link-spirit-1.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "effect": [
+                "the ghoul is healed for this much if save failed"
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "ft",
+              "value": "30"
+            },
+            "save": {
+              "dc": "16",
+              "description": "fort negates",
+              "type": "fort"
+            }
+          }
+        ],
+        "description": {
+          "value": "<h3>3/day, a ghast can leech the blood from a target within 30 feet. The target must make a Fortitude save (DC 16) or take 2d6 points of shadow damage and the ghoul is healed for that much. Blue mages may learn this ability as a 2nd level spell (Knowledge: Religion DC 19).</h3>"
+        },
+        "proficient": true,
+        "subType": "racialAbility",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "maxFormula": "3",
+          "per": "day",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!EivvLQvby6uUOY6k.44XG5j8UhUjQPME9",
+      "flags": {}
+    },
+    {
+      "_id": "JlXLGErECKAeZg9K",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/spells/fog-magenta-2.jpg",
+      "name": "Sickening Breath",
+      "system": {
+        "actions": [
+          {
+            "_id": "MAnbJ4Ak8XkM8jdK",
+            "actionType": "save",
+            "activation": {
+              "type": "standard"
+            },
+            "img": "systems/pf1/icons/spells/fog-magenta-2.jpg",
+            "measureTemplate": {
+              "size": "15",
+              "type": "cone"
+            },
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "effect": [
+                "Suffer a -2 penalty to Attack rolls and skill checks for [[1d4]] rounds"
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "ft",
+              "value": "15"
+            },
+            "save": {
+              "dc": "15",
+              "description": "fort negates",
+              "type": "fort"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>A ghast can breathe out a foul breath in a 15-ft.-cone. Creatures within the area of effect must make a Fortitude save (DC 15) or suffer a -2 penalty to Attack rolls and skill checks for 1d4 rounds. Blue mages may learn this ability as a 1st level spell (Knowledge: Religion DC 17).</p>"
+        },
+        "proficient": true,
+        "subType": "racialAbility",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!EivvLQvby6uUOY6k.JlXLGErECKAeZg9K",
+      "flags": {}
+    },
+    {
+      "_id": "VmLNZYzoJtTCgplf",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/commodities/bones/bone-jaw-teeth-white.webp",
+      "name": "Bite, Critical Attack",
+      "system": {
+        "actions": [
+          {
+            "_id": "NSnx0b5Byaz8t8fs",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1.5
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6*1.5",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "img": "icons/commodities/bones/bone-jaw-teeth-white.webp",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "effect": [
+                "Paralysis for [[1d4+1]] rounds if failed"
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "save": {
+              "dc": "16",
+              "description": "fort negates",
+              "type": "fort"
+            },
+            "tag": "bite"
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!EivvLQvby6uUOY6k.VmLNZYzoJtTCgplf",
+      "flags": {}
+    }
+  ],
+  "name": "Ghast",
+  "prototypeToken": {
+    "sight": {
+      "enabled": true
+    },
+    "texture": {
+      "src": "systems/pf1/icons/races/creature-types/undead.png"
+    }
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 18
+      },
+      "dex": {
+        "value": 19
+      },
+      "int": {
+        "value": 17
+      },
+      "str": {
+        "value": 18
+      },
+      "wis": {
+        "value": 18
+      }
+    },
+    "attributes": {
+      "hpAbility": "cha",
+      "quadruped": false,
+      "savingThrows": {
+        "fort": {
+          "ability": "cha",
+          "base": 1
+        },
+        "ref": {
+          "base": 1
+        },
+        "will": {
+          "base": 4
+        }
+      },
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Primary",
+            "range": {
+              "close": 25,
+              "long": 400,
+              "medium": 100
+            },
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spells": {
+              "spell0": {
+                "max": 0,
+                "value": 0
+              },
+              "spell1": {
+                "max": 0,
+                "value": 0
+              },
+              "spell2": {
+                "max": 0,
+                "value": 0
+              },
+              "spell3": {
+                "max": 0,
+                "value": 0
+              },
+              "spell4": {
+                "max": 0,
+                "value": 0
+              },
+              "spell5": {
+                "max": 0,
+                "value": 0
+              },
+              "spell6": {
+                "max": 0,
+                "value": 0
+              },
+              "spell7": {
+                "max": 0,
+                "value": 0
+              },
+              "spell8": {
+                "max": 0,
+                "value": 0
+              },
+              "spell9": {
+                "max": 0,
+                "value": 0
+              }
+            }
+          },
+          "secondary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "range": {
+              "close": 25,
+              "long": 400,
+              "medium": 100
+            },
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spells": {
+              "spell0": {
+                "max": 0,
+                "value": 0
+              },
+              "spell1": {
+                "max": 0,
+                "value": 0
+              },
+              "spell2": {
+                "max": 0,
+                "value": 0
+              },
+              "spell3": {
+                "max": 0,
+                "value": 0
+              },
+              "spell4": {
+                "max": 0,
+                "value": 0
+              },
+              "spell5": {
+                "max": 0,
+                "value": 0
+              },
+              "spell6": {
+                "max": 0,
+                "value": 0
+              },
+              "spell7": {
+                "max": 0,
+                "value": 0
+              },
+              "spell8": {
+                "max": 0,
+                "value": 0
+              },
+              "spell9": {
+                "max": 0,
+                "value": 0
+              }
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "cl": {
+              "base": 0,
+              "total": 4,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "range": {
+              "close": 35,
+              "long": 560,
+              "medium": 140
+            },
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared",
+            "spells": {
+              "spell0": {
+                "max": 0,
+                "value": 0
+              },
+              "spell1": {
+                "max": 0,
+                "value": 0
+              },
+              "spell2": {
+                "max": 0,
+                "value": 0
+              },
+              "spell3": {
+                "max": 0,
+                "value": 0
+              },
+              "spell4": {
+                "max": 0,
+                "value": 0
+              },
+              "spell5": {
+                "max": 0,
+                "value": 0
+              },
+              "spell6": {
+                "max": 0,
+                "value": 0
+              },
+              "spell7": {
+                "max": 0,
+                "value": 0
+              },
+              "spell8": {
+                "max": 0,
+                "value": 0
+              },
+              "spell9": {
+                "max": 0,
+                "value": 0
+              }
+            }
+          },
+          "tertiary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "range": {
+              "close": 25,
+              "long": 400,
+              "medium": 100
+            },
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spells": {
+              "spell0": {
+                "max": 0,
+                "value": 0
+              },
+              "spell1": {
+                "max": 0,
+                "value": 0
+              },
+              "spell2": {
+                "max": 0,
+                "value": 0
+              },
+              "spell3": {
+                "max": 0,
+                "value": 0
+              },
+              "spell4": {
+                "max": 0,
+                "value": 0
+              },
+              "spell5": {
+                "max": 0,
+                "value": 0
+              },
+              "spell6": {
+                "max": 0,
+                "value": 0
+              },
+              "spell7": {
+                "max": 0,
+                "value": 0
+              },
+              "spell8": {
+                "max": 0,
+                "value": 0
+              },
+              "spell9": {
+                "max": 0,
+                "value": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "details": {
+      "alignment": "le",
+      "cr": {
+        "base": 4
+      },
+      "notes": {
+        "value": "<h5>TACTICS</h5> <p>During Combat The blood bone tends to use Hell Slash on it's melee opponents to reduce their strength while it uses marrow drain on spell casters. They will flank with their allies.</p>"
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "cs": false,
+        "mod": 8,
+        "rank": 4,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "cs": false,
+        "mod": 4,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "cs": true,
+        "mod": 11,
+        "rank": 4,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "cs": false,
+        "mod": 3,
+        "subSkills": {},
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "cs": false,
+        "mod": 4,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "cs": false,
+        "mod": 4,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "cs": true,
+        "mod": 4,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "cs": false,
+        "mod": 4,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "cs": true,
+        "mod": 4,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "cs": false,
+        "mod": 4,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "cs": false,
+        "mod": 4,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "cs": true,
+        "mod": 4,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "cs": true,
+        "mod": 3,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "cs": true,
+        "mod": 3,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "cs": true,
+        "mod": 11,
+        "rank": 4,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "cs": false,
+        "mod": 4,
+        "subSkills": {},
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "cs": false,
+        "mod": 4,
+        "subSkills": {},
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "cs": false,
+        "mod": 4,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "cs": true,
+        "mod": 4,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "cs": false,
+        "mod": 4,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "cs": true,
+        "mod": 3,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "cs": true,
+        "mod": 11,
+        "rank": 4,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "cs": false,
+        "mod": 4,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "cs": false,
+        "mod": 7,
+        "rank": 3,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "cs": false,
+        "mod": 4,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "cs": false,
+        "mod": 4,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "cs": false,
+        "mod": 3,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "cs": false,
+        "mod": 3,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "cs": false,
+        "mod": 4,
+        "rt": false,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "acp": true,
+        "background": false,
+        "cs": false,
+        "mod": 3,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "ci": [
+        "bleed",
+        "disabled",
+        "diseased",
+        "energyDrained"
+      ],
+      "cres": "Channel Resistance +2",
+      "dv": [
+        "Fire",
+        "light"
+      ],
+      "senses": {
+        "custom": "Darkvision 60 ft."
+      }
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!EivvLQvby6uUOY6k",
+  "flags": {}
+}

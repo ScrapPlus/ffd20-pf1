@@ -1,0 +1,31 @@
+{
+  "_id": "SOd1CgcLgf7BL3mD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/conditions/cowering.png",
+  "name": "Cowering",
+  "system": {
+    "changeFlags": {
+      "loseDexToAC": true
+    },
+    "changes": [
+      {
+        "_id": "a9XtFtQG",
+        "formula": "-2",
+        "target": "ac",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>The character is frozen in fear and can take no actions. A cowering character takes a -2 penalty to Armor Class and loses his Dexterity bonus (if any).</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!SOd1CgcLgf7BL3mD",
+  "flags": {}
+}

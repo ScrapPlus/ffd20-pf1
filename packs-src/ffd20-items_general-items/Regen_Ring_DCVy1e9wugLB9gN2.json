@@ -1,0 +1,37 @@
+{
+  "_id": "DCVy1e9wugLB9gN2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/finger/ring-ball-silver.webp",
+  "name": "Regen Ring",
+  "system": {
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 4,
+    "description": {
+      "value": "<p>Regen Ring</p> <p>This ring grants the wearer the Fast Healing 2 ability while at 25% health or less. The wearer has the Regen status constantly while at 25% health or less. Dispel will only turn it off for 1 round.</p> <p>Aura: moderate healing</p> <p>CL: 4th</p> <p>Spell Needed: Regen</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 4000,
+    "proficient": true,
+    "slot": "ring",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Pearl Ring"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!DCVy1e9wugLB9gN2",
+  "flags": {}
+}

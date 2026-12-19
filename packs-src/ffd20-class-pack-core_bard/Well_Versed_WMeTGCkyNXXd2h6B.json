@@ -1,0 +1,36 @@
+{
+  "_id": "WMeTGCkyNXXd2h6B",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Well-Versed",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "allSavingThrows",
+        "text": "+4 against bardic performance, sonic, and language-dependent effects."
+      }
+    ],
+    "description": {
+      "value": "<p>At 2nd level, the bard becomes resistant to the bardic performance of others, and to sonic effects in general. The bard gains a +4 bonus on saving throws made against bardic performance, <a href=\"https://www.finalfantasyd20.com/magic/#sonic\">sonic</a>, and <a href=\"https://www.finalfantasyd20.com/magic/#language-dependent\">language-dependent</a> effects.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!WMeTGCkyNXXd2h6B",
+  "flags": {}
+}

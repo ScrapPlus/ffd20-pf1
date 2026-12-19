@@ -1,0 +1,67 @@
+{
+  "_id": "t8pxbw5d2ngDsVNx",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Gravija",
+  "system": {
+    "actions": [
+      {
+        "_id": "HwOyeid12ywQ6Gs9",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature above 1 HP/2 levels (maximum of 10)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/g/graviga\">Graviga</a>, except you weaken your foe with crushing gravity. The target/s must make a Fortitude save or lose half of his current hit point total (rounded down). affects one creature per two levels (maximum of 10) within 50 feet of each other.</p> <p> </p> <p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/g/gravity/\">Gravity</a>, except you weaken your foe with crushing gravity. The target/s must make a Fortitude save or lose half of his current hit point total (rounded down). it affects one creature per two levels (maximum of 5) within 30 feet of each other.</p> <p> </p> <p>You weaken your foe with crushing gravity. The target must make a Fortitude save or lose half of his current hit point total (rounded down).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/gravija/\">Gravija</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/graviga/\">Graviga</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/gravity/\">Gravity</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 9,
+        "Time Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!t8pxbw5d2ngDsVNx",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

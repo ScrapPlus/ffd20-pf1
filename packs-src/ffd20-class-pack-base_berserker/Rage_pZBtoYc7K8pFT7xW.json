@@ -1,0 +1,49 @@
+{
+  "_id": "pZBtoYc7K8pFT7xW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/02_WAR/inner_release.png",
+  "name": "Rage",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "yN5ijEoDjA7EDrrD",
+        "activation": {
+          "type": "free"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/02_WAR/inner_release.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "rage"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>A berserker can call upon inner reserves of strength and ferocity, granting him additional combat prowess. At 1st level, a berserker can rage for a number of rounds per day equal to 4 + his Constitution modifier. For each level after 1st he possesses, the berserker can rage for 2 additional rounds per day. Temporary increases to Constitution, such as that gained from <a href=\"https://www.finalfantasyd20.com/magic/spells/d/dwarfs-endurance/\">dwarf's endurance</a>, do not increase the total number of rounds that a berserker can rage per day. A berserker can enter a rage as a free action. The total number of rounds of rage per day is renewed after resting for 8 hours, although these hours need not be consecutive.</p> <p>While in a rage, a berserker gains the benefits of his rage form, gains a +2 bonus on melee attack rolls, melee damage rolls, thrown weapon damage rolls, and Will saving throws but takes a -2 penalty to her Armor Class. He also gains 2 temporary hit points per Hit Die. At 11th level this increases to 3 temporary hit points per level, and at 20th level this increases to 4 temporary hit points per level. These temporary hit points are lost first when a character takes damage, disappear when the rage ends, and are not replenished if the berserker enters a rage again within 1 minute of his previous rage. While in a rage, a berserker cannot use any Charisma-, Dexterity-, or Intelligence-based skill (except Acrobatics, Fly, Intimidate, and Ride) or any ability that requires patience or concentration (such as spellcasting). A berserker can end his rage as a free action and is fatigued for 1 minute after a rage ends. This fatigue cannot be reduced or mitigated in any way and applies even to normally fatigue-immune characters, but can be cured as normal. A berserker can't enter a new rage while fatigued or exhausted but can otherwise enter a rage multiple times per day. If a berserker falls unconscious, his rage immediately ends. Rage does not stack with defensive stance.</p> <p>A berserker who wears prohibited armor or uses a prohibited shield is unable to rage while doing so and for 24 hours thereafter.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!pZBtoYc7K8pFT7xW",
+  "flags": {}
+}

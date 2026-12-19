@@ -1,0 +1,62 @@
+{
+  "_id": "Z1Wu7hdwQ9syiiqP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Bahamut Scales",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "nVkg2Rwk5HM2ztMT",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.dragoon.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break causes the dragoon to grow magic dragon scales from his body, shielding him from harm. For the duration of 1 round + 1 round per four dragoon levels after 1st, the dragoon gains a +2 natural armor bonus to AC, increasing by an additional +1 for every two levels the dragoon possesses after 1st. Additionally, he gains an amount of temporary hit points equal to twice his dragoon level. This limit break requires only a swift action.</p><hr><p>Temp HP: [[@classes.dragoon.level*2]]</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-core_dragoon.IayDvlIPMn9v2NHb]{Limit Break: Bahamut Scales Buff}</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Z1Wu7hdwQ9syiiqP",
+  "flags": {}
+}

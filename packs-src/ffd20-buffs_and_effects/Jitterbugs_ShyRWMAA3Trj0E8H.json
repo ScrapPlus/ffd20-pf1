@@ -1,0 +1,37 @@
+{
+  "_id": "ShyRWMAA3Trj0E8H",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/skills/green_23.jpg",
+  "name": "Jitterbugs",
+  "system": {
+    "changes": [
+      {
+        "_id": "WIJfh4M0",
+        "formula": "-4",
+        "target": "dexChecks",
+        "type": "untyped"
+      },
+      {
+        "_id": "DqnBlIlh",
+        "formula": "-4",
+        "target": "dexSkills",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>You cause the target to perceive itself as being covered in creeping, crawling, stinging bugs. This causes the target to become jittery and unable to stay still, forcing it to constantly move and twitch. The target takes a -4 penalty on all Dexterity checks and Dexterity-based skill checks, and cannot take the delay, ready, or total defense actions.</p><hr><p>@UUID[Compendium.ffd20-pf1.ffd20-spells.xsPTnM8j2c1gcmJD]{Jitterbugs}</p>"
+    },
+    "duration": {
+      "units": "round"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!ShyRWMAA3Trj0E8H",
+  "flags": {}
+}

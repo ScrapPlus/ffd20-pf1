@@ -1,0 +1,61 @@
+{
+  "_id": "hn6lXWz2KRX8QFEY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Monomi-Ichi",
+  "system": {
+    "actions": [
+      {
+        "_id": "q7eeTNBp5iXReFCN",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[(min(@cl,5))]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This ninjutsu suppresses any sound made by the ninja. The ninja cannot be heard from outside sources during this ninjutsus effect. This includes attacking, moving, and speaking. This doesn't hinder the ninja from casting ninjutsus that require verbal components. This ninjutsu lasts the duration of the ninjutsu.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/monomi-ichi/\">Monomi-Ichi</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Ninja": 1
+      }
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!hn6lXWz2KRX8QFEY",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "ill",
+        "enh"
+      ]
+    }
+  }
+}

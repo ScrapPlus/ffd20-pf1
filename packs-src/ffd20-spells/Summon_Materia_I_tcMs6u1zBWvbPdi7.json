@@ -1,0 +1,57 @@
+{
+  "_id": "tcMs6u1zBWvbPdi7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Summon Materia I",
+  "system": {
+    "actions": [
+      {
+        "_id": "LS7nWkxWoUFQt3XY",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 hour (D)"
+        },
+        "effect": "one common level 1 materia",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell summons a common level 1 materia of any type. The summoned materia lasts for an hour and does not gain MXP. The materia disappears and the spell ends if the materia is farther than 100 feet from the summoner.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-materia-i/\">Summon Materia I</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!tcMs6u1zBWvbPdi7",
+  "flags": {}
+}

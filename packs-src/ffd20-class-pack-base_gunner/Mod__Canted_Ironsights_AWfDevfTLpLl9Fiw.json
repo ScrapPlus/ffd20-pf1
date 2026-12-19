@@ -1,0 +1,38 @@
+{
+  "_id": "AWfDevfTLpLl9Fiw",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mod: Canted Ironsights",
+  "system": {
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "rangedWeapon",
+        "text": "+1 vs targets within 20 feet."
+      }
+    ],
+    "description": {
+      "value": "<p><strong>Cost:</strong> 1,500 gil</p> <p>These ironsights are shifted slightly to the side of the firearm, leaving room for a top rail optic but giving the option for iron sights to be used closer in. This modification grants +1 on attack rolls to hit a target within 20'.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunner Modification"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!AWfDevfTLpLl9Fiw",
+  "flags": {}
+}

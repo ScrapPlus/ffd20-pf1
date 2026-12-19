@@ -1,0 +1,51 @@
+{
+  "_id": "cBRCyRO9aP9yeg0V",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Gunnery Talent: Unorthodox Firing (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "RSGqdXHzA7BGZ5GP",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gunner/gunnery-talents/\">Link to Ability on FFd20 </a>This version updated on 02/11/2024</p><hr><p>Unorthodox Firing (Ex)</p><p>—</p><p>The gunner may fire any ranged weapon while prone. Additionally, she may use a foot in place of a hand when wielding a ranged weapon, although she must still use at least one hand to fire the weapon and suffer a -2 penalty to attack rolls while using a foot in this manner. This can allow you to fire the weapon in situations where two hands are not available, such as when hanging from a rope, grappling a creature, or in other, similar situations.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Gunnery Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!cBRCyRO9aP9yeg0V",
+  "flags": {}
+}

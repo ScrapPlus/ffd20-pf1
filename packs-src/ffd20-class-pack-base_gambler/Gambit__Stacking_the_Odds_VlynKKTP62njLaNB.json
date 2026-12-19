@@ -1,0 +1,50 @@
+{
+  "_id": "VlynKKTP62njLaNB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gambit: Stacking the Odds",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "4Nmp2UiJzB9lxzwO",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "Gambit"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite(s):</strong> Gambler 10<br />The gambler's intuitive luck and experience lets him increase his chances and push the envelope of fate further than ever. As a swift action, he has the choice of spending either 1 luck point for an extra move action, 2 luck points for an extra standard action, or 3 luck points for an extra full round action once per turn. This ability cannot be spent upon more than once a turn.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/gambler-gambits/\">All Gambits</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Gambit",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!VlynKKTP62njLaNB",
+  "flags": {}
+}

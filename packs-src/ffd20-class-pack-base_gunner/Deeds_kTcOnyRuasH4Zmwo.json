@@ -1,0 +1,34 @@
+{
+  "_id": "kTcOnyRuasH4Zmwo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Deeds",
+  "system": {
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>Gunners spend grit points to accomplish deeds. Most deeds grant the gunner some momentary bonus or effect, but there are some that provide longer-<wbr />lasting effects. Some deeds stay in effect as long as the gunner has at least 1 grit point. The following is the list of base gunner deeds. A gunner can only perform deeds of his level or lower. Unless otherwise noted, a deed can be performed multiple successive times, as long as the appropriate amount of grit is spent to perform the deed.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Pool",
+      "Grit"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "charges",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!kTcOnyRuasH4Zmwo",
+  "flags": {}
+}

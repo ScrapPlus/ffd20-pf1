@@ -1,0 +1,38 @@
+{
+  "_id": "cusbbxb74GMmMEiO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Ability score increase",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Bone Commander"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "k9dq5otl",
+        "formula": "1",
+        "target": "str",
+        "type": "untypedPerm"
+      }
+    ],
+    "description": {
+      "value": "<p>Ability Score Increase (Ex): The chocobo adds +1 to any one of its ability scores.</p> <p>Bonus gained at 5, 10, and 15</p> <p>Once on a chocobo go into changes to apply this to the correct ability score, default is Str.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!cusbbxb74GMmMEiO",
+  "flags": {}
+}

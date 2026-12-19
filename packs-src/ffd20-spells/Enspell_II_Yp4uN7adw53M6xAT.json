@@ -1,0 +1,69 @@
+{
+  "_id": "Yp4uN7adw53M6xAT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Enspell II",
+  "system": {
+    "actions": [
+      {
+        "_id": "xVgy1pnvliWUKLlP",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds or until discharged"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "weapon touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Upon casting this spell, the caster picks an elemental type (earth, fire, ice, lightning, water, or wind). This spell infuses the weapon touched with elemental energy. The next time this weapon strikes a creature, it discharges the elemental energy. The spell deals an extra 1 point of damage of the elemental type chosen per level (to a max of +10) + double your Charisma modifier against the target of the attack. The weapon loses this property if its wielder drops it or otherwise loses contact with it.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/enspell-ii/\">Enspell II</a></p>"
+    },
+    "descriptors": [
+      "All"
+    ],
+    "learnedAt": {
+      "class": {
+        "Red Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Yp4uN7adw53M6xAT",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "ele"
+      ]
+    }
+  }
+}

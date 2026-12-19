@@ -1,0 +1,60 @@
+{
+  "_id": "2DSHq8QbVGVeGAQk",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "zIWonj1m6jgjcs35",
+  "img": "icons/svg/book.svg",
+  "name": "Perfect Self",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "3gDtlXmZR0rNSYPJ",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "name": "Use",
+        "notes": {
+          "effect": [
+            "Manually increase Ki based on how long is spent in this state"
+          ]
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "allSavingThrows",
+        "text": "He is immune to death effects and all forms of negative levels and energy drain."
+      }
+    ],
+    "description": {
+      "value": "<h3>Perfect Self (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 20th level, the monk’s soul and body become intertwined, becoming inseparable by even supernatural means. He is immune to death effects and all forms of negative levels and energy drain.</p><p>Additionally, the monk gains the ability to enter a state of perfect calm. During this time, the monk can take no actions, but he does regain ki at the rate of 1 point per 10 minutes spent at calm. He cannot use this ability to gain an amount of ki in excess of his maximum.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/"
+      }
+    ],
+    "subType": "classFeat"
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!2DSHq8QbVGVeGAQk",
+  "flags": {}
+}

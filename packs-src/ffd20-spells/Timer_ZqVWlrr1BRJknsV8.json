@@ -1,0 +1,64 @@
+{
+  "_id": "ZqVWlrr1BRJknsV8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Timer",
+  "system": {
+    "actions": [
+      {
+        "_id": "CXwq2gFMVwWMspoZ",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "80-ft.-radius emanation centered on a point in space",
+        "duration": {
+          "units": "spec",
+          "value": "until discharged; maximum [[2*@cl]] hours (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Timer sounds an audible alarm after a set time, not to exceed 2 hours per caster level. You choose what type of alarm sound timer creates during casting and cannot thereafter change the sound's basic character. Anyone within the area will hear the alarm sound clearly. Reduce the distance by 10 feet for each interposing closed door and by 20 feet for each substantial interposing wall. The sound lasts for 1 round. Creatures within a silence spell cannot hear the alarm.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/timer/\">Timer</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Illusionist": 0,
+        "Time Mage": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "ill",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ZqVWlrr1BRJknsV8",
+  "flags": {}
+}

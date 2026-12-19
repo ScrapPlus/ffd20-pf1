@@ -1,0 +1,73 @@
+{
+  "_id": "yPD1USFNvf1R3TJo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "v98zhxJunCbPnEPi",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Bypass Spell Resistance",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "QYXYUP9CmH3Dd93m",
+        "activation": {
+          "type": "passive",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal"
+        },
+        "tag": "bypassSpellResistance",
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "spellEffect",
+        "text": "White mage ignores energy resistance equal to half her caster level."
+      }
+    ],
+    "description": {
+      "value": "<p>At 17th level, the white mage's command of magic is such that she may unravel a creature's natural resistance to magic. A white mage may reduce a target's spell resistance by her white mage level, once per day per target. In addition, a white mage ignores energy resistance equal to half her caster level.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "0",
+      "maxFormula": "floor(([[@classes.whiteMage.level]]) / 4)",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!yPD1USFNvf1R3TJo",
+  "flags": {}
+}

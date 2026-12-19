@@ -1,0 +1,59 @@
+{
+  "_id": "kFFtjkpWaHLyFvic",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Bar-Element",
+  "system": {
+    "actions": [
+      {
+        "_id": "q8k2kYGfff0VCZ40",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A colorful aura surrounds the individual you touch. The subject gains a +4 resistance bonus on saving throws against elemental spells and effects.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/bar-element/\">Bar-Element</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!kFFtjkpWaHLyFvic",
+  "flags": {}
+}

@@ -1,0 +1,76 @@
+{
+  "_id": "LTErGUZGTavKISm7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Holy Smite",
+  "system": {
+    "actions": [
+      {
+        "_id": "vF8zMZ0Ry1eXCCL9",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "20-ft.-radius burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(5, (floor(@cl/2))))d8",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous (1 round); see text"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will partial — see description",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You draw down holy power to smite your enemies. Only evil and neutral creatures are harmed by the spell; good creatures are unaffected.</p> <p>The spell deals 1d8 points of holy damage per two caster levels (maximum 5d8) to each evil creature in the area (or 1d6 points of holy damage per caster level, maximum 10d6, to an evil outsider) and causes it to become blinded for 1 round. A successful Will saving throw reduces damage to half and negates the blinded effect.</p> <p>The spell deals only half damage to creatures that are neither good nor evil, and they are not blinded. Such a creature can reduce that damage by half (down to one-quarter of the roll) with a successful Will save.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/holy-smite/\">Holy Smite</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!LTErGUZGTavKISm7",
+  "flags": {}
+}

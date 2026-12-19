@@ -1,0 +1,76 @@
+{
+  "_id": "ymeuvzOpxA69Xrd6",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Read Magic",
+  "system": {
+    "actions": [
+      {
+        "_id": "QTV90KdplH7rU1Hu",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "minute",
+          "value": "10*@cl"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        },
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You can decipher magical inscriptions on objects - books, scrolls, weapons, and the like - that would otherwise be unintelligible. This deciphering does not normally invoke the magic contained in the writing, although it may do so in the case of a cursed or trapped scroll. Furthermore, once the spell is cast and you have read the magical inscription, you are thereafter able to read that particular writing without recourse to the use of read magic. You can read at the rate of one page (250 words) per minute.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 0,
+        "Black Mage": 0,
+        "Blue Mage": 0,
+        "Druid": 0,
+        "Geomancer": 0,
+        "Illusionist": 0,
+        "Necromancer": 0,
+        "Red Mage": 0,
+        "Summoner": 0,
+        "Time Mage": 0,
+        "White Mage": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2025-03-18",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/r/read-magic/"
+      }
+    ],
+    "sr": false,
+    "subschool": [
+      "divination"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ymeuvzOpxA69Xrd6",
+  "flags": {}
+}

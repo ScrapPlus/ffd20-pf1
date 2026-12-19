@@ -1,0 +1,75 @@
+{
+  "_id": "BNehA6CeNZaAIazG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Healara",
+  "system": {
+    "actions": [
+      {
+        "_id": "WSBnNPnAqRZQAEo7",
+        "actionType": "heal",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "area": "30-ft.-radius burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "min(10, @cl) + (2*@ablMod)",
+              "types": [
+                "hit points"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will half",
+          "harmless": true,
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell heals creatures with a burst of healing. It heals all living allies within the area of effect equal to your caster level (maximum 10) plus double your Wisdom modifier.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/healara/\">Healara</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!BNehA6CeNZaAIazG",
+  "flags": {}
+}

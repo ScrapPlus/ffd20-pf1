@@ -1,0 +1,2607 @@
+{
+  "_id": "qpEJ5uTDp2Sjp72i",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/bestiary/bomb2.png",
+  "items": [
+    {
+      "_id": "14JD7EyVWNednCxJ",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/yellow_40.jpg",
+      "name": "Outsider",
+      "system": {
+        "bab": "high",
+        "classSkills": {
+          "blf": true,
+          "crf": true,
+          "kpl": true,
+          "per": true,
+          "sen": true,
+          "ste": true
+        },
+        "description": {
+          "value": "<p>An outsider is at least partially composed of the essence (but not necessarily the material) of some plane other than the Material Plane. Some creatures start out as some other type and become outsiders when they attain a higher (or lower) state of spiritual existence.</p> <h2>Features</h2> <p>An outsider has the following features.</p> <ul> <li>d10 Hit Dice.</li> <li>Base attack bonus equal to total Hit Dice (fast progression).</li> <li>Two good saving throws, usually <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Reflex\">Reflex</a> and Will.</li> <li>Skill points equal to 6 + Int modifier (minimum 1) per Hit Die. The following are class skills for outsiders: <a href=\"https://www.d20pfsrd.com/skills/bluff\">Bluff</a>, <a href=\"https://www.d20pfsrd.com/skills/craft\">Craft</a>, <a href=\"https://www.d20pfsrd.com/skills/knowledge\">Knowledge</a> (planes), <a href=\"https://www.d20pfsrd.com/skills/perception\">Perception</a>, <a href=\"https://www.d20pfsrd.com/skills/sense-motive\">Sense Motive</a>, and <a href=\"https://www.d20pfsrd.com/skills/stealth\">Stealth</a>. Due to their varied nature, outsiders also receive 4 additional class skills determined by the creature's theme.</li> </ul> <h2>Traits</h2> <p>An outsider possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li>Darkvision 60 feet.</li> <li>Unlike most living creatures, an outsider does not have a dual nature—its soul and body form one unit. When an outsider is slain, no soul is set loose. Spells that restore souls to their bodies, such as <a href=\"https://www.d20pfsrd.com/magic/all-spells/r/raise-dead\">raise dead</a>, <a href=\"https://www.d20pfsrd.com/magic/all-spells/r/reincarnate\">reincarnate</a>, and <a href=\"https://www.d20pfsrd.com/magic/all-spells/r/resurrection\">resurrection</a>, don't work on an outsider. It takes a different magical effect, such as <a href=\"https://www.d20pfsrd.com/magic/all-spells/l/limited-wish\">limited wish</a>, <a href=\"https://www.d20pfsrd.com/magic/all-spells/w/wish\">wish</a>, <a href=\"https://www.d20pfsrd.com/magic/all-spells/m/miracle\">miracle</a>, or <a href=\"https://www.d20pfsrd.com/magic/all-spells/t/true-resurrection\">true resurrection</a> to restore it to life. An outsider with the native subtype can be raised, reincarnated, or resurrected just as other living creatures can be.</li> <li>Proficient with all simple and martial weapons and any weapons mentioned in its entry.</li> <li>Proficient with whatever type of armor (light, medium, or heavy) it is described as wearing, as well as all lighter types. Outsiders not indicated as wearing armor are not proficient with armor. Outsiders are proficient with shields if they are proficient with any form of armor.</li> <li>Outsiders breathe, but do not need to eat or sleep (although they can do so if they wish). Native outsiders breathe, eat, and sleep.</li> </ul>"
+        },
+        "hd": 10,
+        "hp": 38,
+        "level": 6,
+        "savingThrows": {
+          "ref": {
+            "value": "high"
+          },
+          "will": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 6,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.14JD7EyVWNednCxJ",
+      "flags": {
+        "ffd20-pf1": {
+          "mp": {
+            "auto": "no",
+            "manual": 8
+          }
+        }
+      }
+    },
+    {
+      "_id": "CB8GTXKxOPGz6IZS",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/dodge.jpg",
+      "name": "Dodge",
+      "system": {
+        "changes": [
+          {
+            "_id": "9onhsept",
+            "formula": "1",
+            "target": "ac",
+            "type": "dodge"
+          }
+        ],
+        "description": {
+          "value": "                <i>Your training and reflexes allow you to react swiftly to avoid an opponents' attacks.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Dex 13.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain a +1 dodge bonus to your AC. A condition that makes you lose your Dex bonus to AC also makes you lose the benefits of this feat.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Defensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.CB8GTXKxOPGz6IZS",
+      "flags": {}
+    },
+    {
+      "_id": "cb0jQOx7WuP8kSaP",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/improved-initiative.jpg",
+      "name": "Improved Initiative",
+      "system": {
+        "changes": [
+          {
+            "_id": "ign7okhi",
+            "formula": "4",
+            "target": "init",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>Your quick reflexes allow you to react rapidly to danger.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +4 bonus on initiative checks.</p></p>"
+        },
+        "tags": [
+          "Combat"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.cb0jQOx7WuP8kSaP",
+      "flags": {}
+    },
+    {
+      "_id": "sozsmXuZ0QjutCVF",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/commodities/biological/mouth-toothed-purple.webp",
+      "name": "Bite",
+      "system": {
+        "actions": [
+          {
+            "_id": "k8ehIWtI5Osr4Z5s",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "attackName": "Bite",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d8"
+                }
+              ]
+            },
+            "img": "icons/commodities/biological/mouth-toothed-purple.webp",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.sozsmXuZ0QjutCVF",
+      "flags": {}
+    },
+    {
+      "_id": "GUbt4CunrcN7zDM3",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Float",
+      "system": {
+        "abilityType": "su",
+        "description": {
+          "value": "<p>A bomb has the Float (always floating 5 feet into the air) status effect continuously unless unconscious or dead. This effect cannot be dispelled.</p>"
+        },
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.GUbt4CunrcN7zDM3",
+      "flags": {}
+    },
+    {
+      "_id": "177xYhtFXIZCAWHI",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Self-Destruct 1/3",
+      "system": {
+        "changes": [
+          {
+            "_id": "3uasmge5",
+            "formula": "2",
+            "target": "str",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "<p>After each successful physical attack made against the bomb, the bomb increases in size by 1-ft. in diameter (the bomb increases Strength by 2 per physical attack, size increase lasts for 1d6+4 rounds); after the 3rd successful physical attack or reaches 0 HP due to a physical attack, the bomb explodes as an immediate action when reaching its closest target within range, destroying itself and dealing 4d6 points of elemental type and physical (half and half) damage to everything within a 15-ft.-radius (Reflex save DC 14 for half damage). Blue mages may learn this ability as a 1st level spell (Knowledge: Planes DC 17).</p>"
+        },
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "buff",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.177xYhtFXIZCAWHI",
+      "flags": {}
+    },
+    {
+      "_id": "DG75eJ6ALekT4nqQ",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Self-Destruct 2/3",
+      "system": {
+        "changes": [
+          {
+            "_id": "n9vijhog",
+            "formula": "2",
+            "target": "str",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "<p>After each successful physical attack made against the bomb, the bomb increases in size by 1-ft. in diameter (the bomb increases Strength by 2 per physical attack, size increase lasts for 1d6+4 rounds); after the 3rd successful physical attack or reaches 0 HP due to a physical attack, the bomb explodes as an immediate action when reaching its closest target within range, destroying itself and dealing 4d6 points of elemental type and physical (half and half) damage to everything within a 15-ft.-radius (Reflex save DC 14 for half damage). Blue mages may learn this ability as a 1st level spell (Knowledge: Planes DC 17).</p>"
+        },
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "buff",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.DG75eJ6ALekT4nqQ",
+      "flags": {}
+    },
+    {
+      "_id": "K4kVSlntaep78PZr",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Self-Destruct 3/3",
+      "system": {
+        "changes": [
+          {
+            "_id": "czj3tycc",
+            "formula": "2",
+            "target": "str",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "<p>After each successful physical attack made against the bomb, the bomb increases in size by 1-ft. in diameter (the bomb increases Strength by 2 per physical attack, size increase lasts for 1d6+4 rounds); after the 3rd successful physical attack or reaches 0 HP due to a physical attack, the bomb explodes as an immediate action when reaching its closest target within range, destroying itself and dealing 4d6 points of elemental type and physical (half and half) damage to everything within a 15-ft.-radius (Reflex save DC 14 for half damage). Blue mages may learn this ability as a 1st level spell (Knowledge: Planes DC 17).</p>"
+        },
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "buff",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.K4kVSlntaep78PZr",
+      "flags": {}
+    },
+    {
+      "_id": "D0CgACA92x8OkkiP",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/12_MCH/wildfire.png",
+      "name": "Self-Destruct",
+      "system": {
+        "actions": [
+          {
+            "_id": "QOH3F2fnCuQZWytV",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "immediate"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "6d6",
+                  "types": [
+                    "Elemental/Physical"
+                  ]
+                }
+              ]
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/12_MCH/wildfire.png",
+            "measureTemplate": {
+              "size": "15",
+              "type": "circle"
+            },
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "personal"
+            },
+            "save": {
+              "dc": "15",
+              "description": "Reflex for half",
+              "type": "ref"
+            },
+            "target": {
+              "value": "Closest target in range"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>After each successful physical attack made against the bomb, the bomb increases in size by 1-ft. in diameter (the bomb increases Strength by 2 per physical attack, size increase lasts for 1d6+4 rounds); after the 3rd successful physical attack or reaches 0 HP due to a physical attack, the bomb explodes as an immediate action when reaching its closest target within range, destroying itself and dealing 4d6 points of elemental type and physical (half and half) damage to everything within a 15-ft.-radius (Reflex save DC 14 for half damage). Blue mages may learn this ability as a 1st level spell (Knowledge: Planes DC 17).</p>"
+        },
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.D0CgACA92x8OkkiP",
+      "flags": {}
+    },
+    {
+      "_id": "LdPGxlKQOcBTjvMJ",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Bomb Subtype",
+      "system": {
+        "creatureTypes": [
+          "outsider"
+        ],
+        "description": {
+          "value": "<p>A Bomb is a being often composed of the elements or even pure arcane energy itself that possesses inherent levitation and explosive qualities. They are distinctly related to the elementals.</p> <p>A Bomb has the following features:</p> <ul> <li>Immunity to bleed, paralysis, poison, and sleep effects.</li> <li>Because it has a somewhat shifting anatomy, it has light fortification (25% chance to negate) against critical hits and sneak attack.</li> <li>Proficient with natural weapons only.</li> <li>Bombs do not breathe, eat, or sleep.</li> <li>Possesses the Float special ability, and Self-Destruct Extraordinary Ability (See Below).</li> </ul> <p>Float (Su) Every bomb has the Float (always floating 5 feet into the air) status effect continuously unless unconscious or dead. This effect cannot be dispelled.</p> <p>Self-Destruct (Ex) After each successful physical attack made against a bomb, the bomb increases in size by 1-ft. in diameter (the bomb increases Strength by 2 per physical attack, size increase lasts for 1d6+4 rounds); after the 3rd successful physical attack or reaches 0 HP due to a physical attack, the bomb explodes as an immediate action when reaching its closest target within range, destroying itself and dealing HDd6 points of elemental and/or physical damage to everything within a 15-ft.-radius burst (Reflex save DC is equal to &frac12; HD + CON modifier). At 10HD, this becomes a 30 ft. radius burst. At 20HD, this becomes a 60 ft. radius burst.</p>"
+        }
+      },
+      "type": "race",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.LdPGxlKQOcBTjvMJ",
+      "flags": {}
+    },
+    {
+      "_id": "tyTEC6xsdJ9MaWSH",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Ruin",
+      "system": {
+        "actions": [
+          {
+            "_id": "7Z7cBTMrIxuEIshY",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "(min(5, (@cl+floor(@cl/2))))d4+1",
+                  "types": [
+                    "nonelemental"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "medium"
+            },
+            "target": {
+              "value": "up to five creatures, no two of which can be more than 15 ft. apart"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>A missile of magical energy darts forth from your fingertip and strikes its target, dealing 1d4+1 points of non-elemental damage. The missile strikes unerringly, even if the target is in melee combat, so long as it has less than total cover or total concealment. Specific parts of a creature can't be singled out. Objects are not damaged by the spell.</p> <p> </p> <p>For every two caster levels beyond 1st, you gain an additional missile - two at 3rd level, three at 5th, four at 7th, and the maximum of five missiles at 9th level or higher. If you shoot multiple missiles, you can have them strike a single creature or several creatures. A single missile can strike only one creature. You must designate targets before you check for spell resistance or roll damage.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/ruin/\">Ruin</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1,
+            "Red Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.tyTEC6xsdJ9MaWSH",
+      "flags": {}
+    },
+    {
+      "_id": "2yh27bDbMXMgulZr",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Poison",
+      "system": {
+        "actions": [
+          {
+            "_id": "xlX96iii1pMl3Mq5",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6 + @ablMod",
+                  "types": [
+                    "nonelemental"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "[[1*@cl]] rounds (D)"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude negates",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>The target of this spell receives the Poison status effect. The target takes 1d6 points of non-elemental damage + your casting modifier (Intelligence or Charisma) per round.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/poison/\">Poison</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Necromancer": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.2yh27bDbMXMgulZr",
+      "flags": {}
+    },
+    {
+      "_id": "mTAO0FsghvNN9CQa",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Fire",
+      "system": {
+        "actions": [
+          {
+            "_id": "wXg7JRkjp7o1Bag8",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6 + @ablMod + min(5, @cl)",
+                  "types": [
+                    "fire"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d4 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "close"
+            },
+            "save": {
+              "description": "Reflex partial (see text)"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You direct a blast of flames at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of fire damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +5) and inflicts the Burning status effect for 1d4 rounds. A successful Reflex save prevents the status effect from taking effect.</p> <p>Burning: Fire engulfs the character's body, burning him. Characters that are inflicted with this status effect take 1d6 fire damage each round but are allowed a Reflex save (equal to spell DC) to avoid this fate. In each subsequent round, the burning character must make another Reflex saving throw. Failure means he takes another 1d6 points of fire damage that round. Success means that the fire has gone out. (That is, once he succeeds on his saving throw, he's no longer on fire.) A character on fire may, by spending 1 round, automatically extinguish the flames by jumping into enough water to douse himself. Water spells and effects also remove this status effect. If no body of water is at hand, by spending 1 round, rolling on the ground or smothering the fire with cloaks or the like permits the character another save with a +4 bonus.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/fire/\">Fire</a></p>"
+        },
+        "descriptors": [
+          "fire"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1,
+            "Red Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.mTAO0FsghvNN9CQa",
+      "flags": {}
+    },
+    {
+      "_id": "XXuo6WtDZ4tWBOiX",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Fire II",
+      "system": {
+        "actions": [
+          {
+            "_id": "VIAtbbepn97XNwQq",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "3d6 +@ablMod + min(10, @cl)",
+                  "types": [
+                    "fire"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d6 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex partial (see text)",
+              "type": "ref"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You direct a blast of flames at your opponent. Requires a ranged touch attack roll to hit that deals 3d6 points of fire damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +10) and inflicts the Burning status effect for 1d6 rounds. A successful Reflex save prevents the status effect from taking effect.</p> <p>Burning: Fire engulfs the character's body, burning him. Characters that are inflicted with this status effect take 1d6 fire damage each round but are allowed a Reflex save (equal to spell DC) to avoid this fate. In each subsequent round, the burning character must make another Reflex saving throw. Failure means he takes another 1d6 points of fire damage that round. Success means that the fire has gone out. (That is, once he succeeds on his saving throw, he's no longer on fire.) A character on fire may, by spending 1 round, automatically extinguish the flames by jumping into enough water to douse himself. Water spells and effects also remove this status effect. If no body of water is at hand, by spending 1 round, rolling on the ground or smothering the fire with cloaks or the like permits the character another save with a +4 bonus.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/fire-ii/\">Fire II</a></p>"
+        },
+        "descriptors": [
+          "fire"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Red Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.XXuo6WtDZ4tWBOiX",
+      "flags": {}
+    },
+    {
+      "_id": "6pHQHo3m19FdjEwu",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Stone",
+      "system": {
+        "actions": [
+          {
+            "_id": "YVJtLXDd9DLX5TAJ",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6 + @ablMod + min(5, @cl)",
+                  "types": [
+                    "earth"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d4 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude partial (object) — see description",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You direct a boulder at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of earth damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +5) and inflicts the Weighted status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/stone/\">Stone</a></p>"
+        },
+        "descriptors": [
+          "earth"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1,
+            "Red Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.6pHQHo3m19FdjEwu",
+      "flags": {}
+    },
+    {
+      "_id": "5kLhDqcjszUIELKE",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Stone II",
+      "system": {
+        "actions": [
+          {
+            "_id": "6NoDUSh5XDUsqAKk",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "3d6 + @ablMod + min(10, @cl)",
+                  "types": [
+                    "earth"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d4 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude partial (object) — see description",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like Stone, except it deals 3d6 points of earth damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +10) and inflicts the Weighted status effect for 1d6 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p>You direct a boulder at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of earth damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +5) and inflicts the Weighted status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/stone-ii/\">Stone II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/stone/\">Stone</a></p>"
+        },
+        "descriptors": [
+          "earth"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Red Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.5kLhDqcjszUIELKE",
+      "flags": {}
+    },
+    {
+      "_id": "nDuDWwvuHe7zNuoO",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Light",
+      "system": {
+        "actions": [
+          {
+            "_id": "nf3hBXRjjtEytEWY",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6 + @ablMod + min(5, @cl)",
+                  "types": [
+                    "light"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d4 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude partial (object) — see below",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You direct a blast of holy energy at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of holy damage + your Wisdom modifier + 1 point per caster level (maximum +5) and inflicts the Dazzled status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/l/light/\">Light</a></p>"
+        },
+        "descriptors": [
+          "Holy"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "White Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.nDuDWwvuHe7zNuoO",
+      "flags": {}
+    },
+    {
+      "_id": "7qf4c97Ui0fiBq8r",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Light II",
+      "system": {
+        "actions": [
+          {
+            "_id": "5q2vfwyZnXElFTmC",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "3d6 + @ablMod + min(10, @cl)",
+                  "types": [
+                    "light"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d6 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude partial (object) — see below",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You direct a blast of holy energy at your opponent. Requires a ranged touch attack roll to hit that deals 3d6 points of holy damage + your Wisdom modifier + 1 point per caster level (maximum +10) and inflicts the Dazzled status effect for 1d6 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/l/light-ii/\">Light II</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "White Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.7qf4c97Ui0fiBq8r",
+      "flags": {}
+    },
+    {
+      "_id": "btXipxpeKxT2awIv",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Blizzard",
+      "system": {
+        "actions": [
+          {
+            "_id": "XEqP3ZgERpbLiZz1",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6 + @ablMod + min(5, @cl)",
+                  "types": [
+                    "ice"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d4 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude partial (object)",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You direct a blast of ice at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of ice damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +5) and inflicts the Frozen status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p>Frozen: Ice forms upon the character's legs and wings (if any), encasing him in solid ice. Characters that are inflicted with this status effect are frozen to the spot, unable to move. While frozen, the character takes 1d6 points of ice damage each round it has the frozen status. The ice has hardness 0 and 15 hit points; if broken, the creature is freed. They can, however, break loose by spending 1 round and making a DC 10 Strength check or a DC 15 Escape Artist check. Any fire spells and effects that deal fire damage can melt the ice and remove the status effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard/\">Blizzard</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1,
+            "Red Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.btXipxpeKxT2awIv",
+      "flags": {}
+    },
+    {
+      "_id": "MnC1BQHodKcn1a58",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Blizzard II",
+      "system": {
+        "actions": [
+          {
+            "_id": "Gd9mtx3ieZvOjXlq",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "3d6 + @ablMod + min(10, @cl)"
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d6 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude partial (object)",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard/\">Blizzard</a>, except it deals 3d6 points of ice damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +10) and inflicts the Frozen status effect for 1d6 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p>You direct a blast of ice at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of ice damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +5) and inflicts the Frozen status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard-ii/\">Blizzard II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard/\">Blizzard</a></p>"
+        },
+        "descriptors": [
+          "Ice"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Red Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.MnC1BQHodKcn1a58",
+      "flags": {}
+    },
+    {
+      "_id": "CT8Sxb1mgkcysRsv",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Dark",
+      "system": {
+        "actions": [
+          {
+            "_id": "KPKyBxo50EB0Rz4N",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6 + @ablMod + min(5, @cl)",
+                  "types": [
+                    "dark"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d4 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude partial (object) — see text",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You direct a blast of shadow energy at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of shadow damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +5) and inflicts the Dimmed status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dark/\">Dark</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1,
+            "Dark Knight": 1,
+            "Necromancer": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.CT8Sxb1mgkcysRsv",
+      "flags": {}
+    },
+    {
+      "_id": "hvCjHeYe2s13zMCC",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Dark II",
+      "system": {
+        "actions": [
+          {
+            "_id": "11iv3EotLEOrgBn9",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "3d6 + @ablMod + min(10, @cl)",
+                  "types": [
+                    "dark"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d6 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude partial (object) — see text",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/d/dark/\">Dark</a>, except it deals 3d6 points of shadow damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +10) and inflicts the Dimmed status effect for 1d6 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p>You direct a blast of shadow energy at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of shadow damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +5) and inflicts the Dimmed status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dark-ii/\">Dark II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dark/\">Dark</a></p>"
+        },
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Dark Knight": 2,
+            "Necromancer": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.hvCjHeYe2s13zMCC",
+      "flags": {}
+    },
+    {
+      "_id": "cG9LwHWnbhS9h65V",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Thunder",
+      "system": {
+        "actions": [
+          {
+            "_id": "n1nCZE4t3JHGyJae",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6 + @ablMod + min(5, @cl)",
+                  "types": [
+                    "lightning"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d4 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex partial (object) — see description",
+              "type": "ref"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You direct a bolt of lightning at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of lightning damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +5) and inflicts the Static status effect for 1d4 rounds. A successful Reflex save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/thunder/\">Thunder</a></p>"
+        },
+        "descriptors": [
+          "Lightning"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1,
+            "Red Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.cG9LwHWnbhS9h65V",
+      "flags": {}
+    },
+    {
+      "_id": "JLBigOM8pc8E9mRN",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Thunder II",
+      "system": {
+        "actions": [
+          {
+            "_id": "2vUXcq9iqF69mIdS",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "3d6 + @ablMod + min(10, @cl)",
+                  "types": [
+                    "lightning"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d6 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex partial (object) — see description",
+              "type": "ref"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/t/thunder\">Thunder</a>, except it deals 3d6 points of lightning damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +10) and inflicts the Static status effect for 1d6 rounds. A successful Reflex save prevents the status effect from taking effect.</p> <p> </p> <p>You direct a bolt of lightning at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of lightning damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +5) and inflicts the Static status effect for 1d4 rounds. A successful Reflex save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/thunder-ii/\">Thunder II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/thunder/\">Thunder</a></p>"
+        },
+        "descriptors": [
+          "Lightning"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Red Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.JLBigOM8pc8E9mRN",
+      "flags": {}
+    },
+    {
+      "_id": "fCeHsBiXXSs1IUm7",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Water",
+      "system": {
+        "actions": [
+          {
+            "_id": "afzXLi2ZlisQlkf0",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6 + @ablMod + min(5, @cl)",
+                  "types": [
+                    "water"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d4 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude partial (object) — see description",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You direct a blast of pressured water at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of water damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +5) and inflicts the Drenched status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/water/\">Water</a></p>"
+        },
+        "descriptors": [
+          "water"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1,
+            "Red Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.fCeHsBiXXSs1IUm7",
+      "flags": {}
+    },
+    {
+      "_id": "Dt8kPIYg5HWv9tfA",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Water II",
+      "system": {
+        "actions": [
+          {
+            "_id": "puZTFSsLnHdk1s3W",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "3d6 + @ablMod + min(10, @cl)",
+                  "types": [
+                    "water"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d6 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Fortitude partial (object) — see description",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This spell functions like Water, except it deals 3d6 points of water damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +10) and inflicts the Drenched status effect for 1d6 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p>This spell functions like Water, except it deals 3d6 points of water damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +10) and inflicts the Drenched status effect for 1d6 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/water-ii/\">Water II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/water/\">Water</a></p>"
+        },
+        "descriptors": [
+          "water"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Red Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.Dt8kPIYg5HWv9tfA",
+      "flags": {}
+    },
+    {
+      "_id": "2qxPhBfvcU7PMp4R",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Aero",
+      "system": {
+        "actions": [
+          {
+            "_id": "D60CPZt2EtDz2iVX",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rwak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6 + @ablMod + min(5, @cl)",
+                  "types": [
+                    "wind"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d4 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "close"
+            },
+            "save": {
+              "description": "Reflex partial (object — see text)"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You direct a blast of wind at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of wind damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +5) and inflicts the Squalled status effect for 1d4 rounds. A successful Reflex save prevents the status effect from taking effect.</p> <p> </p> <p>Squalled: Wind surrounds the character's body, making it difficult to concentrate and to make ranged weapon attack rolls. Characters that are inflicted with this status effect suffer a -2 penalty to Concentration checks and -1 penalty to ranged weapon attack rolls.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aero/\">Aero</a></p>"
+        },
+        "descriptors": [
+          "Wind"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 1,
+            "Red Mage": 1
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.2qxPhBfvcU7PMp4R",
+      "flags": {}
+    },
+    {
+      "_id": "9L1cHLcOz6SFr4Gu",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Aero II",
+      "system": {
+        "actions": [
+          {
+            "_id": "fSoVYVcVRs8cfyot",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "3d6 + @ablMod + min(10, @cl)",
+                  "types": [
+                    "wind"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "spec",
+              "value": "instantaneous; 1d6 rounds"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "close"
+            },
+            "save": {
+              "dc": "0",
+              "description": "Reflex partial (object — see text)",
+              "type": "ref"
+            },
+            "target": {
+              "value": "one creature"
+            },
+            "uses": {
+              "autoDeductChargesCost": "@sl"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>You direct a blast of wind at your opponent. Requires a ranged touch attack roll to hit that deals 3d6 points of wind damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +10) and inflicts the Squalled status effect for 1d6 rounds. A successful Reflex save prevents the status effect from taking effect.</p> <p>Squalled: Wind surrounds the character's body, making it difficult to concentrate and to make ranged weapon attack rolls. Characters that are inflicted with this status effect suffer a -2 penalty to Concentration checks and -1 penalty to ranged weapon attack rolls.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aero-ii/\">Aero II</a></p>"
+        },
+        "descriptors": [
+          "Wind"
+        ],
+        "learnedAt": {
+          "bloodline": {},
+          "class": {
+            "Black Mage": 2,
+            "Red Mage": 2
+          },
+          "elementalSchool": {},
+          "subDomain": {}
+        },
+        "level": 2,
+        "preparation": {
+          "value": 1
+        },
+        "school": "multi",
+        "spellbook": "primary",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      "type": "spell",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.9L1cHLcOz6SFr4Gu",
+      "flags": {}
+    },
+    {
+      "_id": "Se7dbyCZZ9YQ9uPj",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/mobility.jpg",
+      "name": "Mobility",
+      "system": {
+        "description": {
+          "value": "                <i>You can easily move through a dangerous melee.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Dex 13, Dodge.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +4 dodge bonus to Armor Class against attacks of opportunity caused when you move out of or within a threatened area. A condition that makes you lose your Dexterity bonus to Armor Class (if any) also makes you lose dodge bonuses.</p><p>Dodge bonuses stack with each other, unlike most types of bonuses.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Movement",
+          "Defensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!qpEJ5uTDp2Sjp72i.Se7dbyCZZ9YQ9uPj",
+      "flags": {}
+    }
+  ],
+  "name": "Bomb T2",
+  "prototypeToken": {
+    "sight": {
+      "enabled": true
+    },
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/bestiary/bomb2.png"
+    }
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 12
+      },
+      "con": {
+        "value": 15
+      },
+      "dex": {
+        "value": 16
+      },
+      "int": {
+        "value": 3
+      },
+      "str": {
+        "value": 14
+      }
+    },
+    "attributes": {
+      "acNotes": "Because it has a somewhat shifting anatomy, it has light fortification (25% chance to negate) against critical hits and sneak attack.",
+      "naturalAC": 3,
+      "quadruped": false,
+      "savingThrows": {
+        "fort": {
+          "base": 2
+        },
+        "ref": {
+          "base": 5
+        },
+        "will": {
+          "base": 5
+        }
+      },
+      "speed": {
+        "fly": {
+          "base": 30
+        },
+        "land": {
+          "base": 0
+        }
+      },
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "ability": "cha",
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 6,
+              "value": 0
+            },
+            "class": "outsider",
+            "inUse": true,
+            "kind": "arcane",
+            "name": "Primary",
+            "range": {
+              "close": 40,
+              "long": 640,
+              "medium": 160
+            },
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spells": {
+              "spell0": {
+                "max": 0,
+                "value": 0
+              },
+              "spell1": {
+                "max": 0,
+                "value": 0
+              },
+              "spell2": {
+                "max": 0,
+                "value": 0
+              },
+              "spell3": {
+                "max": 0,
+                "value": 0
+              },
+              "spell4": {
+                "max": 0,
+                "value": 0
+              },
+              "spell5": {
+                "max": 0,
+                "value": 0
+              },
+              "spell6": {
+                "max": 0,
+                "value": 0
+              },
+              "spell7": {
+                "max": 0,
+                "value": 0
+              },
+              "spell8": {
+                "max": 0,
+                "value": 0
+              },
+              "spell9": {
+                "max": 0,
+                "value": 0
+              }
+            }
+          },
+          "secondary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "range": {
+              "close": 25,
+              "long": 400,
+              "medium": 100
+            },
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spells": {
+              "spell0": {
+                "max": 0,
+                "value": 0
+              },
+              "spell1": {
+                "max": 0,
+                "value": 0
+              },
+              "spell2": {
+                "max": 0,
+                "value": 0
+              },
+              "spell3": {
+                "max": 0,
+                "value": 0
+              },
+              "spell4": {
+                "max": 0,
+                "value": 0
+              },
+              "spell5": {
+                "max": 0,
+                "value": 0
+              },
+              "spell6": {
+                "max": 0,
+                "value": 0
+              },
+              "spell7": {
+                "max": 0,
+                "value": 0
+              },
+              "spell8": {
+                "max": 0,
+                "value": 0
+              },
+              "spell9": {
+                "max": 0,
+                "value": 0
+              }
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "cl": {
+              "base": 0,
+              "total": 6,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "range": {
+              "close": 40,
+              "long": 640,
+              "medium": 160
+            },
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared",
+            "spells": {
+              "spell0": {
+                "max": 0,
+                "value": 0
+              },
+              "spell1": {
+                "max": 0,
+                "value": 0
+              },
+              "spell2": {
+                "max": 0,
+                "value": 0
+              },
+              "spell3": {
+                "max": 0,
+                "value": 0
+              },
+              "spell4": {
+                "max": 0,
+                "value": 0
+              },
+              "spell5": {
+                "max": 0,
+                "value": 0
+              },
+              "spell6": {
+                "max": 0,
+                "value": 0
+              },
+              "spell7": {
+                "max": 0,
+                "value": 0
+              },
+              "spell8": {
+                "max": 0,
+                "value": 0
+              },
+              "spell9": {
+                "max": 0,
+                "value": 0
+              }
+            }
+          },
+          "tertiary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "range": {
+              "close": 25,
+              "long": 400,
+              "medium": 100
+            },
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spells": {
+              "spell0": {
+                "max": 0,
+                "value": 0
+              },
+              "spell1": {
+                "max": 0,
+                "value": 0
+              },
+              "spell2": {
+                "max": 0,
+                "value": 0
+              },
+              "spell3": {
+                "max": 0,
+                "value": 0
+              },
+              "spell4": {
+                "max": 0,
+                "value": 0
+              },
+              "spell5": {
+                "max": 0,
+                "value": 0
+              },
+              "spell6": {
+                "max": 0,
+                "value": 0
+              },
+              "spell7": {
+                "max": 0,
+                "value": 0
+              },
+              "spell8": {
+                "max": 0,
+                "value": 0
+              },
+              "spell9": {
+                "max": 0,
+                "value": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "details": {
+      "alignment": "ce",
+      "cr": {
+        "base": 5
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "cs": false,
+        "mod": -4,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "cs": true,
+        "mod": 1,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "cs": false,
+        "mod": 2,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "cs": true,
+        "mod": -4,
+        "subSkills": {},
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "cs": false,
+        "mod": 1,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "cs": false,
+        "mod": 1,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "cs": false,
+        "mod": 10,
+        "rank": 7,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "cs": false,
+        "mod": 1,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "cs": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "cs": false,
+        "mod": 1,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "cs": false,
+        "mod": -4,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "cs": false,
+        "mod": -4,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "cs": false,
+        "mod": -4,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "cs": false,
+        "mod": -4,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "cs": false,
+        "mod": -4,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "cs": false,
+        "mod": -4,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "cs": false,
+        "mod": -4,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "cs": false,
+        "mod": -4,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "cs": true,
+        "mod": -4,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "cs": false,
+        "mod": -4,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "cs": false,
+        "mod": -4,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "cs": true,
+        "mod": 10,
+        "rank": 7,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "cs": false,
+        "mod": 1,
+        "subSkills": {},
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "cs": false,
+        "mod": 0,
+        "subSkills": {},
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "cs": true,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "cs": false,
+        "mod": -4,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "cs": true,
+        "mod": 3,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "cs": false,
+        "mod": 9,
+        "rank": 9,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "cs": false,
+        "mod": 2,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "cs": false,
+        "mod": 1,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "cs": false,
+        "mod": 3,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "cs": false,
+        "mod": -4,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "cs": false,
+        "mod": -4,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "cs": false,
+        "mod": 3,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "cs": false,
+        "mod": -4,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "ci": [
+        "bleed",
+        "paralyzed",
+        "poisoned",
+        "sleep"
+      ],
+      "di": [
+        "Element of its type"
+      ],
+      "dr": {
+        "custom": "25% negate critical hits and precision-based damage"
+      },
+      "dv": [
+        "Opposite element of its type"
+      ],
+      "eres": {
+        "custom": "Forward element of its type"
+      },
+      "senses": {
+        "custom": "Darkvision 60 ft., low-light vision, Language: Infernal, Abyssal",
+        "ll": {
+          "enabled": true
+        }
+      }
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!qpEJ5uTDp2Sjp72i",
+  "flags": {}
+}

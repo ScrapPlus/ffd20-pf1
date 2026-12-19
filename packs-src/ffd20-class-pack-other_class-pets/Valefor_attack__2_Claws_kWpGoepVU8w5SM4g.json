@@ -1,0 +1,60 @@
+{
+  "_id": "kWpGoepVU8w5SM4g",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/explosion.svg",
+  "name": "Valefor attack: 2 Claws",
+  "system": {
+    "actions": [
+      {
+        "_id": "SeOnDba9FuLCsENT",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "attackName": "Claw 1",
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 4, @size)",
+              "types": [
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "extraAttacks": {
+          "formula": {
+            "count": "1",
+            "label": "Claw 2"
+          },
+          "type": "custom"
+        },
+        "img": "icons/svg/explosion.svg",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        }
+      }
+    ],
+    "proficient": true,
+    "subType": "natural",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "attack",
+  "effects": [],
+  "_key": "!items!kWpGoepVU8w5SM4g",
+  "flags": {}
+}

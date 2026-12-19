@@ -1,0 +1,80 @@
+{
+  "_id": "5IvTqPzcWvmnY46d",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Burn II",
+  "system": {
+    "actions": [
+      {
+        "_id": "cHnC7sRqSEgomJtH",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d8",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Reflex half/ends effect — see description",
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/b/burn/\">Burn</a>, except it deals 1d8 points of fire damage per caster level (maximum of 15d8) and inflicts the Burning status effect.</p> <p> </p> <p>The target of this spell is enveloped in flames, burning for 1d6 points of fire damage per caster level per round (maximum 10d6) and inflicts the Burning status effect. A successful Reflex save reduces the damage by half and negates the status effect. If the target fails the initial saving throw, it gets another chance to save every round to end the effect until the duration is ended.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/burn-ii/\">Burn II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/burn/\">Burn</a></p>"
+    },
+    "descriptors": [
+      "fire"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!5IvTqPzcWvmnY46d",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

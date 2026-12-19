@@ -1,0 +1,76 @@
+{
+  "_id": "aBLW66U0loSXdaxS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Aera",
+  "system": {
+    "actions": [
+      {
+        "_id": "UWJMv2YMG0bYbU1A",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "20-ft.-radius spread",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 10))d6",
+              "types": [
+                "wind"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>An aera spell is the area of effect version of the <a href=\"https://www.finalfantasyd20.com/magic/spells/a/aero/\">Aero</a> spell. A blast of powerful winds explodes dealing 1d6 points of wind damage per caster level (maximum 10d6) to every creature within the area.</p> <p> </p> <p>You direct a blast of wind at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of wind damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +5) and inflicts the Squalled status effect for 1d4 rounds. A successful Reflex save prevents the status effect from taking effect.</p> <p>Squalled: Hurricanic winds circle around the creature, pushing back the creature and making it difficult to hear even themselves as their voice is carried into the squall. Squalled creatures suffer from 10% spell failure for spells with somatic and/or vocal components, automatically fail any Perception checks based on sound, and suffer from a cumulative -1 penalty to attacks made within a round (1st attack is -1, 2nd attack is -2 etc). Earth spells and effects remove this status effect</p>"
+    },
+    "descriptors": [
+      "Wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 3,
+        "Red Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/aera/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!aBLW66U0loSXdaxS",
+  "flags": {}
+}

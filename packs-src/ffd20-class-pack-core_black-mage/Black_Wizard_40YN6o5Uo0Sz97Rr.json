@@ -1,0 +1,33 @@
+{
+  "_id": "40YN6o5Uo0Sz97Rr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Black Wizard",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Black Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 20th level, a black mage becomes the pinnacle of black magic. The black mage gains the following abilities:</p> <p> </p> <ul> <li>Any enfeebling spells cast removes one beneficial spell of the highest level with a successful caster level check against the caster of the spell.</li> <li>Any elemental spells cast gains a circumstance bonus to damage rolls equal to the black mage's Intelligence modifier.</li> <li>Any attacks (including magical ranged touch spells) now deal an additional 1d6 points of shadow damage and grants a +5 circumstance bonus to attack rolls against any creature that the black mage misses on his next attack roll.</li> </ul>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!40YN6o5Uo0Sz97Rr",
+  "flags": {}
+}

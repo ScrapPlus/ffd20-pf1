@@ -1,0 +1,30 @@
+{
+  "_id": "W8ITUoBmSQ4IAozQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Auspicious Mark",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>The berserker has been marked by the spirits, as indicated by an impressive tattoo, scar, or birthmark he possesses. By spending two rounds of rage as a swift action, he can call upon the spirits' favor to increase any d20 roll he just made by rolling 1d6 and adding it to the result. This bonus increases by 1 for every four levels he has. He can call on the auspicious mark after seeing the result of the d20 roll.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!W8ITUoBmSQ4IAozQ",
+  "flags": {}
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "OF5gYpUJwPSuTrBf",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Time Shift",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "bD4Aq4uwpnQb6dfr",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "ft",
+          "value": "60"
+        },
+        "tag": "timeShift"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Beginning at 9th level, three times per week and no more than once per day, the time mage can briefly shift time backwards. He can shift back no further than 1 combat round or 1 minute of noncombat time. Any actions that took place during the time the time mage shifts back before are considered to have not taken place yet, and all actions pick up at the point he shifts back.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "week",
+      "value": 3
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!OF5gYpUJwPSuTrBf",
+  "flags": {}
+}

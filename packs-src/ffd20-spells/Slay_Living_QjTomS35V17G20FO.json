@@ -1,0 +1,74 @@
+{
+  "_id": "QjTomS35V17G20FO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Slay Living",
+  "system": {
+    "actions": [
+      {
+        "_id": "faOqhO6RRDq15gqM",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "12d6 + @cl",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "target": {
+          "value": "living creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You can attempt to slay any one living creature. When you cast this spell, your hand seethes with eerie dark fire. You must succeed on a melee touch attack to touch the target. The target takes 12d6 points of shadow damage + 1 point per caster level. If the target's Fortitude saving throw succeeds, it instead takes 3d6 points of shadow damage + 1 point per caster level. The subject might die from damage even if it succeeds on its saving throw.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/slay-living/\">Slay Living</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 4,
+        "Necromancer": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "nec",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "Death"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!QjTomS35V17G20FO",
+  "flags": {}
+}

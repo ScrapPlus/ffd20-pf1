@@ -1,0 +1,41 @@
+{
+  "_id": "MRNdUUkXicwiURzD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/waist/belt-thick-blue-gold.webp",
+  "name": "Glass Belt",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 4,
+    "description": {
+      "unidentified": "<p>A simple belt studded with cabochons of glass.</p>",
+      "value": "<p>This belt prevents the wearer from being inflicted with Sleep and Poison status.</p> <p>Aura: faint enhancing</p> <p>CL: 4th</p> <p>Spell Needed: Bar-Status</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 32000,
+    "proficient": true,
+    "slot": "belt",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Belt"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!MRNdUUkXicwiURzD",
+  "flags": {}
+}

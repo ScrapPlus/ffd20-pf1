@@ -1,0 +1,30 @@
+{
+  "_id": "26HXeJwiLBUnfCXl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Savagery",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 4</p> <p> </p> <p>When the berserker confirm a critical hit, the duration of his current rage is increased by 1 round after he stops spending rounds of rage to continue it. This is increased by 1 additional round when wielding a weapon with a x3 critical multiplier, or by 2 rounds if using a weapon with a x4 critical multiplier. These extra rounds of rage stack with each other. The berserker may choose to end his rage before these additional rounds of rage are expended, but any extra rounds unused when he ends his rage are wasted. He does not gain additional rounds of rage for critical hits against creatures whose Hit Dice are less than half his own.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!26HXeJwiLBUnfCXl",
+  "flags": {}
+}

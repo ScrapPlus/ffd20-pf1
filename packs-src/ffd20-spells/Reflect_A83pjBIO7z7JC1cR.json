@@ -1,0 +1,61 @@
+{
+  "_id": "A83pjBIO7z7JC1cR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Reflect",
+  "system": {
+    "actions": [
+      {
+        "_id": "HGYukCMVQCPM1nqi",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "until expended or [[10*@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Spells and spell-like effects targeted on you are turned back upon the original caster. The spell turns only spells that have you as a target. Effect and area spells are not affected. Reflect also fails to stop touch range spells. From seven to ten (1d4+6) spell levels are affected by the turning. The exact number is rolled secretly.</p> <p>When you are targeted by a spell of higher level than the amount of reflect you have left, that spell is partially turned. Subtract the amount of reflect left from the spell level of the incoming spell, then divide the result by the spell level of the incoming spell to see what fraction of the effect gets through. For damaging spells, you and the caster each take a fraction of the damage. For non-damaging spells, each of you has a proportional chance to be the one who is affected. If you and a spellcasting attacker are both warded by reflect effects in operation, a resonating field is created. Roll randomly to determine the result.</p> <h2>Table: Reflect Resonance</h2> <table> <thead> <tr> <th>d%</th> <th>Effect</th> </tr> </thead> <tbody> <tr> <td>01-70</td> <td>Spell drains away without effect.</td> </tr> <tr> <td>71-80</td> <td>Spell affects both of you equally at full effect.</td> </tr> <tr> <td>81-97</td> <td>Both turning effects are rendered nonfunctional for 1d4 minutes.</td> </tr> <tr> <td>98-100</td> <td>Both of you go through a rift into another plane.</td> </tr> </tbody> </table> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/reflect/\">Reflect</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 7,
+        "White Mage": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!A83pjBIO7z7JC1cR",
+  "flags": {}
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "i13Rfganni3scyI0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Roused Anger",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>The berserker can enter a rage even when fatigued. If the berserker enters a rage while fatigued, he loses the fatigued condition and he does not gain temporary hit points from rage. Once this rage ends, the berserker is exhausted for 10 minutes.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!i13Rfganni3scyI0",
+  "flags": {}
+}

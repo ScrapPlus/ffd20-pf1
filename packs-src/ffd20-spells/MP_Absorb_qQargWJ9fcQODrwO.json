@@ -1,0 +1,55 @@
+{
+  "_id": "qQargWJ9fcQODrwO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "icons/svg/stoned.svg",
+  "name": "MP Absorb",
+  "system": {
+    "actions": [
+      {
+        "_id": "96zT5ewkZrWATILF",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/stoned.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the MP draining ability of an Emerald Eye. The target takes 5d6 points of MP damage (Fortitude save to negate). Damage dealt this way heals the caster's MP pool. If used against enemy summoned creatures it is less effective, the target takes full MP damage whereas the caster only drains half on a failed save. This spell does not work when used on an allied summoned creature, either through a Summon spell, Limit Break, or other summon ability.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "learnedAt": null,
+    "level": 5,
+    "school": "enf"
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!qQargWJ9fcQODrwO",
+  "flags": {}
+}

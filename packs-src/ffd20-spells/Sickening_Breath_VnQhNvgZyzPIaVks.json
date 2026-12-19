@@ -1,0 +1,61 @@
+{
+  "_id": "VnQhNvgZyzPIaVks",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Sickening Breath",
+  "system": {
+    "actions": [
+      {
+        "_id": "6OG18En2wf8FQ26e",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "15ft cone-shaped burst",
+        "duration": {
+          "units": "spec",
+          "value": "[[1d4]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "15",
+          "type": "cone"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>@Compendium[ffd20-pf1.buffs-and-effects.bmCPL9CTCcXU6iwM]{Sickening Breath}</p> <p>The caster emulates the foul breath of a zombie. Creatures within the area of effect must make a Fortitude save or suffer a -2 penalty to Attack rolls and skill checks for 1d4 rounds.</p> <hr /> <p>Learned From Wild Onion, Dark Fang, Marlboro Family, and Zombie Family</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/sickening-breath/\">Sickening Breath</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 1
+      }
+    },
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!VnQhNvgZyzPIaVks",
+  "flags": {}
+}

@@ -1,0 +1,57 @@
+{
+  "_id": "VtH6uS1H8ve0t0CV",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Battle Dance",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "eBu72xL3vZmKYXFO",
+        "activation": {
+          "type": "special"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>A dancer is trained in the use of the Perform skill, especially dance, to create magical effects on herself and allies. She can use this ability for a number of rounds per day equal to 4 + her Charisma modifier; this increases by 2 rounds per dancer level thereafter. At 1st level, the dancer can use <a href=\"https://www.finalfantasyd20.com/classes/core-classes/bard/#bardic-performance\">inspire courage</a>. At 3rd level, the dancer can use <a href=\"https://www.finalfantasyd20.com/classes/core-classes/bard/#bardic-performance\">inspire competence</a>. At 9th level, the dancer can use <a href=\"https://www.finalfantasyd20.com/classes/core-classes/bard/#bardic-performance\">inspire greatness</a>. At 15th level, the dancer can use <a href=\"https://www.finalfantasyd20.com/classes/core-classes/bard/#bardic-performance\">inspire heroics</a>. Battle dancing benefits apply only when the dancer is wearing light or no armor (<a href=\"https://www.d20pfsrd.com/equipment/armor/dancing-scarves/\">dancing scarves</a> are exempt from this). Like bardic performance, it cannot be maintained at the same time as other performance abilities. Starting a battle dance is a move action, but it can be maintained each round as a free action. Changing a battle dance from one effect to another requires the dancer to stop the previous performance and start the new one as a move action. Like a bard, a dancer's performance ends immediately if she is killed, paralyzed, stunned, knocked unconscious, or otherwise prevented from taking a free action each round. A dancer cannot perform more than one battle dance at a time. At 10th level, a dancer can start a battle dance as a swift action instead of a move action. This ability otherwise functions as bardic performance; feats and other effects that affect bardic performance (such as the Extra Performance feat) apply to it.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Dances"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "4+@abilities.cha.mod+@classes.Dancer.level*2",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!VtH6uS1H8ve0t0CV",
+  "flags": {}
+}

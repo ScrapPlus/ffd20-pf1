@@ -1,0 +1,81 @@
+{
+  "_id": "M7KuH4sP8oFE4yIB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/materials/feather-yellow.webp",
+  "name": "Choco Feather",
+  "system": {
+    "actions": [
+      {
+        "_id": "Q8zrCsgwZAy1iICG",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "5"
+        },
+        "img": "icons/commodities/materials/feather-yellow.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Bestows Haste status for 5 rounds."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "chocoFeather",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 5,
+    "description": {
+      "unidentified": "<p>A yellow feather.</p>",
+      "value": "<p>Bestows Haste status for 5 rounds.</p>\n<p>Usage: contact</p>\n<p>Aura: faint enhancing</p>\n<p>CL: 5th</p>\n<p>Spell Needed: haste</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 750,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Feather"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!M7KuH4sP8oFE4yIB",
+  "flags": {}
+}

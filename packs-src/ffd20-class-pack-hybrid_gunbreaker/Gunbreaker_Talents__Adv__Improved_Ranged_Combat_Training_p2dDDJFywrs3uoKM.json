@@ -1,0 +1,33 @@
+{
+  "_id": "p2dDDJFywrs3uoKM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gunbreaker Talents, Adv: Improved Ranged Combat Training",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites: Ranged Combat Training and Close Combat Shot gunbreaker talents</p> <p>The gunbreaker gains Snap shot and Clustered Shots as bonus feats for his gun arm's firearm attack even if he doesn't meet the prerequisites. If the gunbreaker has the lightning shot talent, it works with these feats and other feats that affects firearms.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunbreaker Talents, Advanced"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!p2dDDJFywrs3uoKM",
+  "flags": {}
+}

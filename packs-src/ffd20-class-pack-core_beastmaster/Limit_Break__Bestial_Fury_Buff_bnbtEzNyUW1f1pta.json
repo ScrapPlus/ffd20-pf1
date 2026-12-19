@@ -1,0 +1,34 @@
+{
+  "_id": "bnbtEzNyUW1f1pta",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Bestial Fury Buff",
+  "system": {
+    "changes": [
+      {
+        "_id": "5R06hiEW",
+        "formula": "[[(floor(((@item.level) +3)/4))*2]]",
+        "target": "str",
+        "type": "circumstance"
+      },
+      {
+        "_id": "atJyScI1",
+        "formula": "[[(floor(((@item.level) +3)/4))*2]]",
+        "target": "con",
+        "type": "circumstance"
+      }
+    ],
+    "description": {
+      "value": "<p>This Limit Break causes the beastmaster and his animal companions to go into a bestial fury. For the duration of 1 round + 1 round per four beastmaster levels after 1st, the beastmaster and his companion are granted a +2 circumstance bonus to Strength and Constitution plus an additional +2 circumstance bonus to Strength and Constitution per four beastmaster levels after 1st. In addition, the beastmaster and his companion are also granted an extra attack at their highest base attack bonus if they make a full attack. This limit break requires only a swift action.</p><hr><p>Strength and Constitution bonus: +[[(floor(((@item.level) +3)/4))*2]]</p><hr><p>Set level to the beastmaster's level</p>"
+    },
+    "level": 1
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!bnbtEzNyUW1f1pta",
+  "flags": {}
+}

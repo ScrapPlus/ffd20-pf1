@@ -1,0 +1,60 @@
+{
+  "_id": "RMXNgBeOF9TIiORf",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Y08JxOinv0UTbZSi",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Know Direction",
+  "system": {
+    "actions": [
+      {
+        "_id": "EoP3U2GXGeNNeSoX",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>When you cast this spell, you instantly know the direction of north from your current position. The spell is effective in any environment in which “north” exists, but it may not work in extraplanar settings. Your knowledge of north is correct at the moment of casting, but you can get lost again within moments if you don't find some external reference point to help you keep track of direction. </p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 0,
+        "Druid": 0,
+        "Geomancer": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2025-03-18",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/k/know-direction/"
+      }
+    ],
+    "sr": false,
+    "subschool": [
+      "divination"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!RMXNgBeOF9TIiORf",
+  "flags": {}
+}

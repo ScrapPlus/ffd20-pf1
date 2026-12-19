@@ -1,0 +1,60 @@
+{
+  "_id": "DBYQr9liPbYZRIGO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Mount",
+  "system": {
+    "actions": [
+      {
+        "_id": "vabMtmOjtDhCaPBI",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[2*@cl]] hours (D)"
+        },
+        "effect": "one mount",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You summon a yellow chocobo to serve you as a mount. The chocobo serves willingly and well but does not possess Choco Cure. The chocobo comes with a bit and bridle and a riding saddle. The chocobo is not combat-trained, so it will run away if attacked.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/mount/\">Mount</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 1,
+        "Black Mage": 1,
+        "Red Mage": 1,
+        "White Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!DBYQr9liPbYZRIGO",
+  "flags": {}
+}

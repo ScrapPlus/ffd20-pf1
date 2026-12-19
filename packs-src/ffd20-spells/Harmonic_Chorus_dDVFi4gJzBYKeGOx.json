@@ -1,0 +1,61 @@
+{
+  "_id": "dDVFi4gJzBYKeGOx",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Harmonic Chorus",
+  "system": {
+    "actions": [
+      {
+        "_id": "KexA1GylXOFjM7uN",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one living creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Sweeping your arm as if presenting a gift to someone, you call out to the intended subject of your song. A mantle of sweet tones settles about your subject, whose face is now twisted in concentration. Harmonic chorus lets you improve the spellcasting ability of a spellcaster. For the duration of the song, the subject gains a +2 morale bonus to caster level and a +2 morale bonus on save DCs for all spells it casts.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/harmonic-chorus/\">Harmonic Chorus</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!dDVFi4gJzBYKeGOx",
+  "flags": {}
+}

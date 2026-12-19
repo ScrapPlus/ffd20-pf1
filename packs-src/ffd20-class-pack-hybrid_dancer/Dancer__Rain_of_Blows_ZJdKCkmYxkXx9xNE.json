@@ -1,0 +1,51 @@
+{
+  "_id": "ZJdKCkmYxkXx9xNE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/upgrade.svg",
+  "name": "Dancer: Rain of Blows",
+  "system": {
+    "changes": [
+      {
+        "_id": "ax0jfynt",
+        "formula": "floor((@classes.dancer.level)/3-1)",
+        "target": "attack",
+        "type": "untyped"
+      },
+      {
+        "_id": "rsjwrku3",
+        "formula": "floor((@classes.dancer.level)/3-1)",
+        "target": "ac",
+        "type": "dodge"
+      },
+      {
+        "_id": "3c0avajl",
+        "formula": "floor((@classes.dancer.level)/3-1)",
+        "target": "ref",
+        "type": "dodge"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "attack",
+        "text": "The Bonus does not stack with Haste"
+      },
+      {
+        "target": "ac",
+        "text": "The Bonus does not stack with Haste"
+      },
+      {
+        "target": "ref",
+        "text": "The Bonus does not stack with Haste"
+      }
+    ],
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!ZJdKCkmYxkXx9xNE",
+  "flags": {}
+}

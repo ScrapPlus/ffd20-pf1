@@ -1,0 +1,76 @@
+{
+  "_id": "dd4DW8gYiW37mDOY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Shooting Star",
+  "system": {
+    "actions": [
+      {
+        "_id": "Z4cvVRyTyGI74GWP",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Vs Touch",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(5, floor(@cl/2)))d6",
+              "types": [
+                "bludgeoning"
+              ]
+            },
+            {
+              "formula": "(min(5, floor(@cl/2)))d6",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "effect": "fiery, stony mass",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "target": {
+          "value": "one creature or object"
+        }
+      }
+    ],
+    "descriptors": [
+      "fire"
+    ],
+    "learnedAt": {
+      "class": {
+        "Astrologian": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!dd4DW8gYiW37mDOY",
+  "flags": {}
+}

@@ -1,0 +1,60 @@
+{
+  "_id": "5axj8IP71rVkSdS2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Fearna",
+  "system": {
+    "actions": [
+      {
+        "_id": "JjF6UXjTqVZMKp2F",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You remove any fear effect in the creature. Fearna counters and dispels Fear.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/fearna/\">Fearna</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 1,
+        "Paladin": 1,
+        "White Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!5axj8IP71rVkSdS2",
+  "flags": {}
+}

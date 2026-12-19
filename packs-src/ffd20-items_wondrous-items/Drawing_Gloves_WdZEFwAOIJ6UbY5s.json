@@ -1,0 +1,49 @@
+{
+  "_id": "WdZEFwAOIJ6UbY5s",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/hand/glove-tooled-leather-blue.webp",
+  "name": "Drawing Gloves",
+  "system": {
+    "aura": {
+      "school": "enf"
+    },
+    "changes": [
+      {
+        "_id": "ev1k448w",
+        "formula": "2",
+        "target": "skill.spl",
+        "type": "competence"
+      }
+    ],
+    "cl": 11,
+    "description": {
+      "unidentified": "<p>A sturdy pair of leather gloves, dyed blue with white lines going from under the fingertips to the palm into a spiralling circle.</p>",
+      "value": "<p>Price 30,000 gil; Slot Hands; CL 11th; Weight 1 lb; Aura strong enfeebling</p> <p> </p> <p>DESCRIPTION</p> <p>A sturdy pair of leather gloves, dyed blue with white lines going from under the fingertips to the palm into a spiralling circle. Whilst the gloves may look inviting or non-threatening, monsters and magical beasts know to fear their grasp.</p> <p> </p> <p>EFFECTS</p> <p>These gloves give a +2 competence bonus on Spellcraft checks and the user may use Spellcraft as if they were trained in the skill. When worn in combination with Glasses of Magical Understanding the user instead gains a +4 competence bonus.</p> <p> </p> <p>When worn by a SeeD Operative, 3/day the user may as a free action activate the gloves to empower their next draw action, increasing the number of spells stocked by 1, if the draw attempt fails the gloves lose a charge.</p> <p> </p> <p>CONSTRUCTION REQUIREMENTS</p> <p>Cost 15,000 gil; Feats Craft Wondrous Item; Ability Creator must have the draw class ability; Spells Syphon</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 30000,
+    "proficient": true,
+    "slot": "hands",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Blue Gloves"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!WdZEFwAOIJ6UbY5s",
+  "flags": {}
+}

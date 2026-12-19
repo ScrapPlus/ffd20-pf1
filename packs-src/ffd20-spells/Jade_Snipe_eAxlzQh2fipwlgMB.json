@@ -1,0 +1,90 @@
+{
+  "_id": "eAxlzQh2fipwlgMB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "egKb7sAVRS3OHjse",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+  "name": "Jade Snipe",
+  "system": {
+    "actions": [
+      {
+        "_id": "l88mhNKiESX7kUJO",
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "attackName": "Vs Touch",
+        "damage": {
+          "parts": [
+            {
+              "formula": "15d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds (1 round/level) (D)"
+        },
+        "extraAttacks": {
+          "formula": {
+            "count": "0"
+          },
+          "type": "custom"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+        "measureTemplate": {
+          "size": "60",
+          "type": "ray"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "save": {
+          "description": "Will save or become Confused",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the Omega Weapon's blast that fires out of the caster's fingertips. The caster makes a ranged touch attack to hit, and if the ray hits, it deals 15d6 points of non-elemental damage and the target must make a Will save or become Confused.</p><hr /><p>Learned From Omega Weapon</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/j/jade-snipe/\">Link to Spell on FFd20</a> This version updated on 03/27/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!eAxlzQh2fipwlgMB",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "nel"
+      ]
+    }
+  }
+}

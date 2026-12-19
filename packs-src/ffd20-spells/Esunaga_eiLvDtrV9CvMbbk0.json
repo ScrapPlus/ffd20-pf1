@@ -1,0 +1,58 @@
+{
+  "_id": "eiLvDtrV9CvMbbk0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Esunaga",
+  "system": {
+    "actions": [
+      {
+        "_id": "LWd0qm9NFUOHNR7K",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "20-ft.-radius burst",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/e/esuna/\">Esuna</a>, except it affects all allies within the area of effect.</p> <p> </p> <p>Esuna relieves the vast majority of magical status effects. Esuna can only cure magical status effects from all spell effects of 3rd level or lower. Also included are spell-like abilities, supernatural abilities (to figure out what spell level supernatural abilities are, take the hit dice or character level of the creature, and divide by half, to a maximum of 9th level), or spell-like effects from items. Esuna only relieves one status effect per cast. The caster can select which status effect they are removing from their target upon the time of casting.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/esunaga/\">Esunaga</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/esuna/\">Esuna</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 6,
+        "Red Mage": 6,
+        "White Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!eiLvDtrV9CvMbbk0",
+  "flags": {}
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "D55Nda05p6uIinVP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/treasure/pearl-shell.webp",
+  "name": "Linkshell",
+  "system": {
+    "aura": {
+      "school": "crn"
+    },
+    "cl": 7,
+    "description": {
+      "unidentified": "<p>Linkshells produce linkpearls that enable basic communication. These linkshells are given a shield-shaped crest, the pattern and colors of which are chosen at creation. This pattern can be changed at any time.</p>",
+      "value": "<h5>DESCRIPTION</h5> <p>Linkshells produce linkpearls that enable basic communication. These linkshells are given a shield-shaped crest, the pattern and colors of which are chosen at creation. This pattern can be changed at any time.</p> <h5>EFFECTS</h5> <p>Linkshells can produce sacks of linkpearls that allow trusted recipients to independently distribute access to others. The shell holder controls the distribution of pearlsacks.</p> <p>Anyone holding a linkpearl can whisper up to 25 words at a time into the pearl. The sender's words emerge from all other linkpearls connected to the linkshell, audible to anyone holding the linkpearl, as long as the receivers are on the same plane of existence.</p> <p>Anyone eavesdropping on either sender or receiver must attempt a DC 14 Will saving throw. On a success, an eavesdropper can hear the speakers normally. On a failure, the speakers seem to be relaying gibberish and nonsense words to each other. Creatures who fail this saving throw by 5 or more are <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#deafened\">deafened</a> for 1d4 minutes.</p> <h5>CONSTRUCTION REQUIREMENTS</h5> <p>Cost 25,200 gil; Feats <a href=\"https://www.d20pfsrd.com/feats/item-creation-feats/craft-wondrous-item-item-creation/\">Craft Wondrous Item</a>; Spells <a href=\"https://www.finalfantasyd20.com/magic/spells/s/sending\">sending</a></p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 54000,
+    "proficient": true,
+    "subType": "wondrous",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!D55Nda05p6uIinVP",
+  "flags": {}
+}

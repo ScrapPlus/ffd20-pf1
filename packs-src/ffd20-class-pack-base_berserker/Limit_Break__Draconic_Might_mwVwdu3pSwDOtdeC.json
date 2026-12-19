@@ -1,0 +1,59 @@
+{
+  "_id": "mwVwdu3pSwDOtdeC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Draconic Might",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "MmOsJtso8lSsIyzL",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1+floor(([[@classes.berserker.level]]-1) / 4)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/02_General/limit_break.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "limitBreakLunarBay"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Berserker",
+        "Dragoner"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break imbues the dragoner with a mighty rage. For a duration of 1 round + 1 round per four berserker levels after 1st, the dragoner doubles all bonuses gain from his dragon form and doesn't use up any rounds for the duration of this limit break. This limit break requires only a swift action.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!mwVwdu3pSwDOtdeC",
+  "flags": {}
+}

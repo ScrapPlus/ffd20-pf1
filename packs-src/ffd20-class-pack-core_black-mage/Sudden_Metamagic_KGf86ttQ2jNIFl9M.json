@@ -1,0 +1,35 @@
+{
+  "_id": "KGf86ttQ2jNIFl9M",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Sudden Metamagic",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Black Mage",
+        "Magus"
+      ]
+    },
+    "description": {
+      "value": "<p>At 15th level, the black mage may apply any single metamagic feat that he knows to a 6th-level spell or lower that he is about to cast. This does not alter the level of the spell or the MP cost. The black mage can apply a metamagic feat in this way a number of times per day equal to his Intelligence modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting",
+      "Metamagic"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!KGf86ttQ2jNIFl9M",
+  "flags": {}
+}

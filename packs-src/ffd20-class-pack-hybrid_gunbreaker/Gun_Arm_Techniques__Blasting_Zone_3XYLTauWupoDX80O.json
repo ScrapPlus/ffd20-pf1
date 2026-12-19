@@ -1,0 +1,58 @@
+{
+  "_id": "3XYLTauWupoDX80O",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gun Arm Techniques: Blasting Zone",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "QqdRKKkxuCIu4fsq",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "gunArmTechniquesBlastingZone"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites: Danger Zone gun arm technique, Gunbreaker 12</p> <p>As a standard action, the gunbreaker powers up his gun arm with energy, forming a large blade of energy and swings it down, dealing 1d12 points of fire damage per two gunbreaker levels to all enemies in a 5-ft.-wide, 60-ft.-line. A successful Reflex save (DC 10 + half of the gunbreaker's level + his Wisdom modifier) reduces this damage by half. Those who fail the save are Shaken for a number of rounds equal to the gunbreaker's Wisdom modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gun Arm Techniques"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!3XYLTauWupoDX80O",
+  "flags": {}
+}

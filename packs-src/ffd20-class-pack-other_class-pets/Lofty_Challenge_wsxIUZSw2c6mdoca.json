@@ -1,0 +1,44 @@
+{
+  "_id": "wsxIUZSw2c6mdoca",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Lofty Challenge",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "a4PCxGB2joTN1V9d",
+        "actionType": "save",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>At 6th level, as a standard action, Alexander compels an enemy to fight him unless the target makes a successful Will save (DC 10 + half of the summoner's level + Alexander's Charisma modifier). On its turn, the target moves its speed towards Alexander, avoiding any other dangers along its path (including any movement that would provoke attacks of opportunity). The target may do nothing but move on its turn. If the target ends its move adjacent to Alexander, he can make an attack of opportunity against the target. This is a mind-affecting effect.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wsxIUZSw2c6mdoca",
+  "flags": {}
+}

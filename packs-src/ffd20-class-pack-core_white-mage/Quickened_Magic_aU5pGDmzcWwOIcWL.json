@@ -1,0 +1,35 @@
+{
+  "_id": "aU5pGDmzcWwOIcWL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "dCEfutyXA1V94wWQ",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Quickened Magic",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>The white mage can cast one spell per day as if it were modified by the Quicken Spell feat. This does not increase the MP cost or the level of the spell.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "White Mage Talent",
+      "White Mage Talent, Advanced"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!aU5pGDmzcWwOIcWL",
+  "flags": {}
+}

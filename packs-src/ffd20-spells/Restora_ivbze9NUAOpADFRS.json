@@ -1,0 +1,67 @@
+{
+  "_id": "ivbze9NUAOpADFRS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Restora",
+  "system": {
+    "actions": [
+      {
+        "_id": "ZFHYQF3n4MIaRME5",
+        "activation": {
+          "cost": 3,
+          "type": "round",
+          "unchained": {
+            "cost": 9,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/r/restore/\">restore</a>, except that it also dispels temporary negative levels or one permanent negative level. This spell cannot be used to dispel more than one permanent negative level possessed by a target in a 1-week period.</p> <p>Restora cures all temporary ability damage, and it restores all points permanently drained from a single ability score (your choice if more than one is drained). It also eliminates any fatigue or exhaustion suffered by the target and restores all stamina points to the target.</p> <p> </p> <p>This spell dispels any magical effects reducing one of the subject's ability scores or cures 1d4 points of temporary ability damage to one of the subject's ability scores. It also eliminates any fatigue suffered by the character, and improves an exhausted condition to fatigued. It does not restore permanent ability drain. In addition, it restores stamina points equal to 5 + the target's Constitution modifier.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/restora/\">Restora</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/restore/\">Restore</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 4,
+        "Paladin": 4,
+        "Red Mage": 4,
+        "White Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ivbze9NUAOpADFRS",
+  "flags": {}
+}

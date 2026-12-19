@@ -1,0 +1,72 @@
+{
+  "_id": "zHRES9vi6bQyh7rH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/01_Orders/01/free_stance.png",
+  "name": "Chocobo Talons",
+  "system": {
+    "actions": [
+      {
+        "_id": "NJMQWHQkKEuIESo4",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 0.5
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "attackName": "Left Talon",
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6",
+              "types": [
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "extraAttacks": {
+          "manual": [
+            {
+              "name": "Right Talon"
+            }
+          ],
+          "type": "custom"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/01_Orders/01/free_stance.png",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        },
+        "tag": "chocoboTalons"
+      }
+    ],
+    "description": {
+      "value": "<p>The claw of a chocobo</p>"
+    },
+    "proficient": true,
+    "subType": "natural",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "attack",
+  "effects": [],
+  "_key": "!items!zHRES9vi6bQyh7rH",
+  "flags": {}
+}

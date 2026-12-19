@@ -1,0 +1,63 @@
+{
+  "_id": "lix7hi2TJkA3zLpG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Delay Disease",
+  "system": {
+    "actions": [
+      {
+        "_id": "R5wkClDjBD7JKGgL",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "hour",
+          "value": "24"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You press your focus to the creature and implore the contagion that ravages it to lie dormant. As the spell takes effect, a dim yellow glow passes over the creature's body. The progress of any nonmagical disease that already afflicts the target is halted for the duration of the spell. Delay disease allows the subject to skip the required saving throw against the disease for the day that the spell is in effect. During this period, the subject accrues no further ability damage from the disease. A skipped saving throw counts as neither a success nor a failure for the purpose of recovery from the disease. Furthermore, the incubation period of any disease to which the subject is exposed during the spell's duration does not begin until the spell expires. Delay disease does not cure any damage that a disease might already have dealt, and it has no effect on magical or supernatural diseases.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/delay-disease/\">Delay Disease</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!lix7hi2TJkA3zLpG",
+  "flags": {}
+}

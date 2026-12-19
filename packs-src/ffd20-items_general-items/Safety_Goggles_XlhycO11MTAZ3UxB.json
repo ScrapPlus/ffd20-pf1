@@ -1,0 +1,41 @@
+{
+  "_id": "XlhycO11MTAZ3UxB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/head/goggles-03.webp",
+  "name": "Safety Goggles",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 16,
+    "description": {
+      "unidentified": "<p>Protictive goggles for keeping ones eyes safe.</p>",
+      "value": "<p>These goggles prevent the wearer from being inflicted with Doom status.</p> <p>Aura: strong enhancing</p> <p>CL: 16th</p> <p>Spell Needed: Bar-Status</p> <p> </p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 64000,
+    "proficient": true,
+    "slot": "eyes",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Goggles"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!XlhycO11MTAZ3UxB",
+  "flags": {}
+}

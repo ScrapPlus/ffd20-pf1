@@ -1,0 +1,61 @@
+{
+  "_id": "qIgo4iYph3cOBYOx",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "osIS8aOwRvXtoQqO",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Ohlight",
+  "system": {
+    "actions": [
+      {
+        "_id": "92mb2pjvPcCQ0GYP",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds(1 round/level) or until discharge"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "target": {
+          "value": "weapon touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Upon casting this spell, the caster infuses the weapon touched with holy energy. The next time this weapon strikes a creature, it discharges the holy energy. The weapon deals holy damage instead of the physical damage it would normally do. The weapon loses this property if its wielder drops it or otherwise loses contact with it.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/o/ohlight/\">Link to Spell on FFd20</a> This version updated on 03/27/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Paladin": 1
+      }
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!qIgo4iYph3cOBYOx",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "lit"
+      ]
+    }
+  }
+}

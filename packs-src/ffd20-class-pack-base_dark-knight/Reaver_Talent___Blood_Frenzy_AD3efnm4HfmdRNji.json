@@ -1,0 +1,34 @@
+{
+  "_id": "AD3efnm4HfmdRNji",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/TankRollAction/anticipation.png",
+  "name": "Reaver Talent - Blood Frenzy",
+  "system": {
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "melee",
+        "text": "Add floor((@attributes.hp.max-@attributes.hp.value)/10) damage from Blood Frenzy"
+      }
+    ],
+    "description": {
+      "value": "<p>The reaver knows no pain, but is no stranger to vengeance. As long as the reaver has at least 1 stamina point in his stamina pool, for every wound he sustains, attack damage increases. For every 10 hit points the reaver is missing, he gains a +1 bonus to damage rolls. This extra damage is not multiplied on a critical hit.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/archetypes/reaver/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "misc",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!AD3efnm4HfmdRNji",
+  "flags": {}
+}

@@ -1,0 +1,70 @@
+{
+  "_id": "dpC7UPBNOQRqnOET",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/04_WHM/HealerRollAction/esuna.png",
+  "name": "Choco Esuna",
+  "system": {
+    "actions": [
+      {
+        "_id": "a2n28qzLLc7w4R6T",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/04_WHM/HealerRollAction/esuna.png",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        },
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Esuna relieves the vast majority of magical status effects. Esuna can only cure magical status effects from all spell effects of 3rd level or lower. Also included are spell-like abilities, supernatural abilities (to figure out what spell level supernatural abilities are, take the hit dice or character level of the creature, and divide by half, to a maximum of 9th level), or spell-like effects from items. Esuna only relieves one status effect per cast. The caster can select which status effect they are removing from their target upon the time of casting.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 4,
+        "Paladin": 4,
+        "Red Mage": 4,
+        "White Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!dpC7UPBNOQRqnOET",
+  "flags": {}
+}

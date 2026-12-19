@@ -1,0 +1,60 @@
+{
+  "_id": "qbFhQFKfSEnx7A3d",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Misfortune: Benign Weapon",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "AGEKi4FhJtobxyYj",
+        "actionType": "save",
+        "activation": {
+          "type": "immediate"
+        },
+        "duration": {
+          "units": "round",
+          "value": "max(1,[[@abilites.cha.mod]])"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor(@classes.gambler.level/2)+@abilities.cha.mod",
+          "description": "Resists",
+          "type": "ref"
+        },
+        "tag": "Misfortune"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending a luck point as an immediate action, when the lady luck is struck by an enemy wielding a manufactured melee weapon, she may use this misfortune to lessen its effectiveness, as misfortune spirits cling to the weapon's striking surface and cushion its blows. Enemies who fail a Reflex save against this misfortune find that their weapons deal damage as if they were one size smaller for the duration of the effect. This effect does not stack.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/archetypes/lady-luck/\">Lady Luck features</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Misfortune",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!qbFhQFKfSEnx7A3d",
+  "flags": {}
+}

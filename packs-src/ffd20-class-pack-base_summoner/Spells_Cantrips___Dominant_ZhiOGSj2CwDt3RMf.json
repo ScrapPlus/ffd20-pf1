@@ -1,0 +1,42 @@
+{
+  "_id": "ZhiOGSj2CwDt3RMf",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "nfu3rnR0dJ8pvZHc",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/MagicalRangedRollAction/surecast.png",
+  "name": "Spells/Cantrips - Dominant",
+  "system": {
+    "associations": {
+      "classes": [
+        "Summoner"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"spells\">Spells</h3><p>A summoner casts summon spells which are drawn from the <a href=\"https://www.finalfantasyd20.com/magic/spells-by-class/summoner/\">summoner spell list</a>. A summoner begins play with 3 1st level summon spells of his choice. The summoner also selects a number of additional 1st-level spells equal to his Charisma modifier to add to his list of spells. Each time a character attains a new summoner level, he gains two spells of his choice to add to his list of spells. The free spells must be of spell levels he can cast. Like the other mages, a summoner can purchase or find scrolls to add spells to his spells known list and he can also learn new summon spells from another summoner.</p><p>To learn or cast a summoner spell, the summoner must have a Charisma score equal to at least 10 + the spell level (Cha 11 for 1st-level spells, Cha 12 for 2nd-level spells, and so forth). The Difficulty Class for a saving throw against a summoner's spell is 10 + the spell level + the summoner's Charisma modifier. In addition, a summoner gains additional MP for having a high attribute (Charisma—see <a href=\"https://www.finalfantasyd20.com/magic/mp-system/#table-bonus-mp-per-day-by-spell-level\"><strong>Table: Bonus MP per Day (by Spell Level)</strong></a>).</p><hr /><p>A dominant loses access to the summoner spell list and instead gains black mage or white mage elemental spells based on his element of his Eikon (if multiple, such as Phoenix, then must choose between the two elements; if his Eikon does not have an element, then the dominant gains access to non-elemental spells) as well as spells from his avatar that it could cast.</p><p>This ability modifies spellcasting.</p><hr /><h3 id=\"cantrips\">Cantrips</h3><p>Summoners learn a number of cantrips, or 0-level spells. These spells are cast like any other spell, but they do not consume MP and may be used again. Summoners begin with 4 0-level spells and gain an additional 0-level spell every three levels after 1st level.</p><hr /><p>A dominant loses access to the summoner cantrips and instead gains black mage or white mage cantrips based on his spellcasting.</p><p>This ability modifies cantrips.</p>"
+    },
+    "showInQuickbar": true,
+    "sources": [
+      {
+        "date": "2026-04-29",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/archetypes/dominant/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Spells",
+      "Cantrips"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ZhiOGSj2CwDt3RMf",
+  "flags": {}
+}

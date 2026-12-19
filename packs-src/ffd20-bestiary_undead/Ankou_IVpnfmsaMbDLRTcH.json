@@ -1,0 +1,1604 @@
+{
+  "_id": "IVpnfmsaMbDLRTcH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/bestiary/Ankou.png",
+  "items": [
+    {
+      "_id": "qFCWJVfRVXXZ07tG",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/affliction_07.jpg",
+      "name": "Undead",
+      "system": {
+        "bab": "med",
+        "classSkills": {
+          "clm": true,
+          "dis": true,
+          "fly": true,
+          "int": true,
+          "kar": true,
+          "kre": true,
+          "per": true,
+          "sen": true,
+          "spl": true,
+          "ste": true
+        },
+        "description": {
+          "value": "<p>Undead are once-living creatures animated by spiritual or supernatural forces.</p> <h2>Features</h2> <p>An undead creature has the following features.</p> <ul> <li>d8 Hit Die.</li> <li>Base attack bonus equal to 3/4 total Hit Dice (medium progression).</li> <li>Good <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Will\">Will</a> Saves.</li> <li>Skill points equal to 4 + Int modifier (minimum 1) per Hit Die. Many undead, however, are mindless and gain no skill points or feats. The following are class skills for undead: <a href=\"https://www.d20pfsrd.com/skills/climb\">Climb</a>, <a href=\"https://www.d20pfsrd.com/skills/disguise\">Disguise</a>, <a href=\"https://www.d20pfsrd.com/skills/fly\">Fly</a>, <a href=\"https://www.d20pfsrd.com/skills/intimidate\">Intimidate</a>, <a href=\"https://www.d20pfsrd.com/skills/knowledge\">Knowledge</a> (arcane), <a href=\"https://www.d20pfsrd.com/skills/knowledge\">Knowledge</a> (religion), <a href=\"https://www.d20pfsrd.com/skills/perception\">Perception</a>, <a href=\"https://www.d20pfsrd.com/skills/sense-motive\">Sense Motive</a>, <a href=\"https://www.d20pfsrd.com/skills/spellcraft\">Spellcraft</a>, and <a href=\"https://www.d20pfsrd.com/skills/stealth\">Stealth</a>.</li> </ul> <h2>Traits</h2> <p>An undead creature possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li>No Constitution score. Undead use their <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores/#Charisma_Cha\">Charisma</a> score in place of their Constitution score when calculating hit points, <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> saves, and any special ability that relies on Constitution (such as when calculating a breath weapon's DC).</li> <li><a href=\"https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Darkvision\">Darkvision</a> 60 feet.</li> <li>Immunity to all mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms).</li> <li>Immunity to death effects, disease, paralysis, poison, sleep effects, and stunning.</li> <li>Not subject to nonlethal damage, <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Ability-Damage-and-Drain-Ex-or-Su-\">ability drain</a>, or energy drain. Immune to <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Ability-Damage-and-Drain-Ex-or-Su-\">damage</a> to its physical ability scores (Constitution, Dexterity, and <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Strength-Str-\">Strength</a>), as well as to exhaustion and fatigue effects.</li> <li>Cannot heal damage on its own if it has no <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> score, although it can be healed. Negative energy (such as an inflict spell) can heal undead creatures. The fast healing special quality works regardless of the creature's <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> score.</li> <li>Immunity to any effect that requires a <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> save (unless the effect also works on objects or is harmless).</li> <li>Not at risk of death from massive damage, but is immediately destroyed when reduced to 0 hit points.</li> <li>Not affected by <a href=\"https://www.d20pfsrd.com/magic/all-spells/r/raise-dead\">raise dead</a> and <a href=\"https://www.d20pfsrd.com/magic/all-spells/r/reincarnate\">reincarnate</a> spells or abilities. Resurrection and <a href=\"https://www.d20pfsrd.com/magic/all-spells/t/true-resurrection\">true resurrection</a> can affect undead creatures. These spells turn undead creatures back into the living creatures they were before becoming undead.</li> <li>Proficient with its natural weapons, all simple weapons, and any weapons mentioned in its entry.</li> <li>Proficient with whatever type of armor (light, medium, or heavy) it is described as wearing, as well as all lighter types. Undead not indicated as wearing armor are not proficient with armor. Undead are proficient with shields if they are proficient with any form of armor.</li> <li>Undead do not breathe, eat, or sleep.</li> </ul>"
+        },
+        "hp": 76,
+        "level": 17,
+        "savingThrows": {
+          "will": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 4,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.qFCWJVfRVXXZ07tG",
+      "flags": {
+        "ffd20-pf1": {
+          "mp": {
+            "auto": "no"
+          }
+        }
+      }
+    },
+    {
+      "_id": "3Jrp1vzUwIfPAoEP",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/cleave.jpg",
+      "name": "Cleave",
+      "system": {
+        "description": {
+          "value": "                <i>You can strike two adjacent foes with a single swing.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Str 13, Power Attack, base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> As a standard action, you can make a single attack at your full base attack bonus against a foe within reach. If you hit, you deal damage normally and can make an additional attack (using your full base attack bonus) against a foe that is adjacent to the first and also within reach. You can only make one additional attack per round with this feat. When you use this feat, you take a -2 penalty to your Armor Class until your next turn.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.3Jrp1vzUwIfPAoEP",
+      "flags": {}
+    },
+    {
+      "_id": "BIB8fNlqPMGiv5Wn",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/greater-vital-strike.jpg",
+      "name": "Devastating Strike",
+      "system": {
+        "description": {
+          "value": "<em>Pitting all of your strength and resolve against your enemy, you deliver a strike that is impossible to ignore.</em><br/><br/><b>Prerequisites</b><br/>Vital Strike, base attack bonus +9.<br/><br/><b>Benefits</b><br/>Whenever you use Vital Strike, Improved Vital Strike, or Greater Vital Strike, you gain a +2 bonus on each extra weapon damage dice roll those feats grant (+6 maximum). This bonus damage is multiplied on a critical hit.<br/><br/><b>Combat Trick</b><br/>Whenever you use Vital Strike, Improved Vital Strike, or Greater Vital Strike, you can spend 5 stamina points to increase the bonus damage to +4 on each extra weapon damage die. For weapons with more than one damage die, count all of the weapon's base damage dice together as one set."
+        },
+        "tags": [
+          "PFS",
+          "Combat"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.BIB8fNlqPMGiv5Wn",
+      "flags": {}
+    },
+    {
+      "_id": "e8HFAtr7No6lCFcA",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/great-cleave.jpg",
+      "name": "Great Cleave",
+      "system": {
+        "description": {
+          "value": "                <i>You can strike many adjacent foes with a single blow.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Str 13, Cleave, Power Attack, base attack bonus +4.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> As a standard action, you can make a single attack at your full base attack bonus against a foe within reach. If you hit, you deal damage normally and can make an additional attack (using your full base attack bonus) against a foe that is adjacent to the previous foe and also within reach. If you hit, you can continue to make attacks against foes adjacent to the previous foe, so long as they are within your reach. You cannot attack an individual foe more than once during this attack action. When you use this feat, you take a -2 penalty to your Armor Class until your next turn.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.e8HFAtr7No6lCFcA",
+      "flags": {}
+    },
+    {
+      "_id": "myD35feEUTeySVp5",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/improved-initiative.jpg",
+      "name": "Improved Initiative",
+      "system": {
+        "changes": [
+          {
+            "_id": "ign7okhi",
+            "formula": "4",
+            "target": "init",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>Your quick reflexes allow you to react rapidly to danger.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +4 bonus on initiative checks.</p></p>"
+        },
+        "tags": [
+          "Combat"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.myD35feEUTeySVp5",
+      "flags": {}
+    },
+    {
+      "_id": "RCF77xFRM83EcIXG",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/lighting-reflexes.jpg",
+      "name": "Lightning Reflexes",
+      "system": {
+        "changes": [
+          {
+            "_id": "ni86uxwa",
+            "formula": "2",
+            "target": "ref",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>You have faster reflexes than normal.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +2 bonus on all Reflex saving throws.</p></p>"
+        },
+        "tags": [
+          "General",
+          "Saving Throw"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.RCF77xFRM83EcIXG",
+      "flags": {}
+    },
+    {
+      "_id": "aAFe7r1zZNQaOkbV",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/red_31.jpg",
+      "name": "Multiattack",
+      "system": {
+        "description": {
+          "value": "<em>This creature is particularly skilled at making attacks with its natural weapons.</em><br/><br/><b>Prerequisites</b><br/>Three or more natural attacks.<br/><br/><b>Benefits</b><br/>The creature's secondary attacks with natural weapons take only a -2 penalty."
+        },
+        "tags": [
+          "Combat",
+          "Monster"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.aAFe7r1zZNQaOkbV",
+      "flags": {}
+    },
+    {
+      "_id": "npEQdxhwExqVSutT",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/power-attack.jpg",
+      "name": "Power Attack",
+      "system": {
+        "description": {
+          "value": "                <i>You can make exceptionally deadly melee attacks by sacrificing accuracy for strength.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Str 13, base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You can choose to take a -1 penalty on all melee attack rolls and combat maneuver checks to gain a +2 bonus on all melee damage rolls. This bonus to damage is increased by half (+50%) if you are making an attack with a two-handed weapon, a one handed weapon using two hands, or a primary natural weapon that adds 1-1/2 times your Strength modifier on damage rolls. This bonus to damage is halved (-50%) if you are making an attack with an off-hand weapon or secondary natural weapon. When your base attack bonus reaches +4, and every 4 points thereafter, the penalty increases by -1 and the bonus to damage increases by +2. You must choose to use this feat before making an attack roll, and its effects last until your next turn. The bonus damage does not apply to touch attacks or effects that do not deal hit point damage.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.npEQdxhwExqVSutT",
+      "flags": {}
+    },
+    {
+      "_id": "6HeVeCfklysG3cqJ",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/vital-strike.jpg",
+      "name": "Vital Strike",
+      "system": {
+        "description": {
+          "value": "                <i>You make a single attack that deals significantly more damage than normal.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Base attack bonus +6.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> When you use the attack action, you can make one attack at your highest base attack bonus that deals additional damage. Roll the weapon's damage dice for the attack twice and add the results together before adding bonuses from Strength, weapon abilities (such as <i>flaming</i>), precision based damage, and other damage bonuses. These extra weapon damage dice are not multiplied on a critical hit, but are added to the total.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.6HeVeCfklysG3cqJ",
+      "flags": {}
+    },
+    {
+      "_id": "GvGrtrN3CYJzuAtt",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/weapon-focus.jpg",
+      "name": "Weapon Focus (Sting)",
+      "system": {
+        "description": {
+          "value": "                <i>Choose one type of weapon. You can also choose unarmed strike or grapple (or ray, if you are a spellcaster) as your weapon for the purposes of this feat.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Proficiency with selected weapon, base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain a +1 bonus on all attack rolls you make using the selected weapon.</p></p>\n            <br />\n                <p><b>Special</b></p>\n                <p><p> You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new type of weapon.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Weapon",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.GvGrtrN3CYJzuAtt",
+      "flags": {}
+    },
+    {
+      "_id": "TLOPmlB4P9J7j51C",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/commodities/biological/mouth-toothed-purple.webp",
+      "name": "Bite",
+      "system": {
+        "actions": [
+          {
+            "_id": "gb8dd8uOGiXdm9jx",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Bite",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d8",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "img": "icons/commodities/biological/mouth-toothed-purple.webp",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.TLOPmlB4P9J7j51C",
+      "flags": {}
+    },
+    {
+      "_id": "A1akQaVGG7L6s51k",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/commodities/biological/stinger-insect-brown.webp",
+      "name": "Sting",
+      "system": {
+        "actions": [
+          {
+            "_id": "hkbPTlvJrmGAa3IZ",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Sting",
+            "conditionals": [
+              {
+                "_id": "okEnUdd4Zprry25h",
+                "default": true,
+                "modifiers": [
+                  {
+                    "_id": "W25qaeyHptuDB3H0",
+                    "formula": "1",
+                    "subTarget": "allAttack",
+                    "target": "attack",
+                    "type": "untyped"
+                  }
+                ],
+                "name": "Weapon Focus"
+              }
+            ],
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d8",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "img": "icons/commodities/biological/stinger-insect-brown.webp",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "ft",
+              "value": "10"
+            },
+            "tag": "bite",
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.A1akQaVGG7L6s51k",
+      "flags": {}
+    },
+    {
+      "_id": "h0PXaVtTrm8eKJl0",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/commodities/biological/hand-clawed-brown.webp",
+      "name": "Claw (Focused)",
+      "system": {
+        "actions": [
+          {
+            "_id": "Yc1VQNUQJDhZqSPc",
+            "ability": {
+              "attack": "str",
+              "critRange": 18,
+              "damage": "str",
+              "damageMult": 2
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Claw",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "2d6",
+                  "types": [
+                    "slashing"
+                  ]
+                }
+              ]
+            },
+            "img": "icons/commodities/biological/hand-clawed-brown.webp",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee"
+            },
+            "tag": "bite",
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.h0PXaVtTrm8eKJl0",
+      "flags": {}
+    },
+    {
+      "_id": "SbAooKiPIpkM6fK5",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/commodities/biological/stinger-insect-brown.webp",
+      "name": "Sting (Focused)",
+      "system": {
+        "actions": [
+          {
+            "_id": "8UstHhkL3fgzW4td",
+            "ability": {
+              "attack": "str",
+              "critRange": 18,
+              "damage": "str",
+              "damageMult": 2
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Sting",
+            "conditionals": [
+              {
+                "_id": "qH3L3bn8AsnrjgpA",
+                "default": true,
+                "modifiers": [
+                  {
+                    "_id": "dB0Co5M1jobsNyde",
+                    "formula": "1",
+                    "subTarget": "allAttack",
+                    "target": "attack",
+                    "type": "untyped"
+                  }
+                ],
+                "name": "Weapon Focus"
+              }
+            ],
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d8",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "img": "icons/commodities/biological/stinger-insect-brown.webp",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "ft",
+              "value": "10"
+            },
+            "tag": "sting",
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.SbAooKiPIpkM6fK5",
+      "flags": {}
+    },
+    {
+      "_id": "46jEXQyG8AajoVAA",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/commodities/biological/hand-clawed-brown.webp",
+      "name": "Claw",
+      "system": {
+        "actions": [
+          {
+            "_id": "8vv4OM7ZwlaHYEcU",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Claw",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6",
+                  "types": [
+                    "slashing"
+                  ]
+                }
+              ]
+            },
+            "img": "icons/commodities/biological/hand-clawed-brown.webp",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.46jEXQyG8AajoVAA",
+      "flags": {}
+    },
+    {
+      "_id": "kwCbKkmxpo2zXAQ6",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/commodities/biological/wing-lizard-purple.webp",
+      "name": "Wing",
+      "system": {
+        "actions": [
+          {
+            "_id": "OergtJ3Xk3ecCdMU",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 0.5
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackBonus": "-2",
+            "attackName": "Wing",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6",
+                  "types": [
+                    "bludgeoning"
+                  ]
+                }
+              ]
+            },
+            "extraAttacks": {
+              "manual": [
+                {
+                  "formula": "1",
+                  "name": "Wing"
+                }
+              ],
+              "type": "custom"
+            },
+            "img": "icons/commodities/biological/wing-lizard-purple.webp",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.kwCbKkmxpo2zXAQ6",
+      "flags": {}
+    },
+    {
+      "_id": "i6XVCJFYoRDgySdd",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/commodities/bones/bones-rib-white.webp",
+      "name": "Rib",
+      "system": {
+        "actions": [
+          {
+            "_id": "ZC1vzUr7kSFe1OvC",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 0.5
+            },
+            "actionType": "rwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackBonus": "-7",
+            "attackName": "Rib",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "extraAttacks": {
+              "manual": [
+                {
+                  "formula": "1",
+                  "name": "Rib"
+                },
+                {
+                  "formula": "1",
+                  "name": "Rib"
+                }
+              ],
+              "type": "custom"
+            },
+            "img": "icons/commodities/bones/bones-rib-white.webp",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "ft",
+              "value": "60"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.i6XVCJFYoRDgySdd",
+      "flags": {}
+    },
+    {
+      "_id": "uMLQBm1Z7vPSM8PW",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Ashen Blight (Su)",
+      "system": {
+        "actions": [
+          {
+            "_id": "aO3DXgSsttRWPH7x",
+            "activation": {
+              "type": "standard"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "measureTemplate": {
+              "size": "30",
+              "type": "circle"
+            },
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "personal"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>4/day, an ankou creates ash to erupt around it's foes. All enemies within 30 feet of the ankou suffer the effects of <a href=\"https://www.finalfantasyd20.com/magic/spells/b/blindga/\">Blindga</a>. Blue mages may learn this ability as a 3rd level spell (Knowledge: Religion DC 21).</p>"
+        },
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "maxFormula": "4",
+          "per": "day",
+          "value": 4
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.uMLQBm1Z7vPSM8PW",
+      "flags": {}
+    },
+    {
+      "_id": "FQRFniCfLYq277Dx",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/commodities/bones/tooth-canine-white.webp",
+      "name": "Bone Slash (Ex)",
+      "system": {
+        "actions": [
+          {
+            "_id": "9vfzPN1AeWm2ZGKJ",
+            "activation": {
+              "type": "swift"
+            },
+            "img": "icons/commodities/bones/tooth-canine-white.webp",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Once every 1d4+1 rounds as a swift action, an ankou can choose to focus it's energy and attack with it's sting and claw. The damage increases it's sting to 2d8+16/18-20 and it's claw to 2d6+16/18-20 damage each and it inflicts it during that round.</p>"
+        },
+        "proficient": true,
+        "subType": "racialAbility",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.FQRFniCfLYq277Dx",
+      "flags": {}
+    },
+    {
+      "_id": "lk9h8BDDWG0w91LI",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Crypt Dust (Su)",
+      "system": {
+        "actions": [
+          {
+            "_id": "Q8kHg52GMqmENeeC",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Crypt Dust",
+            "img": "icons/svg/mystery-man.svg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "ft",
+              "value": "15"
+            },
+            "save": {
+              "dc": "20",
+              "description": "Fortitude negates",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>2/day, an ankou throws dust upon it's foe within 15 feet away to inflict zombie status effect for 8 rounds. An ankou must make a range touch attack (+12), if successful, the opponent must make a Fortitude save (DC 20) to negate the zombie affect. Blue mages may learn this ability as a 5th level spell (Knowledge: Religion DC 25).</p>"
+        },
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "maxFormula": "2",
+          "per": "day",
+          "value": 2
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.lk9h8BDDWG0w91LI",
+      "flags": {}
+    },
+    {
+      "_id": "0RlFVtDUEFuqGla8",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Aura: Frightful Presence (60ft DC23)",
+      "system": {
+        "actions": [
+          {
+            "_id": "Lfv7FOTRvgpwumgz",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "free"
+            },
+            "img": "icons/svg/mystery-man.svg",
+            "measureTemplate": {
+              "size": "60",
+              "type": "circle"
+            },
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "personal"
+            },
+            "save": {
+              "dc": "23",
+              "description": "Will negates",
+              "type": "will"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>This special quality makes a creature's very presence unsettling to foes. Activating this ability is a free action that is usually part of an attack or <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Charge\">charge</a>. Opponents within range who witness the action may become <a href=\"https://www.d20pfsrd.com/gamemastering/conditions#TOC-Frightened\">frightened</a> or <a href=\"https://www.d20pfsrd.com/gamemastering/conditions#TOC-Shaken\">shaken</a>. The range is usually 30 feet, and the duration is usually 5d6 rounds. This ability affects only opponents with fewer <a href=\"https://www.d20pfsrd.com/basics-ability-scores/glossary#TOC-Hit-Dice-HD-\">Hit Dice</a> than the creature has. An opponent can resist the effects with a successful <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Will\">Will</a> save (DC 10 + 1/2 the frightful creature's racial <a href=\"https://www.d20pfsrd.com/basics-ability-scores/glossary#TOC-Hit-Dice-HD-\">HD</a> + the frightful creature's <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Charisma-Cha-\">Cha</a> modifier; the exact DC is given in the creature's descriptive text). An opponent that succeeds on the <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Saving-Throws\">saving throw</a> is immune to that same creature's <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules/universal-monster-rules#TOC-Frightful-Presence-Ex-\">frightful presence</a> for 24 hours. On a failed save, the opponent is <a href=\"https://www.d20pfsrd.com/gamemastering/conditions#TOC-Shaken\">shaken</a>, or <a href=\"https://www.d20pfsrd.com/gamemastering/conditions#TOC-Panicked\">panicked</a> if it has 4 <a href=\"https://www.d20pfsrd.com/basics-ability-scores/glossary#TOC-Hit-Dice-HD-\">Hit Dice</a> or fewer. Frightful presence is a mind-affecting <a href=\"https://www.d20pfsrd.com/magic/all-spells/f/fear\">fear</a> effect.</p>"
+        },
+        "subType": "misc",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IVpnfmsaMbDLRTcH.0RlFVtDUEFuqGla8",
+      "flags": {}
+    }
+  ],
+  "name": "Ankou",
+  "prototypeToken": {
+    "height": 2,
+    "sight": {
+      "enabled": true
+    },
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/bestiary/Ankou.png"
+    },
+    "width": 2
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 20
+      },
+      "con": {
+        "value": null
+      },
+      "dex": {
+        "value": 12
+      },
+      "int": {
+        "value": 6
+      },
+      "str": {
+        "value": 26
+      },
+      "wis": {
+        "value": 16
+      }
+    },
+    "attributes": {
+      "hpAbility": "cha",
+      "quadruped": false,
+      "saveNotes": "Channel Resistance +6",
+      "savingThrows": {
+        "fort": {
+          "ability": "cha",
+          "base": 5
+        },
+        "ref": {
+          "base": 5
+        },
+        "will": {
+          "base": 10
+        }
+      },
+      "speed": {
+        "land": {
+          "base": 40
+        }
+      },
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Primary",
+            "range": {
+              "close": 25,
+              "long": 400,
+              "medium": 100
+            },
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spells": {
+              "spell0": {
+                "max": 0,
+                "value": 0
+              },
+              "spell1": {
+                "max": 0,
+                "value": 0
+              },
+              "spell2": {
+                "max": 0,
+                "value": 0
+              },
+              "spell3": {
+                "max": 0,
+                "value": 0
+              },
+              "spell4": {
+                "max": 0,
+                "value": 0
+              },
+              "spell5": {
+                "max": 0,
+                "value": 0
+              },
+              "spell6": {
+                "max": 0,
+                "value": 0
+              },
+              "spell7": {
+                "max": 0,
+                "value": 0
+              },
+              "spell8": {
+                "max": 0,
+                "value": 0
+              },
+              "spell9": {
+                "max": 0,
+                "value": 0
+              }
+            }
+          },
+          "secondary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "range": {
+              "close": 25,
+              "long": 400,
+              "medium": 100
+            },
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spells": {
+              "spell0": {
+                "max": 0,
+                "value": 0
+              },
+              "spell1": {
+                "max": 0,
+                "value": 0
+              },
+              "spell2": {
+                "max": 0,
+                "value": 0
+              },
+              "spell3": {
+                "max": 0,
+                "value": 0
+              },
+              "spell4": {
+                "max": 0,
+                "value": 0
+              },
+              "spell5": {
+                "max": 0,
+                "value": 0
+              },
+              "spell6": {
+                "max": 0,
+                "value": 0
+              },
+              "spell7": {
+                "max": 0,
+                "value": 0
+              },
+              "spell8": {
+                "max": 0,
+                "value": 0
+              },
+              "spell9": {
+                "max": 0,
+                "value": 0
+              }
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "cl": {
+              "base": 0,
+              "total": 17,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "range": {
+              "close": 65,
+              "long": 1080,
+              "medium": 270
+            },
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared",
+            "spells": {
+              "spell0": {
+                "max": 0,
+                "value": 0
+              },
+              "spell1": {
+                "max": 0,
+                "value": 0
+              },
+              "spell2": {
+                "max": 0,
+                "value": 0
+              },
+              "spell3": {
+                "max": 0,
+                "value": 0
+              },
+              "spell4": {
+                "max": 0,
+                "value": 0
+              },
+              "spell5": {
+                "max": 0,
+                "value": 0
+              },
+              "spell6": {
+                "max": 0,
+                "value": 0
+              },
+              "spell7": {
+                "max": 0,
+                "value": 0
+              },
+              "spell8": {
+                "max": 0,
+                "value": 0
+              },
+              "spell9": {
+                "max": 0,
+                "value": 0
+              }
+            }
+          },
+          "tertiary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "range": {
+              "close": 25,
+              "long": 400,
+              "medium": 100
+            },
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spells": {
+              "spell0": {
+                "max": 0,
+                "value": 0
+              },
+              "spell1": {
+                "max": 0,
+                "value": 0
+              },
+              "spell2": {
+                "max": 0,
+                "value": 0
+              },
+              "spell3": {
+                "max": 0,
+                "value": 0
+              },
+              "spell4": {
+                "max": 0,
+                "value": 0
+              },
+              "spell5": {
+                "max": 0,
+                "value": 0
+              },
+              "spell6": {
+                "max": 0,
+                "value": 0
+              },
+              "spell7": {
+                "max": 0,
+                "value": 0
+              },
+              "spell8": {
+                "max": 0,
+                "value": 0
+              },
+              "spell9": {
+                "max": 0,
+                "value": 0
+              }
+            }
+          }
+        }
+      }
+    },
+    "details": {
+      "alignment": "ne",
+      "biography": {
+        "value": "<p>A strange monster made from an amalgamation of various bones. Those who have perished gathered together in regret of the world to become this horrific reaper. Most of these people who gather into an ankou are those who died of famine, from cold, and other horrible deaths. Because ankous are born from places where the environment isn't very welcoming, such as beached ships and snowy mountains, the casualties reported by them is minimal. But, many trained monks take the lead in facing them to end their sad existence.</p>"
+      },
+      "cr": {
+        "base": 10
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "cs": false,
+        "mod": 1,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "cs": false,
+        "mod": -2,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "cs": false,
+        "mod": 5,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "cs": true,
+        "mod": 13,
+        "rank": 2,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "cs": false,
+        "mod": -2,
+        "subSkills": {},
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "cs": false,
+        "mod": 1,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "cs": false,
+        "mod": 5,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "cs": true,
+        "mod": 5,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "cs": false,
+        "mod": 1,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "cs": true,
+        "mod": -1,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "cs": false,
+        "mod": 5,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "cs": true,
+        "mod": 13,
+        "rank": 5,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "cs": true,
+        "mod": -2,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "cs": false,
+        "mod": -2,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "cs": false,
+        "mod": -2,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "cs": false,
+        "mod": -2,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "cs": false,
+        "mod": -2,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "cs": false,
+        "mod": -2,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "cs": false,
+        "mod": -2,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "cs": false,
+        "mod": -2,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "cs": false,
+        "mod": -2,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "cs": true,
+        "mod": -2,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "cs": false,
+        "mod": -2,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "cs": true,
+        "mod": 12,
+        "rank": 6,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "cs": false,
+        "mod": 5,
+        "subSkills": {},
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "cs": false,
+        "mod": 3,
+        "subSkills": {},
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "cs": false,
+        "mod": 1,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "cs": true,
+        "mod": 3,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "cs": false,
+        "mod": 1,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "cs": true,
+        "mod": -2,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "cs": true,
+        "mod": 9,
+        "rank": 9,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "cs": false,
+        "mod": 3,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "cs": false,
+        "mod": 8,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "cs": false,
+        "mod": 5,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "cs": false,
+        "mod": 1,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "cs": false,
+        "mod": -2,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "cs": false,
+        "mod": -2,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "cs": false,
+        "mod": 1,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "cs": false,
+        "mod": -2,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "ci": [
+        "charmed",
+        "diseased",
+        "doom",
+        "energyDrained",
+        "exhausted",
+        "paralyzed",
+        "poisoned",
+        "sleep",
+        "stunned",
+        "exhaustion",
+        "mind-affecting",
+        "death"
+      ],
+      "di": [
+        "ability drain",
+        "nonlethal damage"
+      ],
+      "dr": {
+        "custom": "10/bludgeoning and good"
+      },
+      "dv": [
+        "fire",
+        "light"
+      ],
+      "eres": {
+        "custom": "Ice 10"
+      },
+      "senses": {
+        "custom": "Darkvision 60 ft., Languages Abyssal"
+      },
+      "size": "lg",
+      "stature": "long"
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!IVpnfmsaMbDLRTcH",
+  "flags": {}
+}

@@ -1,0 +1,61 @@
+{
+  "_id": "H1s1fo5dZrWwRyJ5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Blindja",
+  "system": {
+    "actions": [
+      {
+        "_id": "R2KTljF4EB5JkQWv",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature/two levels (maximum of 10)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/b/blindga/\">Blindga</a>, except it affects one creature per two levels (maximum of 10) within 50 feet of each other.</p> <p> </p> <p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/b/blind\">Blind</a>, except it affects one creature per two levels (maximum of 5) within 30 feet of each other.</p> <p> </p> <p>The target of this spell receives the Blind status effect. The victim suffers the effects of being Blind for the duration of the spell or until cured.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blindja/\">Blindja</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blindga/\">Blindga</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blind/\">Blind</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 5,
+        "White Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!H1s1fo5dZrWwRyJ5",
+  "flags": {}
+}

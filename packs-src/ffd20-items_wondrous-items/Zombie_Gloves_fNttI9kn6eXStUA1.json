@@ -1,0 +1,41 @@
+{
+  "_id": "fNttI9kn6eXStUA1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/hand/gauntlet-cuffed-steel-grey.webp",
+  "name": "Zombie Gloves",
+  "system": {
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 10,
+    "description": {
+      "unidentified": "<p>Gloves that seem to have bones as part of the motif.</p>",
+      "value": "<p>These gloves grant your melee/ranged attacks a chance to inflict Zombie status (Fortitude DC 16) for 1d4 rounds. Firearms, gunblades, bows, crossbows, and slings bestow the enfeebling energy upon their ammunition.</p> <p>Aura: moderate enfeebling</p> <p>CL: 10</p> <p>Spell Needed: Zombify</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 50000,
+    "proficient": true,
+    "slot": "hands",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Bone gloves"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!fNttI9kn6eXStUA1",
+  "flags": {}
+}

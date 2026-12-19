@@ -1,0 +1,47 @@
+{
+  "_id": "EM4z37D0PXp19Pio",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Alchemical Manipulation (Ex): Desynthesis",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "Fn6uBusoD46yGHEw",
+        "activation": {
+          "type": "hour"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Chemist"
+      ]
+    },
+    "description": {
+      "value": "<h3>Alchemical Manipulation (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Starting at 5th level, a chemist learns new abilities to manipulate alchemical essence, allowing the creation of new alchemical items from existing ones.</p><ul><li><em>Desynthesis:</em> At 5th level, a chemist can desynthesize an <a href=\"https://www.finalfantasyd20.com/magical-items/alchemical-items/\">alchemical item</a> , allowing him to extract (create) any number of equivalent tier or lower alchemical items from it so long as the total gil cost is equal to or lower than the alchemical item being desynthesized. This process takes 1 hour without interruption, and requires a Craft (alchemy) skill check for the tier they are desynthesizing from (DC 20 for <a href=\"https://www.finalfantasyd20.com/magical-items/alchemical-items/#tablepress-337-name\">Tier 1</a> , +5 for each additional tier) or no alchemical items are extracted. The desynthesized item is destroyed in the process, even if the chemist fails his Craft (alchemy) skill check.</li></ul><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#alchemical-manipulation\">Link to Ability on FFd20 </a>This version updated on 02/15/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!EM4z37D0PXp19Pio",
+  "flags": {}
+}

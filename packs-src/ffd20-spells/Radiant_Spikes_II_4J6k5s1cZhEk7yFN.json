@@ -1,0 +1,73 @@
+{
+  "_id": "4J6k5s1cZhEk7yFN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Radiant Spikes II",
+  "system": {
+    "actions": [
+      {
+        "_id": "YCeAy84tVRxdfeII",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/r/radiant-spikes/\">Radiant Spikes</a>, except it deals 3d6 points of holy damage instead.</p> <p> </p> <p>An aura of sacred light covers the subject touched by this spell. Anytime creatures attacking with natural weapons, unarmed strikes, or handheld weapons successfully strike the subject of this spell take 1d6 points of holy damage.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/radiant-spikes-ii/\">Radiant Spikes II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/radiant-spikes/\">Radiant Spikes</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Paladin": 4,
+        "White Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!4J6k5s1cZhEk7yFN",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "lit"
+      ]
+    }
+  }
+}

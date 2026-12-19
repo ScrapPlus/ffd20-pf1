@@ -1,0 +1,34 @@
+{
+  "_id": "AVhwPqK9m9RFVBX2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Doublecast",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Black Mage",
+        "Magus"
+      ]
+    },
+    "description": {
+      "value": "<p>At 10th level, a black mage can cast two spells using one standard action. Both of the spells must have the same standard action casting time. The black mage can make any decisions concerning the spells independently of each other. Any target affected by both of the spells takes a -4 penalty on saves made against each spell. A black mage receives a +4 bonus on caster level checks made to overcome spell resistance with these two spells. The black mage may use this ability once per day at 10th level and one additional time per day at 15th and 20th level.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!AVhwPqK9m9RFVBX2",
+  "flags": {}
+}

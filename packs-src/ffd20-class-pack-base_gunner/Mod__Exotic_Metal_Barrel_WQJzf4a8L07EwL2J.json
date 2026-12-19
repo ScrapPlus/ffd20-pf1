@@ -1,0 +1,40 @@
+{
+  "_id": "WQJzf4a8L07EwL2J",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mod: Exotic Metal Barrel",
+  "system": {
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "2hon8qqj",
+        "formula": "4",
+        "target": "wdamage",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p><strong>Cost:</strong> 7,000 gil</p> <p><strong>Prerequisite: </strong>Gunner, 13th level</p> <p>Using exotic metals collected over a career of adventuring, the gunner creates a barrel out of a previously unknown alloy. This barrel makes shots fired deal damage as if they were one size category larger and add an additional +4 bonus on firearm damage rolls. This cannot be used with Adamantine Barrel, Elongated Barrel, Heavy Barrel, or Molybdenum Barrel.</p> <p> </p> <table> <tbody> <tr> <td><strong>Original damage</strong></td> <td><strong>New damage</strong></td> </tr> <tr> <td>1d4</td> <td>1d6</td> </tr> <tr> <td>1d6</td> <td>1d8</td> </tr> <tr> <td>1d8</td> <td>1d10</td> </tr> </tbody> </table>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunsmith Modification"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!WQJzf4a8L07EwL2J",
+  "flags": {}
+}

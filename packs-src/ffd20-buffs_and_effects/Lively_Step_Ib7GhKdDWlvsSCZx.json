@@ -1,0 +1,31 @@
+{
+  "_id": "Ib7GhKdDWlvsSCZx",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Bard-Song-Buff.png",
+  "name": "Lively Step",
+  "system": {
+    "changes": [
+      {
+        "_id": "5oq5nzl2",
+        "formula": "10",
+        "target": "allSpeeds",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>+10 increase to speed</p> <p> </p> <p>This does not stack with any effect that increases movement speed, however.</p>"
+    },
+    "level": null,
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!Ib7GhKdDWlvsSCZx",
+  "flags": {}
+}

@@ -1,0 +1,65 @@
+{
+  "_id": "2aYO7deTFXh7hiN8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Storm of Vengeance",
+  "system": {
+    "actions": [
+      {
+        "_id": "07gL3nfw5wM9wNDc",
+        "activation": {
+          "type": "round"
+        },
+        "area": "360-ft.-radius",
+        "duration": {
+          "units": "spec",
+          "value": "concentration (maximum 10 rounds) (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "360",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "See description",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You create a huge black storm cloud in the air. Each creature under the cloud must succeed on a Fortitude save or be deafened for 1d4 x 10 minutes. Each round you continue to concentrate, the spell generates additional effects as noted below. Each effect occurs on your turn.</p> <p>2nd Round: Hard rain showers down in the area, dealing 1d6 points of water damage (no save).</p> <p>3rd Round: You call six bolts of lightning down from the cloud. You decide where the bolts strike. No two bolts may be directed at the same target. Each bolt deals 10d6 points of lightning damage. A creature struck can attempt a Reflex save for half damage.</p> <p>4th Round: Hailstones rain down in the area, dealing 3d6 points of bludgeoning damage and 2d6 points of ice damage (no save).</p> <p>5th through 10th Rounds: Violent rain and wind gusts reduce visibility. The rain obscures all sight, including darkvision, beyond 5 feet. A creature 5 feet away has concealment (attacks have a 20% miss chance). Creatures farther away have total concealment (50% miss chance, and the attacker cannot use sight to locate the target). Speed is reduced by three-quarters.</p> <p>Ranged attacks within the area of the storm are impossible. Spells cast within the area are disrupted unless the caster succeeds on a Concentration check against a DC equal to the storm of vengeance's save DC + the level of the spell the caster is trying to cast.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/storm-of-vengeance/\">Storm of Vengeance</a></p>"
+    },
+    "descriptors": [
+      "Earth/Water/Wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Geomancer": 9,
+        "White Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!2aYO7deTFXh7hiN8",
+  "flags": {}
+}

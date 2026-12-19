@@ -1,0 +1,40 @@
+{
+  "_id": "d0GJzPApHk6ZtLWq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Berserk_Marker.png",
+  "name": "Berserk",
+  "system": {
+    "changes": [
+      {
+        "_id": "Rf1xslUu",
+        "formula": "2",
+        "target": "str",
+        "type": "circumstance"
+      },
+      {
+        "_id": "Xox8wfBQ",
+        "formula": "-2",
+        "target": "ac",
+        "type": "circumstance"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "allSavingThrows",
+        "text": "immune to fear effects while under the effects of Berserk"
+      }
+    ],
+    "description": {
+      "value": "<p>This status effect causes the character to fly into a rage, attacking the nearest enemy creature. Once a target is chosen, the subject charges (or takes the most direct path) and attacks the target with their held weapon at all costs until it dies or until the duration ends. If the subject cannot attack its target within their turn, they instead switch to another enemy creature that is nearest to them (if applicable).</p><p>While under the effects of Berserk, the subject may only utilize move, attack, and full-attack actions in pursuit of and against their target. If the subject possesses any feats that augment the damage of an attack, they are used at every opportunity. The subject's mind is so clouded by unyielding rage that they forsake using ranged weapons (bows, guns, power weapons, etc) properly, and instead opt to either use them as improvised melee weapons or their bare fists (as an unarmed strike). Creatures affected by Berserk do not threaten other creatures besides their target.</p><p>Additionally, the subject gains a +2 circumstance bonus to Strength, a -2 penalty to AC, and is immune to fear effects while under the effects of Berserk.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!d0GJzPApHk6ZtLWq",
+  "flags": {}
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "4NqV0zzpOBxBVS02",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Battle Fury",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "EeoaQeeA7tNbaEK1",
+        "activation": {
+          "type": "full"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 20th level, the dancer can unleash a whirlwind of blows while performing a battle dance. As a full-round action, she can take a single move action and unleash a single attack at her highest bonus against each target within her reach during any point of her move, up to a maximum number of attacks equal to the dancer's character level. This movement provokes attacks of opportunity as normal.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!4NqV0zzpOBxBVS02",
+  "flags": {}
+}

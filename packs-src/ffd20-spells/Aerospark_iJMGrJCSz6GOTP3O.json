@@ -1,0 +1,86 @@
+{
+  "_id": "iJMGrJCSz6GOTP3O",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Aerospark",
+  "system": {
+    "actions": [
+      {
+        "_id": "fp1mrWJGtb1YrKea",
+        "actionType": "rsak",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "attackName": "Ray",
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6 + min(5, @cl)",
+              "types": [
+                "lightning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "manual": [
+            {}
+          ],
+          "type": "custom"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "25+(5*(floor(@cl/2))",
+          "type": "ray"
+        },
+        "name": "Use",
+        "target": {
+          "value": "ray (2)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Ixion, a mechanical unicorn which uses its horn to fire a blast of lightning at two different enemy targets. You must make a ranged touch attack to hit for each ray, and if the ray hits, it deals 1d6 points of lightning damage + 1 point per caster level.</p>"
+    },
+    "descriptors": [
+      "Lightning"
+    ],
+    "learnedAt": {
+      "class": {
+        "Summoner": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/aerospark/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!iJMGrJCSz6GOTP3O",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "ele"
+      ]
+    }
+  }
+}

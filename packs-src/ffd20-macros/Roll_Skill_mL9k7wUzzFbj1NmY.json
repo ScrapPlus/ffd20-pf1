@@ -1,0 +1,16 @@
+{
+  "_id": "mL9k7wUzzFbj1NmY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "author": "T9i9xVjdkHeFZC72",
+  "command": "// CONFIGURATION // If one or more tokens are selected, those will be used instead of the listed actors // Leave the actorNames array empty to guess the players // Example actorNames: `actorNames: [\"Bob\", \"John\"],` const c = {\n  actorNames: [],\n  skills: [\"per\", \"sen\", \"ste\", \"sur\"],\n}; // END CONFIGURATION const tokens = canvas.tokens.controlled; let actors = tokens.map(o => o.actor); if (!actors.length && c.actorNames.length) actors = game.actors.entities.filter(o => c.actorNames.includes(o.name)); if (!actors.length) actors = game.actors.entities.filter(o => o.isPC && o.hasPerm(game.user, \"OWNER\")); actors = actors.filter(o => o.hasPerm(game.user, \"OWNER\")); if (!actors.length) ui.notifications.warn(\"No applicable actor(s) found\"); else {\n  const _roll = async function(type) {\n    let madeSound = false;\n    for (let a = 0;a < actors.length; a++) {\n      let o = actors[a];\n      let info = o.getSkillInfo(type);\n      if (!info) continue;\n      await o.rollSkill(type, { event: new MouseEvent({}), skipDialog: true, noSound: madeSound, });\n      madeSound = true;\n    }\n  };\n  const buttons = c.skills.reduce((cur, s) => {\n    let info;\n    for (let o of actors) {\n      info = o.getSkillInfo(s);\n      if (info) break;\n    }\n    if (!info) return cur;\n    let label = info.name;\n    cur[s] = {\n      label: label,\n      callback: () => _roll(s),\n    };\n    return cur;\n  }, {});\n  const msg = `Choose a skill to roll for the following actor(s): <strong>${actors.map(o => o.name).join(\"</strong>, <strong>\")}</strong>`;\n  new Dialog({\n    title: \"Roll saving throw\",\n    content: `<p>${msg}</p>`,\n    buttons: buttons,\n  }).render(true);\n}",
+  "img": "systems/pf1/icons/feats/skill-focus.jpg",
+  "name": "Roll Skill",
+  "scope": "global",
+  "sort": 0,
+  "type": "script",
+  "_key": "!macros!mL9k7wUzzFbj1NmY"
+}

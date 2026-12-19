@@ -1,0 +1,81 @@
+{
+  "_id": "9Ec9woHCHT8zRXtg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/explosion.svg",
+  "name": "Bomb (Su)",
+  "system": {
+    "actions": [
+      {
+        "_id": "Mbhmah3gzDak9eyQ",
+        "ability": {
+          "attack": "dex",
+          "damage": "int",
+          "damageMult": 1
+        },
+        "actionType": "rwak",
+        "activation": {
+          "type": "attack"
+        },
+        "area": "Target space and splash to the squares around the target",
+        "damage": {
+          "parts": [
+            {
+              "formula": "floor((@classes.chemist.level+1)/2)d6",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "img": "icons/svg/explosion.svg",
+        "measureTemplate": {
+          "color": "#ff0000",
+          "size": "1",
+          "type": "circle"
+        },
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "footer": [
+            "Splash Damage is Minimum damage"
+          ]
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "melee",
+          "units": "ft",
+          "value": "20"
+        },
+        "save": {
+          "dc": "10+floor(@classes.chemist.level/2)+@abilities.int.mod",
+          "description": "Splash for half damage",
+          "type": "ref"
+        },
+        "target": {
+          "value": "One foe or square"
+        },
+        "touch": true
+      }
+    ],
+    "description": {
+      "value": "<p>A chemist treats his bombs as thrown ammunition for the purposes of drawing and determining how many attacks he can make per round. Thrown bombs have a range increment of 20 feet and use the <a href=\"https://www.d20pfsrd.com/Gamemastering/Combat/#TOC-Throw-Splash-Weapon\">Throw Splash Weapon</a> special attack. Bombs are considered weapons and can be selected using feats such as <a href=\"https://www.d20pfsrd.com/feats/combat-feats/point-blank-shot-combat\">Point-Blank Shot</a> and <a href=\"https://www.d20pfsrd.com/feats/combat-feats/weapon-focus-combat\">Weapon Focus</a> , but are otherwise unaffected by feats like <a href=\"https://www.d20pfsrd.com/feats/combat-feats/rapid-shot-combat/\">Rapid Shot</a> , <a href=\"https://www.d20pfsrd.com/feats/combat-feats/two-weapon-fighting-combat/\">Two-Weapon Fighting</a> , or other such feats that would let the chemist throw more bombs per round.</p><p>On a direct hit, a chemist's bomb inflicts 1d6 points of fire damage + additional damage equal to the chemist's Intelligence modifier. The damage of a chemist's bomb increases by 1d6 points for every two chemist levels after 1st. Splash damage from a chemist bomb is always equal to the bomb's minimum damage (so if the bomb would deal 2d6+4 points of fire damage on a direct hit, its splash damage would be 6 points of fire damage). Those caught in the splash damage can attempt a Reflex save for half damage. The DC of this save is equal to 10 + half of the chemist's level + his Intelligence modifier.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#bomb\">Link to Ability on FFd20 </a>This version updated on 02/15/2024</p>"
+    },
+    "proficient": true,
+    "subType": "ability",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "attack",
+  "effects": [],
+  "_key": "!items!9Ec9woHCHT8zRXtg",
+  "flags": {}
+}

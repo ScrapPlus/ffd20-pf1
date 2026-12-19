@@ -1,0 +1,45 @@
+{
+  "_id": "2435L1h4JBplrUtD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Talent, Adv: Spell Parry (Su)",
+  "system": {
+    "actions": [
+      {
+        "_id": "IlYqFckYpFwHc0A7",
+        "activation": {
+          "type": "immediate"
+        },
+        "description": "<p>As an immediate action while wielding a weapon, the warrior can expend a use of an attack of opportunity to add his chosen weapon bonus to his saving throw against a spell, spell-like ability, or supernatural ability that allows a Reflex save or that targets him. The warrior cannot use this option against ongoing magical effects he is already affected by, only on the initial saving throw against such an effect.</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/warrior-talents/\">Warrior Talents on FFd20</a> This version updated on 09/23/2023</p><hr><h2>Spell Parry (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h2><h3>Disruptive feat</h3><p>As an immediate action while wielding a weapon, the warrior can expend a use of an attack of opportunity to add his chosen weapon bonus to his saving throw against a spell, spell-like ability, or supernatural ability that allows a Reflex save or that targets him. The warrior cannot use this option against ongoing magical effects he is already affected by, only on the initial saving throw against such an effect.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Warrior Talent, Adv"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!2435L1h4JBplrUtD",
+  "flags": {}
+}

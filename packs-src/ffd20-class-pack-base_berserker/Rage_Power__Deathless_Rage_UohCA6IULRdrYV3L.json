@@ -1,0 +1,30 @@
+{
+  "_id": "UohCA6IULRdrYV3L",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Deathless Rage",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 12</p> <p> </p> <p>While raging, the berserker ignores the effects of being at 0 or fewer hit points until he has been at 0 or fewer hit points for 1 round, at which point the appropriate consequences for his current hit point total takes effect. Even death can be postponed this way, potentially allowing the berserker to survive if he receives sufficient healing before the round is up.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!UohCA6IULRdrYV3L",
+  "flags": {}
+}

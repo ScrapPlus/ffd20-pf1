@@ -1,0 +1,57 @@
+{
+  "_id": "s6HqjQvMdsjOotEV",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "nfu3rnR0dJ8pvZHc",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/inferno.png",
+  "name": "Partial-Priming",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "fEUFXf2YZ8d80lNT",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "name": "Activate/maintain"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Summoner"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"partial-priming\"><strong>Partial-Priming</strong> <strong>(</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\"><strong>Su</strong></a><strong>)</strong></h3><p>A dominant can call upon his Eikon for strength and ferocity, granting him additional combat prowess. At 1st level, a dominant begins play with the ability to host a powerful outsider called an Eikon. The dominant must choose which Eikon to host, from the following: Bismarck, Carbuncle, Diabolos, Fenrir, Garuda, Ifrit, Ixion, Leviathan, Odin, Phoenix, Ramuh, Shiva, Titan or Yojimbo. A dominant can partial-prime for a number of rounds per day equal to 4 + his Constitution modifier. For each level after 1st he possesses, the dominant can partial-prime for 2 additional rounds per day. Temporary increases to Constitution, such as that gained from <a href=\"https://www.finalfantasyd20.com/magic/spells/d/dwarfs-endurance/\"><em>dwarf's endurance</em></a>, do not increase the total number of rounds that a dominant can partial-prime per day. A dominant can enter a partial-prime as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a>. The total number of rounds of partial-prime per day is renewed after resting for 8 hours, although these hours need not be consecutive.</p><p>While in a partial-prime, a dominant gains the benefits of his partial-prime form, gains a +2 bonus on melee attack rolls, melee damage rolls, thrown weapon damage rolls, and Will saving throws but takes a –2 penalty to his Armor Class. In addition, he also deals 1d6 points of elemental damage based on his Eikon (if multiple, such as Phoenix, then it deals half and half of each element). He also gains 2 temporary hit points per Hit Die.</p><p>These temporary hit points are lost first when a character takes damage, disappear when the partial-prime ends, and are not replenished if the dominant enters a partial-prime again within 1 minute of his previous partial-prime. While in a partial-prime, a dominant cannot use any Charisma-, Dexterity-, or Intelligence-based skill (except Acrobatics, Fly, Intimidate, and Ride) or any ability that requires patience or concentration (such as spellcasting). A dominant can end his partial-prime as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a> and is fatigued for 1 minute after a partial-prime ends. This fatigue cannot be reduced or mitigated in any way and applies even to normally fatigue-immune characters, but can be cured as normal. A dominant can't enter a new partial-prime while fatigued or exhausted but can otherwise enter a partial-prime multiple times per day. If a dominant falls unconscious, his partial-prime immediately ends. Partial-prime does not stack with rage or defensive stance.</p><p>This ability replaces avatar and life link.</p>"
+    },
+    "showInQuickbar": true,
+    "sources": [
+      {
+        "date": "2026-04-29",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/archetypes/dominant/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "2+@abilities.con.mod+(@classes.summoner.level*2)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!s6HqjQvMdsjOotEV",
+  "flags": {}
+}

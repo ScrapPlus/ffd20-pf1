@@ -1,0 +1,61 @@
+{
+  "_id": "G1OWuxLbR455D8jm",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Bone Armor",
+  "system": {
+    "actions": [
+      {
+        "_id": "ll6lWvoSuoWXol7z",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] Hours"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "Self"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A tangle of bones surrounds the caster of this spell, providing a +4 armor bonus to AC. Unlike mundane armor, bone armor entails no armor check penalty, spell failure chance, or speed reduction.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!G1OWuxLbR455D8jm",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "drk"
+      ]
+    }
+  }
+}

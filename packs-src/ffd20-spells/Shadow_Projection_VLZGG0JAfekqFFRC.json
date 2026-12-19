@@ -1,0 +1,55 @@
+{
+  "_id": "VLZGG0JAfekqFFRC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Shadow Projection",
+  "system": {
+    "actions": [
+      {
+        "_id": "AHmlVtpWKLnA0d9z",
+        "activation": {
+          "type": "minute",
+          "unchained": {
+            "type": "minute"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] hours (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>With this spell, you infuse your life force and psyche into your shadow, giving it independent life and movement as if it were an undead shadow. Your physical body lies comatose while you are projecting your shadow, and your body has no shadow or reflection while the spell is in effect.</p> <hr /> <p>While projecting your shadow, you gain a shadow's darkvision, defensive abilities, fly speed, racial stealth modifier, and strength damage attack. You do not gain the creature's create spawn ability, nor its skill ranks or Hit Dice.</p> <hr /> <p>Your shadow has Hit Dice and hit points equal to your own.</p> <hr /> <p>Your shadow projection has the undead type and may be turned or affected as undead.</p> <hr /> <p>If your shadow projection is slain, you return to your physical body and are immediately reduced to -1 hit points. Your condition becomes dying, and you must begin making Constitution checks to stabilize.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/shadow-projection/\">Shadow Projection</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 4
+      }
+    },
+    "level": 4,
+    "school": "nec",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!VLZGG0JAfekqFFRC",
+  "flags": {}
+}

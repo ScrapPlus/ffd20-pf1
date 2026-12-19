@@ -1,0 +1,71 @@
+{
+  "_id": "P9DVv5LL5FboWn5Y",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NUfIn4LDYA5Nya0d",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Weapon of Awe",
+  "system": {
+    "actions": [
+      {
+        "_id": "wfLAhiHENQrKenul",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] minutes(1 minute/level)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates (object)",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "weapon touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You transform a single weapon into an awe-inspiring instrument. The weapon gains a +2 sacred bonus on damage rolls, and if the weapon scores a critical hit, the target of that critical hit becomes shaken for 1 round with no Saving Throw. This is a mind-affecting fear effect. A ranged weapon affected by this spell applies these effects to its ammunition. You can't cast this spell on a natural weapon, but you can cast it on an unarmed strike. </p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/weapon-of-awe/\">Link to Spell on FFd20</a> This version updated on 03/24/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Paladin": 2
+      }
+    },
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!P9DVv5LL5FboWn5Y",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "lit"
+      ]
+    }
+  }
+}

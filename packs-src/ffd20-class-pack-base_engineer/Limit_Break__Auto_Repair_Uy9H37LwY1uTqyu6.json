@@ -1,0 +1,83 @@
+{
+  "_id": "Uy9H37LwY1uTqyu6",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Auto-Repair",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "QJU3ZijU0Pvzw8jN",
+        "actionType": "heal",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(floor(((@classes.engineer.level) +3)/4))*4",
+              "types": [
+                "Fast Healing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.engineer.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "limitBreakAutorepair",
+        "target": {
+          "value": "30 ft radius area"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break grants the engineer an aura that extends out to 30 feet around him. Any damaged items or machinery chosen by the engineer within the area of effect start repairing themselves at 4 hit points + an additional 4 hit points per four engineer levels after 1st for a duration of 1 round + 1 round per four engineer levels after 1st. </p><p>This limit break requires only a swift action.</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "showInQuickbar": true,
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Uy9H37LwY1uTqyu6",
+  "flags": {}
+}

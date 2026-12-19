@@ -1,0 +1,37 @@
+{
+  "_id": "lQWPSfihIZUpU456",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/feats/improved-grapple.jpg",
+  "name": "Slave Caster Cuffs",
+  "system": {
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 1,
+    "description": {
+      "value": "<p>Price 1,900 gil; Slot wrist; CL 1st; Weight 1 lbs; Aura faint enfeebling</p> <h5>DESCRIPTION</h5> <p>These red-rune, tight cuffs make it hard for the wielder to make use of cantrips, spells and spell-like abilities.</p> <h5>EFFECTS</h5> <p>The cuffs automatically detect the use of magic, from cantrips, spells and spell-like abilities, and deal immense internal and external damage to the user, dealing 1d4 + 1d4 per level of spell cast of non-elemental damage. The cuffs may also activate if the wearer uses any ability that emulates magic like most supernatural abilities (up to GM discretion).</p> <p>Regardless of what the user is attempting to do, it rings off an alarm that can easily be heard within 500 feet.</p> <p>Damage dealt by the cuffs never kills the target, instead only taking them to 0 hit points and rendering them unconscious. </p> <p>These cuffs have a hardness of 11, 15 hit points and a break DC of 29. An escape artist check can be made to escape (DC 36). The cuffs can be unlocked with disable device (DC 40).</p> <h5>CONSTRUCTION REQUIREMENTS</h5> <p>Cost 1,150 gil; Feats <a href=\"https://www.d20pfsrd.com/feats/item-creation-feats/craft-wondrous-item-item-creation/\">Craft Wondrous Item</a>; Spells <a href=\"https://www.finalfantasyd20.com/magic/spells/d/detect-magic\">Detect Magic</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/g/ghost-sound/\">Ghost Sound</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/r/ruin/\">Ruin</a>;</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1900,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!lQWPSfihIZUpU456",
+  "flags": {}
+}

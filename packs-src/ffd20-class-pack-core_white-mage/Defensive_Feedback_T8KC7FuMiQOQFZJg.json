@@ -1,0 +1,34 @@
+{
+  "_id": "T8KC7FuMiQOQFZJg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "dCEfutyXA1V94wWQ",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Defensive Feedback",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Rather than dissipate damaging energy, the white mage can redirect some of it back to its source. When an enhancing spell the white mage casts prevents damage (with damage reduction or energy resistance), if the attacking creature is within 30 feet of the protected creature, the foe takes 1d6 points of damage for every 10 points of damage prevented.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "White Mage Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!T8KC7FuMiQOQFZJg",
+  "flags": {}
+}

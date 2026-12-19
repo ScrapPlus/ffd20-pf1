@@ -1,0 +1,43 @@
+{
+  "_id": "MAEhiUVtFuXUMB2N",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Evasion",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "ref",
+        "text": "If she makes a successful Reflex saving throw against an attack that normally deals half damage on a successful save and has no armor (Aside from Dancing Scarves), she instead takes no damage."
+      },
+      {
+        "target": "ref",
+        "text": "At 12th level, If she fails the reflex save, she only takes half damage."
+      }
+    ],
+    "description": {
+      "value": "<p>At 2nd level, a dancer gains evasion. If exposed to any effect that normally allows her to attempt a Reflex saving throw for half damage, she takes no damage with a successful saving throw. The evasion ability can only be used if the dancer is wearing no armor (<a href=\"https://www.d20pfsrd.com/equipment/armor/dancing-scarves/\">dancing scarves</a> are exempt from this).</p> <p><strong>Improvement at Level 12</strong></p> <p>This ability, gained at 12th level, works like evasion (see above). A dancer takes no damage at all on successful saving throws against attacks that allow a Reflex saving throw for half damage. What's more, she takes only half damage even if she fails her saving throw.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Defensive"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!MAEhiUVtFuXUMB2N",
+  "flags": {}
+}

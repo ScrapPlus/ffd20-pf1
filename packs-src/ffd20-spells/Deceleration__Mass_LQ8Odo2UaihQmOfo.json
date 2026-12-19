@@ -1,0 +1,64 @@
+{
+  "_id": "LQ8Odo2UaihQmOfo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Deceleration, Mass",
+  "system": {
+    "actions": [
+      {
+        "_id": "HqKFKlfd8QgxGQFr",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Reflex negates",
+          "type": "ref"
+        },
+        "target": {
+          "value": "[[1*@cl]] creatures, no two of which can be more than 30 ft. apart"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like deceleration, but affects multiple creatures within the area of effect.</p> <p> </p> <p>You warp space around an individual, hindering the subject's ability to move. The subject's speed (in any movement mode it possesses) is halved. A subsequent casting of deceleration on the subject does not further decrease its speed.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/deceleration-mass/\">Deceleration, Mass</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/deceleration/\">Deceleration</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!LQ8Odo2UaihQmOfo",
+  "flags": {}
+}

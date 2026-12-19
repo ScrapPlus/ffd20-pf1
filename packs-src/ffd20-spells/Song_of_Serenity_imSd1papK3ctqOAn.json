@@ -1,0 +1,61 @@
+{
+  "_id": "imSd1papK3ctqOAn",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Song of Serenity",
+  "system": {
+    "actions": [
+      {
+        "_id": "aaPsPjIUYS68Nli2",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "harmless": true,
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You channel positive energy through your song, rejuvenating a fatigued target. The fatigued subject is immediately rejuvenated.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/song-of-serenity/\">Song of Serenity</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!imSd1papK3ctqOAn",
+  "flags": {}
+}

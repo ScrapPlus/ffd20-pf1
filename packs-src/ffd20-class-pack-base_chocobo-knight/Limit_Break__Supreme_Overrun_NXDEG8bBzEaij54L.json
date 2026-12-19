@@ -1,0 +1,80 @@
+{
+  "_id": "NXDEG8bBzEaij54L",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Supreme Overrun",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "Jdewf0oBtPZsXckp",
+        "actionType": "save",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(@classes.chocoboKnight.level)d6",
+              "types": [
+                "bludgeoning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "measureTemplate": {
+          "size": "60",
+          "type": "ray"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10 +  (floor(@classes.chocoboKnight.level /2)) + @abilities.str.mod",
+          "description": "Reflex Half",
+          "type": "ref"
+        },
+        "tag": "limitBreakSupremeOverrun",
+        "target": {
+          "value": "Enemies in a 60 foot line"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the chocobo knight and his mount to charge 60 feet in a line, running over his enemies. Enemies within the area of effect take 1d6 points of damage per chocobo knight level, a Reflex save (DC 10 + half of the chocobo knight's level + his Strength modifier) can half this damage.</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!NXDEG8bBzEaij54L",
+  "flags": {}
+}

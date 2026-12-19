@@ -1,0 +1,53 @@
+{
+  "_id": "k4urxEGL4lAnGLN5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Permanency",
+  "system": {
+    "actions": [
+      {
+        "_id": "UBu67Mk9GH2NAiNJ",
+        "activation": {
+          "cost": 2,
+          "type": "round"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "permanent; see text"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "see text"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell makes the duration of other spells permanent. You first cast the desired spell (or by scroll) and then follow it with the permanency spell. Depending on the spell, you must be of a minimum caster level to cast the spell and must expend a specific gil value (2,500 gil x spell level) of diamond dust as a material component. Permanency can only be dispelled only by a caster of higher level than you were when you cast the spell. Making spells permanent is subject to DM's approval.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/permanency/\">Permanency</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!k4urxEGL4lAnGLN5",
+  "flags": {}
+}

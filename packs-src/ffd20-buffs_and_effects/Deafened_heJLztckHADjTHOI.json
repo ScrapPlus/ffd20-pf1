@@ -1,0 +1,42 @@
+{
+  "_id": "heJLztckHADjTHOI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Deafened_Marker.png",
+  "name": "Deafened",
+  "system": {
+    "changes": [
+      {
+        "_id": "wQoFYwJM",
+        "formula": "-4",
+        "target": "init",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skill.per",
+        "text": "automatically fails Perception checks based on sound"
+      },
+      {
+        "target": "skill.per",
+        "text": "-4 penalty on opposed Perception checks"
+      },
+      {
+        "target": "spellEffect",
+        "text": "20% chance of spell failure when casting spells with verbal components"
+      }
+    ],
+    "description": {
+      "value": "<p>A deafened character cannot hear. He takes a -4 penalty on initiative checks, automatically fails Perception checks based on sound, takes a -4 penalty on opposed Perception checks, and has a 20% chance of spell failure when casting spells with verbal components. Characters who remain deafened for a long time grow accustomed to these drawbacks and can overcome some of them.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!heJLztckHADjTHOI",
+  "flags": {}
+}

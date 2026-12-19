@@ -1,0 +1,31 @@
+{
+  "_id": "7oCchGnTdkBqd110",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Bard-Song-Buff.png",
+  "name": "Hunter's Prelude",
+  "system": {
+    "changes": [
+      {
+        "_id": "hertwyvz",
+        "formula": "min(6,max(2,(2 * [[@item.level]])))",
+        "target": "rattack",
+        "type": "morale"
+      }
+    ],
+    "description": {
+      "value": "<p>Set level to level of the song used (1-3)</p> <p>+2/4/6 morale bonus to attack rolls with ranged weapons while in range of the casting Bard.</p>"
+    },
+    "level": null,
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!7oCchGnTdkBqd110",
+  "flags": {}
+}

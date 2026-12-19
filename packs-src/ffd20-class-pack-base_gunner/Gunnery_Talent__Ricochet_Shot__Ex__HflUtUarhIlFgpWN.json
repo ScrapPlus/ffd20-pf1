@@ -1,0 +1,39 @@
+{
+  "_id": "HflUtUarhIlFgpWN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Gunnery Talent: Ricochet Shot (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "rangedWeapon",
+        "text": "When making a ranged attack against a target with cover, as a standard action, the gunner can choose to reduce the benefit of that target's cover by one step, from improved cover to cover, or cover to no cover."
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gunner/gunnery-talents/\">Link to Ability on FFd20 </a>This version updated on 02/11/2024</p><hr><p>Ricochet Shot (Ex)</p><p>Gunner 4</p><p>When making a ranged attack against a target with cover, as a standard action, the gunner can choose to reduce the benefit of that target's cover by one step, from improved cover to cover, or cover to no cover.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Gunnery Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!HflUtUarhIlFgpWN",
+  "flags": {}
+}

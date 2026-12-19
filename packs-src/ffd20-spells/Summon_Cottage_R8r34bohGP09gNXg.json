@@ -1,0 +1,57 @@
+{
+  "_id": "R8r34bohGP09gNXg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Summon Cottage",
+  "system": {
+    "actions": [
+      {
+        "_id": "WZTrhj4bxFdpP3Yc",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[2*@cl]] hours (D)"
+        },
+        "effect": "20-ft.-square structure",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You summon a sturdy cottage made of material that is common in the area where the spell is cast. The floor is level, clean, and dry. The lodging resembles a normal cottage, with a sturdy door, two shuttered windows, and a small fireplace.</p> <p>The cottage must be heated as a normal dwelling, and extreme heat adversely affects it and its occupants. The dwelling does, however, provide considerable security otherwise - it is as strong as a normal stone building, regardless of its material composition. The dwelling resists flames and fire as if it were stone. It is impervious to normal missiles (but not the sort cast by siege engines or giants).</p> <p>The door, shutters, and even chimney are secure against intrusion, the former two being secured with a lock (DC 30) and the latter by an iron grate at the top and a narrow flue. The cottage contains crude furnishings - eight bunks, a trestle table, eight stools, and a writing desk.</p> <p><a title=\"Summon Cottage\" href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-cottage/\" target=\"_blank\">Summon Cottage</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!R8r34bohGP09gNXg",
+  "flags": {}
+}

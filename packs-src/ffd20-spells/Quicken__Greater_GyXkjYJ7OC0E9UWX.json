@@ -1,0 +1,62 @@
+{
+  "_id": "GyXkjYJ7OC0E9UWX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "KPnWALo5RSlIEiL7",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Quicken, Greater",
+  "system": {
+    "actions": [
+      {
+        "_id": "kdlIgOxB51xH2qYH",
+        "activation": {
+          "type": "full"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature (other than you)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You grant the target creature an immediate full-round action that takes place after this spell is cast. This does not modify the creature's Initiative, however. A creature can only be affected by this type of spell (including the other versions of Quicken) once a minute. </p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/q/quicken-greater/\">Link to Spell on FFd20</a> This version updated on 03/28/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!GyXkjYJ7OC0E9UWX",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "crn",
+        "enh"
+      ]
+    }
+  }
+}

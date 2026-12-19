@@ -1,0 +1,68 @@
+{
+  "_id": "uziybzmZyvT8UfSL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Recall Agony, Lesser",
+  "system": {
+    "actions": [
+      {
+        "_id": "nGHsFALsCPTPOJwv",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will half",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The fabric of time parts to your will, revealing wounds your foe has received in the past (or has yet to receive). That foe takes 2d6 points of non-elemental damage as the past (or future) impinges briefly on the present.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/recall-agony-lesser/\">Recall Agony, Lesser</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 1
+      }
+    },
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!uziybzmZyvT8UfSL",
+  "flags": {}
+}

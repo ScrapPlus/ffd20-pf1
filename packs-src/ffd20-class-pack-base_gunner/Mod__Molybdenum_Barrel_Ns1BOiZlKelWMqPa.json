@@ -1,0 +1,40 @@
+{
+  "_id": "Ns1BOiZlKelWMqPa",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mod: Molybdenum Barrel",
+  "system": {
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "m69nwy27",
+        "formula": "5",
+        "target": "wdamage",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p><strong>Cost:</strong> 10,000 gil</p> <p><strong>Prerequisite:</strong> Gunner, 17th level</p> <p>This rare metal forms a barrel capable of taking extreme amounts of abuse. This barrel makes shots fired deal damage as if they were one size category larger and add an additional +5 bonus on firearm damage rolls. This cannot be used with Adamantine Barrel, Elongated Barrel, Exotic Metal Barrel, or Heavy Barrel.</p> <p> </p> <table> <tbody> <tr> <td><strong>Original damage</strong></td> <td><strong>New damage</strong></td> </tr> <tr> <td>1d4</td> <td>1d6</td> </tr> <tr> <td>1d6</td> <td>1d8</td> </tr> <tr> <td>1d8</td> <td>1d10</td> </tr> </tbody> </table> <p> </p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunsmith Modification"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Ns1BOiZlKelWMqPa",
+  "flags": {}
+}

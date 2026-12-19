@@ -1,0 +1,60 @@
+{
+  "_id": "l4kj6tTp1TptQ9y9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/inventory/monster-paw-bear.jpg",
+  "name": "Mithra Cat's Claws",
+  "system": {
+    "actions": [
+      {
+        "_id": "qlq9PHMIgWR9Yajb",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "attackName": "Mithra Cat's Claws",
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d4",
+              "types": [
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "extraAttacks": {
+          "formula": {
+            "count": "1"
+          },
+          "type": "custom"
+        },
+        "img": "systems/pf1/icons/items/inventory/monster-paw-bear.jpg",
+        "name": "Attack",
+        "range": {
+          "units": "melee"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Some mithra have stronger and more developed claws than other members of their race, and can use them to make attacks. Mithra with this racial trait have a pair of claws they can use as natural weapons. These claws are primary attacks that deal 1d4 points of damage.</p>"
+    },
+    "proficient": true,
+    "subType": "natural",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "attack",
+  "effects": [],
+  "_key": "!items!l4kj6tTp1TptQ9y9",
+  "flags": {}
+}

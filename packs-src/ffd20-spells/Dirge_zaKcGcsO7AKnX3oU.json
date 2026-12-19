@@ -1,0 +1,61 @@
+{
+  "_id": "zaKcGcsO7AKnX3oU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Dirge",
+  "system": {
+    "actions": [
+      {
+        "_id": "Q4IBnRuHGUOwBWzS",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30-ft.-radius burst centered on you",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "all enemies within a 30-ft.-radius"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Your song draws the energies of death and destruction down on your enemies. Each round, any enemy in the area takes 2 points of Strength and Dexterity damage. Subjects can attempt a Fortitude save each round to negate the damage, but a successful save does not prevent damage in future rounds.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dirge/\">Dirge</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!zaKcGcsO7AKnX3oU",
+  "flags": {}
+}

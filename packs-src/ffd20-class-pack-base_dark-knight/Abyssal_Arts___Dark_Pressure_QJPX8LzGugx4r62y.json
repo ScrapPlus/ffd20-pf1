@@ -1,0 +1,32 @@
+{
+  "_id": "QJPX8LzGugx4r62y",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "EsRyv0LVSLwGbhz1",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/dark_arts.png",
+  "name": "Abyssal Arts - Dark Pressure",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>While in Darkside, the dark knight gains a +1 profane bonus on attack rolls with attacks of opportunity against a creature casting a spell in his threatened area. This bonus increases by 1 at 5th, 10th, 15th and 20th level. In addition, at 6th level, the dark knight is treated as having the Disruptive feat while Darkside is active.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/abyssal-arts/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "floor(@classes.darkKnight.level /2) + @abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!QJPX8LzGugx4r62y",
+  "flags": {}
+}

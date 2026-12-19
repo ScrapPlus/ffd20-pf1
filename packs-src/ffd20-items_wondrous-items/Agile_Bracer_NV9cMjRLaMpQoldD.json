@@ -1,0 +1,51 @@
+{
+  "_id": "NV9cMjRLaMpQoldD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/wrist/bracer-red-silver.webp",
+  "name": "Agile Bracer",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "gozxozt9",
+        "formula": "4",
+        "target": "dex",
+        "type": "enh"
+      },
+      {
+        "_id": "wp0shzto",
+        "formula": "4",
+        "target": "wis",
+        "type": "enh"
+      }
+    ],
+    "cl": 12,
+    "description": {
+      "value": "<p>This bracer grants a +4 enhancement bonus to Dexterity and Wisdom, and prevents the wearer from being inflicted with Poison status.</p> <p>Aura: moderate enhancing</p> <p>CL: 12th</p> <p>Spell Needed: Lesser Mithra's Grace, Lesser Moogle's Wisdom, Barstatus</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 56000,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!NV9cMjRLaMpQoldD",
+  "flags": {}
+}

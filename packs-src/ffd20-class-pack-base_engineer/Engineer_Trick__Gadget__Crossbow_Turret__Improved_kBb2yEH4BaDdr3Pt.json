@@ -1,0 +1,33 @@
+{
+  "_id": "kBb2yEH4BaDdr3Pt",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Gadget: Crossbow Turret, Improved",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite(s): Engineer 6, Crossbow Turret gadget trick</p> <p>The engineer builds a second crossbow turret. In addition, he can command one of his crossbow turrets to change targets as a swift action and they have 30 hit points each. Finally the crossbow turrets can automatically load themselves as if they possessed the Rapid Reload feat.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!kBb2yEH4BaDdr3Pt",
+  "flags": {}
+}

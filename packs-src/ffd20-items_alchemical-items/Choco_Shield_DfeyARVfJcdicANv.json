@@ -1,0 +1,83 @@
+{
+  "_id": "DfeyARVfJcdicANv",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/materials/feathers-brown.webp",
+  "name": "Choco Shield",
+  "system": {
+    "actions": [
+      {
+        "_id": "tD88r5RxMSqV4G6F",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack",
+        "duration": {
+          "units": "round",
+          "value": "8"
+        },
+        "img": "icons/commodities/materials/feathers-brown.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Grants the benefits of Protect, Shell and Fast Healing 2 for 8 rounds"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 5,
+    "description": {
+      "unidentified": "<p>A bundle of dull yellow feathers</p>",
+      "value": "<p>Grants the benefits of Protect, Shell and Fast Healing 2 for 8 rounds</p> <p>Aura: moderate enhancing</p> <p>CL: 5th</p> <p>Spell Needed: Protect, Shell, Regen</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 750,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Bundle of feathers"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!DfeyARVfJcdicANv",
+  "flags": {}
+}

@@ -1,0 +1,70 @@
+{
+  "_id": "m3CbIljxzO8cmiLt",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "d4z3WxTIKTrLhXN2",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/obey.png",
+  "name": "Summon Monster I",
+  "system": {
+    "abilityType": "sp",
+    "actions": [
+      {
+        "_id": "8eZUrR9KvD0ytWdG",
+        "activation": {
+          "type": "round",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "minute",
+          "value": "@classes.summoner.level"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/obey.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "summonMonsterI"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Summoner"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"summon-monster-i\">Summon Monster I (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#spell-like\">Sp</a>)</h3><p>Starting at 2nd level, a summoner can cast <a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-monster-i/\"><em>summon monster I</em></a> as a spell-like ability a number of times per day equal to 3 + his Charisma modifier. Drawing upon this ability uses up the same power as the summoner uses to call his avatar. As a result, he can only use this ability when his avatar is not summoned. He can cast this spell-like ability as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a> and the creatures remain for 1 minute per level (instead of 1 round per level).</p><p>At 4th level, and every 2 levels thereafter, the power of this ability increases by one spell level, allowing him to summon more powerful creatures (to a maximum of <a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-monster-ix/\"><em>summon monster IX</em> </a>at 18th level).</p><p>A summoner cannot have more than one summon monster spell active in this way at one time. If this ability is used again, any existing summon monster immediately ends.</p><p>These summon spells are considered to be part of his spell list for the purposes of spell trigger and spell completion items. In addition, he can expend uses of this ability to fulfill the construction requirements of any magic item he creates, so long as he can use this ability to cast the required spell.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-20",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Summoning"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3 + @abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!m3CbIljxzO8cmiLt",
+  "flags": {}
+}

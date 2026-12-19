@@ -1,0 +1,35 @@
+{
+  "_id": "mVRaooZvrNOXaCJQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "dCEfutyXA1V94wWQ",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Protective Ward",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>When the white mage casts an enhancement spell, the white mage or a single ally within 30 feet gains a sacred bonus to AC equal to the level of the enhancement spell casted. This ability lasts for a duration of 1 round + the white mage's Wisdom modifier. The white mage may use this ability a number of times per day equal to 3 + her Wisdom modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "White Mage Talent",
+      "White Mage Talent, Advanced"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!mVRaooZvrNOXaCJQ",
+  "flags": {}
+}

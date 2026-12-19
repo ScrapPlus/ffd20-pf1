@@ -1,0 +1,46 @@
+{
+  "_id": "W8kYVliEpIehfDng",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "OnjSNS9JSXu5ghly",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-JobIcons/03_DPS/Class/Archer.png",
+  "name": "Fast Movement (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Archer"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "j7MrHhvj",
+        "formula": "ceil((@classes.archer.level-5)/3)*10",
+        "target": "landSpeed",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<h3 id=\"fast-movement\">Fast Movement (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 6th level, when not firing or reloading, archer can quickly change position. When wearing light or no armor and carrying no more than a light load, his base move speed increases by 10 feet. This bonus increases by 10 feet for every three archer levels after 6th level.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-09",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/archer/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!W8kYVliEpIehfDng",
+  "flags": {}
+}

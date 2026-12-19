@@ -1,0 +1,65 @@
+{
+  "_id": "YdqNpBlx7VuRWgMR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Frightful Presence",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "XNsJjSgdXRDLjxCP",
+        "actionType": "save",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Failing means targets are effected for [[4d6]]"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "dc": "10 + (@classes.samurai.level/2) + @abilities.con.mod",
+          "type": "will"
+        },
+        "target": {
+          "value": "Centered on self"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Samurai"
+      ]
+    },
+    "description": {
+      "value": "<h3>At 18th level, a samurai's bravery, honor, and fighting prowess have become legendary. When the samurai draws his blade, opponents within 30 feet must succeed on a Will save (DC 10 + half of the samurai's level + his Charisma modifier) or become panicked for 4d6 rounds (if they have 4 or fewer Hit Dice) or shaken for 4d6 rounds (if they have from 5 to 19 Hit Dice). Creatures with 20 or more Hit Dice are not affected. Any foe that successfully resists the effect cannot be affected again by the same samurai's frightful presence for 24 hours.</h3>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!YdqNpBlx7VuRWgMR",
+  "flags": {}
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "3gYOXjkXZays3Gur",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Fuma Throw",
+  "system": {
+    "actions": [
+      {
+        "_id": "qIsHeYYqIQlPT8V7",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; 1 minute"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "one item on person"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You channel energy into your hand and the next time you throw and item with that hand (be it an improvised weapon, a small throwing weapon or other weapon for the purpose of dealing damage) it increases in size once it leaves your hand and flies further. The item's range increment increases by 5 feet per ninja level and it deals one additional damage die. This ninjutsu lasts for 1 minute or until a single item is thrown and then this ninjutsu is discharged.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/fuma-throw/\">Fuma Throw</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Ninja": 1
+      }
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!3gYOXjkXZays3Gur",
+  "flags": {}
+}

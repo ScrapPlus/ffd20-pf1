@@ -1,0 +1,79 @@
+{
+  "_id": "o9NrfxAtwNKTKdKG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Garif",
+  "system": {
+    "changes": [
+      {
+        "_id": "dnmc7ygz",
+        "formula": "2",
+        "target": "con",
+        "type": "racial"
+      },
+      {
+        "_id": "zjg2295d",
+        "formula": "2",
+        "target": "wis",
+        "type": "racial"
+      },
+      {
+        "_id": "kift47de",
+        "formula": "-2",
+        "target": "int",
+        "type": "racial"
+      },
+      {
+        "_id": "2dnqn1y5",
+        "formula": "2",
+        "target": "skill.han",
+        "type": "racial"
+      },
+      {
+        "_id": "u0cgk603",
+        "formula": "2",
+        "target": "skill.per",
+        "type": "racial"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skill.kna",
+        "text": "Pastoralist: Garif spend their lives at common tasks. A garif receives one skill rank each level to place into one of the following skills: Craft (any), Knowledge (nature), Profession (any pastoral, e.g. farmer, herbalist, midwife, shepherd, etc.), or Survival. The chosen skill is a class skill."
+      },
+      {
+        "target": "allSavingThrows",
+        "text": "Masked: Garif wear masks in remembrance of their vows, of the commitment to peace that ended their warrior empire. A masked garif gains a +1 bonus to all saving throws."
+      },
+      {
+        "target": "ac",
+        "text": "Bond to the Land: Choosing to cherish and look after the land they settle on, garif are often much more at home within those lands. Pick deserts or plains, garif gain a +2 dodge bonus to AC when in that chosen terrain. This choice is made at character creation, and cannot be changed."
+      }
+    ],
+    "creatureSubtypes": [
+      "garif",
+      "Base Race"
+    ],
+    "creatureTypes": [
+      "humanoid"
+    ],
+    "description": {
+      "value": "<p>The garif are a muscular race covered in thick brown hair. Abhorring machinery and material goods such as money, they live off the land, adorning themselves in simple, natural materials, such as leather, grass, wood and stone, and building their houses from the same materials.</p> <p>They often stand with a slight stoop, possibly from the weight of their masks. The masks are a vital part of garif customs and all garif receive a mask on the day they are born, which they wear until they die and will not remove, lend or sell. The great-<wbr />chiefs wear more elaborate masks, wrought with metal and painted with pigments that most likely have come from the land.</p> <p>Despite their intimidating appearance, the garif are a peace-<wbr />loving people, albeit physically capable of fighting and hunting thanks to their muscular bodies, thick fur and incredible hearing and sense of smell. Many garif become herders, overlooking livestock of creatures known as \"Nanna\" in the garif tongue. The garif milk these creatures to make Nanna-<wbr />cheese, a product famous throughout Ivalice.</p> <p><a href=\"https://www.finalfantasyd20.com/races/base-races/garif/\">View Garif on the FFd20 site</a></p> <h2>Starting Age</h2> <table> <thead> <tr> <td>Adulthood</td> <td>Intuitive</td> <td>Self-Taught</td> <td>Trained</td> </tr> </thead> <tbody> <tr> <td>20 years</td> <td>+1d8 years<br />(21 - 28 years)</td> <td>+2d8 years<br />(22 - 36 years)</td> <td>+3d8 years<br />(23 - 44 years)</td> </tr> </tbody> </table> <ul> <li>Intuitive includes Astrologians, Beastmasters, Gamblers, Geomancers, Illusionists, and Thieves.</li> <li>Self-Taught includes Archers, Bards, Black Mages, Dragoons, Fighters, Gunners, Necromancers, Summoners, and White Mages.</li> <li>Trained includes Blue Mages, Chemists, Clerics, Dark Knights, Engineers, Holy Knights, Knights, Medics, Monks, Red Mages, and Time Mages.</li> </ul> <h2>Aging</h2> <table> <thead> <tr> <td>Middle Age</td> <td>Old</td> <td>Venerable</td> <td>Maximum Age</td> </tr> </thead> <tbody> <tr> <td>50 years</td> <td>70</td> <td>110</td> <td>+2d20<br />(112 - 150 years)</td> </tr> </tbody> </table> <ul> <li>At middle age, -1 to Str, Dex, and Con scores and +1 to Int, Wis and Cha scores.</li> <li>At old age, -2 to Str, Dex and, Con scores and +1 to Int, Wis and Cha scores.</li> <li>At venerable age, -3 to Str, Dex, and Con scores and +1 to Int, Wis and Cha scores.</li> </ul> <h2>Height and Weight</h2> <table> <thead> <tr> <td>Gender</td> <td>Base Height</td> <td>Height Modifier</td> <td>Base Weight</td> <td>Weight Modifier</td> </tr> </thead> <tbody> <tr> <td>Male</td> <td>4 ft. 8 in.</td> <td>+2d8 in.<br />(4 ft. 10 in. - 5 ft. 10 in.)</td> <td>130 lbs.</td> <td>+(2d8x3 lbs.)<br />(136 - 178 lbs.)</td> </tr> <tr> <td>Female</td> <td>4 ft. 3 in.</td> <td>+2d6 in.<br />(4 ft. 5 in. - 5 ft. 3 in.)</td> <td>90 lbs.</td> <td>+(2d6x3 lbs.)<br />(96 - 126 lbs.)</td> </tr> </tbody> </table> <h2>Standard Racial Traits</h2> <ul> <li>Ability Score Racial Traits: Garif are hardy, philosophical folk, but slow to adapt, sometimes willfully so. They gain +2 Constitution, +2 Wisdom, and -<wbr />2 Intelligence.</li> <li>Size: Garif are Medium creatures and have no bonuses or penalties due to their size.</li> <li>Type: Garif are Humanoid creatures with the garif subtype.</li> <li>Base Speed: Garif have a base speed of 30 feet on land.</li> <li>Languages: Garif begin play speaking Common and Garif. Garif with high Intelligence scores can choose from the following: Draconic, Dwarven, Elvaan, Galkan, Giant, Goblin, and Orc. See the Linguistics skill page for more information about these languages.</li> </ul> <h3>Defense Racial Traits</h3> <ul> <li>Bond to the Land: Choosing to cherish and look after the land they settle on, garif are often much more at home within those lands. Pick deserts or plains, garif gain a +2 dodge bonus to AC when in that chosen terrain. This choice is made at character creation, and cannot be changed.</li> <li>Masked: Garif wear masks in remembrance of their vows, of the commitment to peace that ended their warrior empire. A masked garif gains a +1 bonus to all saving throws.</li> </ul> <h3>Feat and Skill Racial Traits</h3> <ul> <li>Animal Herder: Garif receive a +2 racial bonus on Handle Animal checks.</li> <li>Keen Senses: Garif receive a +2 racial bonus on Perception checks.</li> <li>Pastoralist: Garif spend their lives at common tasks. A garif receives one skill rank each level to place into one of the following skills: Craft (any), Knowledge (nature), Profession (any pastoral, e.g. farmer, herbalist, midwife, shepherd, etc.), or Survival. The chosen skill is a class skill.</li> </ul> <h3>Offense Racial Traits</h3> <ul> <li>Weapon Familiarity: Garif are proficient with the longspear, shortspear, javelin, and boar spear.</li> </ul> <h3>Senses Racial Traits</h3> <ul> <li>Low-<wbr />light Vision: Garif can see twice as far as a hume in starlight, moonlight, torchlight, and similar conditions of poor illumination. He retains the ability to distinguish color and detail under these conditions.</li> </ul> <h2>Alternate Racial Traits</h2> <p>The following alternate racial traits may be selected in place of one or more of the standard racial traits above. Consult your GM before selecting any of these new options.</p> <ul> <li>Historian: True to their traditional ways, select garif become fonts of knowledge regarding their race's history, to ensure the continuance of their traditions. A garif with this racial trait receives one skill rank each level in Knowledge (history), and Knowledge (history) is a class skill. This racial trait replaces pastoralist.</li> <li>Soldier: Though all garif tribes have been enjoying a game of bones. peaceful for eons, the role of warrior is in their blood. A garif with this racial trait receives on skill rank each level in Knowledge (dungeoneering) or Profession (soldier) (player's choice), and the chosen skill is a class skill. This racial trait replaces pastoralist.</li> <li>Unmasked: Few garif ever voluntarily part with their mask, removing it only in private, and only for brief periods. However, a garif whose mask is stolen or destroyed, becomes an unmasked. Without their symbol of peace, an unmasked garif embraces their ancient warrior selves. Garif with this racial trait gain <a href=\"https://www.d20pfsrd.com/feats/general-feats/diehard-final/\">Diehard</a> as a bonus feat. This racial trait replaces masked.</li> </ul> <h2>Racial Archetypes</h2> <p>The following racial archetypes are available to garif:</p> <ul> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/monk/archetypes/peacekeeper/\">Peacekeeper</a> (Monk; Garif)</li> <li><a href=\"https://www.finalfantasyd20.com/classes/base-classes/holy-knight/archetypes/tranquil-guardian/\">Tranquil Guardian</a> (Holy Knight; Garif)</li> </ul> <h2>Favored Class Options</h2> <p>The following favored class options are available to all characters of this race who have the listed favored class, and unless otherwise stated, the bonus applies each time you select the favored class reward.</p> <ul> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/archer/\">Archer</a>: Add +1/3 bonus to the archer's Aim bonus for attack and damage rolls.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/beastmaster/\">Beastmaster</a>: Add +1 to an animal companion's CMD when adjacent to the beastmaster. If the beastmaster ever replaces his animal companion, the new animal companion gains this bonus.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/\">Berserker</a>: Add +1 to the berserker's total number of rage rounds per day.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/\">Dragoon</a>: Add +1/2 bonus to Acrobatic skill checks for jumping.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/fighter/\">Fighter</a>:  Add +1 to the  fighter's CMD when resisting a  disarm or  sunder attempt.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/base-classes/holy-knight/\">Holy Knight</a>: Add +1/4 deflection bonus to AC while in Shield Oath or +1/4 bonus to attack rolls while in Sword Oath.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/monk/\">Monk</a>: Add +1/4 point to the monk's ki pool.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/\">Thief</a>:  Add +1/3 on critical hit confirmation rolls made while using sneak attack (maximum bonus of +5). This does not stack with the Critical Focus feat.</li> </ul>"
+    },
+    "languages": [
+      "common",
+      "garif"
+    ],
+    "weaponProf": [
+      "longspear, shortspear, javelin, and boar spear."
+    ]
+  },
+  "type": "race",
+  "effects": [],
+  "_key": "!items!o9NrfxAtwNKTKdKG",
+  "flags": {}
+}

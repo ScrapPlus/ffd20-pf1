@@ -1,0 +1,73 @@
+{
+  "_id": "cJrcreS9l308GxD9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Gravity Ball",
+  "system": {
+    "actions": [
+      {
+        "_id": "FE6TzxFaQykXgq0m",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "30ft-radius",
+        "duration": {
+          "units": "spec",
+          "value": "1 round/3 levels (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "see text (objects)",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Summoning up an orb of dark matter, you toss it into a square, exploding into a large mass the dark matter forms a black hole that sucks in nearby creatures to their demise.</p> <p>The gravity ball makes a 5ft black hole that sucks in any creature within a 30ft radius unless they make a fortitude save. Failing the save pulls the targets 10ft towards the black hole and halts any movement until their next turn as if affected by the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#immobilized\">immobilized</a> status effect, any creatures that begin their turn within the area must make another fortitude save or be pulled in again. Creatures are pulled in until they are adjacent to the square the black hole occupies.</p> <p>Creatures within 30ft of the black hole take 3d6 non-elemental damage, those within 20ft instead take 6d6 non-elemental damage, those within 10ft take 9d6 non-elemental damage, those who touch the black hole within 5ft (the 8 surrounding squares) take 12d6 non-elemental damage and are left <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#stunned\">stunned</a> as their existence is pulled into nothingness, a reflex save reduces the damage by half for any distance and negates the stunned status effect. This damage occurs when the spell is cast, and then after every fortitude save made at the beginning of the targeted creature's turns.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/gravity-ball/\">Gravity Ball</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 5,
+        "Black Mage": 5,
+        "Dark Knight": 4,
+        "Necromancer": 5,
+        "Time Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!cJrcreS9l308GxD9",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

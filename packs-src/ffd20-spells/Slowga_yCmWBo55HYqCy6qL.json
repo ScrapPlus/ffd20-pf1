@@ -1,0 +1,73 @@
+{
+  "_id": "yCmWBo55HYqCy6qL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Slowga",
+  "system": {
+    "actions": [
+      {
+        "_id": "8Vahy5URHGddqT0I",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "20-ft.-radius burst",
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/s/slow/\">Slow</a>, except it affects all creatures within the area of effect.</p> <p> </p> <p>The target of this spell receives the Slow status effect. A slowed creature can take only a single move action or standard action each turn, but not both (nor may it take full-round actions). Additionally, it takes a -1 penalty on attack rolls, AC, and Reflex saves. A slowed creature moves at half its normal speed (round down to the next 5-foot increment), which affects the creature's jumping distance as normal for decreased speed. Multiple slow effects don't stack. Slow counters and dispels <a href=\"https://www.finalfantasyd20.com/magic/spells/h/haste\">haste</a>.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/slowga/\">Slowga</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/slow/\">Slow</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 6,
+        "Black Mage": 6,
+        "Red Mage": 6,
+        "Time Mage": 6,
+        "White Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!yCmWBo55HYqCy6qL",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "crn",
+        "enf"
+      ]
+    }
+  }
+}

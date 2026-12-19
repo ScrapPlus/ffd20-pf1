@@ -1,0 +1,49 @@
+{
+  "_id": "wrrwc4Obv3KVhzDM",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "d4z3WxTIKTrLhXN2",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/aetherpact.png",
+  "name": "Augment Summoning",
+  "system": {
+    "associations": {
+      "classes": [
+        "Summoner"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "ePU1KZ0r",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "instructions": "<p>If the summoner already has Augment Summoning then deleate the duplicate and take another feat</p>",
+      "value": "<h3 id=\"augment-summoning\">Augment Summoning</h3><p>At 2nd level, a summoner gains <a href=\"https://www.finalfantasyd20.com/feats/general-feats/augment-summoning/\">Augment Summoning</a> as a bonus feat, this does not affect his avatar. He does not have to meet any requirements for this feat. If the summoner already has this feat, he may pick another Non-Combat feat for which he meets the prerequisites for.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-20",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Summoning"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wrrwc4Obv3KVhzDM",
+  "flags": {}
+}

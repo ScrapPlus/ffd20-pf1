@@ -1,0 +1,87 @@
+{
+  "_id": "uuzw2eySrLzaa3wT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "egKb7sAVRS3OHjse",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-summon.svg",
+  "name": "Judgment Bolt",
+  "system": {
+    "actions": [
+      {
+        "_id": "l88mhNKiESX7kUJO",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "area": "20-ft.-radius burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(10,@cl))d6",
+              "types": [
+                "lightning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; see text"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-summon.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "See description",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Ramuh, an ancient, ageless mage bearing the dazzling power of lightning upon your enemies. Creatures within the area of effect take 1d6 points of lightning damage per level (maximum 10d6), a Reflex save for half damage. Those who fail the Reflex save must make a Fortitude save or be inflicted with Silence status for 1 round per level.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/j/judgment-bolt/\">Link to Spell on FFd20</a> This version updated on 03/27/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "Lightning"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!uuzw2eySrLzaa3wT",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "ele",
+        "enf",
+        "sum"
+      ]
+    }
+  }
+}

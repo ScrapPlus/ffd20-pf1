@@ -1,0 +1,79 @@
+{
+  "_id": "T7yxKaPeP9JHTnHp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/gravity.png",
+  "name": "The Heavens to Us (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "fdBJ60UOykF2ha4k",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "@abilities.wis.mod"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/gravity.png",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "All creatures within the sphere begin suffocating.  If they make the Fortitude save, they take half damage and become staggered instead."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "ft",
+          "value": "100"
+        },
+        "save": {
+          "dc": "10 + @abilities.wis.mod + floor(@classes.astrologian.level/2)",
+          "description": "Half Damage + Stagger",
+          "type": "fort"
+        },
+        "target": {
+          "value": "Area"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 18th level, the astrologian has honed her ability to call material from the stars. She can fill an area equal to a 60-ft.-diameter sphere with the void of space, which deals 10d6 points of ice damage and immediately suffocates all creatures within the sphere, a Fortitude save (DC 10 + half of the astrologian's level + her Wisdom modifier) for half damage and staggered for 1 round rather than suffocated. She can use this ability a number of times per day equal to her Wisdom modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Damage"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!T7yxKaPeP9JHTnHp",
+  "flags": {}
+}

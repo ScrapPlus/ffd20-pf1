@@ -1,0 +1,66 @@
+{
+  "_id": "a3OnFVonKOXOsdWe",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Purify Food and Drink",
+  "system": {
+    "actions": [
+      {
+        "_id": "Hu4tXowWDemSXJzP",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "description": "Will negates (object)",
+          "type": "will"
+        },
+        "target": {
+          "value": "[[1*@cl]] cu. ft. of contaminated food and water"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell makes spoiled, rotten, diseased, poisonous, or otherwise contaminated food and water pure and suitable for eating and drinking. This spell does not prevent subsequent natural decay or spoilage. Unholy water and similar food and drink of significance is spoiled by purify food and drink, but the spell has no effect on creatures of any type nor upon magic potions. Water weighs about 8 pounds per gallon. One cubic foot of water contains roughly 8 gallons and weighs about 60 pounds.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 0,
+        "Druid": 0,
+        "Geomancer": 0,
+        "White Mage": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2025-03-18",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/p/purify-food-and-drink/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!a3OnFVonKOXOsdWe",
+  "flags": {}
+}

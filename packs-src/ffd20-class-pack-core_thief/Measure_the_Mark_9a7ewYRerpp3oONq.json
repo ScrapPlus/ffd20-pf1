@@ -1,0 +1,30 @@
+{
+  "_id": "9a7ewYRerpp3oONq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Measure the Mark",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Thief"
+      ]
+    },
+    "description": {
+      "value": "<p>At 3rd level, when a thief makes a Sleight of Hand check to take something from a creature, the target makes its Perception check before the thief makes her Sleight of Hand check, and the thief knows the Perception check result. She can decide whether or not to make the check based on the results of the target's Perception check. If the thief elects not to make the check, she can make a Bluff check, opposed by the target's Sense Motive, to prevent the target from noticing the attempt.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!9a7ewYRerpp3oONq",
+  "flags": {}
+}

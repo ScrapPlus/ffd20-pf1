@@ -1,0 +1,67 @@
+{
+  "_id": "EtHWV7EH3HYTpAV7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Bwi8Z5hE1k3UOalu",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Underbrush Decoy",
+  "system": {
+    "actions": [
+      {
+        "_id": "QlQhcuDguS84Genj",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "notes": {
+          "effect": [
+            "Bonus to Bluff check is [[@cl+@ablMod]]"
+          ]
+        },
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates (object)",
+          "type": "will"
+        },
+        "target": {
+          "value": "one non-creature plant of size Tiny, Small, or Medium"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You cause a plant to rustle noisily, distracting nearby creatures. You can attempt a Bluff check to create a distraction to hide, using your caster level + your Wisdom modifier in place of your total Bluff skill bonus and applying the result to all creatures within 30 feet. You count the target as distracted, as do any creatures that knew about your distraction in advance. Creatures might not be distracted if they detect you casting the spell or otherwise anticipate your subterfuge.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/u/underbrush-decoy/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Druid": 1
+      }
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!EtHWV7EH3HYTpAV7",
+  "flags": {
+    "ffd20-pf1": {
+      "srInfo": "object"
+    }
+  }
+}

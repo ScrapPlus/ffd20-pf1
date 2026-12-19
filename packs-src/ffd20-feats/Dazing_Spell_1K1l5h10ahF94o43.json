@@ -1,0 +1,26 @@
+{
+  "_id": "1K1l5h10ahF94o43",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Dazing Spell",
+  "system": {
+    "description": {
+      "value": "<p>You can daze creatures with the power of your spells.</p> <h5>BENEFIT</h5> <p>You can modify a spell to daze a creature damaged by the spell. When a creature takes damage from this spell, they become dazed for a number of rounds equal to the original level of the spell. If the spell allows a saving throw, a successful save negates the daze effect. If the spell does not allow a save, the target can make a Will save to negate the daze effect. If the spell effect also causes the creature to become dazed, the duration of this metamagic effect is added to the duration of the spell. Spells that do not inflict damage do not benefit from this feat.</p> <p>MP Increase: +3 (a dazing spell costs 3 additional MP more than the actual MP cost of the spell.)</p> <p><a href=\"https://www.finalfantasyd20.com/feats/metamagic-feats/dazing-spell/\">Dazing Spell</a></p>"
+    },
+    "tags": [
+      "Metamagic"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!1K1l5h10ahF94o43",
+  "flags": {}
+}

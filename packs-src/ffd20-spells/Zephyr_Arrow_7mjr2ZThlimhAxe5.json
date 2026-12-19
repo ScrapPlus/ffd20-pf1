@@ -1,0 +1,80 @@
+{
+  "_id": "7mjr2ZThlimhAxe5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "SSS5015JnIxeFhRf",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+  "name": "Zephyr Arrow",
+  "system": {
+    "actions": [
+      {
+        "_id": "R6IdgoBFqqHw2g7a",
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Vs Touch",
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6",
+              "types": [
+                "wind"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "0",
+            "count": "0"
+          },
+          "type": "custom"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "save": {
+          "description": "Fortitude save or be knocked back 10 feet",
+          "type": "fort"
+        },
+        "target": {
+          "value": "1 target within range"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates shooting out a green arrow from their fingertip like a Pixie towards the opponent. The caster must make a ranged touch attack, and if it hits, the target takes 3d6 points of wind damage and must make a Fortitude save or be knocked back 10 feet.</p><hr /><p>Learned From Air Elemental Family and Pixie family</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/z/zephyr-arrow/\">Link to Spell on FFd20</a> This version updated on 03/27/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 2
+      }
+    },
+    "level": 2,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "wind"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!7mjr2ZThlimhAxe5",
+  "flags": {}
+}

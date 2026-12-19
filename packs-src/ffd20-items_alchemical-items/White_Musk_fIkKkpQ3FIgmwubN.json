@@ -1,0 +1,97 @@
+{
+  "_id": "fIkKkpQ3FIgmwubN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/materials/material-cotton-white.webp",
+  "name": "White Musk",
+  "system": {
+    "actions": [
+      {
+        "_id": "I1ypN2utFHBgbHkI",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackName": "Ranged Touch attack",
+        "damage": {
+          "parts": [
+            {
+              "formula": "15d8",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/materials/material-cotton-white.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "18",
+          "description": "Reflex partial",
+          "type": "ref"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "lit"
+    },
+    "cl": 15,
+    "description": {
+      "unidentified": "<p>A bit of white foam</p>",
+      "value": "<p>Inflicts Lightga (15d8 holy damage; DC 18 Reflex save).</p>\n<p>Aura: strong light</p>\n<p>CL: 15th</p>\n<p>Spell Needed: Lightga</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 3750,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "White foam"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!fIkKkpQ3FIgmwubN",
+  "flags": {}
+}

@@ -1,0 +1,38 @@
+{
+  "_id": "oQ9CWRMFG9VRq4VO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mod: Compensator",
+  "system": {
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "rangedWeapon",
+        "text": "+1 to attack rolls after the first shot."
+      }
+    ],
+    "description": {
+      "value": "<p><strong>Cost:</strong> 1,500 gil</p> <p>Attached to the end of the barrel, a compensator reduces recoil by directing waste energy upwards forcing the barrel down. This provides a +1 bonus to hit on attacks made after first attack the gunner makes in a round.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunsmith Modification"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!oQ9CWRMFG9VRq4VO",
+  "flags": {}
+}

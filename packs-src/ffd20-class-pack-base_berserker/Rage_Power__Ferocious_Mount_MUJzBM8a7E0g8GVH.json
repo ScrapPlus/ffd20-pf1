@@ -1,0 +1,30 @@
+{
+  "_id": "MUJzBM8a7E0g8GVH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Ferocious Mount",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>While raging and mounted, the berserker's mount also gains the benefits of rage (including greater rage and mighty rage). While his mount is raging in this way, he must spend one additional round of rage per round. He can elect not to pay this cost, in which case his mount does not rage.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!MUJzBM8a7E0g8GVH",
+  "flags": {}
+}

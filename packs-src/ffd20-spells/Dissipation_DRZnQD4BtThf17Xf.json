@@ -1,0 +1,61 @@
+{
+  "_id": "DRZnQD4BtThf17Xf",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Dissipation",
+  "system": {
+    "actions": [
+      {
+        "_id": "oYTaYvHgBvYB3ul7",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>For every 5 caster levels you possess, dissipation prevents 1 negative level, 1 level drain, 1 point of ability damage, or 1 point of ability drain (to a maximum of 4 levels or points prevented at 20th caster level) to the creature touched.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dissipation/\">Dissipation</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!DRZnQD4BtThf17Xf",
+  "flags": {}
+}

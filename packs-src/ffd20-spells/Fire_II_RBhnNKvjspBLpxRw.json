@@ -1,0 +1,81 @@
+{
+  "_id": "RBhnNKvjspBLpxRw",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Fire II",
+  "system": {
+    "actions": [
+      {
+        "_id": "Ugek3XZMNtilxoYN",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6 +@ablMod + min(10, @cl)",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; 1d6 rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Reflex partial (see text)",
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You direct a blast of flames at your opponent. Requires a ranged touch attack roll to hit that deals 3d6 points of fire damage + your casting modifier (Intelligence, Wisdom, or Charisma) + 1 point per caster level (maximum +10) and inflicts the Burning status effect for 1d6 rounds. A successful Reflex save prevents the status effect from taking effect.</p> <p>Burning: Fire engulfs the character's body, burning him. Characters that are inflicted with this status effect take 1d6 fire damage each round but are allowed a Reflex save (equal to spell DC) to avoid this fate. In each subsequent round, the burning character must make another Reflex saving throw. Failure means he takes another 1d6 points of fire damage that round. Success means that the fire has gone out. (That is, once he succeeds on his saving throw, he's no longer on fire.) A character on fire may, by spending 1 round, automatically extinguish the flames by jumping into enough water to douse himself. Water spells and effects also remove this status effect. If no body of water is at hand, by spending 1 round, rolling on the ground or smothering the fire with cloaks or the like permits the character another save with a +4 bonus.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/fire-ii/\">Fire II</a></p>"
+    },
+    "descriptors": [
+      "fire"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 2,
+        "Red Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!RBhnNKvjspBLpxRw",
+  "flags": {}
+}

@@ -1,0 +1,71 @@
+{
+  "_id": "yivg8I1e0RdVvujZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/souleater.png",
+  "name": "Soul Eater",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "e4l74O9An0LU2lsX",
+        "activation": {
+          "type": "swift"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/souleater.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Dark Knight takes 10 points of damage"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 5th level, as a swift action, a dark knight can empower his next blow by giving up some of his life force to win the battle. The dark knight's first melee attack each round for the duration of this ability deals an extra 5d6 points of shadow damage if it hits, and he takes 10 points of damage each time he makes such an attack, whether or not the attack is successful. While this ability is active, the dark knight is immune to all healing effects other than from his own abilities or spells. This extra damage is not multiplied upon a critical hit. This ability lasts for 1 minute and can be canceled as a free action. The dark knight can use this ability a number of times per day equal to 3 + his Charisma modifier.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "3+@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!yivg8I1e0RdVvujZ",
+  "flags": {}
+}

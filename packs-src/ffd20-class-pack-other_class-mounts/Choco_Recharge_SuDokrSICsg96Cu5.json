@@ -1,0 +1,59 @@
+{
+  "_id": "SuDokrSICsg96Cu5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/04_WHM/PvPTraits/increased_healing_potency.png",
+  "name": "Choco Recharge",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "3JY1HrdLBXpZu2y6",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/04_WHM/PvPTraits/increased_healing_potency.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "transfer is [5d6] MP from self to target"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "30"
+        },
+        "tag": "chocoCure",
+        "target": {
+          "value": "Self and one ally"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Recharge a single allies' MP by transferring some of its own MP over to it (since it has no MP, it has a once per day use only). The transfer is 5d6 MP from self to target. Blue mages may learn this ability as a 5th level spell (Knowledge: Arcana DC 25).</p>"
+    },
+    "showInQuickbar": true,
+    "subType": "racial",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!SuDokrSICsg96Cu5",
+  "flags": {}
+}

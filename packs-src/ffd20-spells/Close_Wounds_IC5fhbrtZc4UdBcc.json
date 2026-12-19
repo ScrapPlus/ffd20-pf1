@@ -1,0 +1,70 @@
+{
+  "_id": "IC5fhbrtZc4UdBcc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Close Wounds",
+  "system": {
+    "actions": [
+      {
+        "_id": "aoKyFuSvodLy3ZNx",
+        "actionType": "heal",
+        "activation": {
+          "type": "immediate",
+          "unchained": {
+            "type": "reaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d4 + min(@cl, 5)",
+              "types": [
+                "hit points"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will half (— see description)",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Your ally falls from a crushing blow, but you don't have time to reach him. You quickly speak words of power, and the worst of his injuries glow golden and begin to heal. This spell cures 2d4 points of damage +1 point per caster level (maximum +5). If you cast this spell immediately after the subject takes damage, it effectively prevents the damage. Used against an undead creature, close wounds deals damage instead of curing the creature (which takes half damage if it makes a Will saving throw).</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/close-wounds/\">Close Wounds</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!IC5fhbrtZc4UdBcc",
+  "flags": {}
+}

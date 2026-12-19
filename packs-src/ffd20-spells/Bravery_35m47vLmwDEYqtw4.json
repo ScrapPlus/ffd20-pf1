@@ -1,0 +1,60 @@
+{
+  "_id": "35m47vLmwDEYqtw4",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Bravery",
+  "system": {
+    "actions": [
+      {
+        "_id": "VlY2HYWiO9lYHFx7",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 round/two levels (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell grants the touched subject an increase to all physical damage, melee and range, by +1 per two caster levels.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/bravery/\">Bravery</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!35m47vLmwDEYqtw4",
+  "flags": {}
+}

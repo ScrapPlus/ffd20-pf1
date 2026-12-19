@@ -1,0 +1,33 @@
+{
+  "_id": "xJnUqsdmfWrhj5s9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Azure Talent: Spell Guard*",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Whenever the blue mage casts a spell with a casting time of 1 standard action, she may instead cast it as a full round action. The blue mage channels some of the energy of the spell into a defensive shield around her, giving her a deflection bonus to her AC equal to the level of the spell being cast. This bonus lasts until the beginning of the blue mage's next turn.</p> <p>Link to Azure Talents on FFd20</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Azure Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!xJnUqsdmfWrhj5s9",
+  "flags": {}
+}

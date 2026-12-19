@@ -1,0 +1,71 @@
+{
+  "_id": "caRRr15BEAbdQSm1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Sleepga",
+  "system": {
+    "actions": [
+      {
+        "_id": "Tli17SB7k4iL9hDu",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature/two levels (maximum of 5) within 30ft of each other"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The spell causes one creature per two levels (maximum of 5) within 30 feet of each other to receive the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#sleep\">Sleep</a> status effect. The victims fall into a magical slumber, can only be woken with a standard action. The targets of this spell must have a combined HD of 10 or less to be affected by this spell.</p> <p>Sleep: This status effect causes the character to fall into a magical slumber. He is considered helpless. Slapping or wounding awakens an affected creature, but normal noise does not. Awakening a creature is a standard action (an application of the aid another action)</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/sleepga/\">Sleepga</a><br /><a href=\"https://www.finalfantasyd20.com/magic/spells/s/sleep/\">Sleep</a></p>"
+    },
+    "descriptors": [
+      "mindAffecting"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 3,
+        "White Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "charm"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!caRRr15BEAbdQSm1",
+  "flags": {}
+}

@@ -1,0 +1,31 @@
+{
+  "_id": "a5KSzWwiWjUYeqPP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Mighty Transformation",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Berserker",
+        "Werewolf"
+      ]
+    },
+    "description": {
+      "value": "<p>At 20th level, when a werewolf transforms into a hybrid or wolf transformation she gains a +4 natural armor bonus (instead of +2) an additional +2 circumstance bonus to Strength and Constitution. In addition, she gains regeneration 5/silver.</p> <p>This ability replaces mighty rage.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!a5KSzWwiWjUYeqPP",
+  "flags": {}
+}

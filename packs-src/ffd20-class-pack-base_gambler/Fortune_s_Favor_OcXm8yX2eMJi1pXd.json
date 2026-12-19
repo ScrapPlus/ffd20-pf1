@@ -1,0 +1,37 @@
+{
+  "_id": "OcXm8yX2eMJi1pXd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Fortune's Favor",
+  "system": {
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "n1jw9avw",
+        "formula": "1+floor(([[@classes.gambler.level]]-3) / 4)",
+        "target": "ac",
+        "type": "luck"
+      }
+    ],
+    "description": {
+      "value": "<p>At 3rd level, a gambler can gain a +1 luck bonus to AC so long as he has one luck point. This luck bonus increases by +1 for every four levels thereafter, but can't exceed the gambler's current total of luck points. Multiple luck bonuses do not stack with each other.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/#fortunes-favor\">Fortune's Favor</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!OcXm8yX2eMJi1pXd",
+  "flags": {}
+}

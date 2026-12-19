@@ -1,0 +1,72 @@
+{
+  "_id": "jugrHlimyUDfck2j",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Darkga",
+  "system": {
+    "actions": [
+      {
+        "_id": "7VrbfTZa6Eh2Jglr",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30-ft-radius spread",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d8",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/d/darkra/\">Darkra</a>, except it deals 1d8 points of shadow damage per caster level (maximum 15d8) and the area of effect increases to a 30-ft-radius spread.</p> <p> </p> <p>A darkra spell is the area of effect version of the dark spell. A blast of dark energy explodes dealing 1d6 points of shadow damage per caster level (maximum 10d6) to every creature within the area.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/darkga/\">Darkga</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/darkra/\">Darkra</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 5,
+        "Necromancer": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "drk",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!jugrHlimyUDfck2j",
+  "flags": {}
+}

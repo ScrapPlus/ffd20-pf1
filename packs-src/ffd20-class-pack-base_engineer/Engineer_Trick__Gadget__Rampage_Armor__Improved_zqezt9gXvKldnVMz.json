@@ -1,0 +1,33 @@
+{
+  "_id": "zqezt9gXvKldnVMz",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Gadget: Rampage Armor, Improved",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite(s): Engineer 14, Rampage Armor gadget trick</p> <p>This armor functions as rampage armor, except it provides a +4 mechanical bonus to Strength instead of +2. Also, by spending a swift action and 10 minutes of the armor's fuel, the engineer can gain an extra attack while making a full attack. This effect does not stack with haste, the speed weapon property, or other such effects.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!zqezt9gXvKldnVMz",
+  "flags": {}
+}

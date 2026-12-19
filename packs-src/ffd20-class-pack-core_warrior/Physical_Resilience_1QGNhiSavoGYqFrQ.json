@@ -1,0 +1,29 @@
+{
+  "_id": "1QGNhiSavoGYqFrQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Physical Resilience",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "description": {
+      "value": "<h3>Physical Resilience (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 4th level, if the warrior takes ability damage, ability drain, or a temporary penalty to an ability score, this damage, drain, or penalty is reduced by 1 point. This reduction improves by 1 at 8th level and for every four warrior levels beyond that (to a maximum reduction of 5 at 20th level).</p><p>Total Reduction: [[floor((@classes.warrior.level+3)/4)]]</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/#physical-resilience\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!1QGNhiSavoGYqFrQ",
+  "flags": {}
+}

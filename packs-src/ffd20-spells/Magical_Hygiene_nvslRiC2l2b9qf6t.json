@@ -1,0 +1,72 @@
+{
+  "_id": "nvslRiC2l2b9qf6t",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Magical Hygiene",
+  "system": {
+    "actions": [
+      {
+        "_id": "MSbaDPhrZhuPf8wV",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "dismiss": true,
+          "units": "spec",
+          "value": "instantaneous, or 24 hours"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "harmless": true,
+          "type": "fort"
+        },
+        "target": {
+          "value": "one willing creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You surround one creature with a flurry of shifting waters combined with cleaning chemicals that are non-harmful to the skin and eyes, as well as immediately drying them. This spell removes dirt, sweat, blood stains, foul odors and so on from the creature's body including their fur or feathers, though not their clothing or gear. After being affected by this spell, the creature has experienced a deep-cleaning, making them presentable for even the highest of society. This spell does not remove the effects of magical substances or otherwise strong effects, like the sticky adhesive of mimics.</p><p>If the caster wishes to spend 1 MP they can increase the effects of this cantrip to almost becoming a true spell, having this cleaning process keep the affected creature clean and pleasingly scented for up to 24 hours, granting them a +1 circumstance bonus on all saving throws against disease and charisma-based skill checks. If the creature is submerged in mud or is otherwise heavily attacked by dirt or foul smells the cantrip is removed.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 0,
+        "Black Mage": 0,
+        "Druid": 0,
+        "Geomancer": 0,
+        "Red Mage": 0,
+        "Summoner": 0,
+        "White Mage": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2025-03-18",
+        "title": "FFd20",
+        "url": "https://www.finalfantasyd20.com/magic/spells/m/magical-hygiene/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!nvslRiC2l2b9qf6t",
+  "flags": {}
+}

@@ -1,0 +1,56 @@
+{
+  "_id": "nshteRBfH84m8TTo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Song Talents: Song Guard*",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "bi2iOV53PmaNzrTT",
+        "activation": {
+          "type": "full"
+        },
+        "duration": {
+          "units": "turn",
+          "value": "1"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "songGuard"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>Whenever the bard performs a song, he may instead perform it as a full round action. The bard channels some of the energy of the song into a defensive shield around him, giving him a deflection bonus to his AC equal to the level of the song being performed. This bonus lasts until the beginning of the bard's next turn.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Song Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!nshteRBfH84m8TTo",
+  "flags": {}
+}

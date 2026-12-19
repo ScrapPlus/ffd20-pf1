@@ -1,0 +1,55 @@
+{
+  "_id": "sOymCYBB8TxwGm7q",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/hand/gauntlet-simple-leather-brown-gold.webp",
+  "name": "Blazer Gloves",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "ogrs5h2r",
+        "formula": "6",
+        "target": "str",
+        "type": "enh"
+      }
+    ],
+    "cl": 16,
+    "contextNotes": [
+      {
+        "target": "strChecks",
+        "text": "Strength bonus only counts when HP is full."
+      }
+    ],
+    "description": {
+      "unidentified": "<p>Thin leather gloves.</p>",
+      "value": "<p>These gloves grant a +6 enhancement bonus to Strength but only while at full health. </p> <p>Aura: strong enhancing</p> <p>CL: 16th </p> <p>Spell Needed: Galka's Strength</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 18000,
+    "proficient": true,
+    "slot": "hands",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Gloves"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!sOymCYBB8TxwGm7q",
+  "flags": {}
+}

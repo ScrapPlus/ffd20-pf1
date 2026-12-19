@@ -1,0 +1,123 @@
+{
+  "_id": "v1fqSIInaaw1r6UQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/13_BLM/transpose.png",
+  "name": "Choco Omnishot",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "QJoBJcDEzDdnPkU9",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Vs Touch",
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6+5",
+              "types": [
+                "fire"
+              ]
+            },
+            {
+              "formula": "2d6+5",
+              "types": [
+                "ice"
+              ]
+            },
+            {
+              "formula": "2d6+5",
+              "types": [
+                "lightning"
+              ]
+            },
+            {
+              "formula": "2d6+5",
+              "types": [
+                "water"
+              ]
+            },
+            {
+              "formula": "2d6+5",
+              "types": [
+                "earth"
+              ]
+            },
+            {
+              "formula": "2d6+5",
+              "types": [
+                "wind"
+              ]
+            },
+            {
+              "formula": "2d6+5",
+              "types": [
+                "dark"
+              ]
+            },
+            {
+              "formula": "2d6+5",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/13_BLM/transpose.png",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "melee",
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "dc": "13",
+          "description": "Reflex Negates",
+          "type": "ref"
+        },
+        "tag": "chocoCure",
+        "target": {
+          "value": "One Foe"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Blast an opponent with prismatic energies all at once within 30 ft. Make a ranged touch attack (+21), if it hits, the attack deals 16d6+40 points of prismatic damage (2d6+5 damage per element). Blue mages may learn this ability as a 9th level spell (DC 33).</p>"
+    },
+    "showInQuickbar": true,
+    "subType": "racial",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!v1fqSIInaaw1r6UQ",
+  "flags": {}
+}

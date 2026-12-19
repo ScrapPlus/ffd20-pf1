@@ -1,0 +1,65 @@
+{
+  "_id": "x7PRXECg9td8gc8x",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NeslaF9QYbYUbkeY",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/trick_attack.png",
+  "name": "Death Mark",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "ZBRh4sHIBhl8ETfv",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "day",
+          "value": "1"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/trick_attack.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "deathMark",
+        "target": {
+          "value": "an opponent damaged by her sneak attack"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "description": {
+      "value": "<p>At 5th level, as a swift action once per day, a ninja can mark an opponent damaged by her sneak attack for death. A ninja gains a +[[floor((@classes.ninja.level) / 5)]] competence bonus on attack and damage rolls against an opponent affected by death mark as well as on Survival checks to track the marked creature. The effects of death mark last for 24 hours, until the marked creature is slain, or until the ninja chooses to mark another creature, whichever comes first.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Sneak Attack"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor(@classes.ninja.level/5))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!x7PRXECg9td8gc8x",
+  "flags": {}
+}

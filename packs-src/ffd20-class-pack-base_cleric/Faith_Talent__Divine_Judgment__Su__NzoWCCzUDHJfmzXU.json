@@ -1,0 +1,66 @@
+{
+  "_id": "NzoWCCzUDHJfmzXU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith Talent: Divine Judgment (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "sULi8clLpx0jXGQj",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "User gets [[1d8]] temp HP and the buff @UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_cleric.X0lIADMG93rfZxru]{Faith Talent: Divine Judgment}",
+            "The save DC increases by +2 if his weapon has a ×3 critical multiplier, or by +4 if it is ×4."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "12+@abilities.cha.mod",
+          "description": "Will negates or target dies",
+          "type": "will"
+        },
+        "uses": {
+          "autoDeductChargesCost": "2"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p><hr><p>Divine Judgment (Su)</p><p>Faith class feature, Divine Wrath faith talent</p><p>When a cleric's melee attack reduces a creature to -1 or fewer hit points, he may sacrifice a 2 faith points to invoke the <a href=\"https://www.finalfantasyd20.com/magic/spells/d/death-knell/\">Death Knell</a> spell upon the target as an immediate action (using the cleric's caster level). As the cleric metes out divine judgment, this is not an evil act. The save DC increases by +2 if his weapon has a ×3 critical multiplier, or by +4 if it is ×4.</p><hr><p>Link to Faith under Links&gt;Charges</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "per": "charges",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!NzoWCCzUDHJfmzXU",
+  "flags": {}
+}

@@ -1,0 +1,84 @@
+{
+  "_id": "abtfYL58OUdwGBfC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "WORyR1H3LhXUM6Qn",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Volcanic Storm",
+  "system": {
+    "actions": [
+      {
+        "_id": "kyfNVOU2Zr9pZfx0",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "cylinder (20-ft. radius, 40 ft. high)",
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6",
+              "types": [
+                "bludgeoning"
+              ]
+            },
+            {
+              "formula": "2d6",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "range": {
+          "units": "long"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Chunks of hot volcanic rock and clumps of ash pound down when this spell is cast, dealing 3d6 points of bludgeoning damage and 2d6 points of fire damage to every creature in the area. This damage only occurs once, when the spell is cast. For the remaining duration of the spell, heavy ash rains down in the area. Creatures inside this area take a -4 penalty on Perception skill checks and the entire area is treated as difficult terrain. At the end of the duration, the rock and ash disappear, leaving no aftereffects (other than the damage dealt).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/v/volcanic-storm/\">Volcanic Storm</a></p>"
+    },
+    "descriptors": [
+      "fire"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 4,
+        "Geomancer": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!abtfYL58OUdwGBfC",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

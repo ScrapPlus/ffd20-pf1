@@ -1,0 +1,63 @@
+{
+  "_id": "yrTm7vCYv4E1mjhd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NUfIn4LDYA5Nya0d",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Waves of Exhaustion",
+  "system": {
+    "actions": [
+      {
+        "_id": "YKTgCTm5N5OfiZji",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "60ft cone-shaped burst",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "60",
+          "type": "cone"
+        },
+        "name": "Use"
+      }
+    ],
+    "description": {
+      "value": "<p>Waves of dark energy render all living creatures in the spell's area exhausted. This spell has no effect on a creature that is already exhausted.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/waves-of-exhaustion/\">Waves of Exhaustion</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 7
+      }
+    },
+    "level": 7,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!yrTm7vCYv4E1mjhd",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "AzpJIErCL66qqXUu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Tireless Rage",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>At 17th level and higher, a berserker no longer becomes fatigued at the end of his rage. If he enters a rage again within 1 minute of ending a rage, he doesn't gain any temporary hit points from his rage.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!AzpJIErCL66qqXUu",
+  "flags": {}
+}

@@ -1,0 +1,37 @@
+{
+  "_id": "IKwX5QRkW7Hfcvn8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "pZ2YNrB5douNsuiv",
+  "img": "icons/svg/ice-aura.svg",
+  "name": "Formless Strikes Buff",
+  "system": {
+    "contextNotes": [
+      {
+        "target": "effect",
+        "text": "All unarmed strike damage is non-elemental damage"
+      }
+    ],
+    "description": {
+      "value": "<h3>Formless Strikes (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 10th level, the monk gains the ability to change his physical strikes into pure energy, bypassing an enemy’s defenses. As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, he can convert his unarmed strike damage into non-elemental damage lasting for a number of rounds equal to half his monk level.</p><p>The monk can use this ability once a day, gaining an additional usage at 17th level.</p>"
+    },
+    "duration": {
+      "end": "turnEnd",
+      "units": "round",
+      "value": "floor(@classes.monk.level/2)"
+    },
+    "subType": "feat",
+    "uses": {
+      "maxFormula": "1 + if(gte(@classes.monk.level, 17), 1)",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!IKwX5QRkW7Hfcvn8",
+  "flags": {}
+}

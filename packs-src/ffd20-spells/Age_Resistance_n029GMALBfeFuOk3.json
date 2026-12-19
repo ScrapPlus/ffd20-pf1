@@ -1,0 +1,53 @@
+{
+  "_id": "n029GMALBfeFuOk3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Age Resistance",
+  "system": {
+    "actions": [
+      {
+        "_id": "J7VuMgXPOGdU31VM",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "hour",
+          "value": "24"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions as <a href=\"https://www.finalfantasyd20.com/magic/spells/a/age-resistance-lesser/\">Lesser Age Resistance</a>, except you ignore the Strength, Dexterity, and Constitution penalties gained at middle age and old age.</p> <p> </p> <p>You ignore the physical detriments of being middle-aged. This spell does not cause you to look younger, nor does it prevent you from dying of old age, but as long as the spell is in effect, you ignore the -1 penalties to Strength, Dexterity, and Constitution that accrue once you become middle-aged. You retain the age-related bonuses to Intelligence, Wisdom, and Charisma while under the effects of this spell. Additional penalties that you accrue upon becoming old or venerable apply in full.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/age-resistance/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!n029GMALBfeFuOk3",
+  "flags": {}
+}

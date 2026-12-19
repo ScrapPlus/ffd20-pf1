@@ -1,0 +1,55 @@
+{
+  "_id": "8ms2D2sLnKOgPFYR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Detune",
+  "system": {
+    "actions": [
+      {
+        "_id": "fsfyqUQyQx7fpiVh",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "1 instrument"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>While learning this handy jingle is not particularly encouraged at bardic colleges, it still seems to make the rounds among students. With it, you cause a single instrument within range to lose its tuning, giving Perform checks with it a -4 modifier. Re-tuning an instrument takes 1d4 rounds and usually creates a rather irate bard.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/detune/\">Detune</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!8ms2D2sLnKOgPFYR",
+  "flags": {}
+}

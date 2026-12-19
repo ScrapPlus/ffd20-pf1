@@ -1,0 +1,65 @@
+{
+  "_id": "1DatGgwIgTtiK5zO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Aevum: Bolt Time",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "jaYWHuS8S87FaLr8",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "[[@classes.timeMage.level]]"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "personal"
+        },
+        "tag": "aevumBoltTime"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending an aevum, the time mage can accelerate his movements to a speed that allows him to easily see and react to the movement of a crossbow bolt or other projectile as it flies toward a target. The time mage remains in bolt time for one round per class level. This ability counts as a haste effect. While in bolt time, the time mage gains the following benefits:</p> <ul> <li>Once per round, the time mage can cast a 1st level spell as a swift action. Every four levels thereafter, the time mage can cast a spell of one higher spell level as a swift action.</li> <li>The time mage gains a +1 bonus on attack rolls and a +1 dodge bonus to AC and Reflex saves.</li> <li>All of the time mage's modes of movement (including land movement, burrow, climb, fly, and swim) increase by 30 feet, to a maximum of twice his normal speed using that form of movement. This increase counts as an enhancement bonus and it affects the time mage's jumping distance as normal for increased speed.</li> <li>Each round, the time mage may automatically dodge the first ranged attack he is aware of that would otherwise strike him.</li> </ul>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor([[@classes.timeMage.level]]-1/4)",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!1DatGgwIgTtiK5zO",
+  "flags": {}
+}

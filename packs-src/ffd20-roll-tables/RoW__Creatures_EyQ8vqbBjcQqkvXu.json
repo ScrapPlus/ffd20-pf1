@@ -1,0 +1,54 @@
+{
+  "_id": "EyQ8vqbBjcQqkvXu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "description": "\"Summons an animal—a rhino (01—25 on d%), elephant (26—50), or mouse (51—100)\"",
+  "displayRoll": true,
+  "formula": "",
+  "img": "icons/svg/d20-grey.svg",
+  "name": "RoW: Creatures",
+  "replacement": true,
+  "results": [
+    {
+      "_id": "zDO9CuRfOZdE7yld",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        1,
+        25
+      ],
+      "text": "Rhino",
+      "type": "text",
+      "weight": 1,
+      "_key": "!tables.results!EyQ8vqbBjcQqkvXu.zDO9CuRfOZdE7yld"
+    },
+    {
+      "_id": "UNQ0HrAlSakxC3KH",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        26,
+        50
+      ],
+      "text": "Elephant",
+      "type": "text",
+      "weight": 1,
+      "_key": "!tables.results!EyQ8vqbBjcQqkvXu.UNQ0HrAlSakxC3KH"
+    },
+    {
+      "_id": "zyd2VvC08S5hnQ00",
+      "img": "icons/svg/d20-black.svg",
+      "range": [
+        51,
+        100
+      ],
+      "text": "Mouse",
+      "type": "text",
+      "weight": 1,
+      "_key": "!tables.results!EyQ8vqbBjcQqkvXu.zyd2VvC08S5hnQ00"
+    }
+  ],
+  "sort": 0,
+  "_key": "!tables!EyQ8vqbBjcQqkvXu"
+}

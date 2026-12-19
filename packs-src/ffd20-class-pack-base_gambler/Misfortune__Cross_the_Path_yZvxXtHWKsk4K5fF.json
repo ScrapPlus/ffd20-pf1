@@ -1,0 +1,60 @@
+{
+  "_id": "yZvxXtHWKsk4K5fF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Misfortune: Cross the Path",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "ZhzzFVF2b2AqY6WH",
+        "actionType": "save",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "max(1,[[@abilites.cha.mod]])"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor(@classes.gambler.level/2)+@abilities.cha.mod",
+          "description": "Save or be flanked",
+          "type": "will"
+        },
+        "tag": "Misfortune"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>A lady luck who successfully uses the Acrobatics skill to pass through a creature's threatened area may, by spending a luck point as a swift action, target them with this misfortune. If the target fails a Will save, he is considered flanked until the beginning of the lady luck's next turn.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/archetypes/lady-luck/\">Lady Luck features</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Misfortune",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!yZvxXtHWKsk4K5fF",
+  "flags": {}
+}

@@ -1,0 +1,85 @@
+{
+  "_id": "jZLoJHiQFnmfnS4m",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/weapons/FFX_Weapon_-_Blitzball_1.png",
+  "name": "Blitzball",
+  "system": {
+    "actions": [
+      {
+        "_id": "MHatjaudsuNyPkzb",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 6, @size)",
+              "types": [
+                "bludgeoning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "modules/ffd20-pf1/assets/weapons/FFX_Weapon_-_Blitzball_1.png",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee",
+          "value": "20"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Often seen as a toy or tool for sport, the blitzball can be quite the unordinary weapon for adventurers. However, either from an attachment to the sport, or some innate childlike wonder, some people use the blitzball to deadly means. These weapons can be used thrown or kicked at a target dealing the same amount of damage which provokes an attack of opportunity. If the user misses an attack against an enemy it will continue up until 5 range increments are met, or will rebound against a surface. If the blitzball hits a target at range it will rebound to the user, to use in another iterative attack or for the next turn. Blitzballs are designed for underwater sports and so can be used within aquatic terrains unlike normal thrown weapons, they can be thrown/kicked underwater and receive no penalty for the first range increment but take -4 to attacks rolls for each range increment instead of -2 while underwater.</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 5,
+    "proficient": true,
+    "properties": {
+      "prf": true,
+      "thr": true
+    },
+    "showInQuickbar": false,
+    "subType": "exotic",
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "1h",
+    "weight": {
+      "value": 2
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!jZLoJHiQFnmfnS4m",
+  "flags": {}
+}

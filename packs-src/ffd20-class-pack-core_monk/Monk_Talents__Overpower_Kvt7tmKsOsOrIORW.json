@@ -1,0 +1,62 @@
+{
+  "_id": "Kvt7tmKsOsOrIORW",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "KETWsLMYQKam5tqP",
+  "img": "icons/svg/book.svg",
+  "name": "Monk Talents: Overpower",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "BQ9GZH2MQIrTEdcv",
+        "actionType": "save",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use",
+        "save": {
+          "dc": "10+floor(@classes.monk.level/2)+@abilities.str.mod",
+          "description": "Fort or be staggered for [[@resources.greasedLightning.value]]",
+          "type": "fort"
+        },
+        "uses": {
+          "autoDeductChargesCost": "@resources.greasedLightning.value"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link this to <em>Greased Lightning</em> under <strong>Links&gt;Charges</strong></p>",
+      "value": "<h3>Monk Talents (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a> or <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>As the monk gains experience, he learns a number of talents that aid him and confound his foes. Starting at 2nd level, the monk gains one monk talent. He gains an additional monk talent for every 2 levels of monk attained after 2nd level. Unless specified otherwise, the monk cannot select an individual talent more than once.</p><ul><li>A complete list of monk talents can be found here: <a href=\"http://finalfantasyd20.com/classes/core-classes/monk/monk-talents/\">Monk Talents</a></li></ul><hr /><p>Overpower (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</p><p>Greased Lightning class feature</p><p>Overwhelm your target with your strike, wracking its senses. You may attempt to overpower your target with your next unarmed strike on your turn as a free action. On a successful hit, your target must make a Fortitude save (DC: 10 + half monk level + Strength modifier) or be Staggered for a number of rounds equal to the number of Greased Lightning stacks you have accrued. All stacks of Greased Lightning on yourself are expended once this attack is resolved (even if you miss).</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/monk-talents/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Talents"
+    ],
+    "uses": {
+      "per": "charges"
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Kvt7tmKsOsOrIORW",
+  "flags": {}
+}

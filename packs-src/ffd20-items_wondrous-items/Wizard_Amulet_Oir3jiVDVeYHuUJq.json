@@ -1,0 +1,41 @@
+{
+  "_id": "Oir3jiVDVeYHuUJq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/neck/pendant-runed-hagalz-blue.webp",
+  "name": "Wizard Amulet",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 8,
+    "description": {
+      "unidentified": "<p>A simply carved blue stone with a rune in it.</p>",
+      "value": "<p>The wearer of this amulet regens 1 MP an hour.</p>\n<p>Aura Moderate enhancing</p>\n<p>CL 8th</p>\n<p>Spell Needed: Restora</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 64000,
+    "proficient": true,
+    "slot": "neck",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Carved Stone Pendent"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!Oir3jiVDVeYHuUJq",
+  "flags": {}
+}

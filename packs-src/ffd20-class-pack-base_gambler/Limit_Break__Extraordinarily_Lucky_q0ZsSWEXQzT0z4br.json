@@ -1,0 +1,60 @@
+{
+  "_id": "q0ZsSWEXQzT0z4br",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Extraordinarily Lucky",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "hpRICUFCwYz4dE9m",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.gambler.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break makes the gambler extremely lucky. Any melee or range attacks automatically misses unless a natural roll of 20 is rolled, and even then, the critical threat is unconfirmed unless another natural roll of 20 is rolled. In addition, while this Limit Break is in effect, the gambler can spend 1 luck point for free without expending per round. This lasts for a duration of 1 round + 1 round per four gambler levels after 1st. </p><p>This limit break requires only a swift action.</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!q0ZsSWEXQzT0z4br",
+  "flags": {}
+}

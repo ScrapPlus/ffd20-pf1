@@ -1,0 +1,31 @@
+{
+  "_id": "l62DHcJhbO3YahB8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/dark_arts.png",
+  "name": "Abyssal Arts - Quietus",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>The dark knight pools the abyss into his sword and swings it around him, leaving traces of darkness encircled around him that explodes moments after. The dark knight makes a melee attack against all enemies adjacent to him. If successful, he deals normal damage and enemies must make a Fortitude save (DC 10 + half of the dark knight's level + his Charisma modifier) or be Silenced for 1 round.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/abyssal-arts/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "floor(@classes.darkKnight.level /2) + @abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!l62DHcJhbO3YahB8",
+  "flags": {}
+}

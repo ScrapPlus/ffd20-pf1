@@ -1,0 +1,66 @@
+{
+  "_id": "JWd2tdP1C7YoG5Pi",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "KPnWALo5RSlIEiL7",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Quicken, Lesser",
+  "system": {
+    "actions": [
+      {
+        "_id": "xcnv9L62iernMO8b",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature (other than you)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You grant the target creature an immediate move action that takes place after this spell is cast. This does not modify the creature's Initiative, however. A creature can only be affected by this type of spell (including the other versions of Quicken) once a minute. </p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/q/quicken-lesser/\">Link to Spell on FFd20</a> This version updated on 03/28/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!JWd2tdP1C7YoG5Pi",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "crn",
+        "enh"
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "_id": "dUD8virCs3XQnwNZ",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "moufgi2fN8rj2YNT",
+  "img": "icons/svg/book.svg",
+  "name": "Path of Trees (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "NxmHHqEFUeY54xLj",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use",
+        "range": {
+          "units": "seeText"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Druid"
+      ]
+    },
+    "description": {
+      "value": "<h2 id=\"class-features\">Class Features</h2><p>All of the following are class features of the druid.</p><h3 id=\"path-of-trees\">Path of Trees (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 14th level, once a day, a druid can step within a tree and then teleport from that tree to another one in a manner similar to the <a href=\"https://www.finalfantasyd20.com/magic/spells/t/tree-stride/\"><em>tree stride</em></a> spell. She gains an extra use of this ability each day at 17th level, and a third use of this ability at 20th level. Furthermore, a druid of 18th level or higher can use this ability to teleport to any other tree of its type up to 100 miles away.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-07-03",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/druid/#path-of-trees"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor((@classes.druid.level-11)/3)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!dUD8virCs3XQnwNZ",
+  "flags": {}
+}

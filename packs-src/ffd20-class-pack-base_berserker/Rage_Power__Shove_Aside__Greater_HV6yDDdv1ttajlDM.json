@@ -1,0 +1,30 @@
+{
+  "_id": "HV6yDDdv1ttajlDM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Shove Aside, Greater",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 8, Shove Aside rage power</p> <p> </p> <p>This functions as shove aside, but it applies to any number of allies, so long as they are not adjacent to the target of the charge.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!HV6yDDdv1ttajlDM",
+  "flags": {}
+}

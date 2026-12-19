@@ -1,0 +1,41 @@
+{
+  "_id": "uTySHtyYRBuMmtHs",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/neck/collar-rounded-red.webp",
+  "name": "Beaded Necklace",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 4,
+    "description": {
+      "unidentified": "<p>A simple necklace made of beads.</p>",
+      "value": "<p>This necklace prevents the wearer from being inflicted with Silence and Blind status.</p> <p>Aura: faint enhancing</p> <p>CL: 4th</p> <p>Spell NeededBar-Status</p> <p> </p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 32000,
+    "proficient": true,
+    "slot": "neck",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Necklace"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!uTySHtyYRBuMmtHs",
+  "flags": {}
+}

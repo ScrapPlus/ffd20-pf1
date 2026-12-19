@@ -1,0 +1,33 @@
+{
+  "_id": "Qg6oNg6hqisWnFZP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Quick Craft",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 7th level, an engineer learns how to craft ordinary scratch-built items more quickly than normal. The engineer reduces the building time of ordinary objects and masterwork objects by half.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Crafting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Qg6oNg6hqisWnFZP",
+  "flags": {}
+}

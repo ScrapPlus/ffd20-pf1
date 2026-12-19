@@ -1,0 +1,90 @@
+{
+  "_id": "rCf1LjIWlIqWL2hs",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/shield/heater-steel-engraved-lance-rest.webp",
+  "name": "Gunshield",
+  "system": {
+    "actions": [
+      {
+        "_id": "rtXOaYDkTgOkFWC7",
+        "ability": {
+          "attack": "dex",
+          "critMult": 3
+        },
+        "actionType": "rwak",
+        "activation": {
+          "type": "attack",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6",
+              "types": [
+                "piercing"
+              ]
+            }
+          ]
+        },
+        "img": "icons/equipment/shield/heater-steel-engraved-lance-rest.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "footer": [
+            "requires a move action to reload"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "ft",
+          "value": "20"
+        }
+      }
+    ],
+    "armor": {
+      "acp": 10,
+      "dex": 2,
+      "value": 4
+    },
+    "description": {
+      "unidentified": "<p>This shield has some odd protusions.</p>",
+      "value": "<p>This large shield is a tower shield outfitted with a firearm at the bottom of the shield. The gun arm itself cannot be used in melee but can be used as a shield. When a ranged attack is made with this shield, the wielder does not lose the AC bonus from the shield. For the purpose of acting as a shield, the gunshield functions exactly as a tower shield. Therefore the penalty from the encumbrance of tower shields apply to the ranged attack of the gunshield. Those proficient with tower shields is proficient with the gunshield as a shield but not with its firearm. This weapon is a combination of tower shield and shotgun, requiring a move action to reload.</p>"
+    },
+    "equipmentSubtype": "",
+    "hp": {
+      "base": 10
+    },
+    "price": 670,
+    "proficient": true,
+    "slot": "shield",
+    "spellFailure": 50,
+    "subType": "shield",
+    "unidentified": {
+      "name": "Strange Shield"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 40
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!rCf1LjIWlIqWL2hs",
+  "flags": {}
+}

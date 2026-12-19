@@ -1,0 +1,61 @@
+{
+  "_id": "wZRDAIysmh2YDSWu",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "KETWsLMYQKam5tqP",
+  "img": "icons/svg/book.svg",
+  "name": "Monk Talents: Burst of Speed",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "h98LIe402SYUQDSk",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "description": "<p>Add this buff with the correct number of rounds for duration</p><p>@UUID[Compendium.ffd20-pf1.ffd20-buffs_and_effects.Item.WVJ2VknQdkXvEsLs]{Haste}</p>",
+        "duration": {
+          "units": "round",
+          "value": "@resources.greasedLightning.value"
+        },
+        "name": "Use",
+        "uses": {
+          "autoDeductChargesCost": "@resources.greasedLightning.value"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link this to Greased Lightning under Links&gt;Charges</p>",
+      "value": "<h3>Monk Talents (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a> or <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>As the monk gains experience, he learns a number of talents that aid him and confound his foes. Starting at 2nd level, the monk gains one monk talent. He gains an additional monk talent for every 2 levels of monk attained after 2nd level. Unless specified otherwise, the monk cannot select an individual talent more than once.</p><ul><li>A complete list of monk talents can be found here: <a href=\"http://finalfantasyd20.com/classes/core-classes/monk/monk-talents/\">Monk Talents</a></li></ul><hr /><p>Burst of Speed (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</p><p>Greased Lightning class feature</p><p>Gain a burst of speed by sacrificing momentum. As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, you gain the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#hasted\">Hasted</a> status effect for a number of rounds equal to the number of Greased Lightning stacks you have accrued. All Greased Lightning stacks are expended upon activating this talent.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/monk-talents/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Talents"
+    ],
+    "uses": {
+      "per": "charges"
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wZRDAIysmh2YDSWu",
+  "flags": {}
+}

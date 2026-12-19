@@ -1,0 +1,97 @@
+{
+  "_id": "IB0cJBZibm44mWNw",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/spells/light-blue-1.jpg",
+  "name": "Aquara Mote",
+  "system": {
+    "actions": [
+      {
+        "_id": "5NFd3t8HZIruHuqW",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackName": "Ranged Touch attack",
+        "damage": {
+          "parts": [
+            {
+              "formula": "15d8",
+              "types": [
+                "water"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/spells/light-blue-1.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "18",
+          "description": "Reflex partial",
+          "type": "ref"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 15,
+    "description": {
+      "unidentified": "<p>A Tuft of blue fibers</p>",
+      "value": "<p>Inflicts Waterga (15d8 water damage; DC 18 Reflex save).</p>\n<p>Aura: strong elemental (water)</p>\n<p>CL: 15th</p>\n<p>Spell Needed: Waterga</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 3750,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Blue Tuft"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!IB0cJBZibm44mWNw",
+  "flags": {}
+}

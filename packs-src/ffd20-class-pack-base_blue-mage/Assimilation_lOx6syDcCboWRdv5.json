@@ -1,0 +1,60 @@
+{
+  "_id": "lOx6syDcCboWRdv5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Assimilation",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "4BQGV2SYiYQ4vjjQ",
+        "actionType": "save",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "3+@abilities.int.mod"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor((@classes.blueMage.level)/2)+@abilities.int.mod",
+          "description": "Fort save to not lose one special quality",
+          "type": "fort"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 20th level, the blue mage absorb any special qualities from creatures she has used the <em>Libra </em>ability on. As a standard action, usable per day equal to the blue mage's Intelligence modifier, the blue mage may absorb only one special quality from a creature at a time. A creature affected by this ability must make a Fortitude save (DC 10 + half of the blue mage's level + her Intelligence modifier) or temporary loses its special quality ability. The only special quality ability that cannot be absorbed is the creature type. Absorbing a creature's special qualities overrides her own. This ability lasts for a number of rounds equal to 3 + the blue mage's Intelligence modifier. In addition, the blue mage learns the special quality ability and may be reused at any given time with a successful appropriate Knowledge skill check of DC 15 + the CR of the creature that uses up an assimilation ability usage.</p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#armored-mage\">Link to Armored Mage on FFd20</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@abilities.int.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!lOx6syDcCboWRdv5",
+  "flags": {}
+}

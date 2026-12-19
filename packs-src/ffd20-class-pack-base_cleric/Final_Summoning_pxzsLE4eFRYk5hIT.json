@@ -1,0 +1,86 @@
+{
+  "_id": "pxzsLE4eFRYk5hIT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/ice-aura.svg",
+  "name": "Final Summoning",
+  "system": {
+    "changes": [
+      {
+        "_id": "i9q0fI5C",
+        "formula": "10",
+        "target": "allSavingThrows",
+        "type": "competence"
+      },
+      {
+        "_id": "VlO2KTsB",
+        "formula": "10",
+        "target": "skills",
+        "type": "competence"
+      },
+      {
+        "_id": "7hqPEZHx",
+        "formula": "10",
+        "target": "attack",
+        "type": "competence"
+      },
+      {
+        "_id": "UisSs58q",
+        "formula": "10",
+        "target": "damage",
+        "type": "competence"
+      },
+      {
+        "_id": "4ziDZhql",
+        "formula": "10",
+        "target": "str",
+        "type": "competence"
+      },
+      {
+        "_id": "6shLy9x8",
+        "formula": "10",
+        "target": "dex",
+        "type": "competence"
+      },
+      {
+        "_id": "ZqkS4NO9",
+        "formula": "10",
+        "target": "con",
+        "type": "competence"
+      },
+      {
+        "_id": "6OYeHpgB",
+        "formula": "10",
+        "target": "int",
+        "type": "competence"
+      },
+      {
+        "_id": "4Xzuf9xn",
+        "formula": "10",
+        "target": "wis",
+        "type": "competence"
+      },
+      {
+        "_id": "Hu5yufLY",
+        "formula": "10",
+        "target": "cha",
+        "type": "competence"
+      }
+    ],
+    "description": {
+      "value": "<h3>Final Summoning (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 20th level, the yevonite can summon an avatar with impressive power. Once per day, the yevonite can either summon any avatar or imbue a current avatar with extreme power. For a duration of 1 minute, the avatar gains a +10 competence bonus to all stats, all saves, all skill checks, and all attack/damage rolls. Afterwards, if the avatar dies or the duration is up, it explodes, dealing 20d6 points of non-elemental damage to everything within a 15-ft.-radius. The yevonvite cannot summon a new avatar for 24 hours.</p><p>This ability replaces the deific capstone.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/archetypes/yevonite/\">Link to Ability on FFd20</a> This version updated on 02/05/2024</p>"
+    },
+    "duration": {
+      "units": "minute",
+      "value": "1"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!pxzsLE4eFRYk5hIT",
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "7ZMplCgwY8IeslaU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Azure Talent: Focused Analysis",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite(s): Analysis class feature</strong></p> <hr /> <p>When using an analysis ability that targets creatures of the same race, the blue mage may reduce the number of targets affected. For each target reduced in this way, the bonuses granted increase by 1 (to a maximum increase of 4 if 4 targets were left unaffected).</p> <p>Link to Azure Talents on FFd20</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Azure Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!7ZMplCgwY8IeslaU",
+  "flags": {}
+}

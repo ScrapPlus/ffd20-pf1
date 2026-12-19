@@ -1,0 +1,68 @@
+{
+  "_id": "PDV18LghYV7Tup1d",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Monomi-Ni",
+  "system": {
+    "actions": [
+      {
+        "_id": "5DPyzdEclpFaOsxo",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "area": "10-ft.-radius centered on you",
+        "duration": {
+          "units": "spec",
+          "value": "[[(min(@cl, 5))]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "10",
+          "type": "circle"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This ninjutsu suppresses any sound made by the ninja and allies within 10 feet. The ninja cannot be heard from outside sources during this ninjutsu's effect. This includes attacking, moving, and speaking. This doesn't hinder the ninja or allies from casting ninjutsus that require verbal components. The ninja and allies that are affected by the same cast of this ninjutsu can hear each other normally. This lasts for the duration of the ninjutsu.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/monomi-ni/\">Monomi-Ni</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Ninja": 2
+      }
+    },
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!PDV18LghYV7Tup1d",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "ill",
+        "enh"
+      ]
+    }
+  }
+}

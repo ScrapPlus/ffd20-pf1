@@ -1,0 +1,48 @@
+{
+  "_id": "eVaAncf9mf9qZF1S",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NUfIn4LDYA5Nya0d",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Weapon Storm",
+  "system": {
+    "actions": [
+      {
+        "_id": "wQAM7PX6x29sZwBZ",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[floor((@cl)/2)]] rounds (see text)( 1 round/two levels)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "melee weapon touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You touch one melee weapon and call forth the essence of its martial spirit. A duplicate weapon made of pure holy energy is manifested for every 3 levels you possess (to a maximum of 5 weapons). This does not affect power weapons.</p><p>For the duration of the spell, if the target weapon successfully strikes a target, the duplicates also cause damage as they attack the victim. The duplicate weapons deal only the weapon's base damage as holy damage; bonuses for Strength or other effects that would normally be applied to your attacks are not added. The spell is immediately dispelled if you no longer hold the weapon used for this spell (such as if you are disarmed or you give the weapon to another person).</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/weapon-storm/\">Link to Spell on FFd20</a> This version updated on 03/24/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Paladin": 4
+      }
+    },
+    "level": 4,
+    "school": "lit",
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!eVaAncf9mf9qZF1S",
+  "flags": {}
+}

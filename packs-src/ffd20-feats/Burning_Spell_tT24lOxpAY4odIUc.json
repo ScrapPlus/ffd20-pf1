@@ -1,0 +1,26 @@
+{
+  "_id": "tT24lOxpAY4odIUc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Burning Spell",
+  "system": {
+    "description": {
+      "value": "<p>You cause creatures to take extra damage when you affect them with a spell that has the fire descriptor.</p> <h5>BENEFIT</h5> <p>The fire effects of the affected spell adhere to the creature, causing more damage the next round. When a creature takes fire damage from the affected spell, that creature takes fire damage equal to 2x the spell's actual level at the start of its next turn.</p> <p>MP Increase: +2 (a burning spell costs 2 additional MP more than the actual MP cost of the spell.)</p> <p><a href=\"https://www.finalfantasyd20.com/feats/metamagic-feats/burning-spell/\">Burning Spell</a></p>"
+    },
+    "tags": [
+      "Metamagic"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!tT24lOxpAY4odIUc",
+  "flags": {}
+}

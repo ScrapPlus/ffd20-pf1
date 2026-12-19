@@ -1,0 +1,88 @@
+{
+  "_id": "F1xRDXTJNbwTsPJY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/tools/hand/ruler-steel-grey.webp",
+  "name": "Shrivel",
+  "system": {
+    "actions": [
+      {
+        "_id": "7NJbm7zMqFtAViQM",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/tools/hand/ruler-steel-grey.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Inflicts Mini status for [[1d6]] rounds"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "16",
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 7,
+    "description": {
+      "unidentified": "<p>A cutoff mesuring stick</p>",
+      "value": "<p>Inflicts Mini status for 1d6 rounds (DC 16 Fortitude save).</p>\n<p>Aura: moderate enfeebling</p>\n<p>CL: 7th</p>\n<p>Spell Needed: Mini</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1400,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "A cut-off mesuring stick"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!F1xRDXTJNbwTsPJY",
+  "flags": {}
+}

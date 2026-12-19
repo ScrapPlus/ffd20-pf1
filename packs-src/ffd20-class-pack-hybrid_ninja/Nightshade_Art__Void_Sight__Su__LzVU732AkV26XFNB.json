@@ -1,0 +1,63 @@
+{
+  "_id": "LzVU732AkV26XFNB",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "kKZdAIjgwBgc1T7T",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/doton.png",
+  "name": "Nightshade Art: Void Sight (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "HAyv43cCTRNGntjM",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "name": "Use",
+        "notes": {
+          "effect": [
+            "darkvision [[@classes.ninja.level]] hours",
+            "see invisibility [[@classes.ninja.level*10]] Minutes"
+          ]
+        },
+        "target": {
+          "value": "up to [[min(6,floor(@classes.ninja.level/3))]] willing creatures within 30 feet"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja - Archetype"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"nightshade-art\">Nightshade Art</h3><p>As a nightshade gains experience, she learns a number of techniques and powers that enhance her combat skill. Starting at 3rd level, a nightshade gains one nightshade art. She gains an additional nightshade art for every three levels of ninja attained after 3rd level. A nightshade cannot select a particular art more than once. If a nightshade art calls for a saving throw, the DC is equal to 10 + half of the ninja’s level + her Wisdom modifier. A nightshade can choose from any of the following nightshade arts:</p><hr /><p><em>Void Sight (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\"><em>Su</em></a><em>):</em> The nightshade can grant others the ability to see in even the darkest of shadows. As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, the nightshade can grant willing creatures within 30 feet the benefits of both a <a href=\"https://www.finalfantasyd20.com/magic/spells/d/darkvision\"><em>darkvision</em></a> spell and a <a href=\"https://www.finalfantasyd20.com/magic/spells/s/see-invisibility\"><em>see invisibility</em></a> spell, using the ninja’s level as her caster level for each effect. The nightshade can affect one willing creature per three ninja levels she has, to a maximum of 6 creatures. The nightshade can use this ability once per day. <strong>Prerequisite:</strong> Nightshade 6</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-17",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/archetypes/nightshade/"
+      }
+    ],
+    "subType": "misc",
+    "uses": {
+      "maxFormula": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!LzVU732AkV26XFNB",
+  "flags": {}
+}

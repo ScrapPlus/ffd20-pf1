@@ -1,0 +1,75 @@
+{
+  "_id": "rYuKXFY9nEAml6Na",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Abyss II",
+  "system": {
+    "actions": [
+      {
+        "_id": "HxRwSqaE9UbqjGKF",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 20))d8",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous/1d8 rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Reflex half; see text",
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A whirl of shadowy plague surrounds the targeted creature, creeping away at their life force dealing 1d8 points of shadow damage per caster level (maximum 20d8) and inflicts the Dimmed status effect for 1d8 rounds. A successful Reflex save reduces the damage by half and negates the status effect.</p> <p> </p> <p>Dimmed: A dark mask surrounds the creature's face, making it difficult to see clearly. Creatures that are inflicted with this status effect suffer a 20% fail chance on all checks and activities that rely on vision (such as reading and Perception checks to spot). The dimmed creature also treats all their enemies as if they had concealment (20% miss chance). Light spells and effects remove this status effect.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 8,
+        "Necromancer": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/abyss-ii/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!rYuKXFY9nEAml6Na",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

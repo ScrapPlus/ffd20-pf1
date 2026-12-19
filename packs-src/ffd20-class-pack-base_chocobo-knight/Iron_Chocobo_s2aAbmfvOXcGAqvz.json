@@ -1,0 +1,33 @@
+{
+  "_id": "s2aAbmfvOXcGAqvz",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Iron Chocobo",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 7th level, as long as a chocobo knight is riding his mount, his mount gains DR 2/-. At 11th level and every four chocobo knight levels afterwards, this DR increases by 1. This damage reduction stacks with similar damage reduction.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Mount"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!s2aAbmfvOXcGAqvz",
+  "flags": {}
+}

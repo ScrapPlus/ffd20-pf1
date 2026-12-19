@@ -1,0 +1,34 @@
+{
+  "_id": "JRKyzuFay4IRh0aa",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Spell Combat",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Red Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, a red mage learns to cast spells and wield his weapons at the same time. This functions much like two-<wbr />weapon fighting, but the off-<wbr />hand weapon is a spell that is being cast. To use this ability, the red mage must have one hand free, while wielding a light or one-<wbr />handed melee weapon in the other hand. As a full-<wbr />round action, he can make all of his attacks with his melee weapon at a -2 penalty and can also cast any spell from his red mage spell list with a casting time of 1 standard action (any attack roll made as part of this spell also takes this penalty). If he casts this spell defensively, he can decide to take an additional penalty on his attack rolls, up to his Charisma bonus, and add the same amount as a circumstance bonus on his Concentration check. If the check fails, the spell is wasted, but the attacks still take the penalty. A red mage can choose to cast the spell first or make the weapon attacks first, but if he has more than one attack, he cannot cast the spell between weapon attacks. This ability applies only to spells that he casts as a red mage, not to those he might have by virtue of levels in another class.</p> <p>At 8th level, the red mage's ability to cast spells and make melee attacks improves. When using the spell combat ability, the red mage receives a +2 circumstance bonus on concentration checks, in addition to any bonus granted by taking an additional penalty on the attack roll.</p> <p>At 14th level, the red mage gains the ability to seamlessly cast spells and make melee attacks. Whenever he uses the spell combat ability, his concentration check bonus equals double the amount of the attack penalty taken.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting",
+      "Combat"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!JRKyzuFay4IRh0aa",
+  "flags": {}
+}

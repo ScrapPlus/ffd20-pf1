@@ -1,0 +1,65 @@
+{
+  "_id": "NuejSLv0u9zy1vPK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Summon Mage's Robes",
+  "system": {
+    "actions": [
+      {
+        "_id": "UFE003JxCgUcvo4D",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] hours (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A set of robes wrap around the caster providing a +4 armor bonus to AC, with an additional +1 bonus for every four caster levels after 1st. Unlike mundane armor, these robes entail no armor check penalty, arcane spell failure chance, or speed reduction. Since these robes are made of force, incorporeal creatures can't bypass them the way they do normal armor.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-mages-robes/\">Summon Mage's Robes</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!NuejSLv0u9zy1vPK",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "enh"
+      ]
+    }
+  }
+}

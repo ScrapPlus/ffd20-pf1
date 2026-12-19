@@ -1,0 +1,70 @@
+{
+  "_id": "xb0IzTZY06AC0u55",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/draw.png",
+  "name": "Draw (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "duyGACeSYbQDkA2X",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "@abilities.wis.mod"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/draw.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "The effect of the card is [[1d6]]"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "One target"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>Also at 1st level, an astrologian utilizes a special deck of tarot cards that float around her star globe. As a swift action, she may draw a card at random, rolling a 1d6 (see below). Once drawn, an astrologian may imbue the effects of the card on a single target within 30 feet. At 5th level and every four levels thereafter, the effects of the card increases by 1. The duration of the card's effect lasts a number of rounds equal to the astrologian's Wisdom modifier. The astrologian may use this ability a number of times per day equal to her astrologian level + her Wisdom modifier.</p> <h2>Astrologian: Draw</h2> <table> <thead> <tr> <th>d6</th> <th>Tarot Card</th> <th>Benefit</th> </tr> </thead> <tbody> <tr> <td>1</td> <td>The Arrow (Su)</td> <td>This card grants the target a +1 luck bonus to attack rolls.</td> </tr> <tr> <td>2</td> <td>The Balance (Su)</td> <td>This card grants the target a +1 luck bonus to damage rolls. This extra damage is not multiplied on a critical hit.</td> </tr> <tr> <td>3</td> <td>The Bole (Su)</td> <td>This card provides a damage reduction of 1/- to the target.</td> </tr> <tr> <td>4</td> <td>The Ewer (Su)</td> <td>This card grants the target a +1 luck bonus on saving throws.</td> </tr> <tr> <td>5</td> <td>The Shield (Su)</td> <td>This card grants the target a +1 luck bonus to AC.</td> </tr> <tr> <td>6</td> <td>The Spire (Su)</td> <td>This card grants the target Fast Healing 2.</td> </tr> </tbody> </table>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@classes.astrologian.level + @abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!xb0IzTZY06AC0u55",
+  "flags": {}
+}

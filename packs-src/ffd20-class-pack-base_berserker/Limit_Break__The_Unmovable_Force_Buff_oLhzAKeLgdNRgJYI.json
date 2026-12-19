@@ -1,0 +1,34 @@
+{
+  "_id": "oLhzAKeLgdNRgJYI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: The Unmovable Force Buff",
+  "system": {
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "the berserker gains a damage reduction of[[(floor(((@classes.berserker.level) +3)/4)*2)]]/-"
+      },
+      {
+        "target": "ac",
+        "text": "the berserker gains an elemental resistance to all elements of [[(floor(((@classes.berserker.level) +3)/4)*2)]]"
+      },
+      {
+        "target": "cmd",
+        "text": "berserker gains a +[[(floor(((@classes.berserker.level) +3)/4)*2)]] morale bonus to his CMD versus trip, bull rush, and reposition combat maneuvers"
+      }
+    ],
+    "description": {
+      "value": "<p>This Limit Break allows the berserker to go on the defensive. For a duration of 1 round + 1 round per four berserker levels after 1st, the berserker gains a damage reduction of 2/- and an elemental resistance to all elements of 2. This bonus increases by 2 per four berserker levels after 1st. In addition, while under this limit break, the berserker gains a +2 morale bonus to his CMD versus trip, bull rush, and reposition combat maneuvers, with an additional +2 morale bonus per four berserker levels after 1st.</p><p>This limit break requires only a swift action.</p><hr><p>DR:[[(floor(((@classes.berserker.level) +3)/4)*2)]]/-</p><p>Elemental resistance:[[(floor(((@classes.berserker.level) +3)/4)*2)]]</p><p>CMD bonus: [[(floor(((@classes.berserker.level) +3)/4)*2)]]</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!oLhzAKeLgdNRgJYI",
+  "flags": {}
+}

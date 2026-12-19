@@ -1,0 +1,66 @@
+{
+  "_id": "u1EF0EhqtAv8CKZa",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "d4z3WxTIKTrLhXN2",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/akh_morn.png",
+  "name": "Paragon Summons",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "fVWMVzGn3VRLL5u4",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "special"
+          }
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/akh_morn.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "paragonSummons"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Summoner"
+      ]
+    },
+    "description": {
+      "instructions": "<p>All creatures summoned with this will need to have their hp adjusted manually</p>",
+      "value": "<h3 id=\"paragon-summons\">Paragon Summons (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 15th level, three times per day, the summoner can take the maximum for all hit dice of a single creature summoned when determining starting hit points, this affects any spell that summons a creature (such as <em>summon monster</em>), as well as their summon monster class feature. At 17th level and 19th level, the summoner can use this ability one additional time per day.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-20",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Summons"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor((@attributes.hd.total-13)/2)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!u1EF0EhqtAv8CKZa",
+  "flags": {}
+}

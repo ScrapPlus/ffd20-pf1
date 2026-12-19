@@ -1,0 +1,47 @@
+{
+  "_id": "i2pphmjEJwVerTtV",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "OnjSNS9JSXu5ghly",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-JobIcons/03_DPS/Class/Archer.png",
+  "name": "Archery Style (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Archer"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "u7wxN45j",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "instructions": "<p>Make sure to take one of the linked feats.</p>",
+      "value": "<h3 id=\"archery-style\">Archery Style (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 1st level, the archer gains one of the following feats as a bonus feat: <a href=\"http://www.d20pfsrd.com/feats/combat-feats/deadly-aim-combat\">Deadly Aim</a>, <a href=\"http://www.d20pfsrd.com/feats/combat-feats/far-shot-combat-final\">Far Shot</a>, <a href=\"http://www.d20pfsrd.com/feats/combat-feats/focused-shot-combat\">Focused Shot</a>, <a href=\"http://www.d20pfsrd.com/feats/combat-feats/point-blank-shot-combat-final\">Point Blank Shot</a>, <a href=\"http://www.d20pfsrd.com/feats/combat-feats/precise-shot-combat-final/\">Precise Shot</a>, <a href=\"http://www.d20pfsrd.com/feats/combat-feats/rapid-reload-combat\">Rapid Reload</a>, and <a href=\"http://www.d20pfsrd.com/feats/combat-feats/rapid-shot-combat-final\">Rapid Shot</a>, even if he does not have the normal prerequisites for that feat. The benefits of this ability apply only when he wears light or no armor. He loses all benefits of this ability when wearing medium or heavy armor.</p><p>@UUID[Compendium.pf1.feats.Item.K4FEFu94JKOP2l51]{Deadly Aim}</p><p>@UUID[Compendium.pf1.feats.Item.HMCAM3Zyo77kG8Yg]{Far Shot}</p><p>@UUID[Compendium.pf-content.pf-feats.Item.ngLkJM9za5xaFYdH]{Focused Shot}</p><p>@UUID[Compendium.pf1.feats.Item.8rsFtye3PwM6CKli]{Point-Blank Shot}</p><p>@UUID[Compendium.pf1.feats.Item.53urYIbYYpQuoSLd]{Precise Shot}</p><p>@UUID[Compendium.pf1.feats.Item.11ClnanF4PdEPd9g]{Rapid Reload}</p><p>@UUID[Compendium.pf1.feats.Item.NABgOSBRECIREaha]{Rapid Shot}</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-09",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/archer/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!i2pphmjEJwVerTtV",
+  "flags": {}
+}

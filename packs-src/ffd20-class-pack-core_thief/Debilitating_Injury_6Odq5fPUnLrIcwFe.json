@@ -1,0 +1,49 @@
+{
+  "_id": "6Odq5fPUnLrIcwFe",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/skills/red_12.jpg",
+  "name": "Debilitating Injury",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "y2mCjlOOWNLy0Je2",
+        "activation": {
+          "type": "free"
+        },
+        "img": "systems/pf1/icons/skills/red_12.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Thief"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, whenever a thief deals sneak attack damage to a foe, she can also debilitate the target of her attack, causing it to take a penalty for 1 round (this is in addition to any penalty caused by a thief talent or other special ability). The thief can choose to apply any one of the following penalties when the damage is dealt.</p> <ul> <li>Bewildered: The target becomes bewildered, taking a -2 penalty to AC. The target takes an additional -2 penalty to AC against all attacks made by the thief. At 10th level and 16th level, the penalty to AC against attacks made by the thief increases by -2 (to a maximum of -6).</li> <li>Disoriented: The target takes a -2 penalty on attack rolls. In addition, the target takes an additional -2 penalty on all attack rolls it makes against the thief. At 10th level and 16th level, the penalty on attack rolls made against the thief increases by -2 (to a maximum of -6).</li> <li>Hampered: All of the target's speeds are reduced by half (to a minimum of 5 feet). In addition, the target cannot take a 5-foot step.</li> </ul> <p>These penalties do not stack with themselves, but additional attacks that deal sneak attack damage extend the duration by 1 round. A creature cannot suffer from more than one penalty from this ability at a time. If a new penalty is applied, the old penalty immediately ends. Any form of healing applied to a target suffering from one of these penalties also removes the penalty.</p>"
+    },
+    "showInQuickbar": true,
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!6Odq5fPUnLrIcwFe",
+  "flags": {}
+}

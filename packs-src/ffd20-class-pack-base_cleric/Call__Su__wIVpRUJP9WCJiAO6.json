@@ -1,0 +1,55 @@
+{
+  "_id": "wIVpRUJP9WCJiAO6",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Call (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "DE51QyLjRdCq8IzR",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<h3>Call (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 1st level, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, a yevonite can call forth any avatar she has (using the same effective level of her current avatar, summoned or not) who appears within 30 feet of the yevonite. The avatar can take a full-round worth of actions and disappears at the end of the round. The yevonite can use this ability a number of times per day equal to 3 + her Charisma modifier.</p><p>This ability replaces sense alignment and divine combat.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/archetypes/yevonite/\">Link to Ability on FFd20</a> This version updated on 02/05/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "3+@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wIVpRUJP9WCJiAO6",
+  "flags": {}
+}

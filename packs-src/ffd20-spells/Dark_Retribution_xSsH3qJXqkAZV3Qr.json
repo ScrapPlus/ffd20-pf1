@@ -1,0 +1,68 @@
+{
+  "_id": "xSsH3qJXqkAZV3Qr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Dark Retribution",
+  "system": {
+    "actions": [
+      {
+        "_id": "Rbnciu7RN8pMneX5",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[(max((floor((@cl / 2))),1))]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "self"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Your shadow becomes a sentient guardian for you, lashing out at aggressors within its range. Anyone who makes an attack against you, targets you with a harmful spell, or otherwise takes an action that would harm you, takes 1d8 points of shadow damage. This damage is done after the action from the aggressor is resolved.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dark-retribution/\">Dark Retribution</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!xSsH3qJXqkAZV3Qr",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "drk"
+      ]
+    }
+  }
+}

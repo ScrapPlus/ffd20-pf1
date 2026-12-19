@@ -1,0 +1,39 @@
+{
+  "_id": "e9G72xpol9kJX0Ml",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Disengage",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "skill.acr",
+        "text": "Can add +[[@abilities.wis.mod]] to the modifier for moving through threatened squares, and can move out at full speed."
+      }
+    ],
+    "description": {
+      "value": "<p>Once a gunner has reached 7th level, he learns how to effectively distance himself from enemies. When the gunner would provoke an attack of opportunity for moving out of a threatened space, he adds his Wisdom modifier to his Acrobatics rolls to avoid attacks of opportunity for the round and can move at full speed without increasing the Acrobatics DC.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!e9G72xpol9kJX0Ml",
+  "flags": {}
+}

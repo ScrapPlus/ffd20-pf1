@@ -1,0 +1,73 @@
+{
+  "_id": "RVtDaQvROYWeN5RF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Dark Force",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "W5pevhaNCo3NwwVB",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1 + (floor(([[@classes.darkKnight.level]] -1) / 4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "Self and Allies within 30 ft"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the dark knight to use his darkness to protect himself and his allies to reduce harm inflicted. The dark knight and all allies within a 30-ft.-radius of the dark knight take half damage from any source for a duration of 1 round + 1 round per four dark knight levels after 1st. This limit break requires only a swift action.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!RVtDaQvROYWeN5RF",
+  "flags": {}
+}

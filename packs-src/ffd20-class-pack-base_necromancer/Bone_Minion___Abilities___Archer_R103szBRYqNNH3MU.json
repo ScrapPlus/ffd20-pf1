@@ -1,0 +1,63 @@
+{
+  "_id": "R103szBRYqNNH3MU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Bone Minion - Abilities - Archer",
+  "system": {
+    "armorProf": [
+      "lgt"
+    ],
+    "bab": "",
+    "description": {
+      "value": "<p>These bone minions uses bows to fire arrows from ranged. They begin play with Light Armor proficiency, <a href=\"https://www.d20pfsrd.com/feats/combat-feats/precise-shot-combat-final/\">Precise Shot</a>, and are proficient with all bows. When the necromancer reaches 11th level, bone archers receive the <a href=\"https://www.d20pfsrd.com/feats/combat-feats/rapid-shot-combat-final/\">Rapid Shot</a> feat. At 17th level, bone warriors receive the <a href=\"https://www.d20pfsrd.com/feats/combat-feats/manyshot-combat-final/\">Manyshot</a> feat. These bone archers are summoned with a +1 long bow and light armor which increases to +2 at 11th level, and +3 at 17th level. The bone archers have an unlimited supply of arrows. These items disappear when the bone archer is destroyed or removed from the bone archer's possession.</p>"
+    },
+    "hd": 0,
+    "hp": 0,
+    "links": {
+      "classAssociations": [
+        {
+          "level": 1,
+          "name": "Precise Shot",
+          "uuid": "Compendium.pf1.feats.Item.53urYIbYYpQuoSLd"
+        },
+        {
+          "level": 11,
+          "name": "Rapid Shot",
+          "uuid": "Compendium.pf1.feats.Item.NABgOSBRECIREaha"
+        },
+        {
+          "level": 17,
+          "name": "Manyshot",
+          "uuid": "Compendium.pf1.feats.Item.w23dO02t0poRrno0"
+        }
+      ]
+    },
+    "savingThrows": {
+      "fort": {
+        "value": ""
+      },
+      "ref": {
+        "value": ""
+      },
+      "will": {
+        "value": ""
+      }
+    },
+    "subType": "racial",
+    "weaponProf": [
+      "All Bows"
+    ]
+  },
+  "type": "class",
+  "effects": [],
+  "_key": "!items!R103szBRYqNNH3MU",
+  "flags": {
+    "ffd20-pf1": {
+      "parentClass": "Necromancer"
+    }
+  }
+}

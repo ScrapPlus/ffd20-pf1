@@ -1,0 +1,48 @@
+{
+  "_id": "RhDNUJeNKBOa7FaE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/gems/materia-purple.PNG",
+  "name": "Spider Materia",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "ppru8emq",
+        "formula": "0",
+        "target": "climbSpeed",
+        "type": "untyped"
+      }
+    ],
+    "cl": 7,
+    "description": {
+      "value": "<p>Type independent; Rarity uncommon<br />Price (Materia Level) 15,000 gil (L1); 25,000 gil (L2); 40,000 gil (L3)<br />Attachable Slot any<br />Aura moderate enhancing; Caster Level 7th<br />Activation &mdash;</p> <p>When affixed to a piece of worn equipment or weapon, this materia provides the user an immunity to webs and snares. It also grants the user a climb speed.</p> <h5>BONUS</h5> <ul> <li>Level 1: This grants the user immunity to webs, snares, and a climb speed of 15 feet.</li> <li>Level 2: This grants the user immunity to webs, snares, and a climb speed of 30 feet.</li> <li>Level 3: This grants the user immunity to webs, snares, and a climb speed of 45 feet.</li> </ul>"
+    },
+    "equipmentSubtype": "",
+    "hp": {
+      "base": 10
+    },
+    "price": 7500,
+    "proficient": true,
+    "slot": "any",
+    "subType": "materia",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!RhDNUJeNKBOa7FaE",
+  "flags": {
+    "ffd20-pf1": {
+      "materia": true,
+      "materiaSlot": "any"
+    }
+  }
+}

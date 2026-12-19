@@ -1,0 +1,967 @@
+{
+  "_id": "gLUXKGcZ8ia7RaLg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Mount-Minion/01_Mount/zu.png",
+  "items": [
+    {
+      "_id": "s1JqHMDucwEoK5JZ",
+      "_stats": {
+        "compendiumSource": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.aQWBk2edAVOHGQac",
+        "coreVersion": "12.331"
+      },
+      "flags": {
+        "ffd20-pf1": {
+          "legacy": {
+            "links": {
+              "classAssociations": {
+                "2XzqfUN7jFVNJYO0": 1,
+                "FdDjlX3RRzeul3OC": 1
+              }
+            }
+          },
+          "mp": {
+            "auto": "no",
+            "manual": 1
+          },
+          "parentClass": "Avatar"
+        }
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/misc/ClassPrototype.png",
+      "name": "Avatar - Class Abilities",
+      "system": {
+        "bab": "",
+        "description": {
+          "value": "<p>This should be the level of the summoner, Set MP on the details tab the same</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/summoner/#avatar\">Link to this ability on FFd20</a> This version updated on 09/24/2023</p><hr><p>The avatar and the summoner must remain within 100 feet of one another for the avatar to remain at full strength. If the avatar is beyond 100 feet but closer than 1,000 feet, its current and maximum hit point totals are reduced by 50%. If the avatar is more than 1,000 feet away but closer than 10,000 feet, its current and maximum hit point totals are reduced by 75%. If the avatar is more than 10,000 feet away, it is immediately returned to its home plane. Current hit points lost in this way are not restored when the avatar gets closer to its summoner, but its maximum hit point total does return to normal.</p><p>See <a href=\"https://www.finalfantasyd20.com/classes/base-classes/summoner/avatars/\">Avatars</a> for more information on the individual avatars.</p><h2>Table: Avatar Base Statistics</h2><table><thead><tr><th>Class Level</th><th>Feats</th><th>Armor Bonus</th><th>Special</th></tr></thead><tbody><tr><td>1st</td><td>1</td><td>+0</td><td>Darkvision, link</td></tr><tr><td>2nd</td><td>1</td><td>+2</td><td>Evasion</td></tr><tr><td>3rd</td><td>2</td><td>+2</td><td>—</td></tr><tr><td>4th</td><td>2</td><td>+2</td><td>—</td></tr><tr><td>5th</td><td>2</td><td>+4</td><td>Ability score increase</td></tr><tr><td>6th</td><td>3</td><td>+4</td><td>Devotion</td></tr><tr><td>7th</td><td>3</td><td>+6</td><td>—</td></tr><tr><td>8th</td><td>3</td><td>+6</td><td>—</td></tr><tr><td>9th</td><td>4</td><td>+6</td><td>—</td></tr><tr><td>10th</td><td>4</td><td>+8</td><td>Ability score increase</td></tr><tr><td>11th</td><td>5</td><td>+8</td><td>—</td></tr><tr><td>12th</td><td>5</td><td>+8</td><td>—</td></tr><tr><td>13th</td><td>5</td><td>+10</td><td>—</td></tr><tr><td>14th</td><td>6</td><td>+10</td><td>Improved Evasion</td></tr><tr><td>15th</td><td>6</td><td>+12</td><td>Ability score increase</td></tr><tr><td>16th</td><td>6</td><td>+12</td><td>—</td></tr><tr><td>17th</td><td>7</td><td>+14</td><td>—</td></tr><tr><td>18th</td><td>7</td><td>+14</td><td>—</td></tr><tr><td>19th</td><td>8</td><td>+14</td><td>—</td></tr><tr><td>20th</td><td>8</td><td>+16</td><td><p>—<br><br></p></td></tr></tbody></table><p>Class Level: This is the character's summoner level.</p><p><em>Armor Bonus:</em> The number noted here is the avatar's base total armor bonus. This bonus may be split between an armor bonus and a natural armor bonus, as decided by the summoner. This number is modified by the avatar's base form. An avatar cannot wear armor of any kind, as the armor interferes with the summoner's connection to the avatar.</p><p><em>Special:</em> This includes a number of abilities gained by all avatars as they increase in power. Each of these bonuses is described below.</p><p><em>Ability Score Increase (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><em>Ex</em></a><em>):</em> The avatar adds +1 to one of its ability scores.</p><p><em>Darkvision (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><em>Ex</em></a><em>):</em> The avatar has darkvision out to a range of 60 feet.</p><p><em>Link (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><em>Ex</em></a><em>):</em> A summoner and his avatar share a mental link allows for communication across any distance (as long as they are on the same plane). This communication is a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a>, allowing the summoner to give orders to his avatar at any time. In addition, magic items interfere with the summoner's connection to his avatar. As a result, the summoner and his avatar share magic item slots. For example, if the summoner is wearing a ring, his avatar can wear no more than one ring. In case of a conflict, the items worn by the summoner remain active, and those used by the avatar become dormant. The avatar must possess the appropriate appendages to utilize a magic item.</p><p>MP Pool: An avatar has an MP pool with a maximum equal to the summoner's level. The avatar regains MP equal to the summoner's level when the summoner does their 30-minute meditation after resting. The avatar may spend its magic points on spells and abilities granted by the specific avatar page. In the case of <a href=\"https://www.finalfantasyd20.com/classes/base-classes/summoner/avatars/yojimbo/\">Yojimbo</a>, this MP Pool is spent at a 1 MP to 10 gil ratio for his abilities but otherwise does not function as gil. Spells that would absorb MP treat avatars as they would summoned creatures, and do not work when allies use them.</p><p><em>Evasion (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><em>Ex</em></a><em>):</em> If an avatar is subjected to an attack that normally allows a Reflex save for half damage, it takes no damage if it makes a successful saving throw.</p><p><em>Devotion (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><em>Ex</em></a><em>):</em><strong> </strong>An avatar gains a +4 morale bonus on saves against mind-affecting spells and effects.</p><p><em>Improved Evasion (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><em>Ex</em></a><em>):</em> When subjected to an attack that allows a Reflex saving throw for half damage, an avatar takes no damage if it makes a successful saving throw and only half damage if the saving throw fails.</p>"
+        },
+        "hd": 0,
+        "hp": 0,
+        "links": {
+          "classAssociations": [
+            {
+              "level": 1,
+              "name": "Link",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.6PKsxbtbl3FB4px7"
+            },
+            {
+              "level": 1,
+              "name": "Darkvision",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.lfLiTcxapvDOl4Yc"
+            },
+            {
+              "level": 2,
+              "name": "Armor Bonus",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.2AnTMal9F6A9NCRY"
+            },
+            {
+              "level": 2,
+              "name": "Evasion",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.JZU1PR4mTi5OSzio"
+            },
+            {
+              "level": 5,
+              "name": "Ability score increase 5th lvl",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.5PCcNUvL9j1NK3F9"
+            },
+            {
+              "level": 6,
+              "name": "Devotion",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.LzLcZE9dn2LsdBkV"
+            },
+            {
+              "level": 10,
+              "name": "Ability score increase 10th lvl",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.6JB8zL9VyqumT06b"
+            },
+            {
+              "level": 14,
+              "name": "Improved Evasion",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.e7YHr2G6A7VsXETq"
+            },
+            {
+              "level": 15,
+              "name": "Ability score increase 15th lvl",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.QY5UASBQIOM6sbBZ"
+            }
+          ]
+        },
+        "savingThrows": {
+          "fort": {
+            "value": ""
+          },
+          "ref": {
+            "value": ""
+          },
+          "will": {
+            "value": ""
+          }
+        },
+        "subType": "mythic"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!gLUXKGcZ8ia7RaLg.s1JqHMDucwEoK5JZ"
+    },
+    {
+      "_id": "2XzqfUN7jFVNJYO0",
+      "_stats": {
+        "compendiumSource": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.6PKsxbtbl3FB4px7",
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Link",
+      "system": {
+        "abilityType": "ex",
+        "associations": {
+          "classes": [
+            "Avatar"
+          ]
+        },
+        "description": {
+          "value": "<p>A summoner and his avatar share a mental link allows for communication across any distance (as long as they are on the same plane). This communication is a free action, allowing the summoner to give orders to his avatar at any time. In addition, magic items interfere with the summoner's connection to his avatar. As a result, the summoner and his avatar share magic item slots. For example, if the summoner is wearing a ring, his avatar can wear no more than one ring. In case of a conflict, the items worn by the summoner remain active, and those used by the avatar become dormant. The avatar must possess the appropriate appendages to utilize a magic item.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!gLUXKGcZ8ia7RaLg.2XzqfUN7jFVNJYO0",
+      "flags": {}
+    },
+    {
+      "_id": "FdDjlX3RRzeul3OC",
+      "_stats": {
+        "compendiumSource": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.lfLiTcxapvDOl4Yc",
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Darkvision",
+      "system": {
+        "abilityType": "ex",
+        "associations": {
+          "classes": [
+            "Avatar"
+          ]
+        },
+        "description": {
+          "value": "<p>The avatar has darkvision out to a range of 60 feet.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!gLUXKGcZ8ia7RaLg.FdDjlX3RRzeul3OC",
+      "flags": {}
+    },
+    {
+      "_id": "2wV3SqnHtHjsHfwK",
+      "_stats": {
+        "compendiumSource": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.ai1M7jbVAlJo8XLe",
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/misc/ClassPrototype.png",
+      "name": "Avatar - Class HD",
+      "system": {
+        "bab": "high",
+        "classSkills": {
+          "blf": true,
+          "crf": true,
+          "kpl": true,
+          "per": true,
+          "sen": true,
+          "ste": true
+        },
+        "description": {
+          "value": "<p>This should be 3/4th the level of the summoner</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/summoner/#avatar\">Link to this ability on FFd20</a> This version updated on 09/24/2023</p><hr><p>The avatar and the summoner must remain within 100 feet of one another for the avatar to remain at full strength. If the avatar is beyond 100 feet but closer than 1,000 feet, its current and maximum hit point totals are reduced by 50%. If the avatar is more than 1,000 feet away but closer than 10,000 feet, its current and maximum hit point totals are reduced by 75%. If the avatar is more than 10,000 feet away, it is immediately returned to its home plane. Current hit points lost in this way are not restored when the avatar gets closer to its summoner, but its maximum hit point total does return to normal.</p><p>See <a href=\"https://www.finalfantasyd20.com/classes/base-classes/summoner/avatars/\">Avatars</a> for more information on the individual avatars.</p><p>Table: Avatar Base Statistics</p><table><thead><tr><th>Class Level</th><th>HD</th><th>BAB</th><th>Fort</th><th>Ref</th><th>Will</th><th>Skills</th></tr></thead><tbody><tr><td>1st</td><td>1</td><td>+1</td><td>+0</td><td>+2</td><td>+2</td><td>4</td></tr><tr><td>2nd</td><td>2</td><td>+2</td><td>+0</td><td>+3</td><td>+3</td><td>8</td></tr><tr><td>3rd</td><td>3</td><td>+3</td><td>+1</td><td>+3</td><td>+3</td><td>12</td></tr><tr><td>4th</td><td>3</td><td>+3</td><td>+1</td><td>+3</td><td>+3</td><td>12</td></tr><tr><td>5th</td><td>4</td><td>+4</td><td>+1</td><td>+4</td><td>+4</td><td>16</td></tr><tr><td>6th</td><td>5</td><td>+5</td><td>+1</td><td>+4</td><td>+4</td><td>20</td></tr><tr><td>7th</td><td>6</td><td>+6</td><td>+2</td><td>+5</td><td>+5</td><td>24</td></tr><tr><td>8th</td><td>6</td><td>+6</td><td>+2</td><td>+5</td><td>+5</td><td>24</td></tr><tr><td>9th</td><td>7</td><td>+7</td><td>+2</td><td>+5</td><td>+5</td><td>28</td></tr><tr><td>10th</td><td>8</td><td>+8</td><td>+2</td><td>+6</td><td>+6</td><td>32</td></tr><tr><td>11th</td><td>9</td><td>+9</td><td>+3</td><td>+6</td><td>+6</td><td>36</td></tr><tr><td>12th</td><td>9</td><td>+9</td><td>+3</td><td>+6</td><td>+6</td><td>36</td></tr><tr><td>13th</td><td>10</td><td>+10</td><td>+3</td><td>+7</td><td>+7</td><td>40</td></tr><tr><td>14th</td><td>11</td><td>+11</td><td>+3</td><td>+7</td><td>+7</td><td>44</td></tr><tr><td>15th</td><td>12</td><td>+12</td><td>+4</td><td>+8</td><td>+8</td><td>48</td></tr><tr><td>16th</td><td>12</td><td>+12</td><td>+4</td><td>+8</td><td>+8</td><td>48</td></tr><tr><td>17th</td><td>13</td><td>+13</td><td>+4</td><td>+8</td><td>+8</td><td>52</td></tr><tr><td>18th</td><td>14</td><td>+14</td><td>+4</td><td>+9</td><td>+9</td><td>56</td></tr><tr><td>19th</td><td>15</td><td>+15</td><td>+5</td><td>+9</td><td>+9</td><td>60</td></tr><tr><td>20th</td><td>15</td><td>+15</td><td>+5</td><td>+9</td><td>+9</td><td>60</td></tr></tbody></table><p>Class Level: This is the character's summoner level. </p><p>HD: This is the total number of 10-sided (d10) Hit Dice the avatar possesses, each of which gains a Constitution modifier, as normal.</p><p>BAB: This is the avatar's base attack bonus. An avatar's base attack bonus is equal to its Hit Dice. Avatars do not gain additional attacks using their natural weapons for a high base attack bonus.</p><p>Fort/Ref/Will: These are the avatar's base saving throw bonuses. An avatar has good Reflex and Will saves.</p><p>Skills: This lists the avatar's total skill ranks. An avatar can assign skill ranks to any skill. Avatars with Intelligence scores above the base value modify these totals as normal. An avatar cannot have more ranks in a skill than it has Hit Dice. Avatar skill ranks are set once chosen.</p><p>The following skills are class skills for avatars: Bluff (Cha), Craft (Int), Knowledge (planes) (Int), Perception (Wis), Sense Motive (Wis), and Stealth (Dex). In addition, at 1st level, the summoner can choose 4 additional skills to be class skills for his avatar. Note that avatars with a fly speed receive Fly (Dex) as a free class skill.</p><p>Feats: This is the total number of feats possessed by an avatar. Avatars can select any feat that they qualify for, but they must possess the appropriate appendages to use some feats. Avatar feats are set once chosen.</p>"
+        },
+        "hd": 10,
+        "hp": 10,
+        "savingThrows": {
+          "ref": {
+            "value": "high"
+          },
+          "will": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 4,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!gLUXKGcZ8ia7RaLg.2wV3SqnHtHjsHfwK",
+      "flags": {
+        "ffd20-pf1": {
+          "mp": {
+            "auto": "no"
+          },
+          "parentClass": "Summoner"
+        }
+      }
+    },
+    {
+      "_id": "1bPCxewubcUd5fKz",
+      "_stats": {
+        "compendiumSource": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.fF4z2Cp91AhQep3m",
+        "coreVersion": "12.331"
+      },
+      "flags": {
+        "ffd20-pf1": {
+          "legacy": {
+            "links": {
+              "classAssociations": {
+                "LPgQXcAA2OZRj533": 1,
+                "V7czvBCyHLAZaQKd": 1,
+                "gHrMn6DSAdCgKAsR": 1,
+                "skCNm7lMQjqyqzA9": 1
+              }
+            }
+          },
+          "mp": {
+            "auto": "no"
+          }
+        }
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/misc/ClassPrototype.png",
+      "name": "Avatar - Class - Valefor - Abilities",
+      "system": {
+        "bab": "",
+        "description": {
+          "value": "<p>This should be the level of the summoner</p><p>The avatar and the summoner must remain within 100 feet of one another for the avatar to remain at full strength. If the avatar is beyond 100 feet but closer than 1,000 feet, its current and maximum hit point totals are reduced by 50%. If the avatar is more than 1,000 feet away but closer than 10,000 feet, its current and maximum hit point totals are reduced by 75%. If the avatar is more than 10,000 feet away, it is immediately returned to its home plane. Current hit points lost in this way are not restored when the avatar gets closer to its summoner, but its maximum hit point total does return to normal.</p><p><em>Lady of the Skies, her energy blast can part the clouds!</em></p><h5>STARTING STATISTICS</h5><p><strong>Size:</strong> Medium; <strong>Speed:</strong> 10 ft. Fly 60 ft. (Good); <strong>AC:</strong> +1 natural armor; <strong>Attack:</strong> 2 claws (1d4), bite (1d6); <strong>Ability Scores:</strong> Str 12, Dex 16, Con 13, Int 10, Wis 10, Cha 14; <strong>Special Qualities:</strong> Wind immunity.</p><h5>7TH LEVEL ADVANCEMENT</h5><p><strong>Size:</strong> Large; <strong>Reach:</strong> 10 ft; <strong>AC:</strong> +2 natural armor; <strong>Attack:</strong> bite (1d8), 2 claws (1d6); <strong>Ability Scores:</strong> Dex +2, Cha +4</p><h3>Limit Break (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 1st level, Valefor receives the Limit Break (Energy Blast).</p><p><em>Energy Blast (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\"><em>Su</em></a><em>):</em> Valefor fires a number of destructive beams, blasting all enemies in a 30-ft.-line, 10-ft.-wide. Enemies within the area of effect take 1d6 points of wind damage per summoner level, with a Reflex save (DC 10 + half of the summoner's level + Valefor's Constitution modifier) for half damage.</p><h3>Wind Claw (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 2nd level, every 1d4+1 rounds as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, Valefor's claw shears air upon her enemy. If the claw attack hits, she adds 1d6 points of wind damage to her claw attack.</p><h3>Aero II (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#spell-like\">Sp</a>)</h3><p>At 4th level, Valefor is able to cast <a href=\"https://www.finalfantasyd20.com/magic/spells/a/aero-ii\"><em>Aero II</em></a> like the spell. This is a spell-like ability and consumes 2 MP from the summoner.</p><h3>Fury Claw (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 6th level, every 1d4+1 rounds as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, Valefor makes an attack that hits three times with her claw attack with a -5 penalty. Valefor adds 1d4 wind damage to each attack.</p><h3>Aerial Armor (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 8th level, Valefor grants allies an aerial barrier. All allies gains Damage Reduction 5/- for 1 round per hit die. The allies must be within 30 feet of Valefor when she uses this ability to receive these bonuses. This consumes 4 MP from the summoner. Blue mages may learn this ability as a 4th level spell (Knowledge: Planes DC 23).</p><h3>Sonic Wings (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 10th level, every 1d4+1 rounds as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, Valefor sends a shock wave at an enemy, making two ranged touch attack rolls against a target within 60 feet. If the attack is successful, the target takes 5d6 points of wind damage per wave.</p><h3>Slice (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#spell-like\">Sp</a>)</h3><p>At 12th level, Valefor is able to cast <a href=\"https://www.finalfantasyd20.com/magic/spells/s/slice\"><em>Slice</em></a> like the spell. This is a spell-like ability and consumes 5 MP from the summoner.</p><h3>Swift Strike (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 14th level, every 1d4+1 rounds as part of a full attack, Valefor can make two additional claw attacks. These attacks are made at Valefor's highest base attack bonus, but each attack in the round (including the extra ones) takes a -3 penalty.</p><h3>Scouring Winds (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#spell-like\">Sp</a>)</h3><p>At 16th level, Valefor is able to cast <a href=\"https://www.finalfantasyd20.com/magic/spells/s/scouring-winds\"><em>Scouring Winds</em></a> like the spell. This is a spell-like ability and consumes 7 MP from the summoner.</p><h3>Aerial Guard (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 18th level, Valefor is considered to have concealment against ranged attacks. Any ranged attack has a 20% miss chance.</p><h3>Energy Ray (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 20th level, every 1d4+1 rounds as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, Valefor fires a super-charged beam, dealing 15d8 points of wind damage in a 60-ft.-line, 5-ft.-wide. Creatures within the area of effect must make a Reflex save (DC 10 + half of the summoner's level + Valefor's Dexterity modifier) for half damage.</p>"
+        },
+        "hd": 0,
+        "hp": 0,
+        "links": {
+          "classAssociations": [
+            {
+              "level": 1,
+              "name": "Avatar - Race - Valefor - Starting",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.ofuBnPT5mRGQJiZy"
+            },
+            {
+              "level": 1,
+              "name": "Limit Break: Energy Blast (Su)",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.d3MgHRlRQpLZDE8g"
+            },
+            {
+              "level": 1,
+              "name": "Valefor attack: 2 Claws",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.kWpGoepVU8w5SM4g"
+            },
+            {
+              "level": 1,
+              "name": "Valefor attack: Bite",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.yDjzYWQx0OskJRjZ"
+            },
+            {
+              "level": 2,
+              "name": "Valefor attack: Wind Claw",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.CfghBXYW0bDQAatb"
+            },
+            {
+              "level": 2,
+              "name": "Valefor ability: Wind Claw",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.rHXkWjKKwlVGFlOC"
+            },
+            {
+              "level": 4,
+              "name": "Valefor ability: Aero II",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.t4g6DXA27hymmfEA"
+            },
+            {
+              "level": 6,
+              "name": "Valefor ability: Fury Claw",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.41sd2AhdsGTyL5Du"
+            },
+            {
+              "level": 6,
+              "name": "Valefor attack: Fury Claw",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.SBem1Z6G05WxDK2d"
+            },
+            {
+              "level": 7,
+              "name": "Avatar - Race - Valefor - 7th lvl",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.yp3KBtaNFOUBHalY"
+            },
+            {
+              "level": 8,
+              "name": "Valefor ability: Aerial Armor",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.Ga1AgtkVWDCPC7CC"
+            },
+            {
+              "level": 10,
+              "name": "Valefor ability: Sonic Wings",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.eDPQO4O08HNSZhfh"
+            },
+            {
+              "level": 10,
+              "name": "Valefor attack: Sonic Wings",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.UTdmAFfnXcETO2Rf"
+            },
+            {
+              "level": 12,
+              "name": "Valefor ability: Slice",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.tm4eqUGe6lvyj9Lw"
+            },
+            {
+              "level": 14,
+              "name": "Valefor ability: Swift Strike",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.TvAcYdoQUjiHfVoy"
+            },
+            {
+              "level": 14,
+              "name": "Valefor attack: Swift Strike",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.LCIXIrFB7J2BWJHT"
+            },
+            {
+              "level": 16,
+              "name": "Valefor ability: Scouring Winds",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.HOFI75floSK27fl4"
+            },
+            {
+              "level": 18,
+              "name": "Valefor ability: Aerial Guard",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.ErxGFH6dYXd424N4"
+            },
+            {
+              "level": 20,
+              "name": "Valefor ability: Energy Ray",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.Item.YNaFqnVK55C3v9dN"
+            }
+          ]
+        },
+        "savingThrows": {
+          "fort": {
+            "value": ""
+          },
+          "ref": {
+            "value": ""
+          },
+          "will": {
+            "value": ""
+          }
+        },
+        "subType": "mythic",
+        "tag": "avatarValefor"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!gLUXKGcZ8ia7RaLg.1bPCxewubcUd5fKz"
+    },
+    {
+      "_id": "V7czvBCyHLAZaQKd",
+      "_stats": {
+        "compendiumSource": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.ofuBnPT5mRGQJiZy",
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/races/dna.png",
+      "name": "Avatar - Race - Valefor - Starting",
+      "system": {
+        "changes": [
+          {
+            "_id": "di7titwh",
+            "formula": "2",
+            "target": "str",
+            "type": "racial"
+          },
+          {
+            "_id": "eddmmljh",
+            "formula": "6",
+            "target": "dex",
+            "type": "racial"
+          },
+          {
+            "_id": "pyouzuvo",
+            "formula": "3",
+            "target": "con",
+            "type": "racial"
+          },
+          {
+            "_id": "th1th0z0",
+            "formula": "0",
+            "target": "int",
+            "type": "racial"
+          },
+          {
+            "_id": "9pzkxyod",
+            "formula": "0",
+            "target": "wis",
+            "type": "racial"
+          },
+          {
+            "_id": "gd04rx0v",
+            "formula": "4",
+            "target": "cha",
+            "type": "racial"
+          },
+          {
+            "_id": "4ec2vqci",
+            "formula": "1",
+            "target": "nac",
+            "type": "racial"
+          },
+          {
+            "_id": "cr1jcpif",
+            "formula": "-20",
+            "target": "landSpeed",
+            "type": "racial"
+          },
+          {
+            "_id": "rlz624up",
+            "formula": "60",
+            "target": "flySpeed",
+            "type": "racial"
+          }
+        ],
+        "creatureTypes": [
+          "magicalBeast"
+        ],
+        "description": {
+          "value": "<p>Lady of the Skies, her energy blast can part the clouds!</p><h5>STARTING STATISTICS</h5><p>Size: Medium; Speed: 10 ft. Fly 60 ft. (Good); AC: +1 natural armor; Attack: 2 claws (1d4), bite (1d6); Ability Scores: Str 12, Dex 16, Con 13, Int 10, Wis 10, Cha 14; Special Qualities: Wind immunity.</p><h5>7TH LEVEL ADVANCEMENT</h5><p>Size: Large; Reach: 10 ft; AC: +2 natural armor; Attack: bite (1d8), 2 claws (1d6); Ability Scores: Dex +2, Cha +4</p>"
+        }
+      },
+      "type": "race",
+      "effects": [],
+      "_key": "!actors.items!gLUXKGcZ8ia7RaLg.V7czvBCyHLAZaQKd",
+      "flags": {}
+    },
+    {
+      "_id": "LPgQXcAA2OZRj533",
+      "_stats": {
+        "compendiumSource": "Compendium.ffd20-pf1.ffd20-class-pack-other_class-pets.MgeVOxWuc4m3gZFS",
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+      "name": "Limit Break: Energy Blast (Su)",
+      "system": {
+        "actions": [
+          {
+            "_id": "clrvE7rZOlGBlRPD",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "(@classes.avatarAbilities.level)d6",
+                  "types": [
+                    "wind"
+                  ]
+                }
+              ]
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+            "measureTemplate": {
+              "size": "30",
+              "type": "ray"
+            },
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "personal",
+              "value": "60"
+            },
+            "save": {
+              "dc": "10 + (@classes.avatarAbilities.level/2) + @abilities.con.mod",
+              "description": "Reflex Half",
+              "type": "ref"
+            },
+            "tag": "Limit Break",
+            "target": {
+              "value": "all enemies in a 30-ft.-line, 10-ft.-wide"
+            }
+          }
+        ],
+        "description": {
+          "value": "<h3>Limit Break (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 1st level, Valefor receives the Limit Break (Energy Blast).</p><p><em>Energy Blast (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\"><em>Su</em></a><em>):</em> Valefor fires a number of destructive beams, blasting all enemies in a 30-ft.-line, 10-ft.-wide. Enemies within the area of effect take 1d6 points of wind damage per summoner level, with a Reflex save (DC 10 + half of the summoner's level + Valefor's Constitution modifier) for half damage.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/summoner/avatars/valefor/\">Link to this summon on FFd20</a> This version updated on 09/24/2023</p>"
+        },
+        "proficient": true,
+        "subType": "ability",
+        "tag": "Limit Break",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+          "per": "day",
+          "value": 1
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!gLUXKGcZ8ia7RaLg.LPgQXcAA2OZRj533",
+      "flags": {}
+    },
+    {
+      "_id": "skCNm7lMQjqyqzA9",
+      "_stats": {
+        "compendiumSource": "Item.bsJAdwxlY7jYoSPs",
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/explosion.svg",
+      "name": "Valefor attack: 2 Claws",
+      "system": {
+        "actions": [
+          {
+            "_id": "SeOnDba9FuLCsENT",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "attackName": "Claw 1",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "sizeRoll(1, 4, @size)",
+                  "types": [
+                    "slashing"
+                  ]
+                }
+              ]
+            },
+            "extraAttacks": {
+              "formula": {
+                "count": "1",
+                "label": "Claw 2"
+              },
+              "type": "custom"
+            },
+            "img": "icons/svg/explosion.svg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!gLUXKGcZ8ia7RaLg.skCNm7lMQjqyqzA9",
+      "flags": {}
+    },
+    {
+      "_id": "gHrMn6DSAdCgKAsR",
+      "_stats": {
+        "compendiumSource": "Item.udYV2PbQ4k2Ww5IW",
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/explosion.svg",
+      "name": "Valefor attack: Bite",
+      "system": {
+        "actions": [
+          {
+            "_id": "MazxBbEdiTFmHD9b",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "attackName": "Bite",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "sizeRoll(1, 6, @size)",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "extraAttacks": {
+              "formula": {
+                "count": "0"
+              },
+              "type": "custom"
+            },
+            "img": "icons/svg/explosion.svg",
+            "name": "Attack"
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!gLUXKGcZ8ia7RaLg.gHrMn6DSAdCgKAsR",
+      "flags": {}
+    }
+  ],
+  "name": "Example Avatar Valefor",
+  "prototypeToken": {
+    "actorLink": true,
+    "disposition": 1,
+    "sight": {
+      "enabled": true
+    },
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Mount-Minion/01_Mount/zu.png"
+    }
+  },
+  "system": {
+    "attributes": {
+      "quadruped": false,
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "ability": "cha",
+            "arcaneSpellFailure": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "class": "_hd",
+            "hasCantrips": false,
+            "inUse": true,
+            "kind": "arcane",
+            "name": "Avatar Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "secondary": {
+            "ability": "cha",
+            "arcaneSpellFailure": false,
+            "autoSpellLevels": true,
+            "casterType": "",
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "class": "avatarValefor",
+            "hasCantrips": false,
+            "name": "Secondary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared",
+            "spells": {
+              "spell0": {
+                "value": 0
+              },
+              "spell1": {
+                "value": 0
+              },
+              "spell2": {
+                "value": 0
+              },
+              "spell3": {
+                "value": 0
+              },
+              "spell4": {
+                "value": 0
+              },
+              "spell5": {
+                "value": 0
+              },
+              "spell6": {
+                "value": 0
+              },
+              "spell7": {
+                "value": 0
+              },
+              "spell8": {
+                "value": 0
+              },
+              "spell9": {
+                "value": 0
+              }
+            }
+          },
+          "tertiary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          }
+        }
+      }
+    },
+    "details": {
+      "xp": {
+        "value": 9000000
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "senses": {
+        "dv": {
+          "value": 60
+        }
+      }
+    }
+  },
+  "type": "character",
+  "effects": [],
+  "_key": "!actors!gLUXKGcZ8ia7RaLg",
+  "flags": {}
+}

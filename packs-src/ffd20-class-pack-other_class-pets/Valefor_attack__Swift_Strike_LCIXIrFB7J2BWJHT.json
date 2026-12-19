@@ -1,0 +1,67 @@
+{
+  "_id": "LCIXIrFB7J2BWJHT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/explosion.svg",
+  "name": "Valefor attack: Swift Strike",
+  "system": {
+    "actions": [
+      {
+        "_id": "SeOnDba9FuLCsENT",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "attackBonus": "-3",
+        "attackName": "Claw",
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 4, @size)",
+              "types": [
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "extraAttacks": {
+          "formula": {
+            "count": "3",
+            "label": "Claw {0}"
+          },
+          "type": "custom"
+        },
+        "img": "icons/svg/explosion.svg",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        }
+      }
+    ],
+    "attackNotes": [
+      "Useable again in [[1d4+1]] rounds"
+    ],
+    "description": {
+      "value": "<h3>Swift Strike (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 14th level, every 1d4+1 rounds as part of a full attack, Valefor can make two additional claw attacks. These attacks are made at Valefor's highest base attack bonus, but each attack in the round (including the extra ones) takes a -3 penalty.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/summoner/avatars/valefor/\">Link to this summon on FFd20</a> This version updated on 09/24/2023</p>"
+    },
+    "proficient": true,
+    "subType": "natural",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "attack",
+  "effects": [],
+  "_key": "!items!LCIXIrFB7J2BWJHT",
+  "flags": {}
+}

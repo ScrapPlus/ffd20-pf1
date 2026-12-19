@@ -1,0 +1,33 @@
+{
+  "_id": "YSEjpc0Ipyh1O5ne",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Technique: Core Detonator",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>The engineer learns how to trigger the core in his Automaton to detonate. The resulting explosion deals 1d8 points of fire damage per engineer level in a 20ft radius from the center of the Automaton's location. The Automaton is immediately destroyed and must be rebuilt as normal. Using this ability is an immediate action.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!YSEjpc0Ipyh1O5ne",
+  "flags": {}
+}

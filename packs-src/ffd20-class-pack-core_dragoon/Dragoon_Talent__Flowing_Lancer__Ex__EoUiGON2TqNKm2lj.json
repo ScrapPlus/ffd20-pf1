@@ -1,0 +1,35 @@
+{
+  "_id": "EoUiGON2TqNKm2lj",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Dragoon Talent: Flowing Lancer (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "changes": [
+      {
+        "_id": "6QuGeTw1",
+        "formula": "@item.level",
+        "target": "bonusSkillRanks",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/dragoon-talents/\">Dragoon Talents on FFd20</a> This version updated on 09/27/2023</p><h2>Flowing Lancer (Ex)</h2><h3>—</h3><h4>The dragoon moves through combat as if made of water. A dragoon with this talent can use his Dexterity modifier instead of his Strength modifier for melee attack rolls with spears, lances, or polearms.</h4>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Dragoon Talent"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!EoUiGON2TqNKm2lj",
+  "flags": {}
+}

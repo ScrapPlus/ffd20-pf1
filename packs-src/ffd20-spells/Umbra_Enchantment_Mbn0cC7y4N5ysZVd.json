@@ -1,0 +1,66 @@
+{
+  "_id": "Mbn0cC7y4N5ysZVd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Bwi8Z5hE1k3UOalu",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+  "name": "Umbra Enchantment",
+  "system": {
+    "actions": [
+      {
+        "_id": "T9Hg5kQwMusrtoc9",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "allies within 30 ft. of the caster",
+        "duration": {
+          "units": "spec",
+          "value": "[[1d6]] rounds(1d6 rounds)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "notes": {
+          "effect": [
+            "Allies within the area of effect add [[1d6]] shadow damage to their weapon damage rolls."
+          ]
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates Ark's darkness granting ability upon his/her allies. Allies within the area of effect add 1d6 shadow damage to their weapon damage rolls.</p><p><strong>Learned From </strong><a href=\"https://www.finalfantasyd20.com/bestiary/bosses/primal-family/ark-the-aerodynamic-destiny/\">Ark</a></p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/u/umbra-enchantment/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 3
+      }
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Mbn0cC7y4N5ysZVd",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "drk"
+      ],
+      "srInfo": "harmless"
+    }
+  }
+}

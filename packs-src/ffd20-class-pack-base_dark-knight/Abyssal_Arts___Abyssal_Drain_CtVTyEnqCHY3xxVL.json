@@ -1,0 +1,32 @@
+{
+  "_id": "CtVTyEnqCHY3xxVL",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "EsRyv0LVSLwGbhz1",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/dark_arts.png",
+  "name": "Abyssal Arts - Abyssal Drain",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>As a standard action, the dark knight causes an area to explode with the power of the Abyss dealing 1d6 points of shadow damage plus an additional 1d6 points of shadow damage per four dark knight levels to those within a 20-ft.-radius. Enemies in the area of effect must make a Fortitude save (DC 10 + half of the dark knight's level + his Charisma modifier) to reduce the damage by half. The dark knight is healed half the damage dealt of the total to all affected. This ability has a range of 50 feet.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/abyssal-arts/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "floor(@classes.darkKnight.level /2) + @abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!CtVTyEnqCHY3xxVL",
+  "flags": {}
+}

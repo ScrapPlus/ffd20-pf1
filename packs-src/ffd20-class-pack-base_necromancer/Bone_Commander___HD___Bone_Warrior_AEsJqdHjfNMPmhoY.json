@@ -1,0 +1,73 @@
+{
+  "_id": "AEsJqdHjfNMPmhoY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Bone Commander - HD - Bone Warrior",
+  "system": {
+    "armorProf": [
+      "lgt",
+      "med",
+      "hvy",
+      "shl"
+    ],
+    "bab": "med",
+    "changes": [
+      {
+        "_id": "lcnjxowa",
+        "formula": "floor(@classes.boneCommanderHd.level/3)",
+        "target": "nac",
+        "type": "base"
+      }
+    ],
+    "classSkills": {
+      "acr": true,
+      "clm": true,
+      "dis": true,
+      "int": true,
+      "kar": true,
+      "kre": true,
+      "per": true,
+      "sen": true,
+      "spl": true,
+      "ste": true,
+      "swm": true
+    },
+    "description": {
+      "value": "<p>Make sure this classes level follows the chart below for HD.</p> <p>The necromancer develops a strong connection to the mystic powers of death and learns to walk a path between the living and the dead. He begins play with a bone commander of his choice: Warrior, Rogue, Sniper, or Wizard. This bone commander is a loyal companion that accompanies the necromancer on his adventures and can communicate in common with a raspy voice. It takes a full-<wbr />round action to summon a bone commander. If the necromancer dies, his bone commander is destroyed, and the necromancer must perform a necromantic ritual that requires 8 hours of uninterrupted concentration and costs 100 gil per necromancer level in material components to summon a new bone commander.</p> <p>Table: Bone Commander Base Statistics</p> <table> <thead> <tr> <td>Class<br />Level</td> <td>HD</td> <td>BAB</td> <td>Fort</td> <td>Ref</td> <td>Will</td> <td>Skills</td> <td>Feats</td> <td>Chosen Weapon bonus</td> </tr> </thead> <tbody> <tr> <td>1st</td> <td>2</td> <td>+1</td> <td>+0</td> <td>+0</td> <td>+3</td> <td>8</td> <td>1</td> <td>1</td> </tr> <tr> <td>2nd</td> <td>3</td> <td>+2</td> <td>+1</td> <td>+1</td> <td>+3</td> <td>12</td> <td>2</td> <td>1</td> </tr> <tr> <td>3rd</td> <td>3</td> <td>+2</td> <td>+1</td> <td>+1</td> <td>+3</td> <td>12</td> <td>2</td> <td>1</td> </tr> <tr> <td>4th</td> <td>4</td> <td>+3</td> <td>+1</td> <td>+1</td> <td>+4</td> <td>16</td> <td>2</td> <td>1</td> </tr> <tr> <td>5th</td> <td>5</td> <td>+3</td> <td>+1</td> <td>+1</td> <td>+4</td> <td>20</td> <td>3</td> <td>1</td> </tr> <tr> <td>6th</td> <td>6</td> <td>+4</td> <td>+2</td> <td>+2</td> <td>+5</td> <td>24</td> <td>3</td> <td>1</td> </tr> <tr> <td>7th</td> <td>6</td> <td>+4</td> <td>+2</td> <td>+2</td> <td>+5</td> <td>24</td> <td>3</td> <td>1</td> </tr> <tr> <td>8th</td> <td>7</td> <td>+5</td> <td>+2</td> <td>+2</td> <td>+5</td> <td>28</td> <td>4</td> <td>2</td> </tr> <tr> <td>9th</td> <td>8</td> <td>+6</td> <td>+2</td> <td>+2</td> <td>+6</td> <td>32</td> <td>4</td> <td>2</td> </tr> <tr> <td>10th</td> <td>9</td> <td>+6</td> <td>+3</td> <td>+3</td> <td>+6</td> <td>36</td> <td>5</td> <td>2</td> </tr> <tr> <td>11th</td> <td>9</td> <td>+6</td> <td>+3</td> <td>+3</td> <td>+7</td> <td>36</td> <td>5</td> <td>2</td> </tr> <tr> <td>12th</td> <td>10</td> <td>+7</td> <td>+3</td> <td>+3</td> <td>+7</td> <td>40</td> <td>5</td> <td>2</td> </tr> <tr> <td>13th</td> <td>11</td> <td>+8</td> <td>+3</td> <td>+3</td> <td>+7</td> <td>44</td> <td>6</td> <td>3</td> </tr> <tr> <td>14th</td> <td>12</td> <td>+9</td> <td>+4</td> <td>+4</td> <td>+8</td> <td>48</td> <td>6</td> <td>3</td> </tr> <tr> <td>15th</td> <td>12</td> <td>+9</td> <td>+4</td> <td>+4</td> <td>+8</td> <td>48</td> <td>6</td> <td>3</td> </tr> <tr> <td>16th</td> <td>13</td> <td>+9</td> <td>+4</td> <td>+4</td> <td>+9</td> <td>52</td> <td>7</td> <td>3</td> </tr> <tr> <td>17th</td> <td>14</td> <td>+10</td> <td>+5</td> <td>+5</td> <td>+9</td> <td>56</td> <td>7</td> <td>3</td> </tr> <tr> <td>18th</td> <td>15</td> <td>+11</td> <td>+5</td> <td>+5</td> <td>+9</td> <td>60</td> <td>8</td> <td>4</td> </tr> <tr> <td>19th</td> <td>15</td> <td>+11</td> <td>+5</td> <td>+5</td> <td>+9</td> <td>60</td> <td>8</td> <td>4</td> </tr> <tr> <td>20th</td> <td>16</td> <td>+12</td> <td>+5</td> <td>+5</td> <td>+10</td> <td>64</td> <td>8</td> <td>4</td> </tr> </tbody> </table> <p>Class Level: The character's necromancer level. The necromancer's class levels stack with levels of any other classes that are entitled to a bone commander for the purpose of determining the bone commander's statistics.</p> <p> </p> <p>HD: This is the total number of eight-<wbr />sided (d8) Hit Dice the bone commander possesses, but it possesses no Constitution score. Bone commanders use their Charisma score in place of their Constitution score.</p> <p>BAB: This is the bone commander's base attack bonus. Bone commanders do not gain additional attacks using their natural weapons for a high base attack bonus.</p> <p>Fort/Ref/Will: These are the bone commander's base saving throw bonuses. A bone commander has good Will saves.</p> <p>Skills: This lists the total skill ranks for the bone commander. Bone commanders can assign skill ranks to any skill listed below. A bone commander cannot have more ranks in a skill than it has Hit Dice.</p> <p>Bone commanders can have ranks in any of the following skills:</p> <p>Acrobatics, Climb, Disguise, Intimidate, Knowledge (arcana), Knowledge (religion), Perception, Sense Motive, Spellcraft, Stealth, and Swim. In addition, at 1st level, the necromancer can choose 4 additional skills to be class skills for his bone commander.</p> <p>Feats: This is the total number of feats possessed by a bone commander. Bone commanders can select any feat that they qualify for. Bone commander feats are set once chosen.</p> <p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/fighter/#chosen-weapon\">Chosen Weapon</a> as a fighter of the same level as its hit dice - 3 (minimum of 1), and gains weapon and armor proficiencies of a fighter.</p>"
+    },
+    "level": 2,
+    "links": {
+      "classAssociations": [
+        {
+          "level": 1,
+          "name": "Chosen Weapon",
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_warrior.Item.poUvFvsKsQGkIqX3"
+        }
+      ]
+    },
+    "savingThrows": {
+      "will": {
+        "value": "high"
+      }
+    },
+    "skillsPerLevel": 4,
+    "subType": "racial",
+    "tag": "boneCommanderHd",
+    "weaponProf": [
+      "simple",
+      "martial"
+    ]
+  },
+  "type": "class",
+  "effects": [],
+  "_key": "!items!AEsJqdHjfNMPmhoY",
+  "flags": {
+    "ffd20-pf1": {
+      "parentClass": "Necromancer"
+    }
+  }
+}

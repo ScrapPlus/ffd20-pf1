@@ -1,0 +1,78 @@
+{
+  "_id": "gZN3okRPIG7ok4vR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "wyj6osq73CzmDKro",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Lightra",
+  "system": {
+    "actions": [
+      {
+        "_id": "ULihqMSGULRZeuKa",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "20-ft.-radius spread",
+        "damage": {
+          "parts": [
+            {
+              "formula": "min(10, @cl)d6",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A lightra spell is the area of effect version of the <a href=\"https://www.finalfantasyd20.com/magic/spells/l/light/\">light</a> spell. A pillar of holy energy explodes dealing 1d6 points of holy damage per caster level (maximum 10d6) to every creature within the area.</p> <p> </p> <p>Light spell:</p> <p>You direct a blast of holy energy at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of holy damage + your Wisdom modifier + 1 point per caster level (maximum +5) and inflicts the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#illuminated\">Illuminated</a> status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p>Illuminated: An illuminated creature shines brightly, allowing others to see them clearly. The creature sheds normal light in a 5-foot radius from themselves, and increase the light level for an additional 5 feet by one step, up to normal light (darkness becomes dim light, and dim light becomes normal light), illuminated creatures take a -20 penalty on all Stealth checks. Due to the shining beacon of light, creatures attacking an illuminated target receive a circumstance bonus to attack rolls equal to 1/2 the spell level of the spell that inflicted the illuminated status (<a href=\"https://www.finalfantasyd20.com/magic/spells/l/light-iii/\">Light III</a> grants +1 attack) minimum 1. Dark spells and effects remove this status effect.</p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/l/lightra/\">Lightra</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "lit",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!gZN3okRPIG7ok4vR",
+  "flags": {}
+}

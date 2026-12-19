@@ -1,0 +1,29 @@
+{
+  "_id": "meFOzU24H80QCToL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Bard-Song-Buff.png",
+  "name": "Herb Pastoral",
+  "system": {
+    "contextNotes": [
+      {
+        "target": "allSavingThrows",
+        "text": "+[[min(6,max(2,(2 * @item.level)))]] morale bonus vs poison/disease effects"
+      }
+    ],
+    "description": {
+      "value": "<p>Set level to level of the song used (1-3)</p> <p>Enhances saving throws against poison/disease by +2/4/6 morale bonus</p>"
+    },
+    "level": null,
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!meFOzU24H80QCToL",
+  "flags": {}
+}

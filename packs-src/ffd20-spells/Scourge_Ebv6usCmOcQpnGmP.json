@@ -1,0 +1,72 @@
+{
+  "_id": "Ebv6usCmOcQpnGmP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Scourge",
+  "system": {
+    "actions": [
+      {
+        "_id": "ktq3eWq2aTLNZw64",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30-ft.-radius burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 20))d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Fortitude half — see description",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A pillar of raw magical energy explodes at the center of the area of effect pulsing out in a 30-ft.-radius burst for 1d6 points of non-elemental damage per caster level (maximum of 20d6). The victims continue being battered by raw magical energy for 2d6 points of non-elemental damage per round. A successful Fortitude save reduces the damage by half and negates the raw magical energy. If the target fails the initial saving throw, it gets another chance to save every round until the duration is ended.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/scourge/\">Scourge</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "nel",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Ebv6usCmOcQpnGmP",
+  "flags": {}
+}

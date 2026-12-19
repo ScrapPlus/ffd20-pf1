@@ -1,0 +1,34 @@
+{
+  "_id": "aKEHuiU9muGFbj7N",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Mass Destruction",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Magus"
+      ]
+    },
+    "description": {
+      "value": "<p>At 5th level, the magus gains the <a href=\"https://www.finalfantasyd20.com/feats/metamagic-feats/widen-spell/\">Widen Spell</a> feat. If he already possesses this feat then he chooses another metamagic or item creation feat instead. At 10th level, the MP cost of the Widen Spell metamagic feat is reduced by 1 for any area-effect spell he casts. At 15th level, increase the effects of the Widen Spell metamagic feat by +100% (base radius x3). At 20th level, the Widen Spell metamagic feat costs no additional MP for any black mage area-effect spell he casts.</p> <p> </p> <p>This ability replaces metamagic enhancement.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Feat",
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!aKEHuiU9muGFbj7N",
+  "flags": {}
+}

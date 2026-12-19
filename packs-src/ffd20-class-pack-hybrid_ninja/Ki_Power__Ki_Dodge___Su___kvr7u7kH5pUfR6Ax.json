@@ -1,0 +1,60 @@
+{
+  "_id": "kvr7u7kH5pUfR6Ax",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "VZ1cUspPMdlqQLgG",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/chi.png",
+  "name": "Ki Power: Ki Dodge ( Su )",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "fDg0bfkf5dcCFZCx",
+        "activation": {
+          "type": "immediate",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "name": "Use",
+        "notes": {
+          "effect": [
+            "+[[1+floor(@classes.ninja.level/4)]] dodge bonus"
+          ]
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "description": {
+      "instructions": "<p>All ki powers need to be linked under <strong>Ki Pool</strong> Links &gt; Charges</p>",
+      "value": "<p>As a ninja continues her training, she learns ki powers that allow her to confuse her foes and grant her supernatural abilities. Starting at 3rd level and every other level thereafter, a ninja learns a new ki power from the list below. Some ki powers have prerequisites. Unless otherwise noted, a ninja cannot select an individual ki power more than once.</p><hr /><h3>Ki Dodge ( <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su </a>)</h3><p>—</p><p>As an immediate action, a ninja with this ki power can spend 1 point from her ki pool to increase her ability to dodge. When a ninja activates this ki power, her outline shifts and wavers, granting her +1 dodge bonus to AC against all attacks for 1 round. This dodge bonus increases by 1 per four ninja levels. This can be activated after the result of an attack is revealed.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-26",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/ki-powers/"
+      }
+    ],
+    "subType": "misc",
+    "tags": [
+      "Ninja Ki Power"
+    ],
+    "uses": {
+      "per": "day"
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!kvr7u7kH5pUfR6Ax",
+  "flags": {}
+}

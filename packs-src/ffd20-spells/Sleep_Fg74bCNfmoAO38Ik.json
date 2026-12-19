@@ -1,0 +1,67 @@
+{
+  "_id": "Fg74bCNfmoAO38Ik",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Sleep",
+  "system": {
+    "actions": [
+      {
+        "_id": "9NO7lm44hUyHHkNW",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target of this spell receives the Sleep status effect. The victim falls into a magical slumber, can only be woken with a standard action. The target of this spell must have 4 HD or less to be affected by this spell.</p> <p> </p> <p>Sleep: This status effect causes the character to fall into a magical slumber. He is considered helpless. Slapping or wounding awakens an affected creature, but normal noise does not. Awakening a creature is a standard action (an application of the aid another action)</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/sleep/\">Sleep</a></p>"
+    },
+    "descriptors": [
+      "mindAffecting"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 1,
+        "White Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "charm"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Fg74bCNfmoAO38Ik",
+  "flags": {}
+}

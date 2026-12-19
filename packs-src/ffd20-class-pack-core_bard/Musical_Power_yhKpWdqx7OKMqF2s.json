@@ -1,0 +1,30 @@
+{
+  "_id": "yhKpWdqx7OKMqF2s",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Musical Power",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>Starting at 1st level, a bard can use any musical instrument and empower it. As a standard action, the musical instrument requires a ranged touch attack and it deals non-elemental damage equal to 1d4 + his Charisma modifier at a range of 25 feet + 5 feet per two bard levels. Any enhancement/enchantment placed onto their instrument also applies with this attack.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!yhKpWdqx7OKMqF2s",
+  "flags": {}
+}

@@ -1,0 +1,52 @@
+{
+  "_id": "IPaoGI3gBlrWDrll",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fPCyDvZI1CYRysvq",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Allies of the Fields (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "qWRmRl3Eg8DDlFAO",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Commonfolk"
+      ]
+    },
+    "description": {
+      "value": "<div class=\"page-content\"><h3 id=\"allies-of-the-fields\"><strong>Allies of the Fields (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>)</strong></h3><p>Due to his efforts in the fields, farming crops for his fellows, the commonfolk is seen as an ally of any other commonfolk. Once per day, If he is within shouting distance of any other commonfolk he can shout for aid, having any commonfolk that are not hostile towards them to come running to assist him. Commonfolk can help in combat scenarios as well as using aid another for skill checks.</p></div>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-20",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/npc-classes/commonfolk/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "1",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!IPaoGI3gBlrWDrll",
+  "flags": {}
+}

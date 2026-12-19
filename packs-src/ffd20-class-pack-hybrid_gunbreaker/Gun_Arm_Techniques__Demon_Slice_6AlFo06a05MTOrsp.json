@@ -1,0 +1,58 @@
+{
+  "_id": "6AlFo06a05MTOrsp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gun Arm Techniques: Demon Slice",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "4ByzmiTEMnyFm6Hh",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "gunArmTechniquesDemonSlice"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>As a standard action, the gunbreaker can swing his gun arm in a large, wide arc to blast all enemies close by with energy from his gun arm. He deals 1d10 points of fire damage for every two gunbreaker levels in a 30-ft.-cone. A successful Reflex save (DC 10 + half of the gunbreaker's level + his Wisdom modifier) reduces this damage by half.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gun Arm Techniques"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!6AlFo06a05MTOrsp",
+  "flags": {}
+}

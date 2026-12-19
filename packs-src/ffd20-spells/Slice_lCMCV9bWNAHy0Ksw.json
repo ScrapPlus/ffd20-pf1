@@ -1,0 +1,81 @@
+{
+  "_id": "lCMCV9bWNAHy0Ksw",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Slice",
+  "system": {
+    "actions": [
+      {
+        "_id": "HDJVbXzBigq8r5jb",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 10))d6",
+              "types": [
+                "wind"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Reflex half/ends the effect — see description",
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A piercing gust of wind flows through the target of this spell, slicing for 1d6 points of wind damage per caster level per round (maximum 10d6) and inflicts the Squalled status effect. A successful Reflex save reduces the damage by half and negates the status effect. If the target fails the initial saving throw, it gets another chance to save every round to end the effect until the duration is ended.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/slice/\">Link to Spell on FFd20</a> This version updated on 09/24/2023</p>"
+    },
+    "descriptors": [
+      "Wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 5,
+        "Red Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!lCMCV9bWNAHy0Ksw",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

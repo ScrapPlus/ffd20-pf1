@@ -1,0 +1,30 @@
+{
+  "_id": "XWx09BY3uxCdJMjY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Night Vision",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Darkvision racial trait, Low-Light Vision racial trait, or the Low-Light Vision rage power</p> <p> </p> <p>The berserker's senses grow incredibly sharp, and he gains darkvision out to a range of 60 feet. If he already has darkvision, the range of that darkvision increases by 60 feet.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!XWx09BY3uxCdJMjY",
+  "flags": {}
+}

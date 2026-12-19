@@ -1,0 +1,90 @@
+{
+  "_id": "6e71UF8KxwN8HF3I",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/staves/staff-ornate-engraved-blue.webp",
+  "name": "Power Multi-Staff, Gaia Powered",
+  "system": {
+    "actions": [
+      {
+        "_id": "kzJlfNGxgapGLzXx",
+        "ability": {
+          "attack": "dex",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "rwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 3, @size) + 1d3",
+              "types": [
+                "Pick elements"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/staves/staff-ornate-engraved-blue.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "tag": "powerMultistaff"
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 12,
+    "description": {
+      "value": "<p><strong>Power Multi-Staff:</strong> Combining 2 elements, this multi-staff deals more varied elemental damage at a single target. This is a single attack roll, with both elements hitting the same target, split your casting mod evenly between both elements, in the case of a decimal you may decide which element has the higher bonus. This staff otherwise works like a normal staff. When created or bought, they only deal two elemental types of damage (Earth, Fire, Holy, Ice, Lightning, Shadow, Water, or Wind) and are named as such (Magma Staff for fire and earth, Sleet Staff for ice and water, etc). They have 5 Hardness and HP 10.</p>"
+    },
+    "hardness": 5,
+    "hp": {
+      "base": 10
+    },
+    "price": 8150,
+    "proficient": true,
+    "showInQuickbar": false,
+    "subType": "power",
+    "unidentified": {
+      "name": "Crystal topped staff"
+    },
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "ranged",
+    "weight": {
+      "value": 4
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!6e71UF8KxwN8HF3I",
+  "flags": {}
+}

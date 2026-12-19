@@ -1,0 +1,76 @@
+{
+  "_id": "8WJdWg51KKegSpAH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Bright II",
+  "system": {
+    "actions": [
+      {
+        "_id": "yHMmZ6LXgDWGrR75",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d8",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Reflex half/ends the effect — see description",
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target of this spell is shined upon by a deluge of light, burning for 1d8 points of holy damage per caster level per round (maximum 15d8) and inflicts the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#illuminated\">Illuminated</a> status effect. A successful Reflex save reduces the damage by half and negates the status effect. If the target fails the initial saving throw, it gets another chance to save every round to end the effect until the duration is ended.</p> <p>Illuminated: An illuminated creature shines brightly, allowing others to see them clearly. The creature sheds normal light in a 5-foot radius from themselves, and increase the light level for an additional 5 feet by one step, up to normal light (darkness becomes dim light, and dim light becomes normal light), illuminated creatures take a -20 penalty on all Stealth checks. Due to the shining beacon of light, creatures attacking an illuminated target receive a circumstance bonus to attack rolls equal to 1/2 the spell level of the spell that inflicted the illuminated status (<a href=\"https://www.finalfantasyd20.com/magic/spells/l/light-iii/\">Light III</a> grants +1 attack) minimum 1. Dark spells and effects remove this status effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/bright-ii/\">Bright II</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!8WJdWg51KKegSpAH",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enflit"
+      ]
+    }
+  }
+}

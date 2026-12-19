@@ -1,0 +1,34 @@
+{
+  "_id": "kQk70GPy73gY8jvm",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Bestial Defense Buff",
+  "system": {
+    "changes": [
+      {
+        "_id": "jraHgouS",
+        "formula": "(floor(((@item.level) +3)/4))*2",
+        "target": "ac",
+        "type": "dodge"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "DR [[(floor(((@item.level) +3)/4))*2]]/-"
+      }
+    ],
+    "description": {
+      "value": "<p>This Limit Break throws the beastmaster and his animal companions to go into a bestial defense. For the duration of 1 round + 1 round per four beastmaster levels after 1st, the beastmaster and his animal companion are granted a +2 dodge bonus to AC and damage reduction of 2/- plus an additional 2 per four beastmaster levels after 1st. This limit break requires only a swift action.</p><hr><p>Dodge bonus: +[[(floor(((@item.level) +3)/4))*2]]</p><p>DR [[(floor(((@item.level) +3)/4))*2]]/-</p><hr><p>Set level to the beastmaster's level</p>"
+    },
+    "level": 1
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!kQk70GPy73gY8jvm",
+  "flags": {}
+}

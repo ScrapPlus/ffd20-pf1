@@ -1,0 +1,33 @@
+{
+  "_id": "ySgxhvbt7Qr1EwFk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gunsmith",
+  "system": {
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, a gunner gains one of the following firearms of his choice: <a href=\"https://www.finalfantasyd20.com/equipment/firearms/\">trainee pistol, trainee rifle or trainee shotgun</a>. his starting weapon is battered, and only he knows how to use it properly. All other creatures treat his gun as if it had the broken condition. If the weapon already has the broken condition, it does not work at all for anyone else trying to use it. This starting weapon can only be sold for scrap (it's worth 4d10 gil when sold). The gunner also gains <a href=\"https://www.finalfantasyd20.com/feats/general-feats/gunsmithing/\">Gunsmithing</a> as a bonus feat.</p> <p> </p> <p>At 5th level and every four gunner levels thereafter, a gunner can reconfigure his firearm with a single modification by spending 1 hour of work. Most modifications can only be taken once, unless specified. He may reconfigure his firearm as many times as he likes but is only granted up to 4 (at 17th level) of the following benefits at a time. The gunner can only modify 1 gun at a time, to a maximum allowed by this feature per gun (level 17 can put 4 mods onto any number of guns) they can deconstruct modifications from their current gun by spending 1 hour of work but lose the modification and any gil spent towards it.</p> <p> </p> <p><strong>All abilities on the rest of this feature is in it's own tag as \"Gunsmith Modification\"</strong></p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Pool",
+      "Feat"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ySgxhvbt7Qr1EwFk",
+  "flags": {}
+}

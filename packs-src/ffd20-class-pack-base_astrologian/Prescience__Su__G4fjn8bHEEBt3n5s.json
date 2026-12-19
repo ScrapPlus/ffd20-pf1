@@ -1,0 +1,62 @@
+{
+  "_id": "G4fjn8bHEEBt3n5s",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Prescience (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "LUC41rMWcdvDQNxu",
+        "activation": {
+          "type": "free"
+        },
+        "duration": {
+          "units": "turn",
+          "value": "1"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "[[1d20]] may be used for any d20 roll until the start of your next turn."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, at the beginning of the astrologian's turn, as a free action, she may roll a single d20. At any point before her next turn, she may use the result of this roll as the result of any d20 roll she is required to make. If she does not use the d20 result before her next turn, it is lost. She can use this ability a number of times per day equal to 3 + her Wisdom modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Rolls"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+ @abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!G4fjn8bHEEBt3n5s",
+  "flags": {}
+}

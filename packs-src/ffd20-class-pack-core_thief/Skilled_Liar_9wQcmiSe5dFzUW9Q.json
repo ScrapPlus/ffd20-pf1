@@ -1,0 +1,36 @@
+{
+  "_id": "9wQcmiSe5dFzUW9Q",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/01_Orders/02/display_order_hotbar.png",
+  "name": "Skilled Liar",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Thief"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "skill.blf",
+        "text": "+[@classes.thief.level] when useing Bluff to attempt to deceive someone,"
+      }
+    ],
+    "description": {
+      "value": "<p>At 7th level, whenever a thief uses Bluff to attempt to deceive someone, she gains a bonus on the opposed roll equal to 1/2 her thief level (minimum +1).</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!9wQcmiSe5dFzUW9Q",
+  "flags": {}
+}

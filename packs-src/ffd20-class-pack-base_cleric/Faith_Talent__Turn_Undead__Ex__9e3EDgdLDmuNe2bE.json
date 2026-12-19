@@ -1,0 +1,60 @@
+{
+  "_id": "9e3EDgdLDmuNe2bE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith Talent: Turn Undead (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "JoZI8lO2iHZMHD6V",
+        "actionType": "save",
+        "activation": {
+          "type": "special"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1+@abilities.cha.mod"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+@abilities.cha.mod+floor(@classes.cleric.level/2)",
+          "description": "Will save or Flee",
+          "type": "will"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p><hr><p>Turn Undead (Ex)</p><p>Channel Energy class feature</p><p>Whenever the cleric uses his channel energy ability to inflict damage on undead, any undead touched must make a Will save (DC 10 + half of the cleric's level + his Charisma modifier) against this ability or it flees from the cleric for a duration of 1 round + his Charisma modifier.</p><p></p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!9e3EDgdLDmuNe2bE",
+  "flags": {}
+}

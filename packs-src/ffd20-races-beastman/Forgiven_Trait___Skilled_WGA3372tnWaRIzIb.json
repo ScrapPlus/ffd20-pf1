@@ -1,0 +1,50 @@
+{
+  "_id": "WGA3372tnWaRIzIb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "DN20w7ICb6paBl2d",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Forgiven Trait - Skilled",
+  "system": {
+    "changes": [
+      {
+        "_id": "fLgmHt53",
+        "formula": "2",
+        "target": "skill.dip",
+        "type": "racial"
+      },
+      {
+        "_id": "L1zQD3nW",
+        "formula": "2",
+        "target": "skill.per",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<p>Forgiven have a +2 racial bonus on Diplomacy and Perception checks.</p>"
+    },
+    "racePoints": 4,
+    "sources": [
+      {
+        "date": "2024/09/03",
+        "title": "https://www.finalfantasyd20.com/races/beastman-tribes/forgiven/"
+      }
+    ],
+    "subType": "racial",
+    "tags": [
+      "Forgiven"
+    ],
+    "traitCategory": "featSkills",
+    "traitType": "beastman",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!WGA3372tnWaRIzIb",
+  "flags": {}
+}

@@ -1,0 +1,73 @@
+{
+  "_id": "sDhh1ww7UWn2eMpW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "icons/svg/sword.svg",
+  "name": "Blood Saber",
+  "system": {
+    "actions": [
+      {
+        "_id": "mFxpBLuiCtX48mH8",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "creatures within a 15-ft.-radius spread centered on you",
+        "damage": {
+          "parts": [
+            {
+              "formula": "9d6",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/sword.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "15"
+        },
+        "save": {
+          "description": "Fortitude half — see description",
+          "type": "fort"
+        },
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates a dark skeleton by siphoning blood from all nearby enemies within 15-ft.-radius spread. All creatures must make a Fortitude save for half damage and no heal from selected target or take 9d6 points of shadow damage and the caster is healed by half of the total damage.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "learnedAt": null,
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!sDhh1ww7UWn2eMpW",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

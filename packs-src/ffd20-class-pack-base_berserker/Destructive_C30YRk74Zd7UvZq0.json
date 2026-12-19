@@ -1,0 +1,30 @@
+{
+  "_id": "C30YRk74Zd7UvZq0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Destructive",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, whenever the berserker makes a melee attack that targets an unattended object or makes a sunder combat maneuver, he adds half his berserker level on the damage roll.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!C30YRk74Zd7UvZq0",
+  "flags": {}
+}

@@ -1,0 +1,41 @@
+{
+  "_id": "KYE1GM20cpSADLt7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Mithra: Inquisitive Banterer",
+  "system": {
+    "changes": [
+      {
+        "_id": "IRo551Rp",
+        "formula": "1",
+        "target": "skill.dip",
+        "type": "trait"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skill.dip",
+        "text": "you can use Diplomacy to gather information in [[1d2]] hours instead of 1d4."
+      }
+    ],
+    "description": {
+      "value": "<p>You are able to learn information by bombarding others with questions that come across as conversational.</p><h1>BENEFIT</h1><p>You gain a +1 trait bonus on Diplomacy checks. In addition, you can use Diplomacy to gather information in 1d2 hours instead of 1d4.</p><hr><p><a href=\"https://www.finalfantasyd20.com/traits/magic-traits/twice-burned/\">Link to Feat on FFd20</a>This version updated on 09/12/2023</p>"
+    },
+    "subType": "trait",
+    "tags": [
+      "Mithra"
+    ],
+    "traitType": "race",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!KYE1GM20cpSADLt7",
+  "flags": {}
+}

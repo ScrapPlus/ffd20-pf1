@@ -1,0 +1,83 @@
+{
+  "_id": "db9FWWYHEBr9O0RI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fhzn37nr08JeKq1c",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Imperilga",
+  "system": {
+    "actions": [
+      {
+        "_id": "XLMZNmTkxdEzb42r",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "20-ft.-radius burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "11",
+              "types": [
+                "see description"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous/1d8 rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will partial",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/i/imperilra/\">Imperilra</a>, except it does 11 points of damage from 1d6 elements chosen and the area radius increases to 20 feet.</p> <p> </p> <p>An imperilra spell is the area of effect version of the imperil spell. They take 7 points of damage from 1d6 elements chosen randomly by rolling 1d6 (1 = fire, 2 = ice, 3 = wind, 4 = earth, 5 = lightning, 6 = water), and are afflicted with the Imperil status, corresponding to the elements determined. A successful Will save negates the Imperil status.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/i/imperilga/\">Imperilga</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/i/imperilra/\">Imperilra</a></p>"
+    },
+    "descriptors": [
+      "All"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 6,
+        "Red Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!db9FWWYHEBr9O0RI",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

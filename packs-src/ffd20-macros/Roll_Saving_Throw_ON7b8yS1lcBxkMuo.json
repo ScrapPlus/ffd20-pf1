@@ -1,0 +1,16 @@
+{
+  "_id": "ON7b8yS1lcBxkMuo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "author": "T9i9xVjdkHeFZC72",
+  "command": "// CONFIGURATION // Leave the actorNames array empty to guess the players // Example actorNames: `actorNames: [\"Bob\", \"John\"],` const c = {\n  actorNames: [],\n}; // END CONFIGURATION const tokens = canvas.tokens.controlled; let actors = tokens.map(o => o.actor); if (!actors.length && c.actorNames.length) actors = game.actors.entities.filter(o => c.actorNames.includes(o.name)); if (!actors.length) actors = game.actors.entities.filter(o => o.isPC && o.hasPerm(game.user, \"OWNER\")); actors = actors.filter(o => o.hasPerm(game.user, \"OWNER\")); if (!actors.length) ui.notifications.warn(\"No applicable actor(s) found\"); else {\n  const _roll = async function(type) {\n    for (let a = 0; a < actors.length; a++) {\n      let o = actors[a];\n      await o.rollSavingThrow(type, { event: new MouseEvent({}), noSound: a > 0, });\n    }\n  };\n  const msg = `Choose a saving throw to roll for the following actor(s): <strong>${actors.map(o => o.name).join(\"</strong>, <strong>\")}</strong>`;\n  new Dialog({\n    title: \"Roll saving throw\",\n    content: `<p>${msg}</p>`,\n    buttons: {\n      fort: {\n        label: \"Fortitude\",\n        callback: () => _roll(\"fort\"),\n      },\n      ref: {\n        label: \"Reflex\",\n        callback: () => _roll(\"ref\"),\n      },\n      will: {\n        label: \"Will\",\n        callback: () => _roll(\"will\"),\n      },\n    },\n  }).render(true);\n}",
+  "img": "systems/pf1/icons/feats/diehard.jpg",
+  "name": "Roll Saving Throw",
+  "scope": "global",
+  "sort": 0,
+  "type": "script",
+  "_key": "!macros!ON7b8yS1lcBxkMuo"
+}

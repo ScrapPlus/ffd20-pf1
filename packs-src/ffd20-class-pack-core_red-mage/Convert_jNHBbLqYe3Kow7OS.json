@@ -1,0 +1,56 @@
+{
+  "_id": "jNHBbLqYe3Kow7OS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Convert",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "wuIaes9W4fncPpbW",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "convertEx"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Red Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Beginning of 5th level, once per day, a red mage can convert hit points into MP as a swift action. For every 5 hit points converted, the red mage receives 1 MP. The red mage cannot convert below 1 hit point and can only convert MP equal to his red mage level. He can use this ability twice per day at 9th level, three times per day at 13th level, and four times per day at 17th level.</p> <p> </p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!jNHBbLqYe3Kow7OS",
+  "flags": {}
+}

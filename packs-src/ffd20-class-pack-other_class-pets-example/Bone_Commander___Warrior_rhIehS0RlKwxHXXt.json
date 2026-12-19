@@ -1,0 +1,752 @@
+{
+  "_id": "rhIehS0RlKwxHXXt",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/races/creature-types/undead.png",
+  "items": [
+    {
+      "_id": "kGy1Pgyriij80OTJ",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/races/dna.png",
+      "name": "Bone Warrior",
+      "system": {
+        "armorProf": [
+          "lgt",
+          "med",
+          "hvy",
+          "shl"
+        ],
+        "changes": [
+          {
+            "_id": "4j9kkiv7",
+            "formula": "6",
+            "target": "str",
+            "type": "racial"
+          },
+          {
+            "_id": "pc63xhoy",
+            "formula": "4",
+            "target": "dex",
+            "type": "racial"
+          },
+          {
+            "_id": "mjlf6bnt",
+            "formula": "-2",
+            "target": "wis",
+            "type": "racial"
+          },
+          {
+            "_id": "iyqt2u6q",
+            "formula": "2",
+            "target": "cha",
+            "type": "racial"
+          },
+          {
+            "_id": "ze3a99ux",
+            "formula": "30",
+            "target": "landSpeed",
+            "type": "racial"
+          },
+          {
+            "_id": "1qpqk8ks",
+            "formula": "1",
+            "target": "nac",
+            "type": "racial"
+          },
+          {
+            "_id": "3a4rq7ix",
+            "formula": "floor((@classes.boneCommanderAbilities.level+3)/5)+floor(@classes.boneCommanderAbilities.level/5)",
+            "target": "str",
+            "type": "base"
+          },
+          {
+            "_id": "e8cp1r65",
+            "formula": "floor((@classes.boneCommanderAbilities.level+3)/5)+floor(@classes.boneCommanderAbilities.level/5)",
+            "target": "dex",
+            "type": "base"
+          },
+          {
+            "_id": "zb3i3dpd",
+            "formula": "floor(@classes.boneCommanderAbilities.level/5)",
+            "target": "cha",
+            "type": "base"
+          }
+        ],
+        "creatureTypes": [
+          "undead"
+        ],
+        "description": {
+          "value": "<p>Bone Warrior</p> <h5>STARTING STATISTICS</h5> <p>Size: Medium; Speed: 30 ft.; AC: +1 natural armor; Attack: 2 claws (1d4); Ability Scores: Str 16, Dex 14, Con -, Int 10, Wis 8, Cha 12; Primary Ability Scores: Strength, Dexterity; Secondary Ability Score: Charisma; Special Qualities: darkvision (60'), DR 5/bludgeoning, gains <a href=\"https://www.finalfantasyd20.com/classes/core-classes/fighter/#chosen-weapon\">Chosen Weapon</a> as a fighter of the same level as its hit dice - 3 (minimum of 1), and gains weapon and armor proficiencies of a fighter.</p>"
+        },
+        "weaponProf": [
+          "simple",
+          "martial"
+        ]
+      },
+      "type": "race",
+      "effects": [],
+      "_key": "!actors.items!rhIehS0RlKwxHXXt.kGy1Pgyriij80OTJ",
+      "flags": {}
+    },
+    {
+      "_id": "1FoBEUdl8KFo2Yjz",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "flags": {
+        "ffd20-pf1": {
+          "legacy": {
+            "links": {
+              "classAssociations": {
+                "7l1aZ6vklFtNmq1P": 1
+              }
+            }
+          },
+          "parentClass": "Necromancer"
+        }
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Bone Commander - HD - Bone Warrior",
+      "system": {
+        "armorProf": [
+          "lgt",
+          "med",
+          "hvy",
+          "shl"
+        ],
+        "bab": "med",
+        "changes": [
+          {
+            "_id": "lcnjxowa",
+            "formula": "floor(@classes.boneCommanderHd.level/3)",
+            "target": "nac",
+            "type": "base"
+          }
+        ],
+        "classSkills": {
+          "acr": true,
+          "clm": true,
+          "dis": true,
+          "int": true,
+          "kar": true,
+          "kre": true,
+          "per": true,
+          "sen": true,
+          "spl": true,
+          "ste": true,
+          "swm": true
+        },
+        "description": {
+          "value": "<p>Make sure this classes level follows the chart below for HD.</p> <p>The necromancer develops a strong connection to the mystic powers of death and learns to walk a path between the living and the dead. He begins play with a bone commander of his choice: Warrior, Rogue, Sniper, or Wizard. This bone commander is a loyal companion that accompanies the necromancer on his adventures and can communicate in common with a raspy voice. It takes a full-<wbr />round action to summon a bone commander. If the necromancer dies, his bone commander is destroyed, and the necromancer must perform a necromantic ritual that requires 8 hours of uninterrupted concentration and costs 100 gil per necromancer level in material components to summon a new bone commander.</p> <p>Table: Bone Commander Base Statistics</p> <table> <thead> <tr> <td>Class<br />Level</td> <td>HD</td> <td>BAB</td> <td>Fort</td> <td>Ref</td> <td>Will</td> <td>Skills</td> <td>Feats</td> <td>Chosen Weapon bonus</td> </tr> </thead> <tbody> <tr> <td>1st</td> <td>2</td> <td>+1</td> <td>+0</td> <td>+0</td> <td>+3</td> <td>8</td> <td>1</td> <td>1</td> </tr> <tr> <td>2nd</td> <td>3</td> <td>+2</td> <td>+1</td> <td>+1</td> <td>+3</td> <td>12</td> <td>2</td> <td>1</td> </tr> <tr> <td>3rd</td> <td>3</td> <td>+2</td> <td>+1</td> <td>+1</td> <td>+3</td> <td>12</td> <td>2</td> <td>1</td> </tr> <tr> <td>4th</td> <td>4</td> <td>+3</td> <td>+1</td> <td>+1</td> <td>+4</td> <td>16</td> <td>2</td> <td>1</td> </tr> <tr> <td>5th</td> <td>5</td> <td>+3</td> <td>+1</td> <td>+1</td> <td>+4</td> <td>20</td> <td>3</td> <td>1</td> </tr> <tr> <td>6th</td> <td>6</td> <td>+4</td> <td>+2</td> <td>+2</td> <td>+5</td> <td>24</td> <td>3</td> <td>1</td> </tr> <tr> <td>7th</td> <td>6</td> <td>+4</td> <td>+2</td> <td>+2</td> <td>+5</td> <td>24</td> <td>3</td> <td>1</td> </tr> <tr> <td>8th</td> <td>7</td> <td>+5</td> <td>+2</td> <td>+2</td> <td>+5</td> <td>28</td> <td>4</td> <td>2</td> </tr> <tr> <td>9th</td> <td>8</td> <td>+6</td> <td>+2</td> <td>+2</td> <td>+6</td> <td>32</td> <td>4</td> <td>2</td> </tr> <tr> <td>10th</td> <td>9</td> <td>+6</td> <td>+3</td> <td>+3</td> <td>+6</td> <td>36</td> <td>5</td> <td>2</td> </tr> <tr> <td>11th</td> <td>9</td> <td>+6</td> <td>+3</td> <td>+3</td> <td>+7</td> <td>36</td> <td>5</td> <td>2</td> </tr> <tr> <td>12th</td> <td>10</td> <td>+7</td> <td>+3</td> <td>+3</td> <td>+7</td> <td>40</td> <td>5</td> <td>2</td> </tr> <tr> <td>13th</td> <td>11</td> <td>+8</td> <td>+3</td> <td>+3</td> <td>+7</td> <td>44</td> <td>6</td> <td>3</td> </tr> <tr> <td>14th</td> <td>12</td> <td>+9</td> <td>+4</td> <td>+4</td> <td>+8</td> <td>48</td> <td>6</td> <td>3</td> </tr> <tr> <td>15th</td> <td>12</td> <td>+9</td> <td>+4</td> <td>+4</td> <td>+8</td> <td>48</td> <td>6</td> <td>3</td> </tr> <tr> <td>16th</td> <td>13</td> <td>+9</td> <td>+4</td> <td>+4</td> <td>+9</td> <td>52</td> <td>7</td> <td>3</td> </tr> <tr> <td>17th</td> <td>14</td> <td>+10</td> <td>+5</td> <td>+5</td> <td>+9</td> <td>56</td> <td>7</td> <td>3</td> </tr> <tr> <td>18th</td> <td>15</td> <td>+11</td> <td>+5</td> <td>+5</td> <td>+9</td> <td>60</td> <td>8</td> <td>4</td> </tr> <tr> <td>19th</td> <td>15</td> <td>+11</td> <td>+5</td> <td>+5</td> <td>+9</td> <td>60</td> <td>8</td> <td>4</td> </tr> <tr> <td>20th</td> <td>16</td> <td>+12</td> <td>+5</td> <td>+5</td> <td>+10</td> <td>64</td> <td>8</td> <td>4</td> </tr> </tbody> </table> <p>Class Level: The character's necromancer level. The necromancer's class levels stack with levels of any other classes that are entitled to a bone commander for the purpose of determining the bone commander's statistics.</p> <p> </p> <p>HD: This is the total number of eight-<wbr />sided (d8) Hit Dice the bone commander possesses, but it possesses no Constitution score. Bone commanders use their Charisma score in place of their Constitution score.</p> <p>BAB: This is the bone commander's base attack bonus. Bone commanders do not gain additional attacks using their natural weapons for a high base attack bonus.</p> <p>Fort/Ref/Will: These are the bone commander's base saving throw bonuses. A bone commander has good Will saves.</p> <p>Skills: This lists the total skill ranks for the bone commander. Bone commanders can assign skill ranks to any skill listed below. A bone commander cannot have more ranks in a skill than it has Hit Dice.</p> <p>Bone commanders can have ranks in any of the following skills:</p> <p>Acrobatics, Climb, Disguise, Intimidate, Knowledge (arcana), Knowledge (religion), Perception, Sense Motive, Spellcraft, Stealth, and Swim. In addition, at 1st level, the necromancer can choose 4 additional skills to be class skills for his bone commander.</p> <p>Feats: This is the total number of feats possessed by a bone commander. Bone commanders can select any feat that they qualify for. Bone commander feats are set once chosen.</p> <p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/fighter/#chosen-weapon\">Chosen Weapon</a> as a fighter of the same level as its hit dice - 3 (minimum of 1), and gains weapon and armor proficiencies of a fighter.</p>"
+        },
+        "level": 2,
+        "links": {
+          "classAssociations": [
+            {
+              "level": 1,
+              "name": "Chosen Weapon",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_warrior.Item.poUvFvsKsQGkIqX3"
+            }
+          ]
+        },
+        "savingThrows": {
+          "will": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 4,
+        "subType": "racial",
+        "tag": "boneCommanderHd",
+        "weaponProf": [
+          "simple",
+          "martial"
+        ]
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!rhIehS0RlKwxHXXt.1FoBEUdl8KFo2Yjz"
+    },
+    {
+      "_id": "7l1aZ6vklFtNmq1P",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Chosen Weapon",
+      "system": {
+        "abilityType": "ex",
+        "associations": {
+          "classes": [
+            "Fighter"
+          ]
+        },
+        "description": {
+          "value": "<p>At 1st level, a fighter chooses one of the following weapon groups as his chosen weapons. He gains a +1 bonus on attack and damage rolls with his chosen weapon group. The bonus improves by +1 for every four levels beyond 1st. This feature does not count as Weapon Training, though you can take the <a href=\"https://www.d20pfsrd.com/feats/combat-feats/martial-focus-combat/\">Martial Focus</a> feat to select one of these groups to count as Weapon Training.</p> <p>Weapon groups are defined as follows (GMs may add other weapons to these groups, or add entirely new groups):</p> <ul> <li><strong>Axes</strong>: <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/bardiche\">bardiche</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/axe-battle\">battleaxe</a>, boarding axe, butchering axe, collapsible kumade, dwarven heavy axe-gauntlet, dwarven light axe-gauntlet, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/waraxe-dwarven\">dwarven waraxe</a>, <a href=\"https://www.finalfantasyd20.com/equipment/weapons/\">galkan war pick</a>, gandasa, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/axe-great\">greataxe</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/handaxe\">handaxe</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/pick-heavy\">heavy pick</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/axe-hooked\">hooked axe</a>, horse butcher cleaver, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/axe-knuckle\">knuckle axe</a>, kumade, kumade, collapsible, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/pick-light\">light pick</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/mattock\">mattock</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/axe-orc-double\">orc double axe</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/pata\">pata</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/axe-throwing\">throwing axe</a>, and tongi.</li> <li><strong>Blades, Heavy</strong>: ankus, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/chakram-crystal\">chakram</a>, combat spatula, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/double-chicken-saber\">double chicken saber</a>, double cutlass, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/double-walking-stick-katana\">double walking stick katana</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/sword-dueling\">dueling sword</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/curve-blade-elven\">elven curve blade</a>, estoc, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/falcata\">falcata</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/falchion\">falchion</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/flambard\">flambard</a>, <a href=\"https://www.finalfantasyd20.com/equipment/weapons/\">fuma shuriken</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/greatsword\">greatsword</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/terbutje-great\">great terbutje</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/katana\">katana</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/khopesh\">khopesh</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/klar\">klar</a>, <a href=\"https://www.finalfantasyd20.com/equipment/weapons/\">knight sword</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/longsword\">longsword</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/broadsword-nine-ring\">nine-ring broadsword</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/nodachi\">nodachi</a>, rhoka sword, sawtooth sabre, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/scimitar\">scimitar</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/scythe\">scythe</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/sword-seven-branched\">seven-branched sword</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/shotel\">shotel</a>, sickle-sword, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/split-blade-sword-heavy-blades-group/\">split-blade sword</a>, switchscythe, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/sword-temple\">temple sword</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/terbutje\">terbutje</a>, and <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/sword-two-bladed\">two-bladed sword</a>.</li> <li><strong>Blades, Light</strong>: <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/bayonet\">bayonet</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/broken-back-seax-light-blades-group/\">broken-back seax</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/knife-butterfly\">butterfly knife</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/butterfly-sword\">butterfly sword</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/chakram-crystal\">chakram</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/dagger\">dagger</a>, deer horn knife, dogslicer, dueling dagger, fillet knife, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/gladius\">gladius</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/hunga-munga\">hunga munga</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/kama\">kama</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/katar-tri-bladed\">katar</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/kerambit\">kerambit</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/kukri\">kukri</a>, machete, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/madu\">madu</a>, manople, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/pata\">pata</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/quadrens\">quadrens</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/rapier\">rapier</a>, sanpkhang, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/sabre-sawtooth\">sawtooth sabre,</a> <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/scizore\">scizore</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/shortsword\">shortsword</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/sica\">sica</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/sickle\">sickle</a>, spiral rapier, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/starknife\">starknife</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/dagger-swordbreaker\">swordbreaker dagger</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/swordcane\">sword cane</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/wakizashi\">wakizashi</a>, and <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/war-razor\">war razor</a>.</li> <li><strong>Close</strong>: <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/bayonet\">bayonet</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/brass-knuckles\">brass knuckles</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/cestus\">cestus</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/dan-bong\">dan bong</a>, dwarven heavy axe-gauntlet, dwarven light axe-gauntlet, dwarven war-shield, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/emei-piercer\">emei piercer</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/fighting-fan\">fighting fan</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/gauntlet\">gauntlet</a>, <a href=\"https://www.d20pfsrd.com/equipment/armor/shield-heavy-wooden-or-steel\">heavy shield</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/iron-brush\">iron brush</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/katar-tri-bladed\">katar</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/klar\">klar</a>, <a href=\"https://www.d20pfsrd.com/equipment/armor/shield-light-wooden-or-steel\">light shield</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/madu\">madu</a>, man tongs, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/mere-club\">mere club</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/dagger-punching\">punching dagger</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/rope-gauntlet\">rope gauntlet</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/sap\">sap</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/scizore\">scizore</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/spiked-armor\">spiked armor</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/gauntlet\">spiked gauntlet</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/spiked-shield-heavy-or-light\">spiked shield</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/tekko-kagi\">tekko-kagi</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/tonfa\">tonfa</a>, tri-bladed katar, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/strike-unarmed\">unarmed strike</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/stake-wooden\">wooden stake</a>, waveblade, and <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/dart-wushu\">wushu dart</a>.</li> <li><strong>Flails</strong>: <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/battle-poi\">battle poi</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/scarf-bladed\">bladed scarf</a>, cat-o'-nine-tails, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/chain-spear\">chain spear</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/flail-dire\">dire flail</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/kama-double-chained\">double chained kama</a>, dwarven dorn-dergar, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/flail\">flail</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/spear-chain-flying-talon\">flying talon</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/flail-heavy\">heavy flail</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/kusarigama\">kusarigama</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/kyoketsu-shoge\">kyoketsu shoge</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/meteor-hammer\">meteor hammer</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/morningstar\">morningstar</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/whip-nine-section\">nine-section whip</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/nunchaku\">nunchaku</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/sansetsukon-three-section-staff\">sansetsukon</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/whip-scorpion/\">scorpion whip</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/chain-spiked\">spiked chain</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/urumi\">urumi</a>, and <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/whip\">whip</a>.</li> <li><strong>Hammers</strong>: <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/aklys\">aklys</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/battle-aspergillum\">battle aspergillum</a>, chain-hammer, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/club\">club</a>, combat wok, dwarven ram hammer, dwarven sphinx hammer, earth breaker, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/club-great\">greatclub</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/mace-heavy\">heavy mace</a>, lantern staff, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/hammer-light\">light hammer</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/mace-light\">light mace</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/mere-club\">mere club</a>, planson, quarterstaff, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/taiaha\">taiaha</a>, tenderizer, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/tetsubo\">tetsubo</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/wahaika\">wahaika</a>, and <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/warhammer\">warhammer</a>.</li> <li><strong>Natural</strong>: <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/strike-unarmed\">unarmed strike</a> and all <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Natural-Attacks\">natural weapons</a>, such as bite, claw, gore, tail, and wing.</li> <li>Polearms: <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/bardiche\">bardiche</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/bec-de-corbin\">bec de corbin</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/bill\">bill</a>, boarding gaff, crook, dwarven giant-sticker, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/fauchard\">fauchard</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/glaive\">glaive</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/glaive-guisarme\">glaive-guisarme</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/guisarme\">guisarme</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/halberd\">halberd</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/lance-hooked\">hooked lance</a>, horsechopper, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/hammer-lucerne\">lucerne hammer</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/mancatcher\">mancatcher</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/monk-s-spade\">monk's spade</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/naginata\">naginata</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/nodachi\">nodachi</a>, ogre hook, <a href=\"https://www.finalfantasyd20.com/equipment/weapons/\">qu battle fork</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/ranseur\">ranseur</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/rhomphaia\">rhomphaia</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/tepoztopilli\">tepoztopilli</a>, and <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/tiger-fork\">tiger fork</a>.</li> <li><strong>Spears</strong>: <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/amentum\">amentum</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/spear-boar\">boar spear</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/chain-spear\">chain spear</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/double-spear-spears-group/\">double spear</a>, elven branched spear, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/harpoon\">harpoon</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/javelin\">javelin</a>, ladle of pain, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/lance\">lance</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/longspear\">longspear</a>, orc skull ram, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/pilum\">pilum</a>, planson, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/shortspear\">shortspear</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/sibat\">sibat</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/spear\">spear</a>, stormshaft javelin, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/tiger-fork\">tiger fork</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/spear-totem/\">totem spear</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/trident\">trident</a>, and weighted spear.</li> <li><strong>Tribal</strong>: <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/club\">Club</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/dagger\">dagger</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/club-great\">greatclub</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/handaxe\">handaxe</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/handaxe\">heavy shield</a>, <a href=\"https://www.d20pfsrd.com/equipment/armor/shield-light-wooden-or-steel\">light shield</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/shortspear\">shortspear</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/spear\">spear</a>, <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/axe-throwing\">throwing axe</a>, and <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/strike-unarmed\">unarmed strike</a>.</li> </ul>"
+        },
+        "subType": "classFeat",
+        "tags": [
+          "Weapons"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!rhIehS0RlKwxHXXt.7l1aZ6vklFtNmq1P",
+      "flags": {}
+    },
+    {
+      "_id": "1x5JGC7niOUzMvMb",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "flags": {
+        "ffd20-pf1": {
+          "legacy": {
+            "links": {
+              "classAssociations": {
+                "1d6yJ8zI9HAAEGI1": 1,
+                "gI3rdiqsQwfcJ97E": 1,
+                "jJQWdrk4Hi7QLNbT": 1,
+                "tVk2QDz1YRsX2ZyV": 1
+              }
+            }
+          },
+          "parentClass": "Necromancer"
+        }
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Bone Commander - Abilities",
+      "system": {
+        "bab": "med",
+        "changes": [
+          {
+            "_id": "lcnjxowa",
+            "formula": "floor((@classes.boneCommanderAbilities.level+3)/5)+floor(@classes.boneCommanderAbilities.level/5)",
+            "target": "nac",
+            "type": "base"
+          }
+        ],
+        "classSkills": {
+          "acr": true,
+          "clm": true,
+          "dis": true,
+          "int": true,
+          "kar": true,
+          "kre": true,
+          "per": true,
+          "sen": true,
+          "spl": true,
+          "ste": true,
+          "swm": true
+        },
+        "description": {
+          "value": "<p>Adjust skill points to negitive int to ensure correct count.</p> <p>The necromancer develops a strong connection to the mystic powers of death and learns to walk a path between the living and the dead. He begins play with a bone commander of his choice: Warrior, Rogue, Sniper, or Wizard. This bone commander is a loyal companion that accompanies the necromancer on his adventures and can communicate in common with a raspy voice. It takes a full-<wbr />round action to summon a bone commander. If the necromancer dies, his bone commander is destroyed, and the necromancer must perform a necromantic ritual that requires 8 hours of uninterrupted concentration and costs 100 gil per necromancer level in material components to summon a new bone commander.</p> <h2></h2> <h2>Table: Bone Commander Base Statistics</h2> <table> <thead> <tr> <th>Class<br />Level</th> <th>Special</th> </tr> </thead> <tbody> <tr> <td>1st</td> <td>Undead traits, armor / weapon proficiency, shared spells, link</td> </tr> <tr> <td>2nd</td> <td>&mdash;</td> </tr> <tr> <td>3rd</td> <td>Evasion</td> </tr> <tr> <td>4th</td> <td>Ability score increase</td> </tr> <tr> <td>5th</td> <td>&mdash;</td> </tr> <tr> <td>6th</td> <td>&mdash;</td> </tr> <tr> <td>7th</td> <td>&mdash;</td> </tr> <tr> <td>8th</td> <td>&mdash;</td> </tr> <tr> <td>9th</td> <td>Ability score increase</td> </tr> <tr> <td>10th</td> <td>&mdash;</td> </tr> <tr> <td>11th</td> <td>&mdash;</td> </tr> <tr> <td>12th</td> <td>&mdash;</td> </tr> <tr> <td>13th</td> <td>&mdash;</td> </tr> <tr> <td>14th</td> <td>Ability score increase</td> </tr> <tr> <td>15th</td> <td>Improved Evasion</td> </tr> <tr> <td>16th</td> <td>&mdash;</td> </tr> <tr> <td>17th</td> <td>&mdash;</td> </tr> <tr> <td>18th</td> <td>&mdash;</td> </tr> <tr> <td>19th</td> <td>&mdash;</td> </tr> <tr> <td>20th</td> <td>Ability score increase</td> </tr> </tbody> </table> <p><em>Class Level:</em> The character's necromancer level. The necromancer's class levels stack with levels of any other classes that are entitled to a bone commander for the purpose of determining the bone commander's statistics.</p> <p> </p> <p><em>HD:</em> This is the total number of eight-<wbr />sided (d8) Hit Dice the bone commander possesses, but it possesses no Constitution score. Bone commanders use their Charisma score in place of their Constitution score.</p> <p><em>BAB:</em> This is the bone commander's base attack bonus. Bone commanders do not gain additional attacks using their natural weapons for a high base attack bonus.</p> <p><em>Fort/Ref/Will:</em> These are the bone commander's base saving throw bonuses. A bone commander has good Will saves.</p> <p><em>Skills:</em> This lists the total skill ranks for the bone commander. Bone commanders can assign skill ranks to any skill listed below. A bone commander cannot have more ranks in a skill than it has Hit Dice.</p> <p>Bone commanders can have ranks in any of the following skills:</p> <p>Acrobatics, Climb, Disguise, Intimidate, Knowledge (arcana), Knowledge (religion), Perception, Sense Motive, Spellcraft, Stealth, and Swim. In addition, at 1st level, the necromancer can choose 4 additional skills to be class skills for his bone commander.</p> <p><em>Feats:</em> This is the total number of feats possessed by a bone commander. Bone commanders can select any feat that they qualify for. Bone commander feats are set once chosen.</p> <p><em>Armor Bonus: </em>The number noted here is an improvement to the bone commander's existing natural armor bonus.</p> <p><em>Primary Ability Bonus:</em> Add this bonus to the bone commander's two primary ability scores. The bone commander's primary ability scores are determined by its base form.</p> <p><em>Secondary Ability Bonus:</em> Add this bonus to the bone commander's secondary ability score. The bone commander's secondary ability score is determined by its base form.</p> <p><em>Ability Score Increase (Ex):</em> The bone commander adds +1 to any one of its ability scores.</p> <p><em>Undead Traits (Ex):</em> The bone commander has darkvision out to a range of 60 feet, has immunity to poison, sleep, disable, immobilize and stunning status effects. Immunity to any effect that requires a Fortitude save (unless the effect also works on objects or is harmless). Not at risk of death from massive damage, but is immediately destroyed when reduced to 0 hit points. Not affected by <a href=\"https://www.finalfantasyd20.com/magic/spells/r/raise/\">Raise</a> spells or abilities. Absorbs any shadow damage, and takes half again as much from holy damage.</p> <p><em>Armor/Weapon Proficiency (Ex):</em> The bone commander is proficient with weapons and armor according to the class they emulate (as noted above).</p> <p><em>Share Spells (Ex):</em> The necromancer may cast a spell with a target of \"You\" on his bone commander (as a touch range spell) instead of on himself. A necromancer may cast spells on his bone commander even if the spells normally do not affect creatures of the companion's type (undead). This ability does not allow the bone commander to share abilities that are not spells, even if they function like spells.</p> <p><em>Link (Ex):</em> A necromancer and his bone commander share a mental link allows for communication across any distance (as long as they are on the same plane). This communication is a free action, allowing the necromancer to give orders to his bone commander at any time. In addition, magic items interfere with the necromancer's connection to his bone commander. As a result, the necromancer and his bone commander share magic item slots. For example, if the necromancer is wearing a ring, his bone commander can wear no more than one ring. In case of a conflict, the items worn by the necromancer remain active, and those used by the bone commander become dormant. The bone commander must possess the appropriate appendages to utilize a magic item.</p> <p><em>Evasion (Ex):</em> If a bone commander is subjected to an attack that normally allows a Reflex save for half damage, it takes no damage if it makes a successful saving throw.</p> <p> </p> <p><em>Improved Evasion (Ex):</em> When subjected to an attack that allows a Reflex saving throw for half damage, a bone commander takes no damage if it makes a successful saving throw and only half damage if the saving throw fails.</p>"
+        },
+        "hd": 0,
+        "hp": 0,
+        "links": {
+          "classAssociations": [
+            {
+              "level": 1,
+              "name": "Undead Traits",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.eaRwpCw86TpNpbdH"
+            },
+            {
+              "level": 1,
+              "name": "Share Spells",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.OVGVkvsE3WioZHxJ"
+            },
+            {
+              "level": 1,
+              "name": "Link",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.62B9XByCHcyWDI7r"
+            },
+            {
+              "level": 3,
+              "name": "Evasion",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.Ii63TrRkKnldOngz"
+            },
+            {
+              "level": 15,
+              "name": "Improved Evasion",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.8otNz5tYdWkgFb1v"
+            },
+            {
+              "level": 4,
+              "name": "Ability score increase",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.cusbbxb74GMmMEiO"
+            },
+            {
+              "level": 1,
+              "name": "Claws",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.yFsr98OcGT7Kq2Il"
+            }
+          ]
+        },
+        "savingThrows": {
+          "will": {
+            "value": "high"
+          }
+        },
+        "subType": "racial",
+        "tag": "boneCommanderAbilities"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!rhIehS0RlKwxHXXt.1x5JGC7niOUzMvMb"
+    },
+    {
+      "_id": "1d6yJ8zI9HAAEGI1",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Undead Traits",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<p>The bone commander has darkvision out to a range of 60 feet, has immunity to poison, sleep, disable, immobilize and stunning status effects. Immunity to any effect that requires a Fortitude save (unless the effect also works on objects or is harmless). Not at risk of death from massive damage, but is immediately destroyed when reduced to 0 hit points. Not affected by <a href=\"https://www.finalfantasyd20.com/magic/spells/r/raise/\">Raise</a> spells or abilities. Absorbs any shadow damage, and takes half again as much from holy damage.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!rhIehS0RlKwxHXXt.1d6yJ8zI9HAAEGI1",
+      "flags": {}
+    },
+    {
+      "_id": "jJQWdrk4Hi7QLNbT",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Share Spells",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<p>The necromancer may cast a spell with a target of \"You\" on his bone commander (as a touch range spell) instead of on himself. A necromancer may cast spells on his bone commander even if the spells normally do not affect creatures of the companion's type (undead). This ability does not allow the bone commander to share abilities that are not spells, even if they function like spells.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!rhIehS0RlKwxHXXt.jJQWdrk4Hi7QLNbT",
+      "flags": {}
+    },
+    {
+      "_id": "tVk2QDz1YRsX2ZyV",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Link",
+      "system": {
+        "abilityType": "ex",
+        "associations": {
+          "classes": [
+            "Bone Commander"
+          ]
+        },
+        "description": {
+          "value": "<p>A necromancer and his bone commander share a mental link allows for communication across any distance (as long as they are on the same plane). This communication is a free action, allowing the necromancer to give orders to his bone commander at any time. In addition, magic items interfere with the necromancer's connection to his bone commander. As a result, the necromancer and his bone commander share magic item slots. For example, if the necromancer is wearing a ring, his bone commander can wear no more than one ring. In case of a conflict, the items worn by the necromancer remain active, and those used by the bone commander become dormant. The bone commander must possess the appropriate appendages to utilize a magic item.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!rhIehS0RlKwxHXXt.tVk2QDz1YRsX2ZyV",
+      "flags": {}
+    },
+    {
+      "_id": "gI3rdiqsQwfcJ97E",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/creatures/claws/claw-talons-glowing-purple.webp",
+      "name": "Claws",
+      "system": {
+        "actions": [
+          {
+            "_id": "bSKDeMXr7Luozn4k",
+            "ability": {
+              "damage": "str",
+              "damageMult": 1.5
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d4",
+                  "types": [
+                    "slashing"
+                  ]
+                }
+              ]
+            },
+            "extraAttacks": {
+              "formula": {
+                "count": "2"
+              },
+              "type": "custom"
+            },
+            "img": "icons/creatures/claws/claw-talons-glowing-purple.webp",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "tag": "claws"
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!rhIehS0RlKwxHXXt.gI3rdiqsQwfcJ97E",
+      "flags": {}
+    }
+  ],
+  "name": "Bone Commander - Warrior",
+  "prototypeToken": {
+    "actorLink": true,
+    "disposition": 1,
+    "sight": {
+      "enabled": true
+    },
+    "texture": {
+      "src": "systems/pf1/icons/races/creature-types/undead.png"
+    }
+  },
+  "system": {
+    "attributes": {
+      "hpAbility": "cha",
+      "quadruped": false,
+      "savingThrows": {
+        "fort": {
+          "ability": "cha"
+        }
+      },
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Primary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "quaternary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Quaternary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "secondary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "autoSpellLevels": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared"
+          },
+          "tertiary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          }
+        }
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "dr": {
+        "custom": "DR 5/bludgeoning"
+      },
+      "senses": {
+        "custom": "darkvision (60')"
+      }
+    }
+  },
+  "type": "character",
+  "effects": [],
+  "_key": "!actors!rhIehS0RlKwxHXXt",
+  "flags": {}
+}

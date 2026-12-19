@@ -1,0 +1,61 @@
+{
+  "_id": "vwSfUZMXPL4a6feP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Aevum: Reverse Timeline",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "lFmPCR9IB5Y7mAcZ",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "personal"
+        },
+        "tag": "aevumReverseTimeline"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending an aevum, a time mage can draw information from his future or past, allowing him to instantly gain the benefits of considerable study and reflection. He can also peer briefly into the future to see how others react to his various attempts at negotiation or subterfuge. The time mage can make a single ability check or skill check with a result equal to 20 + his total ability or skill bonus.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor([[@classes.timeMage.level]]-1/4)",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!vwSfUZMXPL4a6feP",
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "xrKsTzFGGhZznRWX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Unavoidable Onslaught",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 16th level, a chocobo knight's mounted charge is not blocked by friendly creatures.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Combat"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!xrKsTzFGGhZznRWX",
+  "flags": {}
+}

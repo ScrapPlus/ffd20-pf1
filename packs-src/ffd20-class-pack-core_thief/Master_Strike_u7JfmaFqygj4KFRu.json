@@ -1,0 +1,48 @@
+{
+  "_id": "u7JfmaFqygj4KFRu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/skills/weapon_39.jpg",
+  "name": "Master Strike",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "vykM00K6YOOewolK",
+        "activation": {
+          "type": "free"
+        },
+        "img": "systems/pf1/icons/skills/weapon_39.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Thief"
+      ]
+    },
+    "description": {
+      "value": "<p>Upon reaching 20th level, a thief becomes incredibly deadly when dealing sneak attack damage. Each time the thief deals sneak attack damage, she can choose one of the following three effects: the target can be put to sleep for 1d4 hours, paralyzed for 2d6 rounds, or slain. Regardless of the effect chosen, the target receives a Fortitude save to negate the additional effect. The DC of this save is equal to 10 + half of the thief's level + her Intelligence modifier. Once a creature has been the target of a master strike, regardless of whether or not the save is made, that creature is immune to that thief's master strike for 24 hours. Creatures that are immune to sneak attack damage are also immune to this ability.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!u7JfmaFqygj4KFRu",
+  "flags": {}
+}

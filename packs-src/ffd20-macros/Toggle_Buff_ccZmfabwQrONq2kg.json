@@ -1,0 +1,16 @@
+{
+  "_id": "ccZmfabwQrONq2kg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "author": "T9i9xVjdkHeFZC72",
+  "command": "// CONFIGURATION// If one or more tokens are selected, those will be used instead of the listed actors// Leave the actorNames array empty to guess the players// Example actorNames: `actorNames: [\"Bob\", \"John\"],`const c = {  actorNames: [],  buffName: \"Mage Armor\"};// END CONFIGURATIONconst tokens = canvas.tokens.controlled;let actors = tokens.map(o => o.actor);if (!actors.length && c.actorNames.length) actors = game.actors.entities.filter(o => c.actorNames.includes(o.name));if (!actors.length) actors = game.actors.entities.filter(o => o.isPC);actors = actors.filter(o => o.hasPerm(game.user, \"OWNER\"));if (!actors.length) ui.notifications.warn(\"No applicable actor(s) found\");else {  for (let actor of actors) {    const buff = actor.items.find(o => o.name === c.buffName && o.type === \"buff\");    if (buff != null) {      let active = getProperty(buff.data, \"data.active\");      if (active == null) active = false;      buff.update({ \"data.active\": !active });    }  }}",
+  "img": "systems/pf1/icons/spells/protect-blue-1.jpg",
+  "name": "Toggle Buff",
+  "scope": "global",
+  "sort": 0,
+  "type": "script",
+  "_key": "!macros!ccZmfabwQrONq2kg"
+}

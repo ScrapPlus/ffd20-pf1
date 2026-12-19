@@ -1,0 +1,474 @@
+{
+  "_id": "aSJqnbq4GSnrRATO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "effects": [
+    {
+      "_id": "eHaMwoIx1pZK9um1",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "duration": {
+        "startTime": 0
+      },
+      "flags": {
+        "ffd20": {
+          "show": true
+        }
+      },
+      "img": "icons/svg/hazard.svg",
+      "name": "Possable Error",
+      "sort": 0,
+      "tint": "#ffffff",
+      "type": "base",
+      "_key": "!actors.effects!aSJqnbq4GSnrRATO.eHaMwoIx1pZK9um1"
+    }
+  ],
+  "img": "modules/ffd20-pf1/assets/bestiary/spider-corrosive_spider.webp",
+  "items": [
+    {
+      "_id": "de5n4r6Iq9iB35yN",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.racial-hd.Item.AjUleVwKSsSaDI4N",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/green_13.jpg",
+      "name": "Magical Beast",
+      "system": {
+        "bab": "high",
+        "classSkills": {
+          "acr": true,
+          "clm": true,
+          "fly": true,
+          "per": true,
+          "ste": true,
+          "swm": true
+        },
+        "description": {
+          "value": "<p>Magical beasts are similar to animals but can have <em>Intelligence</em> scores higher than 2 (in which case the magical beast knows at least one language, but can't necessarily speak). Magical beasts usually have supernatural or extraordinary abilities, but are sometimes merely bizarre in appearance or habits.</p> <h2>Features</h2> <p>A magical beast has the following features.</p> <ul> <li>d10 Hit Die.</li> <li>Base attack bonus equal to total Hit Dice (fast progression).</li> <li>Good <em>Fortitude</em> and <em>Reflex</em> saves.</li> <li>Skill points equal to 2 + Int modifier (minimum 1) per Hit Die. The following are class skills for magical beasts: <em>Acrobatics</em>, <em>Climb</em>, <em>Fly</em>, <em>Perception</em>, <em>Stealth</em>, <em>Swim</em>.</li> </ul> <h2>Traits</h2> <p>A magical beast possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li><em>Darkvision</em> 60 feet.</li> <li><em>Low-light vision</em>.</li> <li>Proficient with its natural weapons only.</li> <li>Proficient with no armor.</li> <li>Magical beasts breathe, eat, and sleep.</li> </ul>"
+        },
+        "hd": 10,
+        "hp": 22,
+        "level": 4,
+        "savingThrows": {
+          "fort": {
+            "value": "high"
+          },
+          "ref": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 2,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!aSJqnbq4GSnrRATO.de5n4r6Iq9iB35yN",
+      "flags": {}
+    },
+    {
+      "_id": "YHayPmvttfvHSoJE",
+      "_stats": {
+        "compendiumSource": "Actor.VKyFPn10pCpDxdi9.Item.qug5Jc4pthMcWb3d",
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/book.svg",
+      "name": "Spider Traits",
+      "system": {
+        "changes": [
+          {
+            "_id": "crLfkQQK",
+            "formula": "4",
+            "target": "skill.per",
+            "type": "racial"
+          },
+          {
+            "_id": "j8XT4fPM",
+            "formula": "4",
+            "target": "skill.ste",
+            "type": "racial"
+          },
+          {
+            "_id": "Td2gnLGl",
+            "formula": "8",
+            "target": "skill.clm",
+            "type": "racial"
+          }
+        ],
+        "contextNotes": [
+          {
+            "target": "skill.per",
+            "text": "+[[4]] when in webs"
+          },
+          {
+            "target": "skill.ste",
+            "text": "+[[4]] when in webs"
+          }
+        ],
+        "subType": "racial",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!aSJqnbq4GSnrRATO.YHayPmvttfvHSoJE",
+      "flags": {}
+    },
+    {
+      "_id": "91F06bhin3E0uy2m",
+      "_stats": {
+        "compendiumSource": "Actor.VKyFPn10pCpDxdi9.Item.ulHeoaHACs9lkxKj",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/blood_07.jpg",
+      "name": "Bite",
+      "system": {
+        "actions": [
+          {
+            "_id": "PSqAO4xIUEnwDnDo",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1.5
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "attackName": "Bite",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "img": "systems/pf1/icons/skills/blood_07.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5",
+                "damageMult": 1
+              }
+            },
+            "notes": {
+              "effect": [
+                "frequency 1/round for 4 rounds; effect 1d2 Strength damage; cure 1 save."
+              ]
+            },
+            "range": {
+              "units": "melee"
+            },
+            "save": {
+              "dc": "14",
+              "description": "Save on injury",
+              "type": "fort"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!aSJqnbq4GSnrRATO.91F06bhin3E0uy2m",
+      "flags": {}
+    },
+    {
+      "_id": "mCWBx1955oBprxYD",
+      "_stats": {
+        "compendiumSource": "Actor.2dZCybPtm2jIqMk8.Item.tbuME5SeYAHYVgIO",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/webs.jpg",
+      "name": "Corrosive Web (Su)",
+      "system": {
+        "actions": [
+          {
+            "_id": "lD2cVd98fnJtIYwE",
+            "actionType": "save",
+            "activation": {
+              "type": "standard"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6",
+                  "types": [
+                    "nonelemental"
+                  ]
+                }
+              ]
+            },
+            "img": "systems/pf1/icons/items/inventory/webs.jpg",
+            "measureTemplate": {
+              "color": "#ad019e",
+              "size": "15",
+              "type": "cone"
+            },
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "effect": [
+                "can break loose by spending 1 round and making a DC 14 Strength check or Escape Artist check.",
+                "Damage is for every turn, use ability Continuing Damage"
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "save": {
+              "dc": "14",
+              "description": "Reflex save (DC 14) or are entangled for [[2d4]](2d4) rounds",
+              "type": "ref"
+            }
+          },
+          {
+            "_id": "eaYaoGf4RIqp2lAX",
+            "activation": {
+              "type": "special"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6",
+                  "types": [
+                    "nonelemental"
+                  ]
+                }
+              ]
+            },
+            "img": "systems/pf1/icons/items/inventory/webs.jpg",
+            "name": "Continuing Damage",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "target": {
+              "value": "Any in Web"
+            },
+            "uses": {
+              "autoDeductChargesCost": "0"
+            }
+          }
+        ],
+        "attackNotes": [
+          ""
+        ],
+        "description": {
+          "value": "<p>1/day, a corrosive spider can throw a corrosive web on enemies in a 15-ft.-cone burst. All creatures caught within the cone must make a Reflex save (DC 14) or are entangled for 2d4 rounds, but can break loose by spending 1 round and making a DC 14 Strength check or Escape Artist check. The webbed victims take 1d6 points of non-elemental damage per round while in the web. The strands of the web are flammable. A magic flaming sword can slash them away as easily as a hand brushes away cobwebs. Any fire—a torch, burning oil, a flaming sword, and so forth—can set the webs alight and burn away in 1 round. All creatures within flaming webs take 2d4 points of fire damage from the flames. This save is Constitution-based. Blue mages may learn this ability as a 2nd level spell (Knowledge: Arcana DC 19).</p>"
+        },
+        "proficient": true,
+        "subType": "racialAbility",
+        "uses": {
+          "maxFormula": "1",
+          "per": "day",
+          "value": 1
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!aSJqnbq4GSnrRATO.mCWBx1955oBprxYD",
+      "flags": {}
+    },
+    {
+      "_id": "pRydm2T0kMOGTp56",
+      "_stats": {
+        "compendiumSource": "Actor.VKyFPn10pCpDxdi9.Item.Gi5I574eWpNJwC0N",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/yellow_03.jpg",
+      "name": "Critical Attack (Ex)",
+      "system": {
+        "actions": [
+          {
+            "_id": "VqIPWnhwVwy8ahTQ",
+            "ability": {
+              "attack": "str"
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Bite",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "floor((1d6+1)*1.5)",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "img": "systems/pf1/icons/skills/blood_07.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5",
+                "damageMult": 1
+              }
+            },
+            "notes": {
+              "effect": [
+                "frequency 1/round for 6 rounds; effect 1d3 Strength damage and staggered; cure 2 saves."
+              ],
+              "footer": [
+                "Reuseable in [[1d4]] rounds"
+              ]
+            },
+            "range": {
+              "units": "melee"
+            },
+            "save": {
+              "dc": "17",
+              "description": "Save on injury",
+              "type": "fort"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Once every 1d4 rounds as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, the black widow can inflict more pain than normal. If they succeed at hitting with their bite attack, the damage is 1d8+6 x 1.5 for total damage.</p>"
+        },
+        "proficient": true,
+        "subType": "racialAbility",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!aSJqnbq4GSnrRATO.pRydm2T0kMOGTp56",
+      "flags": {}
+    },
+    {
+      "_id": "aBJXbROcZ7WMmtkG",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/hazard.svg",
+      "name": "Possable Error",
+      "system": {
+        "active": true,
+        "contextNotes": [
+          {
+            "target": "skill.clm",
+            "text": "Version in Bestiary is lower then here, please check"
+          },
+          {
+            "target": "skill.per",
+            "text": "Version in Bestiary is lower then here, please check"
+          },
+          {
+            "target": "skill.ste",
+            "text": "Version in Bestiary is lower then here, please check"
+          }
+        ],
+        "level": null,
+        "subType": "misc"
+      },
+      "type": "buff",
+      "effects": [],
+      "_key": "!actors.items!aSJqnbq4GSnrRATO.aBJXbROcZ7WMmtkG",
+      "flags": {}
+    }
+  ],
+  "name": "Corrosive Spider",
+  "prototypeToken": {
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/bestiary/spider-corrosive_spider.webp"
+    }
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 2
+      },
+      "con": {
+        "value": 14
+      },
+      "dex": {
+        "value": 18
+      },
+      "int": {
+        "value": null
+      },
+      "str": {
+        "value": 12
+      }
+    },
+    "attributes": {
+      "quadruped": true,
+      "speed": {
+        "climb": {
+          "base": 30
+        }
+      }
+    },
+    "details": {
+      "biography": {
+        "value": "<h1><a href=\"https://www.finalfantasyd20.com/bestiary/vermin/spider-family/corrosive-spider/\">Corrosive Spider</a></h1><p>A spider the size of a man crawls silently from the depths of its funnel-shaped web.</p><h3>Corrosive Spider (CR 2)</h3><p><strong>XP</strong> 600<br>N Medium Magical Beast<br><strong>Init:</strong> +4; <strong>Senses</strong> Darkvision 60 ft., Tremorsense 60 ft.; Perception +5</p><h5>DEFENSE</h5><p><strong>AC</strong> 16, touch 14, flat-footed 12 (+4 dex, +2 natural)<br><strong>hp</strong> 30 [48] (4d10+8)<br><strong>Fort</strong> +6, <strong>Ref</strong> +8, <strong>Will</strong> +1<br><strong>Immune</strong> mind-affecting effects; <strong>Resist</strong> Wind 5</p><h5>OFFENSE</h5><p><strong>Speed</strong> 30 ft., Climb 30 ft.<br><strong>Melee</strong> Bite +5 (1d6+1 plus poison)<br><strong>Special Attack</strong> Corrosive Web, Critical Attack, Web (+8 ranged, DC 14, hp 4)</p><h5>STATISTICS</h5><p><strong>Str</strong> 12, <strong>Dex</strong> 18, <strong>Con</strong> 14, <strong>Int</strong> -, <strong>Wis</strong> 10, <strong>Cha</strong> 2<br><strong>Base Atk</strong> +4; <strong>CMB</strong> +5; <strong>CMD</strong> 19 (31 vs. trip)<br><strong>Skills</strong> Climb +18, Perception +5 (+9 in webs), Stealth +9 (+13 in web); <strong>Racial Modifiers </strong>+4 Perception (+8 in webs), +4 Stealth (+8 in web), +16 Climb</p><h5>SPECIAL ABILITIES</h5><h3>Corrosive Web (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>1/day, a corrosive spider can throw a corrosive web on enemies in a 15-ft.-cone burst. All creatures caught within the cone must make a Reflex save (DC 14) or are entangled for 2d4 rounds, but can break loose by spending 1 round and making a DC 14 Strength check or Escape Artist check. The webbed victims take 1d6 points of non-elemental damage per round while in the web. The strands of the web are flammable. A magic flaming sword can slash them away as easily as a hand brushes away cobwebs. Any fire—a torch, burning oil, a flaming sword, and so forth—can set the webs alight and burn away in 1 round. All creatures within flaming webs take 2d4 points of fire damage from the flames. This save is Constitution-based. Blue mages may learn this ability as a 2nd level spell (Knowledge: Arcana DC 19).</p><h3>Critical Attack (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Once every 1d4 rounds as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, the corrosive spider can inflict more pain than normal. If they succeed at hitting with their bite attack, the damage is 1d6+1 x 1.5 for total damage.</p><h3>Poison (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Bite - injury; save Fort DC 14; frequency 1/round for 4 rounds; effect 1d2 Strength damage; cure 1 save.</p>"
+      },
+      "cr": {
+        "base": 2
+      }
+    },
+    "skills": {
+      "clm": {
+        "rank": 1
+      },
+      "per": {
+        "rank": 1
+      },
+      "ste": {
+        "rank": 1
+      }
+    },
+    "traits": {
+      "ci": [
+        "mind-affecting effects"
+      ],
+      "eres": {
+        "value": [
+          {
+            "amount": 5,
+            "operator": true,
+            "types": [
+              "wind",
+              ""
+            ]
+          }
+        ]
+      },
+      "senses": {
+        "dv": {
+          "value": 60
+        },
+        "ts": {
+          "value": 60
+        }
+      }
+    }
+  },
+  "type": "npc",
+  "_key": "!actors!aSJqnbq4GSnrRATO",
+  "flags": {}
+}

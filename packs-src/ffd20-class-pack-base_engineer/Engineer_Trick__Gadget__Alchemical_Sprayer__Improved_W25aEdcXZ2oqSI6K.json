@@ -1,0 +1,33 @@
+{
+  "_id": "W25aEdcXZ2oqSI6K",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Gadget: Alchemical Sprayer, Improved",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite(s): Engineer 6, Alchemical Sprayer gadget trick</p> <p>This upgraded version of the alchemical sprayer contains a valve, which lets the engineer attach a single bottle of magical oil to the gadget. Attaching an oil bottle is a standard action, and switching between the normal tank and oil tank is a swift action. The oil can be used between other substances without requiring the sprayer to be cleaned. The oil can be fired just like other substances. However, oil cannot affect more targets than its base spell would allow (e.g., oil of haste would affect multiple targets, but oil of cure would only affect one).</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!W25aEdcXZ2oqSI6K",
+  "flags": {}
+}

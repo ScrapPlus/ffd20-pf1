@@ -1,0 +1,30 @@
+{
+  "_id": "AMNz7RmAz1qdPdbb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Cry Havok",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 6, Battlecry rage power</p> <p> </p> <p>When the berserker uses his battlecry rage power, affected creatures using the charge action gain a +10-foot enhancement bonus to their speed by 10 feet and deal double the normal battlecry damage bonus if they hit with an attack at the end of a charge.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!AMNz7RmAz1qdPdbb",
+  "flags": {}
+}

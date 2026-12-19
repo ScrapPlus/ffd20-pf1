@@ -1,0 +1,60 @@
+{
+  "_id": "bMbz9sGp6Dhy44jP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Misfortune: Unwilling Bodyguard",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "EUY9EsPxSpP7QdkW",
+        "actionType": "save",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "max(1,[[@abilites.cha.mod]])"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor(@classes.gambler.level/2)+@abilities.cha.mod",
+          "description": "Resists",
+          "type": "will"
+        },
+        "tag": "Misfortune"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending 2 luck points, a creature targeted with this misfortune must make a Will save or become irresistibly attractive to ranged attacks. While this misfortune is in effect, any ranged weapon attacks (but not magical ranged touch attacks) that target the lady luck and miss instead target the afflicted enemy, using the same modifiers as the original attack, as long as the enemy is within 10 ft of the lady luck. A lady luck can only have one creature under the effects of unwilling bodyguard at a time.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/archetypes/lady-luck/\">Lady Luck features</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Misfortune",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!bMbz9sGp6Dhy44jP",
+  "flags": {}
+}

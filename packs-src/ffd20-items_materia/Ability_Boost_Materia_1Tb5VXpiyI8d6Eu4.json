@@ -1,0 +1,70 @@
+{
+  "_id": "1Tb5VXpiyI8d6Eu4",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "vYNCO4LzJP5A1sQz",
+  "img": "modules/ffd20-pf1/assets/gems/materia-purple.PNG",
+  "name": "Ability Boost Materia",
+  "system": {
+    "aura": {
+      "school": "enh"
+    },
+    "changes": [
+      {
+        "_id": "ZbPnaVAW",
+        "formula": "@item.flags.dictionary.Level*2",
+        "target": "strPen",
+        "type": "enh"
+      }
+    ],
+    "cl": 8,
+    "description": {
+      "instructions": "<p>Change STR penalty on Changes tab to selected ability score</p><p>When Slotted and item is equiped, check equipped box.</p><p>Change Dictionary Flag Materia level to the level of the materia, and Level from 1 to 2 or 3 as materia level and slotted equipment allow</p><p>Change Price to reflect correct level</p>",
+      "unidentified": "<p>Small purple crystal orb that seems to contain power.</p>",
+      "value": "<p><strong>Type</strong> independent; <strong>Rarity</strong> uncommon<br /><strong>Price (Materia Level)</strong> 4,000 gil (L1); 16,000 gil (L2); 36,000 gil (L3)<br /><strong>Attachable Slot</strong> any<br /><strong>Aura</strong> moderate enhancing; <strong>Caster Level</strong> 8th<br /><strong>Activation</strong> —</p><p>When affixed to a piece of worn equipment or weapon, this materia provides the user the enhancement bonus to a chosen ability score.</p><h5>BONUS</h5><ul><li><strong>Level 1:</strong> This provides a +2 enhancement bonus to any of the ability scores. The ability score is chosen when the materia reaches level 1 and may not be changed later.</li><li><strong>Level 2:</strong> This provides a +4 enhancement bonus to any of the ability scores. The ability score is chosen when the materia reaches level 1 and may not be changed later.</li><li><strong>Level 3:</strong> This provides a +6 enhancement bonus to any of the ability scores. The ability score is chosen when the materia reaches level 1 and may not be changed later.</li></ul>"
+    },
+    "equipmentSubtype": "independent",
+    "equipped": false,
+    "flags": {
+      "dictionary": {
+        "Level": "1",
+        "Materia Level": "1"
+      }
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 4000,
+    "proficient": true,
+    "slot": "any",
+    "sources": [
+      {
+        "date": "2025-03-13",
+        "pages": "https://www.finalfantasyd20.com/magical-items/materia/independent-materia/ability-boost-materia/",
+        "title": "FFd20 Website"
+      }
+    ],
+    "subType": "materia",
+    "unidentified": {
+      "name": "Small purple crystal orb"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!1Tb5VXpiyI8d6Eu4",
+  "flags": {
+    "ffd20-pf1": {
+      "materiaRarity": "uncommon",
+      "materia": true,
+      "materiaType": "independent",
+      "materiaSlot": "any"
+    }
+  }
+}

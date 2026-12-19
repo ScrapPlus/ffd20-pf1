@@ -1,0 +1,40 @@
+{
+  "_id": "jRhaBfGvacj2y37F",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "kKZdAIjgwBgc1T7T",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/doton.png",
+  "name": "Nightshade Art: Penumbral Aegis (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Ninja - Archetype"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "The nightshade adds +[[max(0,@abilities.wis.mod)]] as a bonus to her touch AC. This cannot make her touch AC exceed her normal AC."
+      }
+    ],
+    "description": {
+      "value": "<h3 id=\"nightshade-art\">Nightshade Art</h3><p>As a nightshade gains experience, she learns a number of techniques and powers that enhance her combat skill. Starting at 3rd level, a nightshade gains one nightshade art. She gains an additional nightshade art for every three levels of ninja attained after 3rd level. A nightshade cannot select a particular art more than once. If a nightshade art calls for a saving throw, the DC is equal to 10 + half of the ninja’s level + her Wisdom modifier. A nightshade can choose from any of the following nightshade arts:</p><hr /><p><em>Penumbral Aegis (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><em>Ex</em></a><em>): </em>The nightshade can use shadowstuff to redirect attacks that would normally bypass her defenses. The nightshade adds her Wisdom modifier (minimum +0) as a bonus to her touch AC. This cannot make her touch AC exceed her normal AC. <strong>Prerequisite:</strong> Nightshade 12</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-17",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/archetypes/nightshade/"
+      }
+    ],
+    "subType": "misc"
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!jRhaBfGvacj2y37F",
+  "flags": {}
+}

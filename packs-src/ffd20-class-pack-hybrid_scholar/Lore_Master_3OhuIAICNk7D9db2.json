@@ -1,0 +1,74 @@
+{
+  "_id": "3OhuIAICNk7D9db2",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ESpqdWEkW4HH9cSb",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/dissolve_union.png",
+  "name": "Lore Master",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "3PRy3F1f38Pye5B6",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "take 20",
+        "uses": {
+          "self": {
+            "maxFormula": "ceil((@classes.scholar.level-2)/6)",
+            "per": "day",
+            "value": 1
+          }
+        }
+      },
+      {
+        "_id": "2lVb6Y7pgDLQDnzt",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Take 10"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Scholar"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "intSkills",
+        "text": "Can take 10 on any Knowledge that she has ranks in even when stressed or in combat"
+      }
+    ],
+    "description": {
+      "value": "<h3 id=\"lore-master\">Lore Master (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 8th level, the scholar becomes a master of lore and can take 10 on any Knowledge that she has ranks in even when stressed or in combat. A scholar can choose not to take 10 and can instead roll normally. In addition, once per day, the scholar can take 20 on any Knowledge check as a standard action. She can use this ability one additional time per day for every six levels she possesses beyond 8th.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "1",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!3OhuIAICNk7D9db2",
+  "flags": {}
+}

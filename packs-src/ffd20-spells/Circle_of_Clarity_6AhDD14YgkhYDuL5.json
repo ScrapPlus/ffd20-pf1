@@ -1,0 +1,69 @@
+{
+  "_id": "6AhDD14YgkhYDuL5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Circle of Clarity",
+  "system": {
+    "actions": [
+      {
+        "_id": "hv4KrkfcBEt6SXUa",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "20-ft.-radius emanation centered on a creature, object, or point in space",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 * @cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You create a magical emanation that interferes with all figments and glamers within it, giving creatures a +4 bonus on saving throws to recognize them as illusions. The emanation negates concealment less than total concealment within the area. Perception checks to notice creatures or objects within the area gain a bonus equal to half your caster level (maximum +10). The spell is stationary if cast on a point in space. It is mobile if centered on a creature or object, though creatures or attended objects can negate the spell with a saving throw or spell resistance.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/circle-of-clarity/\">Circle of Clarity</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!6AhDD14YgkhYDuL5",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "enf"
+      ]
+    }
+  }
+}

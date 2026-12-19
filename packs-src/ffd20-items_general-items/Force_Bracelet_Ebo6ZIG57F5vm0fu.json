@@ -1,0 +1,51 @@
+{
+  "_id": "Ebo6ZIG57F5vm0fu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/finger/ring-band-studded-silver.webp",
+  "name": "Force Bracelet",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "gozxozt9",
+        "formula": "2",
+        "target": "wis",
+        "type": "enh"
+      },
+      {
+        "_id": "wz386gtb",
+        "formula": "2",
+        "target": "int",
+        "type": "enh"
+      }
+    ],
+    "cl": 8,
+    "description": {
+      "value": "<p>This bracelet grants a +2 enhancement bonus to Wisdom and Intelligence.</p> <p>Aura: moderate enhancing</p> <p>CL: 8th</p> <p>Spell Needed: Lesser Moogle's Wisdom, Lesser Tarutaru's Cunning</p> <p> </p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 10000,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!Ebo6ZIG57F5vm0fu",
+  "flags": {}
+}

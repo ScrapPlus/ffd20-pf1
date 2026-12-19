@@ -1,0 +1,60 @@
+{
+  "_id": "6jHM1pc9joFzQbnS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Prediction of Failure",
+  "system": {
+    "actions": [
+      {
+        "_id": "Qxc60XLVvW3f6Yrf",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "permanent or [[@cl]] rounds (see text)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will partial",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You wrack the target's body and mind with the anguish and suffering of every bitter failure it will ever experience, rendering it permanently shaken and sickened. A successful Will save reduces the duration to 1 round per level.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/prediction-of-failure/\">Prediction of Failure</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!6jHM1pc9joFzQbnS",
+  "flags": {}
+}

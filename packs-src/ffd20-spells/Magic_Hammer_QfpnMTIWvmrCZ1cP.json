@@ -1,0 +1,68 @@
+{
+  "_id": "QfpnMTIWvmrCZ1cP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/items/weapons/warhammer.png",
+  "name": "Magic Hammer",
+  "system": {
+    "actions": [
+      {
+        "_id": "0JE9uiYNjp4RBnkc",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d4",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/items/weapons/warhammer.png",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the MP destroying ability of a kobold. The caster must make a ranged touch attack, if it hits, the target takes 1d4 points of MP damage.</p> <hr /> <p>Learned From Kobold Family and Vice</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/magic-hammer/\">Magic Hammer</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 1
+      }
+    },
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!QfpnMTIWvmrCZ1cP",
+  "flags": {}
+}

@@ -1,0 +1,74 @@
+{
+  "_id": "Zdc8RVqlktfAmz4Z",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Searing Light",
+  "system": {
+    "actions": [
+      {
+        "_id": "QKnHMmq76hWwwKvJ",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(5, @cl))d8",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "effect": "ray",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "100 + (10 * @cl)",
+          "type": "ray"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Focusing holy power like a ray of the sun, you project a blast of light from your open palm. You must succeed on a ranged touch attack to strike your target. A creature struck by this ray of light takes 1d8 points of holy damage per two caster levels (maximum 5d8).</p> <p>An undead creature takes 1d6 points of holy damage per caster level (maximum 10d6), and an undead creature particularly vulnerable to bright light takes 1d8 points of holy damage per caster level (maximum 10d8). A construct or inanimate object takes only 1d6 points of holy damage per two caster levels (maximum 5d6).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/searing-light/\">Searing Light</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "lit",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Zdc8RVqlktfAmz4Z",
+  "flags": {}
+}

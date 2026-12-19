@@ -1,0 +1,90 @@
+{
+  "_id": "jz0t8OfawuSlUQ3k",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/races/dna.png",
+  "name": "Bone Rogue",
+  "system": {
+    "armorProf": [
+      "lgt"
+    ],
+    "changes": [
+      {
+        "_id": "4j9kkiv7",
+        "formula": "2",
+        "target": "str",
+        "type": "racial"
+      },
+      {
+        "_id": "pc63xhoy",
+        "formula": "6",
+        "target": "dex",
+        "type": "racial"
+      },
+      {
+        "_id": "mjlf6bnt",
+        "formula": "4",
+        "target": "int",
+        "type": "racial"
+      },
+      {
+        "_id": "iyqt2u6q",
+        "formula": "-2",
+        "target": "cha",
+        "type": "racial"
+      },
+      {
+        "_id": "ze3a99ux",
+        "formula": "30",
+        "target": "landSpeed",
+        "type": "racial"
+      },
+      {
+        "_id": "1qpqk8ks",
+        "formula": "1",
+        "target": "nac",
+        "type": "racial"
+      },
+      {
+        "_id": "nx4y6vno",
+        "formula": "floor((@classes.boneCommanderAbilities.level+3)/5)+floor(@classes.boneCommanderAbilities.level/5)",
+        "target": "dex",
+        "type": "racial"
+      },
+      {
+        "_id": "ca99u3hl",
+        "formula": "floor((@classes.boneCommanderAbilities.level+3)/5)+floor(@classes.boneCommanderAbilities.level/5)",
+        "target": "int",
+        "type": "racial"
+      },
+      {
+        "_id": "6uzuqy3q",
+        "formula": "floor(@classes.boneCommanderAbilities.level/5)",
+        "target": "str",
+        "type": "racial"
+      }
+    ],
+    "creatureTypes": [
+      "undead"
+    ],
+    "description": {
+      "value": "<p>Bone Rogue</p> <h5>STARTING STATISTICS</h5> <p>Size: Medium; Speed: 30 ft.; AC: +1 natural armor; Attack: 2 claws (1d4); Ability Scores: Str 12, Dex 16, Con -, Int 14, Wis 10, Cha 8; Primary Ability Scores: Dexterity, Intelligence; Secondary Ability Score: Strength; Special Qualities: darkvision (60'), DR 5/bludgeoning, gains <a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/#sneak-attack\">Sneak Attack</a> as a thief of the same level as its hit dice - 3 (minimum of 1) and gains weapon and armor proficiencies of a thief.</p>"
+    },
+    "weaponProf": [
+      "simple",
+      "chakram",
+      "hand crossbow",
+      "rapier",
+      "sap",
+      "shortbow",
+      "shortsword"
+    ]
+  },
+  "type": "race",
+  "effects": [],
+  "_key": "!items!jz0t8OfawuSlUQ3k",
+  "flags": {}
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "dUmE8c9CMKTk4FBw",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/conditions/exhausted.png",
+  "name": "Exhausted",
+  "system": {
+    "changes": [
+      {
+        "_id": "58W4I8Yq",
+        "formula": "-6",
+        "target": "strPen",
+        "type": "untyped"
+      },
+      {
+        "_id": "hLVisLVt",
+        "formula": "-6",
+        "target": "dexPen",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>An exhausted character moves at half speed, cannot run or charge, and takes a -6 penalty to Strength and Dexterity. After 1 hour of complete rest, an exhausted character becomes fatigued. A fatigued character becomes exhausted by doing something else that would normally cause fatigue.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!dUmE8c9CMKTk4FBw",
+  "flags": {}
+}

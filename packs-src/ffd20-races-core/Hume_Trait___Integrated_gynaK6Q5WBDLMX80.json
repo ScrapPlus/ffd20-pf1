@@ -1,0 +1,46 @@
+{
+  "_id": "gynaK6Q5WBDLMX80",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Hume Trait - Integrated",
+  "system": {
+    "changes": [
+      {
+        "_id": "bMTVbWQj",
+        "formula": "1",
+        "target": "skill.blf",
+        "type": "racial"
+      },
+      {
+        "_id": "iUrzXckv",
+        "formula": "1",
+        "target": "skill.dis",
+        "type": "racial"
+      },
+      {
+        "_id": "sZpmLQZm",
+        "formula": "1",
+        "target": "skill.klo",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<p>Humes gain a +1 racial bonus on Bluff, Disguise, and Knowledge (local) checks.</p>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Hume"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!gynaK6Q5WBDLMX80",
+  "flags": {}
+}

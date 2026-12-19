@@ -1,0 +1,66 @@
+{
+  "_id": "B8ofSWz4R9dWzDFU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/salted_earth.png",
+  "name": "Dark Emissary",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "mcUMUkvqnuxLlQSn",
+        "actionType": "save",
+        "activation": {
+          "type": "special"
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/salted_earth.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "save": {
+          "dc": "10+floor((@classes.darkKnight.level)/2)+@abilities.cha.mod",
+          "description": "Resist the effects of crushing despair",
+          "type": "will"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 14th level, a dark knight becomes a true messenger of the forces of darkness he serves. Once per day, the dark knight can expend two uses of his harm touch ability to mark one location within 60 feet with the stain of evil. This location can be any point in space, but the ability works best if placed on an altar, shrine, or other site important to a community.</p><p>The location is affected as if by a desecrate spell. Creatures approaching within 30 feet of the site must succeed at a Will save or suffer the effects of crushing despair.</p><p>Creatures must save against each effect individually, and the effects stack. The caster level for all effects is equal to the dark knight's level. The save DC is equal to 10 + half the dark knight's level + his Charisma modifier.</p><p>A location remains marked in this way for up to 1 day per dark knight level. During this time, the crushing despair is triggered when the first target enters the spell's area. They remain active for 10 minutes, then can be triggered again if targets are within range. If the effects are disabled, they become inactive for 10 minutes, but then can be triggered again as normal. Dispel and similar spells suppress the effects, and all effects of dark emissary can be removed by a consecrate spell cast on the location by a holy knight or white mage of a level equal to or higher than the dark knight.</p><p>Allies or evil creatures who serve the same power or organization as the dark knight are immune to the crushing despair, and automatically know that the location has been marked for their masters. They can treat this location as very familiar for the purpose of bend space and time and similar spells and can use scrying and related spells as though they were familiar with any subject within 20 feet of it. At 14th level, a dark knight can have one marked site active at a time. At 17th and 20th levels, he can add one additional site that is simultaneously active. Marking a new site beyond this limit ends all effects on the oldest active site.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p><p>Add this to Harm Touch Class Feature under Links&gt;Charges</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "2",
+      "maxFormula": "1",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!B8ofSWz4R9dWzDFU",
+  "flags": {}
+}

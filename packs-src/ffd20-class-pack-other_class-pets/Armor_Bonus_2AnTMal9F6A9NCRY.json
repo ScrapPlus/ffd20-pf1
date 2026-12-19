@@ -1,0 +1,44 @@
+{
+  "_id": "2AnTMal9F6A9NCRY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Armor Bonus",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Avatar"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "ndwelhYx",
+        "formula": "0",
+        "target": "aac",
+        "type": "racial"
+      },
+      {
+        "_id": "IdSqO6PH",
+        "formula": "0",
+        "target": "nac",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<p><em>Armor Bonus:</em> The number noted here is the avatar's base total armor bonus. This bonus may be split between an armor bonus and a natural armor bonus, as decided by the summoner. This number is modified by the avatar's base form. An avatar cannot wear armor of any kind, as the armor interferes with the summoner's connection to the avatar.</p><table><thead><tr><th><strong>Class Level</strong></th><th><strong>Armor Bonus</strong></th></tr></thead><tbody><tr><td>1st</td><td>+0</td></tr><tr><td>2nd</td><td>+2</td></tr><tr><td>3rd</td><td>+2</td></tr><tr><td>4th</td><td>+2</td></tr><tr><td>5th</td><td>+4</td></tr><tr><td>6th</td><td>+4</td></tr><tr><td>7th</td><td>+6</td></tr><tr><td>8th</td><td>+6</td></tr><tr><td>9th</td><td>+6</td></tr><tr><td>10th</td><td>+8</td></tr><tr><td>11th</td><td>+8</td></tr><tr><td>12th</td><td>+8</td></tr><tr><td>13th</td><td>+10</td></tr><tr><td>14th</td><td>+10</td></tr><tr><td>15th</td><td>+12</td></tr><tr><td>16th</td><td>+12</td></tr><tr><td>17th</td><td>+14</td></tr><tr><td>18th</td><td>+14</td></tr><tr><td>19th</td><td>+14</td></tr><tr><td>20th</td><td>+16</td></tr></tbody></table><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/summoner/#avatar\">Link to this ability on FFd20</a> This version updated on 09/24/2023</p><hr><p>Programming note</p><p>Given the player can pick the split of armor bonus, please ensure they are correct on the changes tab.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!2AnTMal9F6A9NCRY",
+  "flags": {}
+}

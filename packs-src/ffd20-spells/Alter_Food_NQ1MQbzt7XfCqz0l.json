@@ -1,0 +1,69 @@
+{
+  "_id": "NQ1MQbzt7XfCqz0l",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/spells/Lv0_AlterFood.png",
+  "name": "Alter Food",
+  "system": {
+    "actions": [
+      {
+        "_id": "bvBuoVX54NGp4uvt",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "when fully consumed or 1 hour after casting"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/spells/Lv0_AlterFood.png",
+        "name": "Use",
+        "range": {
+          "minUnits": "touch",
+          "units": "touch"
+        },
+        "target": {
+          "value": "1 lb of edible substances"
+        },
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You touch a piece or plate of food, or container of liquid, altering its existence to be either more pleasing or the worst thing someone has ever seen or eaten.</p><p>The affected food or drink can be chilled or heated to comfortable temperatures, have its flavor increase or decreased by 1-star rating (restaurant standards), and even become more rotten or fresh by 1 day per level. This cantrip cannot purify food, however, if the food was already rotten or poisoned it cannot be removed. This spell only affects commonly eaten items, like vegetables, fruit, and meat, or drink such as water, tea, and alcohol, it can affect monster and creature corpses if they are viable for consumption.</p><p>If the caster wishes to spend 1 MP they can increase the effects of this cantrip to almost becoming a true spell, being able to mask the visible signs of poison from its aesthetic or smell, it also alters the star rating of the food by 3 which can make a simple loaf of bread taste like it was made in a high-class bakery, or a steak taste like it came out of the trash.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 0,
+        "Black Mage": 0,
+        "Geomancer": 0,
+        "Red Mage": 0,
+        "Summoner": 0,
+        "White Mage": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2025-03-18",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/alter-food/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!NQ1MQbzt7XfCqz0l",
+  "flags": {}
+}

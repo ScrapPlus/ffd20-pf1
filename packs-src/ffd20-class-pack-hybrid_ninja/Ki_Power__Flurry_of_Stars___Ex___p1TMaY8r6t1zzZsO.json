@@ -1,0 +1,51 @@
+{
+  "_id": "p1TMaY8r6t1zzZsO",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "VZ1cUspPMdlqQLgG",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/chi.png",
+  "name": "Ki Power: Flurry of Stars ( Ex )",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "fDg0bfkf5dcCFZCx",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "description": {
+      "instructions": "<p>All ki powers need to be linked under <strong>Ki Pool</strong> Links &gt; Charges</p>",
+      "value": "<p>As a ninja continues her training, she learns ki powers that allow her to confuse her foes and grant her supernatural abilities. Starting at 3rd level and every other level thereafter, a ninja learns a new ki power from the list below. Some ki powers have prerequisites. Unless otherwise noted, a ninja cannot select an individual ki power more than once.</p><hr /><h3>Flurry of Stars ( <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex </a>)</h3><p>—</p><p>A ninja with this ability can expend 1 ki point from her ki pool as a swift action before she makes a full-attack attack with shurikens. During that attack, she can throw two additional shurikens at her highest attack bonus, but all of her shuriken attacks are made at a –2 penalty, including the two extra attacks.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-26",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/ki-powers/"
+      }
+    ],
+    "subType": "misc",
+    "tags": [
+      "Ninja Ki Power"
+    ],
+    "uses": {
+      "per": "day"
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!p1TMaY8r6t1zzZsO",
+  "flags": {}
+}

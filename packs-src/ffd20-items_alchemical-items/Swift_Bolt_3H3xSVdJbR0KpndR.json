@@ -1,0 +1,93 @@
+{
+  "_id": "3H3xSVdJbR0KpndR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/ammunition/arrow-simple-grey.webp",
+  "name": "Swift Bolt",
+  "system": {
+    "actions": [
+      {
+        "_id": "1uWjz2t5Qm3ii7BN",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack",
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6+10",
+              "types": [
+                "lightning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/weapons/ammunition/arrow-simple-grey.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "17",
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 10,
+    "description": {
+      "unidentified": "<p>A small crossbow bolt, its too small to use as ammo.</p>",
+      "value": "<p>Inflicts Thunder III (5d6+10 lightning damage; DC 17 Fortitude partial save).</p> <p>Aura: moderate elemental (lightning)</p> <p>CL: 10th</p> <p>Spell Needed: Thunder III</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1500,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Small bolt"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!3H3xSVdJbR0KpndR",
+  "flags": {}
+}

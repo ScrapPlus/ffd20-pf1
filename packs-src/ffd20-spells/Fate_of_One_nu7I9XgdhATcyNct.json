@@ -1,0 +1,56 @@
+{
+  "_id": "nu7I9XgdhATcyNct",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Fate of One",
+  "system": {
+    "actions": [
+      {
+        "_id": "vdKHgbKEHL81otst",
+        "activation": {
+          "type": "immediate"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Your limited omniscience allows you to reroll a saving throw, attack roll, or skill check. The skill check cannot take more than 1 round. Whatever the result of the reroll, you must use it even if it is worse than the original roll. If you use the power to reroll a saving throw, you can cast this spell even when it is not your turn.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/fate-of-one\">Fate of One</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 7,
+        "Time Mage": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!nu7I9XgdhATcyNct",
+  "flags": {}
+}

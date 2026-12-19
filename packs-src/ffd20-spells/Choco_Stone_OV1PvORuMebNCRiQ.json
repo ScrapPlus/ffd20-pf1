@@ -1,0 +1,70 @@
+{
+  "_id": "OV1PvORuMebNCRiQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "icons/svg/stone-path.svg",
+  "name": "Choco Stone",
+  "system": {
+    "actions": [
+      {
+        "_id": "l9u1xil9TSHxViBz",
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Choco Stone",
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6+5",
+              "types": [
+                "earth"
+              ]
+            }
+          ]
+        },
+        "effect": "The caster emulates a brown chocobo's ability to shoot out a burst of stones at an opponent within 30 ft. Requires a ranged touch attack roll to hit that deals 3d6+5 points of earth damage and inflicts the Weighted status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.",
+        "img": "icons/svg/stone-path.svg",
+        "name": "Use",
+        "save": {
+          "description": "Resists Weighted Status",
+          "type": "fort"
+        },
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates a brown chocobo's ability to shoot out a burst of stones at an opponent within 30 ft. Requires a ranged touch attack roll to hit that deals 3d6+5 points of earth damage and inflicts the Weighted status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p><p> </p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "descriptors": [
+      "earth"
+    ],
+    "learnedAt": null,
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!OV1PvORuMebNCRiQ",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

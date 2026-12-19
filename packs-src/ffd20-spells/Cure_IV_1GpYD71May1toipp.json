@@ -1,0 +1,75 @@
+{
+  "_id": "1GpYD71May1toipp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Cure IV",
+  "system": {
+    "actions": [
+      {
+        "_id": "rVcACgHo2zvaZVPF",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "7d6+@ablMod+@cl",
+              "types": [
+                "Healing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will half (— see description)",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A soft white glow surrounds a wounded living creature, healing for 7d6 points of damage + your casting modifier (Wisdom or Charisma) + 1 point per caster level (maximum +20). Since undead are powered by negative energy, this spell deals damage to them instead of curing their wounds. An undead creature can apply Spell Resistance, and can attempt a Will save to take half damage.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/cure-iv/\">Cure IV</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 4,
+        "White Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!1GpYD71May1toipp",
+  "flags": {}
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "aMV04Cr4eoEnjaA9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Regenerative Stance",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 4</p> <p> </p> <p>The berserker can continually replenish his health. At the start of his turn, he regains 1 temporary hit point for every four levels he has (up to 5 hit points per round), but this cannot give him more than his maximum temporary hit points from rage. This is a stance rage power. These temporary hit points stack with themselves.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!aMV04Cr4eoEnjaA9",
+  "flags": {}
+}

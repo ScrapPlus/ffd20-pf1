@@ -1,0 +1,61 @@
+{
+  "_id": "it7Rteo2p7oJDm1N",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Foe Lullaby",
+  "system": {
+    "actions": [
+      {
+        "_id": "OF7X26lrZZuIE9ko",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You play a soft lullaby, lulling an enemy to sleep. Each round this song is in effect, an enemy within 30 feet of the bard suffers the Sleep status effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/foe-lullaby/\">Foe Lullaby</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!it7Rteo2p7oJDm1N",
+  "flags": {}
+}

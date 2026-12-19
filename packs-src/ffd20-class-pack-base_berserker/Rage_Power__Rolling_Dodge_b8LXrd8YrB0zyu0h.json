@@ -1,0 +1,30 @@
+{
+  "_id": "b8LXrd8YrB0zyu0h",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Rolling Dodge",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>The berserker gains a +1 dodge bonus to his Armor Class against ranged attacks for a number of rounds equal to the berserker's current Constitution modifier (minimum 1). This bonus increases by +1 for every 6 levels the berserker has attained. Activating this ability is a move action that does not provoke an attack of opportunity.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!b8LXrd8YrB0zyu0h",
+  "flags": {}
+}

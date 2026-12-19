@@ -1,0 +1,70 @@
+{
+  "_id": "9RwJdVxxzCqecKQm",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Dia",
+  "system": {
+    "actions": [
+      {
+        "_id": "2rKDF3rfuuY3eevA",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A bright light shines in the target's eyes, momentarily distracting him. The target affected by this spell suffers a -2 penalty on Attack rolls and Skill checks.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dia/\">Dia</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!9RwJdVxxzCqecKQm",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "lit"
+      ]
+    }
+  }
+}

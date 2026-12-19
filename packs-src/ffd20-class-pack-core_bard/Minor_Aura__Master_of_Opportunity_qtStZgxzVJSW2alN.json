@@ -1,0 +1,33 @@
+{
+  "_id": "qtStZgxzVJSW2alN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Minor Aura: Master of Opportunity",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>A minor aura lets allies add the bard's Charisma modifier up to the bard's level (if any) to certain rolls.</p> <p> </p> <p><em>Master of Opportunity:</em> Bonus to Armor Class against attacks of opportunity.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Minor Aura"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!qtStZgxzVJSW2alN",
+  "flags": {}
+}

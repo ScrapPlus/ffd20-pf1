@@ -1,0 +1,73 @@
+{
+  "_id": "64r5b2CSpfQDBlTT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Bwi8Z5hE1k3UOalu",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Unearthly Terror",
+  "system": {
+    "actions": [
+      {
+        "_id": "oEtXUIUaBafolzhb",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] round(1 round/level)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You bombard the target's mind with horrifying images and incite fear. The target of this spell who fail their saving throws are shaken for the duration of the spell.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/u/unearthly-terror/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p>"
+    },
+    "descriptors": [
+      "fear",
+      "mind-effecting"
+    ],
+    "learnedAt": {
+      "class": {
+        "Illusionist": 0
+      }
+    },
+    "level": 0,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false,
+    "subschool": [
+      "charm"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!64r5b2CSpfQDBlTT",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "illenf"
+      ]
+    }
+  }
+}

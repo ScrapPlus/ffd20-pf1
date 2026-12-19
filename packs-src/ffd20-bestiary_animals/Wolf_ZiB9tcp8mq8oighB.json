@@ -1,0 +1,455 @@
+{
+  "_id": "ZiB9tcp8mq8oighB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/bestiary/Wolf-ff1-psp.png",
+  "items": [
+    {
+      "_id": "X9XW0iugOEc6NCoG",
+      "_stats": {
+        "compendiumSource": "Item.KmWIfJW52hQufuDm",
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/item-bag.svg",
+      "name": "Animal",
+      "system": {
+        "creatureTypes": [
+          "animal"
+        ],
+        "description": {
+          "value": "<p>Base Animal Race type.</p>"
+        }
+      },
+      "type": "race",
+      "effects": [],
+      "_key": "!actors.items!ZiB9tcp8mq8oighB.X9XW0iugOEc6NCoG",
+      "flags": {}
+    },
+    {
+      "_id": "KdLjpQ0izouhwu3g",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.racial-hd.Item.WJqmmfXscPVpcISH",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/blue_29.jpg",
+      "name": "Animal",
+      "system": {
+        "bab": "med",
+        "classSkills": {
+          "acr": true,
+          "clm": true,
+          "fly": true,
+          "per": true,
+          "ste": true,
+          "swm": true
+        },
+        "description": {
+          "value": "<p>An animal is a living, nonhuman creature, usually a vertebrate with no magical abilities and no innate capacity for language or culture. Animals usually have additional information on how they can serve as companions.</p> <h2>Features</h2> <p>An animal has the following features (unless otherwise noted).</p> <ul> <li>d8 Hit Die.</li> <li>Base attack bonus equal to 3/4 total Hit Dice (medium progression).</li> <li>Good <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> and <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Reflex\">Reflex</a> saves.</li> <li>Skill points equal to 2 + <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Int</a> modifier (minimum 1) per Hit Die. The following are class skills for animals: <a href=\"https://www.d20pfsrd.com/skills/acrobatics\">Acrobatics</a>, <a href=\"https://www.d20pfsrd.com/skills/climb\">Climb</a>, <a href=\"https://www.d20pfsrd.com/skills/fly\">Fly</a>, <a href=\"https://www.d20pfsrd.com/skills/perception\">Perception</a>, <a href=\"https://www.d20pfsrd.com/skills/stealth\">Stealth</a>, and <a href=\"https://www.d20pfsrd.com/skills/swim\">Swim</a>.</li> </ul> <h2>Traits</h2> <p>An animal possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li><a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> score of 1 or 2 (no creature with an <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> score of 3 or higher can be an animal).</li> <li><a href=\"https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Low-Light-Vision\">Low-light vision</a>.</li> <li>Alignment: Always neutral.</li> <li>Treasure: None.</li> <li>Proficient with its natural weapons only. A non-combative herbivore treats its natural weapons as secondary attacks. Such attacks are made with a -5 penalty on the creature's attack rolls, and the animal receives only 1/2 its <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Strength-Str-\">Strength</a> modifier as a damage adjustment.</li> <li>Proficient with no armor unless trained for war. (See <a href=\"https://www.d20pfsrd.com/extras/pathfinder-faq#TOC-War-Trained-11-25-09-\">FAQ</a>s and <a href=\"https://www.d20pfsrd.com/skills/handle-animal\">Handle Animal Skill</a>.)</li> <li>Animals breathe, eat, and sleep.</li> </ul>"
+        },
+        "hp": 9,
+        "level": 2,
+        "savingThrows": {
+          "fort": {
+            "value": "high"
+          },
+          "ref": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 2,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!ZiB9tcp8mq8oighB.KdLjpQ0izouhwu3g",
+      "flags": {}
+    },
+    {
+      "_id": "XVQglSGsmHcEXQ1h",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.8snLqsJN4LLL00Nq",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/toughness.jpg",
+      "name": "Toughness",
+      "system": {
+        "changes": [
+          {
+            "_id": "bl5pemy2",
+            "formula": "max(3, @attributes.hd.total)",
+            "target": "mhp",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>You have enhanced physical stamina.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain +3 hit points. For every Hit Die you possess beyond 3, you gain an additional +1 hit point. If you have more than 3 Hit Dice, you gain +1 hit points whenever you gain a Hit Die (such as when you gain a level).</p></p>"
+        },
+        "tags": [
+          "General",
+          "Defensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!ZiB9tcp8mq8oighB.XVQglSGsmHcEXQ1h",
+      "flags": {}
+    },
+    {
+      "_id": "5J48OiNhCqtxjU5J",
+      "_stats": {
+        "compendiumSource": "Compendium.pf-content.pf-feats.9yua5ZlomvDj1c7D",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/alertness.jpg",
+      "name": "Skill Focus (Perception)",
+      "system": {
+        "changes": [
+          {
+            "_id": "g5lcenjg",
+            "formula": "3 + if(gte(@skills.per.rank, 10), 3)",
+            "target": "skill.per",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "<em>Choose a skill. You are particularly adept at that skill.</em><br/><br/><b>Benefits</b><br/>You get a +3 bonus on all checks involving the chosen skill. If you have 10 or more ranks in that skill, this bonus increases to +6.<br/><br/><b>Special</b><br/>You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new skill."
+        },
+        "tags": [
+          "PFS",
+          "General"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!ZiB9tcp8mq8oighB.5J48OiNhCqtxjU5J",
+      "flags": {}
+    },
+    {
+      "_id": "LDAACAeHa6cNWmD8",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/item-bag.svg",
+      "name": "Racial Skill Modifier",
+      "system": {
+        "contextNotes": [
+          {
+            "target": "skill.sur",
+            "text": "+4 when tracking by scent"
+          }
+        ],
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!ZiB9tcp8mq8oighB.LDAACAeHa6cNWmD8",
+      "flags": {}
+    },
+    {
+      "_id": "SVA713Oh3DPXSexE",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-head.jpg",
+      "name": "Bite",
+      "system": {
+        "actions": [
+          {
+            "_id": "dnWFV13Jj2e78es2",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Bite",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-head.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "footer": [
+                "Free Trip on successful attack"
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!ZiB9tcp8mq8oighB.SVA713Oh3DPXSexE",
+      "flags": {}
+    },
+    {
+      "_id": "FhCGcKDyU1qXvmFq",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/01_PLD/TankRollAction/low_blow.png",
+      "name": "Trip",
+      "system": {
+        "actions": [
+          {
+            "_id": "klgTsxbK8RbMr1y6",
+            "ability": {
+              "attack": "str"
+            },
+            "actionType": "mcman",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Trip",
+            "duration": {
+              "units": "inst"
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/01_PLD/TankRollAction/low_blow.png",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!ZiB9tcp8mq8oighB.FhCGcKDyU1qXvmFq",
+      "flags": {}
+    },
+    {
+      "_id": "UM2GoifhdIoiOoqV",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-head.jpg",
+      "name": "Crunch (Ex)",
+      "system": {
+        "actions": [
+          {
+            "_id": "lxPmgUA8xegZae1E",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Bite",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6",
+                  "types": [
+                    "piercing"
+                  ]
+                },
+                {
+                  "formula": "1d4",
+                  "types": [
+                    "bleed"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-head.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "footer": [
+                "Free Trip on successful attack"
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Once every 1d4 rounds as a swift action, the wolf can bite an additional time while tearing some flesh from their opponent. If they succeed at hitting with their bite attack, the damage is 1d6+1 plus 1d4 bleed per round for 2 rounds.</p>"
+        },
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!ZiB9tcp8mq8oighB.UM2GoifhdIoiOoqV",
+      "flags": {}
+    }
+  ],
+  "name": "Wolf",
+  "prototypeToken": {
+    "sight": {
+      "enabled": true
+    },
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/bestiary/Wolf-ff1-psp.png"
+    }
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 6
+      },
+      "con": {
+        "value": 15
+      },
+      "dex": {
+        "value": 15
+      },
+      "int": {
+        "value": 2
+      },
+      "str": {
+        "value": 13
+      },
+      "wis": {
+        "value": 12
+      }
+    },
+    "attributes": {
+      "naturalAC": 2,
+      "quadruped": true,
+      "speed": {
+        "land": {
+          "base": 50
+        }
+      },
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "name": "Primary"
+          },
+          "quaternary": {
+            "name": "Quaternary"
+          },
+          "secondary": {
+            "name": "Secondary"
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "autoSpellLevels": false,
+            "name": "Spell-likes"
+          },
+          "tertiary": {
+            "name": "Tertiary"
+          }
+        }
+      }
+    },
+    "details": {
+      "biography": {
+        "value": "<p><a href=\"https://www.finalfantasyd20.com/bestiary/animals/wolf-family/wolf/\">Wolf</a></p> <p>A dog-like creature found all over the world. Though it possesses sharp claws and fangs, it is timid by nature. Up until recently, even when it was forced to go after livestock to keep itself fed, it would never approach human settlements. However, as recent reports indicate that these animals have begun openly attacking humans, it had been confirmed that they have grown more ferocious than before. It is unknown whether or not this has anything to do with the broken crystal, but either way it is best to err on the side of caution.</p>"
+      },
+      "cr": {
+        "base": 1
+      }
+    },
+    "skills": {
+      "per": {
+        "rank": 1
+      },
+      "ste": {
+        "rank": 1
+      }
+    },
+    "traits": {
+      "senses": {
+        "custom": "low-light vision, scent",
+        "ll": {
+          "enabled": true
+        }
+      }
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!ZiB9tcp8mq8oighB",
+  "flags": {}
+}

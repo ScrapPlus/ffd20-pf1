@@ -1,0 +1,33 @@
+{
+  "_id": "p4ohSJM3Xrp1qe3z",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Technique: Durable Technique",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>The engineer learns special techniques to increase the durability of any item he creates. Any mundane item, gadget, or masterwork item the engineer creates gains an additional 5 hit points.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!p4ohSJM3Xrp1qe3z",
+  "flags": {}
+}

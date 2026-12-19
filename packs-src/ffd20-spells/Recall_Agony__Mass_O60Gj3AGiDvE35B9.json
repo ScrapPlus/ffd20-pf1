@@ -1,0 +1,69 @@
+{
+  "_id": "O60Gj3AGiDvE35B9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Recall Agony, Mass",
+  "system": {
+    "actions": [
+      {
+        "_id": "g6bT1ExwoyOh5yCP",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "8d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will half",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature/2 levels (maximum of 5), no two of which can be more than 30 ft. apart"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions as <a href=\"https://www.finalfantasyd20.com/magic/spells/r/recall-agony/\">Recall Agony</a> except it deals 8d6 points of non-elemental damage to multiple creatures within the area of effect.</p> <p> </p> <p>The fabric of time parts to your will, revealing wounds your foe has received in the past (or has yet to receive). That foe takes 4d6 points of non-elemental damage as the past (or future) impinges briefly on the present.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/recall-agony-mass/\">Recall Agony, Mass</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/recall-agony/\">Recall Agony</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!O60Gj3AGiDvE35B9",
+  "flags": {}
+}

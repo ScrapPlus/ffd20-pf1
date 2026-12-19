@@ -1,0 +1,74 @@
+{
+  "_id": "DcVW3JpM29wH93ki",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Alluring Embrace",
+  "system": {
+    "actions": [
+      {
+        "_id": "yyWeoc7Re0GcjyWY",
+        "actionType": "heal",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "area": "30-ft.-radius burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(15,@cl))d6",
+              "types": [
+                "Healing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Lakshmi, a beautiful goddess floating on a bed of blankets who sends a bolt of light that streaks towards the area targeted and bursts, filling the area with a soft, warm white light, healing allies for 1d6 points of damage per caster level (maximum 15d6).</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/alluring-embrace/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!DcVW3JpM29wH93ki",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "heal"
+      ]
+    }
+  }
+}

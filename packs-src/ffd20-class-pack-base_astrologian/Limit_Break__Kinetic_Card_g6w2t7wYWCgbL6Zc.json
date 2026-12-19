@@ -1,0 +1,128 @@
+{
+  "_id": "g6w2t7wYWCgbL6Zc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Kinetic Card",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "DyU4866QiGlCIJWG",
+        "actionType": "save",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(floor((@classes.astrologian.level+3)/4)*2)d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "measureTemplate": {
+          "size": "30",
+          "type": "cone"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "If Reflex save is failed, use tarot card explodes"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "dc": "10 + (floor(@classes.astrologian.level/2)) + @abilities.wis.mod",
+          "description": "Reflex half",
+          "type": "ref"
+        },
+        "target": {
+          "value": "Enemies in 30-ft. cone"
+        }
+      },
+      {
+        "_id": "kGlBp2DBveixP7wZ",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(floor((@classes.astrologian.level+3)/4))d6",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "tarot card explodes",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "This is only applied if Limit Break: Kinetic Card is not dodged."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the astrologian to fire a barrage of tarot cards in a 30-ft.-cone. Enemies within the area of effect take 2d6 points of non-elemental damage plus an additional 2d6 per four astrologian levels after 1st. A successful Reflex save (DC 10 + half of the astrologian's level + her Wisdom modifier) halves the damage. In addition, if enemies fail the saving throw, the tarot card explodes (no save), dealing 1d6 points of fire damage plus an additional 1d6 per four astrologian levels after 1st.</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total+3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!g6w2t7wYWCgbL6Zc",
+  "flags": {}
+}

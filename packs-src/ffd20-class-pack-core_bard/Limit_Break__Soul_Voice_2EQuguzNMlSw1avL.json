@@ -1,0 +1,58 @@
+{
+  "_id": "2EQuguzNMlSw1avL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Soul Voice",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "EqNep23Ez2QFyAWH",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1+(floor(([[@classes.bard.level]]-1) / 4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/02_General/limit_break.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "limitBreakSoulVoice"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the bard to be able perform songs with perfect efficiency. For a duration of 1 round + 1 round per four bard levels after 1st, the bard can select one song each round started and performed during the limit break that has all variables and effects maximized and doubled. This limit break requires only a swift action.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!2EQuguzNMlSw1avL",
+  "flags": {}
+}

@@ -1,0 +1,56 @@
+{
+  "_id": "u8r6LoDTcpsRPLqC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Major Summoning",
+  "system": {
+    "actions": [
+      {
+        "_id": "58vdYB4qtVKH8QOU",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "see description"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like minor summoning, except that you can also summon an object of mineral nature: stone, crystal, metal, or the like. The duration of the created item varies with its relative hardness and rarity, as indicated on the following table.</p> <table> <tbody> <tr> <td><strong>Examples</strong></td> <td><strong>Duration</strong></td> </tr> <tr> <td>Vegetable Matter</td> <td>[[2*@cl]] hours</td> </tr> <tr> <td>Stone/Crystal/Base Metals</td> <td>[[1*@cl]] hours</td> </tr> <tr> <td>Precious Metals</td> <td>[[20*@cl]] minutes</td> </tr> <tr> <td>Gems</td> <td>[[10*@cl]] minutes</td> </tr> <tr> <td>Rare Metal*</td> <td>[[1*@cl]] rounds</td> </tr> </tbody> </table> <p>* Includes adamantine, alchemical silver, and mithral. You can't use major summoning to summon a cold iron item.</p> <p><a title=\"Major Summoning\" href=\"https://www.finalfantasyd20.com/magic/spells/m/major-summoning/\" target=\"_blank\">Major Summoning</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!u8r6LoDTcpsRPLqC",
+  "flags": {}
+}

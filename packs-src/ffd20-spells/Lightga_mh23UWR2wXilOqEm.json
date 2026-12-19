@@ -1,0 +1,71 @@
+{
+  "_id": "mh23UWR2wXilOqEm",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "wyj6osq73CzmDKro",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Lightga",
+  "system": {
+    "actions": [
+      {
+        "_id": "WSbVVVzDarYx68hV",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "20-ft.-radius spread",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d8",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/l/lightra/\">Lightra</a>, except it deals 1d8 points of holy damage per caster level (maximum 15d8) and the area of effect increases to a 30-ft-radius spread.</p> <p> </p> <p>A lightra spell is the area of effect version of the <a href=\"https://www.finalfantasyd20.com/magic/spells/l/light/\">light</a>spell. A pillar of holy energy explodes dealing 1d6 points of holy damage per caster level (maximum 10d6) to every creature within the area.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/l/lightga/\">Lightga</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/l/lightra/\">Lightra</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "lit",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!mh23UWR2wXilOqEm",
+  "flags": {}
+}

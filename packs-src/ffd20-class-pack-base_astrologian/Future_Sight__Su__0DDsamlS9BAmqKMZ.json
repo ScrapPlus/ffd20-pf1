@@ -1,0 +1,68 @@
+{
+  "_id": "0DDsamlS9BAmqKMZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Future Sight (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "faa4NcyxpeSSNwDl",
+        "activation": {
+          "type": "free"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "User is Shaken for [[1d4]] rounds."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal"
+        },
+        "target": {
+          "value": "Previous Action"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 9th level, once each day, the astrologian may declare that an action she has just taken did not happen. She may then take a different action. She can do this after the results of her action are known. The mixing of future and present is disorienting. She is shaken for 1d4 rounds after she uses this ability. This does not stack with other fear effects, but nothing can remove this condition. At 12th level, and every three astrologian levels thereafter, she can use this ability an additional time per day.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor((@classes.astrologian.level - 6)/3)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!0DDsamlS9BAmqKMZ",
+  "flags": {}
+}

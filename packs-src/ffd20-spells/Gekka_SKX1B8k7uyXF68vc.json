@@ -1,0 +1,66 @@
+{
+  "_id": "SKX1B8k7uyXF68vc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Gekka",
+  "system": {
+    "actions": [
+      {
+        "_id": "7eW4q8KEAYM0t0tL",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1d4]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature and yourself, or another creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You cause a target creature to focus its attention and become inflicted with Antagonized but on yourself or another target. Both targets must be within the ninjutsu's range. If you choose another target other than yourself to be the antagonist, the target must be willing or fail a Will save as well to become the antagonist. You cannot make an antagonist out of the allies of target creature. The Sense Motive check to break the antagonize uses the Will save of this ninjutsu as the DC. This effect lasts for 1d4 rounds.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/gekka/\">Gekka</a></p>"
+    },
+    "descriptors": [
+      "antagonize"
+    ],
+    "learnedAt": {
+      "class": {
+        "Ninja": 3
+      }
+    },
+    "level": 3,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "mind-affecting"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!SKX1B8k7uyXF68vc",
+  "flags": {}
+}

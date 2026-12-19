@@ -1,0 +1,74 @@
+{
+  "_id": "uGHii86q7NYci7ZV",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Spark",
+  "system": {
+    "actions": [
+      {
+        "_id": "V2awNUPQLwWR7eZG",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "@ablMod + min(5, @cl)",
+              "types": [
+                "lightning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Reflex partial",
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature afflicted with Static status effect"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target for this spell requires the Static status effect to be in effect. Once you cast this spell, the Static status effect is removed and a blast of lightning bursts from the target. The blast deals lightning damage equal to your caster level (maximum 5) plus your Intelligence modifier to the primary target. After it strikes, lightning can arc to a number of secondary targets equal to your caster level (maximum 5). The secondary blasts each strike one target and deal half as much lightning damage as the primary bolt.</p> <p> </p> <p>Each target can attempt a Reflex saving throw for half damage. The Reflex DC to halve the damage of the secondary bolts is 2 lower than the DC to halve the damage of the primary bolt. You choose secondary targets as you like, but they must all be within 10 feet of the primary target, and no target can be struck more than once. You can choose to affect fewer secondary targets than the maximum.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/spark/\">Spark</a></p>"
+    },
+    "descriptors": [
+      "Lightning"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!uGHii86q7NYci7ZV",
+  "flags": {}
+}

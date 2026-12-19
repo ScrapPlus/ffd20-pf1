@@ -1,0 +1,30 @@
+{
+  "_id": "GgwiXUAat0zgB0VY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Wavestepper",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 6</p> <p> </p> <p>The berserker can move across the surface of water or other liquid surfaces as if using water walk. However, he must reach a solid surface by the end of his turn or he begins sinking normally.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!GgwiXUAat0zgB0VY",
+  "flags": {}
+}

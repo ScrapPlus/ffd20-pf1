@@ -1,0 +1,52 @@
+{
+  "_id": "Pf1mR7X9PLQEy6Tk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Augury",
+  "system": {
+    "actions": [
+      {
+        "_id": "C0xgYSTfFjz3PZEp",
+        "activation": {
+          "type": "minute"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>An augury can tell you whether a particular action will bring good or bad results for you in the immediate future.</p> <p>The base chance for receiving a meaningful reply is 70% + 1% per caster level, to a maximum of 90%; this roll is made secretly. A question may be so straightforward that a successful result is automatic, or so vague as to have no chance of success. If the augury succeeds, you get one of four results:</p> <p>Weal (if the action will probably bring good results).<br />Woe (for bad results).<br />Weal and woe (for both).<br />Nothing (for actions that don't have especially good or bad results).</p> <p>If the spell fails, you get the “nothing” result. An astrologian who gets the “nothing” result has no way to tell whether it was the consequence of a failed or successful augury.</p> <p>The augury can see into the future only about half an hour, so anything that might happen after that does not affect the result. Thus, the result might not take into account the long-term consequences of a contemplated action. All auguries cast by the same person about the same topic use the same die result as the first casting.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/augury/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Pf1mR7X9PLQEy6Tk",
+  "flags": {}
+}

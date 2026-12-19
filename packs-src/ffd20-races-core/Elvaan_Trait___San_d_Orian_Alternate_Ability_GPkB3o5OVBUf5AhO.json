@@ -1,0 +1,57 @@
+{
+  "_id": "GPkB3o5OVBUf5AhO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Elvaan Trait - San d'Orian Alternate Ability",
+  "system": {
+    "actions": [
+      {
+        "_id": "fTwV4RkJ1zztlj4a",
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "changes": [
+      {
+        "_id": "rIePNQio",
+        "formula": "1",
+        "target": "skill.kna",
+        "type": "racial"
+      },
+      {
+        "_id": "EUo5qDH2",
+        "formula": "1",
+        "target": "skill.sur",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<p>+1 racial bonus to Knowledge (Nature) and Survival checks.</p>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Elvaan"
+    ],
+    "uses": {
+      "maxFormula": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!GPkB3o5OVBUf5AhO",
+  "flags": {}
+}

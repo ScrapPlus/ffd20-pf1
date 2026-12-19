@@ -1,0 +1,72 @@
+{
+  "_id": "x3uVwK2XxvGaeDVl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Death Ward",
+  "system": {
+    "actions": [
+      {
+        "_id": "jZZy9o5vp9XNKviy",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "living creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The subject gains a +4 morale bonus on saves against all death spells and magical <a href=\"https://www.finalfantasyd20.com/magic/#death\">death effects</a>. The subject is granted a save to negate such effects even if one is not normally allowed. The subject is immune to <a href=\"http://www.d20pfsrd.com/gamemastering/conditions#TOC-Energy-Drained\">energy drain</a> and any negative energy effects, including channeled negative energy.</p> <p>This spell does not remove <a href=\"http://www.d20pfsrd.com/gamemastering/conditions#TOC-Energy-Drained\">negative levels</a> that the subject has already gained, but it does remove the penalties from <a href=\"http://www.d20pfsrd.com/gamemastering/conditions#TOC-Energy-Drained\">negative levels</a> for the duration of its effect.</p> <p>Death ward does not protect against other sorts of attacks, even if those attacks might be lethal.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/death-ward/\">Death Ward</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 4,
+        "White Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!x3uVwK2XxvGaeDVl",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "nec",
+        "enh"
+      ]
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "_id": "BkTEtKlh3p6TB23I",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Hunter's Prelude",
+  "system": {
+    "actions": [
+      {
+        "_id": "oAHn6cpOGvmsNaNT",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30 ft radius",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "allies within 30ft"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You play the song of the hunter, granting allies a bonus to range weapon attack rolls. Each round this song is in effect, allies within 30 feet of the bard gain a +2 morale bonus to Attack rolls with ranged weapons.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/hunters-prelude/\">Hunter's Prelude</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!BkTEtKlh3p6TB23I",
+  "flags": {}
+}

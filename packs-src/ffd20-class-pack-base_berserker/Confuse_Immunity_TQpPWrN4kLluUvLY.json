@@ -1,0 +1,36 @@
+{
+  "_id": "TQpPWrN4kLluUvLY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Confuse Immunity",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "allSavingThrows",
+        "text": "+[[floor([(@classes.berserker.level]+1)/4)*2]] bonus on saving throws against spells and effects that inflict the Confuse status"
+      }
+    ],
+    "description": {
+      "value": "<p>Also at 3rd level, a berserker is immune to the Confuse status effect while in a rage. While not in a rage, he gains a +2 bonus on saving throws against spells and effects that inflict the Confuse status. This bonus improves by 2 per four berserker levels after 3rd.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!TQpPWrN4kLluUvLY",
+  "flags": {}
+}

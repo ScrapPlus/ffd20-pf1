@@ -1,0 +1,63 @@
+{
+  "_id": "jjDd7kJgAuFcwA5I",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "zIWonj1m6jgjcs35",
+  "img": "icons/svg/book.svg",
+  "name": "Lifefont",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "CQZXvJBRz6PTWICR",
+        "actionType": "heal",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "min(max(@classes.monk.level-@attributes.hp.temp,0)),(2 + if(gte(@classes.monk.level, 17), 1)))"
+            }
+          ]
+        },
+        "name": "Use",
+        "notes": {
+          "effect": [
+            "This Ability DOES NOT work well with other abilities that grant temp hp."
+          ]
+        },
+        "range": {
+          "units": "personal"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "description": {
+      "value": "<h3>Lifefont (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 11th level, the monk becomes so accustomed to movement that the very act of it invigorates him. For every 5 feet of distance the monk travels, he gains +2 temporary hit points. This effect stacks with itself, allowing the monk to receive up to his monk level in temporary hit points from this ability.</p><p>At 17th level, the monk instead gains +3 temporary hit points for every 5 feet traveled.</p>"
+    },
+    "showInQuickbar": true,
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/"
+      }
+    ],
+    "subType": "classFeat"
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!jjDd7kJgAuFcwA5I",
+  "flags": {}
+}

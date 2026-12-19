@@ -1,0 +1,73 @@
+{
+  "_id": "swj9NXwsL6HwVLbG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "icons/svg/fire.svg",
+  "name": "Fireflash",
+  "system": {
+    "actions": [
+      {
+        "_id": "qVH3RZeLHvb3S3rv",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "4d6",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1d4]] rounds"
+        },
+        "effect": "The target 4d6 points of fire damage and is inflicted with Blind status for 1d4 rounds. A successful Fortitude save reduces this damage by half and prevents the status effect from taking effect.",
+        "img": "icons/svg/fire.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fort half, no blind",
+          "type": "fort"
+        },
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster can emulate the flames of the Phoenix causing a single target to burst into flames. The target 4d6 points of fire damage and is inflicted with Blind status for 1d4 rounds. A successful Fortitude save reduces this damage by half and prevents the status effect from taking effect.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "descriptors": [
+      "fire"
+    ],
+    "learnedAt": null,
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!swj9NXwsL6HwVLbG",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

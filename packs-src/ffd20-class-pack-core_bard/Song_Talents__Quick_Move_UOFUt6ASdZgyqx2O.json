@@ -1,0 +1,52 @@
+{
+  "_id": "UOFUt6ASdZgyqx2O",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Song Talents: Quick Move",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "3y6BIjW8OcUOZF27",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "quickMove"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite:</strong> Grant Move Action class feature<br />The bard can use his grant move action class feature as a swift action instead.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Song Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!UOFUt6ASdZgyqx2O",
+  "flags": {}
+}

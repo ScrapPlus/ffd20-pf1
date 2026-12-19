@@ -1,0 +1,83 @@
+{
+  "_id": "thDHk7jWTYfiDamX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Blazing Winds",
+  "system": {
+    "actions": [
+      {
+        "_id": "P51Pzyw6heAcmGnh",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "cylinder (20-ft. radius, 60 ft. high)",
+        "damage": {
+          "parts": [
+            {
+              "formula": "d46 + @cl",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Fortitude partial — see description",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A blast of furnace-hot wind blasts downward, inflicting 4d6 fire damage +1 point per caster level to all creatures in the area and knocking them prone. A successful Fortitude save halves the fire damage and negates being knocked prone. Flying creatures forced into the ground by the powerful downdraft take damage as if they fell unless they make a DC 15 Acrobatics check, in which case they remain at their original altitude.</p> <p>Any creature that takes damage from a blazing winds becomes fatigued (or exhausted, if already fatigued, such as from a previous round of exposure to a blazing winds spell). Creatures with the water subtype take a -4 penalty on all saving throws against this spell and take double normal damage.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blazing-winds/\">Blazing Winds</a></p>"
+    },
+    "descriptors": [
+      "Fire/Wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 6,
+        "Geomancer": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!thDHk7jWTYfiDamX",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

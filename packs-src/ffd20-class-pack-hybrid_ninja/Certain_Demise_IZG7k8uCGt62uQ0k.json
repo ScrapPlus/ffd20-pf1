@@ -1,0 +1,63 @@
+{
+  "_id": "IZG7k8uCGt62uQ0k",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NeslaF9QYbYUbkeY",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/trick_attack.png",
+  "name": "Certain Demise",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "edShFuA7UawxXF1V",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "hiddenMaster"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "attack",
+        "text": "Sneak attack damage applies on the first attack she makes each round against the target of her death mark ability, even if it normally wouldn’t. Other effects that trigger on a sneak attack do not apply with this ability."
+      }
+    ],
+    "description": {
+      "value": "<h3 id=\"certain-demise\">Certain Demise (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 17th level, the ninja’s sneak attack damage applies on the first attack she makes each round against the target of her death mark ability, even if it normally wouldn’t. Other effects that trigger on a sneak attack do not apply with this ability.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-12",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/#certain-demise"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!IZG7k8uCGt62uQ0k",
+  "flags": {}
+}

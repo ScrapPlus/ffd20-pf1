@@ -1,0 +1,53 @@
+{
+  "_id": "eeE3firem12CqSxX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "nTZKzMx5Hj6rlezA",
+  "img": "icons/svg/book.svg",
+  "name": "Blitz Techniques: Unbridled Strength",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "XLk5QCY0oyV8ExhB",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "description": {
+      "instructions": "<p>All Blitz techniques need to be linked under Ki pool as <strong>Links&gt;Charges</strong></p><p>Have to add 3 manually to Greased lighting stacks</p>",
+      "value": "<h3>Blitz Techniques (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a> or <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 3rd level and every third level thereafter, the monk can select one blitz technique. These powerful techniques employ the monk’s ki, expending 1 ki point on usage, to accomplish amazing feats of mystical power and strength. Once a blitz technique is selected, it cannot be changed later. Unless otherwise noted, a monk cannot select an individual blitz technique more than once.</p><hr /><p>Unbridled Strength (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</p><p>Greased Lightning class feature</p><p>Amplify your battle instincts in a surge of raw fury. As a move action, you gain 3 stacks of Greased Lightning.</p><p></p>"
+    },
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/blitz-techniques/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Blitz Techniques"
+    ],
+    "uses": {
+      "per": "charges"
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!eeE3firem12CqSxX",
+  "flags": {}
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "ElRHRWUf7se1RKqN",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fPCyDvZI1CYRysvq",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Express Mail (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Messenger"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "we1Rmk7H",
+        "formula": "5*(floor(@classes.messenger.level/5)+1)",
+        "target": "allSpeeds",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<h3 id=\"express-mail\"><strong>Express Mail (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>)</strong></h3><p>At 1st level, messengers are trained to deliver mail efficiently and quickly, be it with any form of movement. All forms of movement are increased by 5ft, this increases by a further 5ft at every 5th level.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-20",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/npc-classes/messenger/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ElRHRWUf7se1RKqN",
+  "flags": {}
+}

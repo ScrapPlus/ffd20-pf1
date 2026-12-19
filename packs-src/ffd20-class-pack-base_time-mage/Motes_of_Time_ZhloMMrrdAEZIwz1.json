@@ -1,0 +1,65 @@
+{
+  "_id": "ZhloMMrrdAEZIwz1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Motes of Time",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "G06FM0IIvQQ87bRT",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "ft",
+          "value": "60"
+        },
+        "tag": "motesOfTime",
+        "target": {
+          "value": "See Text"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>A mote is a tiny split-<wbr />second of time that a time mage steals from his own future. The motes taken are inconsequential slivers of continuance that even the time mage will not notice being missing from his activities. However, a time mage can use these motes to affect his present timeline, allowing him to re-<wbr />try actions and slow down time around him so he can act more carefully and alertly in fast-<wbr />moving situations. Each day, the time mage has a pool of motes equal to his time mage level. Once a round as a free action, even outside of their turn, a time mage can expend a mote to do any one of the following things:</p> <ul> <li>Gain a bonus to one skill check, ability check, saving throw, or caster level check. The roll must represent a single action that occurs entirely within a single round. (A time mage could use a mote to add a bonus to an Acrobatics check to leap over a chasm, but not to a Craft check made to determine how much progress was made after a day of work.) The bonus gained is equal to +1d3. This increases to +2d3 at 8th level, and +3d3 at 16th level. The time mage can decide to add this bonus immediately after seeing the result of the original die roll.</li> <li>Take a swift action that does not count against the time mage's normal limit of one swift action per round that can be used with time mage class features or spells. This does not increase the normal limit of one swift cast spell per turn.</li> <li>Add a bonus to an initiative check.</li> </ul> <p>At 3rd level, by spending a mote, a time mage gains the ability to extend any spell he casts that has a variable duration by a number of rounds equal to the bonus above.</p> <p>At 7th level, the time mage may spend a mote to reduce the duration of any negative condition or effect he is suffering. By accelerating the speed with which only the negative influences on his travel through time, the time mage can reduce the duration of any one condition, affliction, or spell effect by 1d6 rounds (to a minimum of 0). This increased to a 2d6 round reduction at 15th level.</p> <p>At 11th level, the time mage may spend a mote to take a move action as a swift action.</p> <p>At 19th level, the time mage may use a mote to grant any ally within 60 feet that he can see an additional move action on that ally's next turn.</p> <p>A time mage may gain additional options for use of a mote by taking temporal talents, though he is still restricted to spending motes only once each round.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@classes.timeMage.level",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ZhloMMrrdAEZIwz1",
+  "flags": {}
+}

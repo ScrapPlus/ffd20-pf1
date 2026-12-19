@@ -1,0 +1,33 @@
+{
+  "_id": "sAojvZCT8Ubwkdk3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Spell Proficiency (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>Astrologians are considered to have the <a href=\"https://www.d20pfsrd.com/feats/combat-feats/precise-shot-combat/\">Precise Shot</a> feat while casting spells, using class features that require ranged touch or using any magical items that require ranged touch.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Feat"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!sAojvZCT8Ubwkdk3",
+  "flags": {}
+}

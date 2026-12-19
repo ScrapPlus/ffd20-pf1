@@ -1,0 +1,70 @@
+{
+  "_id": "JFSKjsh4arnNIICb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Foretell",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "4gCIX3aelQ15FMoX",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "ft",
+          "value": "30"
+        },
+        "tag": "foretell"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 8th level, the time mage can utter a prediction of the immediate future. While his foretelling is in effect, he emits a 30-<wbr />foot aura of fortune that aids his allies or hinders his enemies, as chosen by the time mage at the time of prediction. If he chooses to aid, the time mage and his allies gain a +1 luck bonus on ability checks, attack rolls, caster level checks, saving throws, and skill checks. If he chooses to hinder, his enemies take a -1 penalty on those rolls instead. The bonus/penalty increases by 1 for every four levels after 8th level. He can use this ability for a number of rounds per day equal to his time mage level. These rounds do not need to be consecutive.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@classes.timeMage.level",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!JFSKjsh4arnNIICb",
+  "flags": {}
+}

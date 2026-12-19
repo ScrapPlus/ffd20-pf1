@@ -1,0 +1,48 @@
+{
+  "_id": "LBsYHs9Hg25HbxE9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Mage Bullets (Su)",
+  "system": {
+    "abilityType": "sp",
+    "actions": [
+      {
+        "_id": "RT31T4quhqThNZya",
+        "activation": {
+          "type": "swift"
+        },
+        "description": "<p>Spend MP manually</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<h3>Mage Bullets (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>A gun mage is adept at transferring spell energy into his sapphire gun attacks. As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, he can spend MP (up to the highest spell level he can cast) and transform that energy into a weapon bonus equal to the MP spent on a single barrel of his firearm. With that weapon bonus the gun mage can apply any of the following to his weapon: enhancement bonuses (up to +5) and allying, designating (lesser and greater), distance, earthen, earthen burst, flaming, flaming burst, frost, ghost touch, huntsman, icy burst, jetstream, jetstream burst, merciful, roaring, roaring burst, seeking, shock, shocking burst, spell storing, thundering, and wounding. A sapphire gun gains no benefit from having two of the same weapon special abilities on the same barrel. The effect of the mage bullets ability lasts for a number of minutes equal to the MP spent, or until this ability is used again to assign the barrel different enhancements.</p><p>This ability replaces cantrips, but the gun mage gains the <a href=\"https://www.finalfantasyd20.com/magic/spells/d/detect-magic\">detect magic</a> and <a href=\"https://www.finalfantasyd20.com/magic/spells/r/read-magic\">read magic</a> cantrips. He can cast either of these as 1st-level spells.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/archetypes/gun-mage/\">Link to Ability on FFd20</a> This version updated on 02/08/2024</p><hr><p>Programing note</p><p>Mp must be spent manually</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!LBsYHs9Hg25HbxE9",
+  "flags": {}
+}

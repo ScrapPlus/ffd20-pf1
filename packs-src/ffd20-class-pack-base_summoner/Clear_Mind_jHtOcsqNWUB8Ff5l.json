@@ -1,0 +1,76 @@
+{
+  "_id": "jHtOcsqNWUB8Ff5l",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "d4z3WxTIKTrLhXN2",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/MagicalRangedRollAction/lucid_dreaming.png",
+  "name": "Clear Mind",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "v6O09DtGPfOQdBwX",
+        "actionType": "heal",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "floor(@classes.summoner.level/5)",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/aetherflow.png",
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Black Mage",
+        "Summoner",
+        "Necromancer",
+        "Bard",
+        "White Mage",
+        "Red Mage",
+        "Cleric",
+        "Blue Mage",
+        "Time Mage",
+        "Astrologian",
+        "Illusionist",
+        "Scholar"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"clear-mind\">Clear Mind (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 5th level, a caster can regain his MP quicker. The caster must be relaxed and must be free from overt distractions, such as combat raging nearby or other loud noises. For example, he could be riding in the back of a carriage and benefit from this ability. The caster does not gain this recovery if he is asleep or unconscious. The caster regains 1 MP per hour. This increases by 1 for every five summoner levels after 5th.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-20",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Recovery"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!jHtOcsqNWUB8Ff5l",
+  "flags": {}
+}

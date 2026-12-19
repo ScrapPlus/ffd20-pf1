@@ -1,0 +1,92 @@
+{
+  "_id": "ALnAIpxZZRITY0cZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fhzn37nr08JeKq1c",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Icy Breath",
+  "system": {
+    "actions": [
+      {
+        "_id": "sQN7sogvjZlKGB1r",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "cone-shaped burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "4d6",
+              "types": [
+                "ice"
+              ]
+            },
+            {
+              "formula": "2d6",
+              "types": [
+                "ice"
+              ]
+            },
+            {
+              "formula": "1d6",
+              "types": [
+                "ice"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds or until discharged; see text"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "15",
+          "type": "cone"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "15"
+        },
+        "save": {
+          "description": "Reflex half — see description",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Up to three times during this spell's duration, you can belch forth a cone of ice as a standard action. The first cone deals 4d6 points of ice damage to every creature in the area. The second cone of ice deals 2d6 points of ice damage to every creature in the area. The third cone of ice deals 1d6 points of ice damage to every creature in the area. A successful Reflex save halves this damage. After the third cone of ice, the spell ends.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/i/icy-breath/\">Icy Breath</a></p>"
+    },
+    "descriptors": [
+      "Ice"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ALnAIpxZZRITY0cZ",
+  "flags": {}
+}

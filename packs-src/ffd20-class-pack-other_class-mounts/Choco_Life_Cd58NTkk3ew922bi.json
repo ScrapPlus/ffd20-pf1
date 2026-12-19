@@ -1,0 +1,58 @@
+{
+  "_id": "Cd58NTkk3ew922bi",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/05_SCH/PvPTraits/increased_tp_regeneration.png",
+  "name": "Choco Life",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "Ubr1vasbiNj9p24z",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/05_SCH/PvPTraits/increased_tp_regeneration.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Brings the dead back to life"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "touch"
+        },
+        "tag": "chocoCure",
+        "target": {
+          "value": "Dead ally"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Bring back the dead back tp life. This spell functions like the Raise spell. Blue mages may learn this ability as a 4th level spell (Knowledge: Arcana DC 23).</p>"
+    },
+    "showInQuickbar": true,
+    "subType": "racial",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Cd58NTkk3ew922bi",
+  "flags": {}
+}

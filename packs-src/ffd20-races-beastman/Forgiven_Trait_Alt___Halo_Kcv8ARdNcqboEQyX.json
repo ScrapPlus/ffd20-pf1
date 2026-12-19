@@ -1,0 +1,66 @@
+{
+  "_id": "Kcv8ARdNcqboEQyX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "k6JXuLNFt5kK3Mlp",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Forgiven Trait Alt - Halo",
+  "system": {
+    "actions": [
+      {
+        "_id": "8J9rjeIzl8rI3gD0",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "description": "<h1><strong>Light</strong></h1><p></p><p><strong>School </strong><a href=\"https://www.d20pfsrd.com/magic#TOC-Evocation\">evocation </a>[light]</p><p>CASTING</p><p><strong>Casting Time </strong>1 <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Standard-Actions\">standard action </a><br><strong> Components </strong>V, M/DF (a firefly)</p><p>EFFECT</p><p><strong>Range </strong>touch <br><strong>Target </strong>object touched <br><strong>Duration </strong>10 min./level <br><strong>Saving Throw </strong>none <strong>Spell Resistance </strong>no</p><p>DESCRIPTION</p><p>This spell causes a touched object to glow like a torch, shedding normal light in a 20-foot radius from the point touched, and increasing the light level for an additional 20 feet by one step, up to normal light (darkness becomes dim light, and dim light becomes normal light). In an area of normal or bright light, this spell has no effect. The effect is immobile, but it can be cast on a movable object.</p><p>You can only have one <em>light </em>spell active at any one time. If you cast this spell while another casting is still in effect, the previous casting is dispelled. If you make this spell permanent (through <a href=\"https://www.d20pfsrd.com/magic/all-spells/p/permanency/\"><em>permanency </em></a>or a similar effect), it does not count against this limit. <em>Light </em>can be used to counter or dispel any darkness spell of equal or lower spell level.</p>",
+        "duration": {
+          "units": "minute",
+          "value": "10*@attributes.hd.total"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/01_PLD/divine_veil.png",
+        "name": "Manifest Halo",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "+2 circumstance bonus on Intimidate checks against Evil and Shadow creatures and on saving throws against becoming blinded or dazzled."
+          ]
+        },
+        "target": {
+          "value": "Halo"
+        }
+      }
+    ],
+    "description": {
+      "value": "<h2>Alternate Racial Traits</h2><p>The following alternate racial traits may be selected in place of one or more of the standard racial traits above. Consult your GM before selecting any of these new options.</p><h2>Halo</h2><p>Some Forgiven possess the ability to manifest halos. A forgiven with this racial trait can create light centered on her head at will as a spell-like ability. When using her halo, she gains a +2 circumstance bonus on Intimidate checks against Evil and Shadow creatures and on saving throws against becoming blinded or dazzled.</p><hr /><h5>This racial trait replaces darkvision.</h5>"
+    },
+    "sources": [
+      {
+        "date": "2024-09-03",
+        "title": "https://www.finalfantasyd20.com/races/beastman-tribes/forgiven/"
+      }
+    ],
+    "subType": "racial",
+    "tags": [
+      "Forgiven"
+    ],
+    "traitCategory": "alternate",
+    "traitType": "beastman",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Kcv8ARdNcqboEQyX",
+  "flags": {}
+}

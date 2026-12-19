@@ -1,0 +1,30 @@
+{
+  "_id": "atZKIgnbHYoFizZ0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Ground Breaker, Greater",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 8, Ground Breaker rage power</p> <p> </p> <p>When using the ground breaker rage power, the berserker can extend the radius of the effect by 5 feet. This rage power can be selected up to three times, and its effects stack.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!atZKIgnbHYoFizZ0",
+  "flags": {}
+}

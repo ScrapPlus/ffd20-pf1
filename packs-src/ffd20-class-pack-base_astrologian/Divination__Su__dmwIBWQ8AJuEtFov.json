@@ -1,0 +1,50 @@
+{
+  "_id": "dmwIBWQ8AJuEtFov",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Divination (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "3RNrtzSpKnvC0feS",
+        "activation": {
+          "type": "free"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 10th level, the astrologian can bestow a powerful effect on herself and her nearby allies. The astrologian and any allies within 30 feet are granted a +2 bonus on damage rolls for each drawn card in effect for a number of rounds equal to her Wisdom modifier. At 15th and 20th level, this bonus increases by 1 for each drawn card in effect. The astrologian can use this ability a number of times per day equal to her Wisdom modifier.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!dmwIBWQ8AJuEtFov",
+  "flags": {}
+}

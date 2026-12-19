@@ -1,0 +1,83 @@
+{
+  "_id": "880vIQguVDV1YJld",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "icons/svg/daze.svg",
+  "name": "Acid Droplet",
+  "system": {
+    "actions": [
+      {
+        "_id": "eWlpg4NMG6XrVmwo",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "4d6",
+              "types": [
+                "water"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "name": "Use",
+        "notes": {
+          "effect": [
+            "[[1d4]] rounds poison"
+          ]
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates a simurgh drenches a single enemy with acid water within 30 feet for 4d6 points of water damage and is inflicted with the Poison status effect unless they make a Fortitude save to negate the status effect.</p><p><strong>Learned From</strong> Simurgh and Water Elemental Family</p>"
+    },
+    "descriptors": [
+      "water"
+    ],
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 2
+      }
+    },
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2025-03-24",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/acid-droplet/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!880vIQguVDV1YJld",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "ele",
+        "enf"
+      ]
+    }
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "_id": "jzeh9JKOnyBS8jNe",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "WORyR1H3LhXUM6Qn",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Vampiric Blade",
+  "system": {
+    "actions": [
+      {
+        "_id": "zaO3TJVTFQoxnDHI",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] minute (D)(1 minute/level)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "one wielded weapon"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Your weapon becomes bloodthirsty. It deals an additional 1d6 + caster level (maximum +5) shadow damage, healing the wielder for half of the extra damage dealt.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/v/vampiric-blade/\">Link to Spell on FFd20</a> This version updated on 03/31/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 4
+      }
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "enhancing/necromancy"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!jzeh9JKOnyBS8jNe",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "blank"
+      ]
+    }
+  }
+}

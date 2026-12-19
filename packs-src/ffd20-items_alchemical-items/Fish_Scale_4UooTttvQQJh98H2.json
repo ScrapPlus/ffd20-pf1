@@ -1,0 +1,88 @@
+{
+  "_id": "4UooTttvQQJh98H2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/leather/scales-blue.webp",
+  "name": "Fish Scale",
+  "system": {
+    "actions": [
+      {
+        "_id": "oCIOW4HBEpgdNwgE",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackName": "Ranged Touch attack",
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6+6",
+              "types": [
+                "water"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/leather/scales-blue.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "13",
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "tag": "fishScale",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 5,
+    "description": {
+      "value": "<p>Inflicts Water II (3d6+6 water damage; DC 13 Fortitude partial save).</p> <p>Usage: contact </p> <p>Aura: faint elemental (water)</p> <p>CL: 5th</p> <p>Spell Needed: Water II</p> <p> </p> <p>' a scale from a fish about palm size that has a faint blue Aura.'   </p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 500,
+    "subType": "alchContact",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!4UooTttvQQJh98H2",
+  "flags": {}
+}

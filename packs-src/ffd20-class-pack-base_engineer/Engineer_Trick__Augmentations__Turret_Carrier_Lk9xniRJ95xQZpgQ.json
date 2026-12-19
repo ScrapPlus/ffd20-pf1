@@ -1,0 +1,33 @@
+{
+  "_id": "Lk9xniRJ95xQZpgQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Augmentations: Turret Carrier",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite(s): Crossbow Turret gadget trick</p> <p>The engineer installs small bays into the automaton, useful for launching turrets. The engineer can load a single crossbow turret. As a full-round action, the automaton can launch the stored turret as if the automaton had activated it. Releasing a turret in this way provokes an attack of opportunity upon the automaton.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Lk9xniRJ95xQZpgQ",
+  "flags": {}
+}

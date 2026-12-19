@@ -1,0 +1,82 @@
+{
+  "_id": "Uz6uuM1Is8RF0R1F",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "nTZKzMx5Hj6rlezA",
+  "img": "icons/svg/book.svg",
+  "name": "Blitz Techniques: Razor Gale",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "3fwhJvrqYR1i4fl5",
+        "ability": {
+          "critMult": null,
+          "critRange": null,
+          "damage": "con",
+          "damageMult": 1
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "attackName": "Gale 1",
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6",
+              "types": [
+                "wind"
+              ]
+            }
+          ]
+        },
+        "extraAttacks": {
+          "formula": {
+            "count": "max(floor(@classes.monk.level/3)-1,0)",
+            "label": "Gale {1}"
+          },
+          "type": "custom"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "100"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "description": {
+      "instructions": "<p>All Blitz techniques need to be linked under Ki pool as <strong>Links&gt;Charges</strong></p>",
+      "value": "<h3>Blitz Techniques (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a> or <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 3rd level and every third level thereafter, the monk can select one blitz technique. These powerful techniques employ the monk’s ki, expending 1 ki point on usage, to accomplish amazing feats of mystical power and strength. Once a blitz technique is selected, it cannot be changed later. Unless otherwise noted, a monk cannot select an individual blitz technique more than once.</p><hr /><p>Razor Gale (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</p><p>—</p><p>Cut down distant foes with the power of wind. You may launch up to a number of gales equal to 1 per three monk levels, each dealing 1d6 + your Constitution modifier in wind damage to a visible target within 100 feet. These gales strike unerringly (no attack roll required), so long as your target has less than total cover or total concealment.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/blitz-techniques/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Blitz Techniques"
+    ],
+    "uses": {
+      "per": "charges"
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Uz6uuM1Is8RF0R1F",
+  "flags": {}
+}

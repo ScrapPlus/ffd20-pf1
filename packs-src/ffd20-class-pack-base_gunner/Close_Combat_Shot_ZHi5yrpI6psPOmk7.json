@@ -1,0 +1,33 @@
+{
+  "_id": "ZHi5yrpI6psPOmk7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Close Combat Shot",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 9th level, a gunner does not provoke attacks of opportunity when making ranged attacks with firearms within melee range of opponents.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Offense"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ZHi5yrpI6psPOmk7",
+  "flags": {}
+}

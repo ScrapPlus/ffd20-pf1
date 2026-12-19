@@ -1,0 +1,33 @@
+{
+  "_id": "JxERL1dCiBpWOilu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Gadget: Steam Engine",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite(s): Engineer 12</p> <p>This small steam engine can be used to upgrade any other gadget the engineer has built to change the powering mechanism (which takes 8 hours of uninterrupted work). It uses a pint of oil every 30 minutes. When affixed to a crossbow turret, the crossbow turret can fire until it is out of bolts, when affixed to an \"Extra Arm\" the arm works as long as the engine runs, etc. It weighs 25 pounds, has a hardness of 15 and 20 hit points. Refueling it is a full round action that provokes an attack of opportunity. The reservoir can hold up to 2 pints of oil.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!JxERL1dCiBpWOilu",
+  "flags": {}
+}

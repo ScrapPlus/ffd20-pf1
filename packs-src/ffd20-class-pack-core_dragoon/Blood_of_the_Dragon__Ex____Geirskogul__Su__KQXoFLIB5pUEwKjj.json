@@ -1,0 +1,84 @@
+{
+  "_id": "KQXoFLIB5pUEwKjj",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Blood of the Dragon (Ex) - Geirskogul (Su)",
+  "system": {
+    "actions": [
+      {
+        "_id": "kzx6l3ZJbQQOmgfb",
+        "ability": {
+          "attack": "str"
+        },
+        "actionType": "save",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {}
+          ]
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Roll damage after using the correct weapon"
+          ]
+        },
+        "save": {
+          "dc": "10+@abilities.con.mod+floor(@classes.dragoon.level/2)",
+          "description": "Reflex halfs damage",
+          "type": "ref"
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "changeFlags": {
+      "mediumArmorFullSpeed": true
+    },
+    "changes": [
+      {
+        "_id": "5R289XoC",
+        "formula": "floor(((@classes.dragoon.level)+3)/4)",
+        "target": "mDexA",
+        "type": "untyped"
+      },
+      {
+        "_id": "1KCJojVs",
+        "formula": "0-floor(((@classes.dragoon.level)+3)/4)",
+        "target": "acpA",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<h3>Geirskogul (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 3rd level, the azure dragoon can pour the dragon's power into a single thrust, sending out a wave of energy to blast his foes. By spending 1 point of dragon blood as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, the azure dragoon send a wave of energy forward that takes an ethereal form of his dragon, dealing his melee attack damage plus 1d6 points of non-elemental damage + and additional 1d6 points of non-elemental damage per three dragoon levels after 1st in a 15-ft.-line. A Reflex save can be made (DC 10 + half of the dragoon's level + his Strength modifier) to half this damage.</p><p>At 6th level, he may use <em>Geirskogul</em> as part of a charge when he long jumps.</p><p>This ability replaces lancet.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#armor-training\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p><hr><p>Programming note</p><p>Link this to Blood of the Dragon (Ex) under Links&gt;charges to ensure proper Blood of the Dragon daily use.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "@abilities.con.mod+floor(@classes.dragoon.level/2)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!KQXoFLIB5pUEwKjj",
+  "flags": {}
+}

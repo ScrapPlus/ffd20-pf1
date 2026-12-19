@@ -1,0 +1,65 @@
+{
+  "_id": "V2AAImj4QBG7ao3F",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Overdrive",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "7gmBRiCsojaD2xJ9",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.engineer.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "nonlethal": true,
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "limitBreakOverdrive",
+        "target": {
+          "value": "Automation"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break increases the overall combat effectiveness of the engineer's automaton. For the duration of 1 round + 1 round per four engineer levels after 1st, the automaton gains a 2/- DR and +2 enhancement bonus to Strength and Dexterity. These bonuses increase by said amount per four engineer levels after 1st.</p><p>This limit break requires only a swift action.</p><hr><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_engineer.pqcV2TtcFC7N5Z2l]{Limit Break: Overdrive Buff}</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!V2AAImj4QBG7ao3F",
+  "flags": {}
+}

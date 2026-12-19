@@ -1,0 +1,53 @@
+{
+  "_id": "4PJ0LJfBe5cNOztp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Bar-Elementra",
+  "system": {
+    "actions": [
+      {
+        "_id": "27GWbANLKXAYWDwf",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "all allies within a 30-ft. burst, centered on the caster",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/b/bar-element/\">Bar-Element</a>, except it affects all allies within a 30-ft. radius.</p> <p> </p> <p>A colorful aura surrounds the individual you touch. The subject gains a +4 resistance bonus on saving throws against elemental spells and effects.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/bar-elementra\">Bar-Elementra</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/bar-element/\">Bar-Element</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!4PJ0LJfBe5cNOztp",
+  "flags": {}
+}

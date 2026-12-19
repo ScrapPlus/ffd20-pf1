@@ -1,0 +1,52 @@
+{
+  "_id": "YalKkjdH1nj1MBRO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/wrist/bracer-straight-steel-blue.webp",
+  "name": "Nimble Bracer",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "1u974lrb",
+        "formula": "2",
+        "target": "dex",
+        "type": "enh"
+      },
+      {
+        "_id": "273cl1g3",
+        "formula": "2",
+        "target": "wis",
+        "type": "enh"
+      }
+    ],
+    "cl": 8,
+    "description": {
+      "unidentified": "<p>A flexable bracer.</p>",
+      "value": "<p>This bracer grants a +2 enhancement bonus to Dexterity and Wisdom.</p> <p>Aura: moderate enhancing</p> <p>CL: 8th </p> <p>Spell Needed: Lesser Mithra's Grace, Lesser Moogle's Wisdom</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 10000,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Leather Bracer"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!YalKkjdH1nj1MBRO",
+  "flags": {}
+}

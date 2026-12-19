@@ -1,0 +1,62 @@
+{
+  "_id": "C5lB87kaQNyBot4X",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent: Augmented Health",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "NLFOMLqKMc6f0dOj",
+        "activation": {
+          "type": "passive",
+          "unchained": {
+            "type": "passive"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "46007idg",
+        "formula": "@classes.necromancer.level",
+        "target": "mhp",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>The necromancer can withstand greater amounts of physical damage than a regular, mortal mage. The necromancer gains +1 hit point per necromancer level (in addition to any bonuses due to high Constitution). In addition, the necromancer gains Die Hard as a bonus feat.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!C5lB87kaQNyBot4X",
+  "flags": {}
+}

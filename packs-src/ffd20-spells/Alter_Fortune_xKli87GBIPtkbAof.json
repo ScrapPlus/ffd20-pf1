@@ -1,0 +1,67 @@
+{
+  "_id": "xKli87GBIPtkbAof",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Alter Fortune",
+  "system": {
+    "actions": [
+      {
+        "_id": "XChz7xTuiN2Cqhur",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "immediate",
+          "unchained": {
+            "type": "reaction"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one enemy creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>With a single utterance, you create a momentary distortion that engulfs and confounds your foe. You change the flow of chance, causing the enemy to immediately reroll any die roll it just made. It must abide by the second roll.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 3,
+        "Time Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/alter-fortune/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!xKli87GBIPtkbAof",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "crn",
+        "enf"
+      ]
+    }
+  }
+}

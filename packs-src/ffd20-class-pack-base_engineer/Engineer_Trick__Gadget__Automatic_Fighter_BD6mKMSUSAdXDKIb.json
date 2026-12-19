@@ -1,0 +1,33 @@
+{
+  "_id": "BD6mKMSUSAdXDKIb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Gadget: Automatic Fighter",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite(s): Engineer 8</p> <p>This small clockwork construct is built with a single melee weapon and often resembles an armored knight, a terrible demon, or some other violent-looking form. As a full-round action, the engineer can deploy the automatic fighter in any adjacent unoccupied square. Once active, at the start of its turn the automatic fighter makes one attack against every enemy within reach of its weapon, using the engineer's base attack bonus + his Intelligence modifier and dealing the damage of the weapon + half of his engineer's level. It makes separate attack rolls for each opponent. Despite its size, it suffers no size penalties for utilizing weapons up to one category larger than itself. The construct is stationary and will continue to attack until deactivated with a standard action. Each round of activity burns a half pint of oil. The construct can hold up to 10 pints of oil at a time. The construct can be built with any melee weapon the engineer possesses. To change the weapon that the automatic fighter wields, the engineer must spend 20 gil and work for 1 hour to install new parts and readjust the construct's settings. The automatic fighter has 20 AC, hardness 10, 40 hit points, and counts as an object for the purposes of spells and effects. It weighs 50 pounds.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!BD6mKMSUSAdXDKIb",
+  "flags": {}
+}

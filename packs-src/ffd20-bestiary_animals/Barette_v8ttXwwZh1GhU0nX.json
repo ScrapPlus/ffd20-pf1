@@ -1,0 +1,521 @@
+{
+  "_id": "v8ttXwwZh1GhU0nX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/bestiary/Barette.png",
+  "items": [
+    {
+      "_id": "H7zTRKicaLXvzT7y",
+      "_stats": {
+        "compendiumSource": "Item.KmWIfJW52hQufuDm",
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/item-bag.svg",
+      "name": "Animal",
+      "system": {
+        "creatureTypes": [
+          "animal"
+        ],
+        "description": {
+          "value": "<p>Base Animal Race type.</p>"
+        }
+      },
+      "type": "race",
+      "effects": [],
+      "_key": "!actors.items!v8ttXwwZh1GhU0nX.H7zTRKicaLXvzT7y",
+      "flags": {}
+    },
+    {
+      "_id": "7uUDqywL42OJrsl0",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.racial-hd.Item.WJqmmfXscPVpcISH",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/blue_29.jpg",
+      "name": "Animal",
+      "system": {
+        "bab": "med",
+        "classSkills": {
+          "acr": true,
+          "clm": true,
+          "fly": true,
+          "per": true,
+          "ste": true,
+          "swm": true
+        },
+        "description": {
+          "value": "<p>An animal is a living, nonhuman creature, usually a vertebrate with no magical abilities and no innate capacity for language or culture. Animals usually have additional information on how they can serve as companions.</p> <h2>Features</h2> <p>An animal has the following features (unless otherwise noted).</p> <ul> <li>d8 Hit Die.</li> <li>Base attack bonus equal to 3/4 total Hit Dice (medium progression).</li> <li>Good <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> and <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Reflex\">Reflex</a> saves.</li> <li>Skill points equal to 2 + <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Int</a> modifier (minimum 1) per Hit Die. The following are class skills for animals: <a href=\"https://www.d20pfsrd.com/skills/acrobatics\">Acrobatics</a>, <a href=\"https://www.d20pfsrd.com/skills/climb\">Climb</a>, <a href=\"https://www.d20pfsrd.com/skills/fly\">Fly</a>, <a href=\"https://www.d20pfsrd.com/skills/perception\">Perception</a>, <a href=\"https://www.d20pfsrd.com/skills/stealth\">Stealth</a>, and <a href=\"https://www.d20pfsrd.com/skills/swim\">Swim</a>.</li> </ul> <h2>Traits</h2> <p>An animal possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li><a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> score of 1 or 2 (no creature with an <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> score of 3 or higher can be an animal).</li> <li><a href=\"https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Low-Light-Vision\">Low-light vision</a>.</li> <li>Alignment: Always neutral.</li> <li>Treasure: None.</li> <li>Proficient with its natural weapons only. A non-combative herbivore treats its natural weapons as secondary attacks. Such attacks are made with a -5 penalty on the creature's attack rolls, and the animal receives only 1/2 its <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Strength-Str-\">Strength</a> modifier as a damage adjustment.</li> <li>Proficient with no armor unless trained for war. (See <a href=\"https://www.d20pfsrd.com/extras/pathfinder-faq#TOC-War-Trained-11-25-09-\">FAQ</a>s and <a href=\"https://www.d20pfsrd.com/skills/handle-animal\">Handle Animal Skill</a>.)</li> <li>Animals breathe, eat, and sleep.</li> </ul>"
+        },
+        "hp": 32,
+        "level": 8,
+        "savingThrows": {
+          "fort": {
+            "value": "high"
+          },
+          "ref": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 2,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!v8ttXwwZh1GhU0nX.7uUDqywL42OJrsl0",
+      "flags": {}
+    },
+    {
+      "_id": "VGoIMQbvPc7xzQcF",
+      "_stats": {
+        "compendiumSource": "Compendium.pf-content.pf-feats.gQ4UyowHSJquvkA7",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/improved-initiative.jpg",
+      "name": "Improved Initiative",
+      "system": {
+        "changes": [
+          {
+            "_id": "zy8r4pqn",
+            "formula": "4",
+            "target": "init",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "<em>Your quick reflexes allow you to react rapidly to danger.</em><br/><br/><b>Benefits</b><br/>You get a +4 bonus on initiative checks.<br/><br/><b>Combat Trick</b><br/>Before rolling initiative, you can spend 10 stamina points to use 20 as the number rolled."
+        },
+        "tags": [
+          "PFS",
+          "Combat"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!v8ttXwwZh1GhU0nX.VGoIMQbvPc7xzQcF",
+      "flags": {}
+    },
+    {
+      "_id": "oDVz6DCDbca2q4E3",
+      "_stats": {
+        "compendiumSource": "Compendium.pf-content.pf-feats.ym50V3rlDq35mpPk",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/iron-will.jpg",
+      "name": "Iron Will",
+      "system": {
+        "changes": [
+          {
+            "_id": "h2xuwtep",
+            "formula": "2",
+            "target": "will",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "<em>You are more resistant to mental effects.</em><br/><br/><b>Benefits</b><br/>You get a +2 bonus on all Will saving throws."
+        },
+        "tags": [
+          "PFS",
+          "General"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!v8ttXwwZh1GhU0nX.oDVz6DCDbca2q4E3",
+      "flags": {}
+    },
+    {
+      "_id": "GBPuPr6RysvNOP5v",
+      "_stats": {
+        "compendiumSource": "Compendium.pf-content.pf-feats.9yua5ZlomvDj1c7D",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/alertness.jpg",
+      "name": "Skill Focus (Perception)",
+      "system": {
+        "changes": [
+          {
+            "_id": "g5lcenjg",
+            "formula": "3 + if(gte(@skills.per.rank, 10), 3)",
+            "target": "skill.per",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "<em>Choose a skill. You are particularly adept at that skill.</em><br/><br/><b>Benefits</b><br/>You get a +3 bonus on all checks involving the chosen skill. If you have 10 or more ranks in that skill, this bonus increases to +6.<br/><br/><b>Special</b><br/>You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new skill."
+        },
+        "tags": [
+          "PFS",
+          "General"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!v8ttXwwZh1GhU0nX.GBPuPr6RysvNOP5v",
+      "flags": {}
+    },
+    {
+      "_id": "fXlU6DX2XzFgJJC4",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.n250dFlbykAIAg5Z",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/weapon-focus.jpg",
+      "name": "Weapon Focus (Bite)",
+      "system": {
+        "description": {
+          "value": "                <i>Choose one type of weapon. You can also choose unarmed strike or grapple (or ray, if you are a spellcaster) as your weapon for the purposes of this feat.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Proficiency with selected weapon, base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain a +1 bonus on all attack rolls you make using the selected weapon.</p></p>\n            <br />\n                <p><b>Special</b></p>\n                <p><p> You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new type of weapon.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Weapon",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!v8ttXwwZh1GhU0nX.fXlU6DX2XzFgJJC4",
+      "flags": {}
+    },
+    {
+      "_id": "Ot1OxashwjPsjjVF",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/item-bag.svg",
+      "name": "Racial Skill Modifiers",
+      "system": {
+        "contextNotes": [
+          {
+            "target": "skill.acr",
+            "text": "+8 on checks made to jump"
+          }
+        ],
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!v8ttXwwZh1GhU0nX.Ot1OxashwjPsjjVF",
+      "flags": {}
+    },
+    {
+      "_id": "vtyNBYIcwzLLUaZK",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-talon-green.jpg",
+      "name": "2 Claws",
+      "system": {
+        "actions": [
+          {
+            "_id": "PtdMKjzA5Svs9JyH",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Claw",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d8",
+                  "types": [
+                    "slashing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "extraAttacks": {
+              "manual": [
+                {
+                  "formula": "1",
+                  "name": "Claw"
+                }
+              ],
+              "type": "custom"
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-talon-green.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!v8ttXwwZh1GhU0nX.vtyNBYIcwzLLUaZK",
+      "flags": {}
+    },
+    {
+      "_id": "FPXthfyGnJ8bajsl",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-head.jpg",
+      "name": "Bite",
+      "system": {
+        "actions": [
+          {
+            "_id": "B7CBph5iq7rh9Vuk",
+            "ability": {
+              "attack": "str",
+              "critRange": 19,
+              "damage": "str",
+              "damageMult": 1.5
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackBonus": "1",
+            "attackName": "Bite",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "2d6",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-head.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!v8ttXwwZh1GhU0nX.FPXthfyGnJ8bajsl",
+      "flags": {}
+    },
+    {
+      "_id": "sk7divNDO4XPthYE",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/athletic.jpg",
+      "name": "Leap (Ex)",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<p>A barette can perform a special kind of pounce attack by jumping into combat. When a barette charges, it can make a DC 20 Acrobatics check to jump into the air and land next to its enemies. If it makes the Acrobatics check, it can follow up with four claw attacks against foes in reach, but cannot make a bite attack.</p>"
+        },
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!v8ttXwwZh1GhU0nX.sk7divNDO4XPthYE",
+      "flags": {}
+    },
+    {
+      "_id": "UOwBHlykkkS3oBXa",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-skull-fangs.jpg",
+      "name": "Savage Bite (Ex)",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<p>A barette's bite is particularly dangerous. It applies 1-1/2 times its Strength modifier to damage inflicted with its bite attack, and threatens a critical hit on a 19-20.</p>"
+        },
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!v8ttXwwZh1GhU0nX.UOwBHlykkkS3oBXa",
+      "flags": {}
+    },
+    {
+      "_id": "5bbCOFzXnaEzSi5M",
+      "_stats": {
+        "compendiumSource": "Item.QFAOF45AFBgDbvhf",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-tusk.jpg",
+      "name": "Spines (Ex)",
+      "system": {
+        "description": {
+          "value": "<p>A barette has large spines that jut from between its armor plates; any creature attacking it with natural attacks or unarmed strikes take 1d6 damage and must make a DC 16 Reflex save or have the quill break off and embed in its flesh. Lodged quills impose a -1 penalty on attacks, saves, and skill checks per quill. The save DC is Dexterity-based.</p>"
+        },
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!v8ttXwwZh1GhU0nX.5bbCOFzXnaEzSi5M",
+      "flags": {}
+    }
+  ],
+  "name": "Barette",
+  "prototypeToken": {
+    "height": 2,
+    "sight": {
+      "enabled": true
+    },
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/bestiary/Barette.png"
+    },
+    "width": 2
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 6
+      },
+      "con": {
+        "value": 20
+      },
+      "dex": {
+        "value": 15
+      },
+      "int": {
+        "value": 2
+      },
+      "str": {
+        "value": 23
+      },
+      "wis": {
+        "value": 13
+      }
+    },
+    "attributes": {
+      "acNotes": "Any creature attacking it with natural attacks or unarmed strikes take 1d6 damage and must make a DC 16 Reflex save or have the quill break off and embed in its flesh. Lodged quills impose a -1 penalty on attacks, saves, and skill checks per quill.",
+      "cmdNotes": "29 vs. trip",
+      "naturalAC": 12,
+      "quadruped": true,
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "name": "Primary"
+          },
+          "quaternary": {
+            "name": "Quaternary"
+          },
+          "secondary": {
+            "name": "Secondary"
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "autoSpellLevels": false,
+            "name": "Spell-likes"
+          },
+          "tertiary": {
+            "name": "Tertiary"
+          }
+        }
+      }
+    },
+    "details": {
+      "biography": {
+        "value": "<p><a href=\"https://www.finalfantasyd20.com/bestiary/animals/bulette-family/ironback/\">Ironback</a></p> <p>This armor-plated creature is related to the bulette except what it lacks in spines, it makes up in armor.</p>"
+      },
+      "cr": {
+        "base": 7
+      }
+    },
+    "skills": {
+      "acr": {
+        "rank": 4
+      }
+    },
+    "traits": {
+      "dr": {
+        "custom": "5/cold-iron"
+      },
+      "eres": {
+        "custom": "Earth 5"
+      },
+      "senses": {
+        "custom": "Darkvision 60 ft., low-light vision, scent",
+        "ll": {
+          "enabled": true
+        }
+      },
+      "size": "lg"
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!v8ttXwwZh1GhU0nX",
+  "flags": {}
+}

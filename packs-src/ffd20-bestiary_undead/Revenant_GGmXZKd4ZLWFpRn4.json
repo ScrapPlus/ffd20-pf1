@@ -1,0 +1,1004 @@
+{
+  "_id": "GGmXZKd4ZLWFpRn4",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/bestiary/Revenant-ff1-psp.png",
+  "items": [
+    {
+      "_id": "L69cNgczKLD2ne93",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/affliction_07.jpg",
+      "name": "Undead",
+      "system": {
+        "bab": "med",
+        "classSkills": {
+          "clm": true,
+          "dis": true,
+          "fly": true,
+          "int": true,
+          "kar": true,
+          "kre": true,
+          "per": true,
+          "sen": true,
+          "spl": true,
+          "ste": true
+        },
+        "description": {
+          "value": "<p>Undead are once-living creatures animated by spiritual or supernatural forces.</p> <h2>Features</h2> <p>An undead creature has the following features.</p> <ul> <li>d8 Hit Die.</li> <li>Base attack bonus equal to 3/4 total Hit Dice (medium progression).</li> <li>Good <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Will\">Will</a> Saves.</li> <li>Skill points equal to 4 + Int modifier (minimum 1) per Hit Die. Many undead, however, are mindless and gain no skill points or feats. The following are class skills for undead: <a href=\"https://www.d20pfsrd.com/skills/climb\">Climb</a>, <a href=\"https://www.d20pfsrd.com/skills/disguise\">Disguise</a>, <a href=\"https://www.d20pfsrd.com/skills/fly\">Fly</a>, <a href=\"https://www.d20pfsrd.com/skills/intimidate\">Intimidate</a>, <a href=\"https://www.d20pfsrd.com/skills/knowledge\">Knowledge</a> (arcane), <a href=\"https://www.d20pfsrd.com/skills/knowledge\">Knowledge</a> (religion), <a href=\"https://www.d20pfsrd.com/skills/perception\">Perception</a>, <a href=\"https://www.d20pfsrd.com/skills/sense-motive\">Sense Motive</a>, <a href=\"https://www.d20pfsrd.com/skills/spellcraft\">Spellcraft</a>, and <a href=\"https://www.d20pfsrd.com/skills/stealth\">Stealth</a>.</li> </ul> <h2>Traits</h2> <p>An undead creature possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li>No Constitution score. Undead use their <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores/#Charisma_Cha\">Charisma</a> score in place of their Constitution score when calculating hit points, <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> saves, and any special ability that relies on Constitution (such as when calculating a breath weapon's DC).</li> <li><a href=\"https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Darkvision\">Darkvision</a> 60 feet.</li> <li>Immunity to all mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms).</li> <li>Immunity to death effects, disease, paralysis, poison, sleep effects, and stunning.</li> <li>Not subject to nonlethal damage, <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Ability-Damage-and-Drain-Ex-or-Su-\">ability drain</a>, or energy drain. Immune to <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Ability-Damage-and-Drain-Ex-or-Su-\">damage</a> to its physical ability scores (Constitution, Dexterity, and <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Strength-Str-\">Strength</a>), as well as to exhaustion and fatigue effects.</li> <li>Cannot heal damage on its own if it has no <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> score, although it can be healed. Negative energy (such as an inflict spell) can heal undead creatures. The fast healing special quality works regardless of the creature's <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> score.</li> <li>Immunity to any effect that requires a <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> save (unless the effect also works on objects or is harmless).</li> <li>Not at risk of death from massive damage, but is immediately destroyed when reduced to 0 hit points.</li> <li>Not affected by <a href=\"https://www.d20pfsrd.com/magic/all-spells/r/raise-dead\">raise dead</a> and <a href=\"https://www.d20pfsrd.com/magic/all-spells/r/reincarnate\">reincarnate</a> spells or abilities. Resurrection and <a href=\"https://www.d20pfsrd.com/magic/all-spells/t/true-resurrection\">true resurrection</a> can affect undead creatures. These spells turn undead creatures back into the living creatures they were before becoming undead.</li> <li>Proficient with its natural weapons, all simple weapons, and any weapons mentioned in its entry.</li> <li>Proficient with whatever type of armor (light, medium, or heavy) it is described as wearing, as well as all lighter types. Undead not indicated as wearing armor are not proficient with armor. Undead are proficient with shields if they are proficient with any form of armor.</li> <li>Undead do not breathe, eat, or sleep.</li> </ul>"
+        },
+        "hp": 40,
+        "level": 9,
+        "savingThrows": {
+          "will": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 4,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!GGmXZKd4ZLWFpRn4.L69cNgczKLD2ne93",
+      "flags": {}
+    },
+    {
+      "_id": "Wdn7qZvbjE3GRwE2",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.Zeq6RWYv5otvg8q7",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/cleave.jpg",
+      "name": "Cleave",
+      "system": {
+        "contextNotes": [
+          {
+            "target": "attack",
+            "text": "Cleave: if you hit, you deal damage normally and can make an additional attack (using your full base attack bonus) against a foe that is adjacent to the first and also within reach."
+          },
+          {
+            "target": "ac",
+            "text": "Cleave: [[-2]] penalty until your next turn."
+          }
+        ],
+        "description": {
+          "value": "<em>You can strike two adjacent foes with a single swing.</em><br/><br/><b>Prerequisites</b><br/>Str 13, Power Attack, base attack bonus +1.<br/><br/><b>Benefits</b><br/>As a standard action, you can make a single attack at your full base attack bonus against a foe within reach. If you hit, you deal damage normally and can make an additional attack (using your full base attack bonus) against a foe that is adjacent to the first and also within reach. You can only make one additional attack per round with this feat. When you use this feat, you take a -2 penalty to your Armor Class until your next turn.<br/><br/><b>Combat Trick</b><br/>When using the Cleave or Great Cleave feat, you can spend 4 stamina points to negate the -2 penalty to Armor Class until your next turn."
+        },
+        "tags": [
+          "PFS",
+          "Combat"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!GGmXZKd4ZLWFpRn4.Wdn7qZvbjE3GRwE2",
+      "flags": {}
+    },
+    {
+      "_id": "QWeu5yDkgGeAFEU8",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.Uuiu3p982omhMEPj",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/improved-initiative.jpg",
+      "name": "Improved Initiative",
+      "system": {
+        "changes": [
+          {
+            "_id": "ign7okhi",
+            "formula": "4",
+            "target": "init",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>Your quick reflexes allow you to react rapidly to danger.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +4 bonus on initiative checks.</p></p>"
+        },
+        "tags": [
+          "Combat"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!GGmXZKd4ZLWFpRn4.QWeu5yDkgGeAFEU8",
+      "flags": {}
+    },
+    {
+      "_id": "jopdwDXEOXhC25EL",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.FUW5mIXHNBBIQ1Sq",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/power-attack.jpg",
+      "name": "Power Attack",
+      "system": {
+        "description": {
+          "value": "                <i>You can make exceptionally deadly melee attacks by sacrificing accuracy for strength.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Str 13, base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You can choose to take a -1 penalty on all melee attack rolls and combat maneuver checks to gain a +2 bonus on all melee damage rolls. This bonus to damage is increased by half (+50%) if you are making an attack with a two-handed weapon, a one handed weapon using two hands, or a primary natural weapon that adds 1-1/2 times your Strength modifier on damage rolls. This bonus to damage is halved (-50%) if you are making an attack with an off-hand weapon or secondary natural weapon. When your base attack bonus reaches +4, and every 4 points thereafter, the penalty increases by -1 and the bonus to damage increases by +2. You must choose to use this feat before making an attack roll, and its effects last until your next turn. The bonus damage does not apply to touch attacks or effects that do not deal hit point damage.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!GGmXZKd4ZLWFpRn4.jopdwDXEOXhC25EL",
+      "flags": {}
+    },
+    {
+      "_id": "25Ukd050TSatCUmg",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.Mz8ZG6nqW3NKFZhK",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/step-up.png",
+      "name": "Step Up",
+      "system": {
+        "description": {
+          "value": "                <i>You can close the distance when a foe tries to move away.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> Whenever an adjacent foe attempts to take a 5-foot step away from you, you may also make a 5-foot step as an immediate action so long as you end up adjacent to the foe that triggered this ability. If you take this step, you cannot take a 5-foot step during your next turn. If you take an action to move during your next turn, subtract 5 feet from your total movement.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Movement",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!GGmXZKd4ZLWFpRn4.25Ukd050TSatCUmg",
+      "flags": {}
+    },
+    {
+      "_id": "a6haKM9uva67pMtY",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.8snLqsJN4LLL00Nq",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/toughness.jpg",
+      "name": "Toughness",
+      "system": {
+        "changes": [
+          {
+            "_id": "bl5pemy2",
+            "formula": "max(3, @attributes.hd.total)",
+            "target": "mhp",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>You have enhanced physical stamina.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain +3 hit points. For every Hit Die you possess beyond 3, you gain an additional +1 hit point. If you have more than 3 Hit Dice, you gain +1 hit points whenever you gain a Hit Die (such as when you gain a level).</p></p>"
+        },
+        "tags": [
+          "General",
+          "Defensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!GGmXZKd4ZLWFpRn4.a6haKM9uva67pMtY",
+      "flags": {}
+    },
+    {
+      "_id": "73hR6CQOIq9FEL7Y",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.n250dFlbykAIAg5Z",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/weapon-focus.jpg",
+      "name": "Weapon Focus (Claw)",
+      "system": {
+        "description": {
+          "value": "                <i>Choose one type of weapon. You can also choose unarmed strike or grapple (or ray, if you are a spellcaster) as your weapon for the purposes of this feat.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Proficiency with selected weapon, base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain a +1 bonus on all attack rolls you make using the selected weapon.</p></p>\n            <br />\n                <p><b>Special</b></p>\n                <p><p> You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new type of weapon.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Weapon",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!GGmXZKd4ZLWFpRn4.73hR6CQOIq9FEL7Y",
+      "flags": {}
+    },
+    {
+      "_id": "Uc8dLDzWg6XUYBa8",
+      "_stats": {
+        "compendiumSource": "Item.omnkk2oKniBoh6JE",
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/item-bag.svg",
+      "name": "Undead",
+      "system": {
+        "creatureTypes": [
+          "undead"
+        ]
+      },
+      "type": "race",
+      "effects": [],
+      "_key": "!actors.items!GGmXZKd4ZLWFpRn4.Uc8dLDzWg6XUYBa8",
+      "flags": {}
+    },
+    {
+      "_id": "XVtxutLn0R1okUqo",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-head.jpg",
+      "name": "Bite",
+      "system": {
+        "actions": [
+          {
+            "_id": "B6IcfXZ2F37mGyew",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Bite",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-head.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "footer": [
+                "Paralysis [[1d4+1]] rounds"
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee"
+            },
+            "save": {
+              "dc": "19",
+              "description": "Negates Paralysis",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!GGmXZKd4ZLWFpRn4.XVtxutLn0R1okUqo",
+      "flags": {}
+    },
+    {
+      "_id": "opbF4pKhmzVIecL7",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-talon-green.jpg",
+      "name": "2 Claws",
+      "system": {
+        "actions": [
+          {
+            "_id": "Of2iifG15FwSWrO2",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Claw",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d8",
+                  "types": [
+                    "slashing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "extraAttacks": {
+              "formula": {
+                "count": "1",
+                "label": "Claw"
+              },
+              "type": "custom"
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-talon-green.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "footer": [
+                "Paralysis [[1d4+1]] rounds"
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee"
+            },
+            "save": {
+              "dc": "19",
+              "description": "Negates Paralysis",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!GGmXZKd4ZLWFpRn4.opbF4pKhmzVIecL7",
+      "flags": {}
+    },
+    {
+      "_id": "743Tl6OhDjxyB6AQ",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-head.jpg",
+      "name": "Bite (Critical Attack)",
+      "system": {
+        "actions": [
+          {
+            "_id": "cyEkKme6MXLwo7Ly",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1.5
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Bite",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-head.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "footer": [
+                "Paralysis [[1d4+1]] rounds"
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "melee"
+            },
+            "save": {
+              "dc": "19",
+              "description": "Negates Paralysis",
+              "type": "fort"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Once every 1d2 rounds as a standard action, the revenant can inflict more pain than normal. If they succeed at hitting with their bite attack, the damage is 1d6+7 x 1.5 for total damage.</p>"
+        },
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!GGmXZKd4ZLWFpRn4.743Tl6OhDjxyB6AQ",
+      "flags": {}
+    },
+    {
+      "_id": "BKMjVNQP3tuZZZcd",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/item-bag.svg",
+      "name": "Critical Attack (Ex)",
+      "system": {
+        "description": {
+          "value": "<p>Once every 1d2 rounds as a standard action, the revenant can inflict more pain than normal. If they succeed at hitting with their bite attack, the damage is 1d6+7 x 1.5 for total damage.</p>"
+        },
+        "proficient": true,
+        "subType": "ability",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!GGmXZKd4ZLWFpRn4.BKMjVNQP3tuZZZcd",
+      "flags": {}
+    },
+    {
+      "_id": "IU40uqoIBusvcgh9",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/monster-talon-purple.jpg",
+      "name": "Drain Touch (Su)",
+      "system": {
+        "actions": [
+          {
+            "_id": "GIRv9w4By52SseWm",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "msak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Drain Touch",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "4d6",
+                  "types": [
+                    "dark"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "systems/pf1/icons/items/inventory/monster-talon-purple.jpg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "touch"
+            },
+            "target": {
+              "value": "one creature"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>A revenant can absorb the blood from a target with a melee touch attack (+13). If it hits, the target take 4d6 points of shadow damage and the revenant is healed for that much. This spell also works against undead unlike most draining abilities. Blue mages may learn this ability as a 4th level spell (Knowledge: Religion DC 23).</p>"
+        },
+        "proficient": true,
+        "subType": "racialAbility",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!GGmXZKd4ZLWFpRn4.IU40uqoIBusvcgh9",
+      "flags": {}
+    },
+    {
+      "_id": "Ny9NowjFwxQyhJ9h",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/inventory/element-air.jpg",
+      "name": "Sickening Breath (Su)",
+      "system": {
+        "actions": [
+          {
+            "_id": "P7XQCrxxlADvOwKk",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard"
+            },
+            "area": "15-ft.-cone",
+            "duration": {
+              "units": "round",
+              "value": "1d4"
+            },
+            "img": "systems/pf1/icons/items/inventory/element-air.jpg",
+            "measureTemplate": {
+              "size": "15",
+              "type": "cone"
+            },
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "none",
+              "units": "personal"
+            },
+            "save": {
+              "dc": "16",
+              "description": "Fortitude Negates",
+              "type": "fort"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>A revenant can breathe out a foul breath in a 15-ft.-cone. Creatures within the area of effect must make a Fortitude save (DC 16) or suffer a -2 penalty to Attack rolls and skill checks for 1d4 rounds. Blue mages may learn this ability as a 1st level spell (Knowledge: Religion DC 17).</p>"
+        },
+        "proficient": true,
+        "subType": "racialAbility",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!GGmXZKd4ZLWFpRn4.Ny9NowjFwxQyhJ9h",
+      "flags": {}
+    }
+  ],
+  "name": "Revenant",
+  "prototypeToken": {
+    "sight": {
+      "enabled": true
+    },
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/bestiary/Revenant-ff1-psp.png"
+    }
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 20
+      },
+      "con": {
+        "value": null
+      },
+      "dex": {
+        "value": 21
+      },
+      "int": {
+        "value": 17
+      },
+      "str": {
+        "value": 24
+      },
+      "wis": {
+        "value": 18
+      }
+    },
+    "attributes": {
+      "hpAbility": "cha",
+      "naturalAC": 6,
+      "quadruped": false,
+      "savingThrows": {
+        "fort": {
+          "ability": "cha"
+        }
+      },
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Primary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "quaternary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Quaternary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "secondary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "autoSpellLevels": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared"
+          },
+          "tertiary": {
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          }
+        }
+      }
+    },
+    "details": {
+      "alignment": "le",
+      "biography": {
+        "value": "<p><a href=\"https://www.finalfantasyd20.com/bestiary/undead/zombie-family/revenant/\">Revenant</a></p> <p>This shambling corpse is twisted and mutilated. Fingers of sharpened bone reach out with malevolent intent. Though they may look like a zombie but beware they are your worst &lsquo;walking' dead enemy.</p> <p> </p>"
+      },
+      "cr": {
+        "base": 8
+      },
+      "notes": {
+        "value": "<h5>Languages</h5> <p>Common</p> <hr /> <h5>TACTICS</h5> <p>During Combat The revenant starts combat with Sickening Breath or an ambush followed by Sickening Breath. When a revenant is below 50% health, they tend to use drain touch and when below 20% health they will flee. A revenant will even use drain touch on one of it's allies if need be.</p>"
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "mod": 0,
+        "rank": 9,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "mod": 0,
+        "rank": 9,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "mod": 0,
+        "rank": 9,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "mod": 0,
+        "rank": 9,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "mod": 0,
+        "rank": 8,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "ci": [
+        "bleed",
+        "charmed",
+        "disabled",
+        "diseased",
+        "doom",
+        "exhausted",
+        "fatigued",
+        "immobilized",
+        "paralyzed",
+        "poisoned",
+        "sleep",
+        "stunned",
+        "mind-affecting effects"
+      ],
+      "di": [
+        "Absorb Dark"
+      ],
+      "dr": {
+        "custom": "5/slashing"
+      },
+      "dv": [
+        "fire",
+        "light"
+      ],
+      "eres": {
+        "custom": "Channel Resistance +4"
+      },
+      "senses": {
+        "custom": "Darkvision 60 feet"
+      }
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!GGmXZKd4ZLWFpRn4",
+  "flags": {}
+}

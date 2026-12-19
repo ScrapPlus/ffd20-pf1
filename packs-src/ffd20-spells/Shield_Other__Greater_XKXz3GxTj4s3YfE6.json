@@ -1,0 +1,61 @@
+{
+  "_id": "XKXz3GxTj4s3YfE6",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Shield Other, Greater",
+  "system": {
+    "actions": [
+      {
+        "_id": "eQa37VjRYBO7FOSd",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] hours (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature touched/3 levels"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You create a link between you and your targets that functions as <a href=\"https://www.finalfantasyd20.com/magic/spells/s/shield-other/\">Shield Other</a>, except that (in addition to affecting multiple targets) you may also have any spell that you cast on yourself affect your target creatures as well. All targets must be within range of you, but they do not have to be within range of each other.</p> <p>If this spell is dispelled for dismissed, any spells/effects that allies gained through it end.</p> <p> </p> <p>This spell wards the subject and creates a mystic connection between you and the subject so that some of its wounds are transferred to you. The subject gains a +1 deflection bonus to AC and a +1 resistance bonus on saves. Additionally, the subject takes only half damage from all wounds and attacks (including those dealt by special abilities) that deal hit point damage. The amount of damage not taken by the warded creature is taken by you. Forms of harm that do not involve hit points, such as charm effects, temporary ability damage, level draining, and death effects, are not affected. If the subject suffers a reduction of hit points from a lowered Constitution score, the reduction is not split with you because it is not hit point damage. When the spell ends, subsequent damage is no longer divided between the subject and you, but damage already split is not reassigned to the subject. If you and the subject of the spell move out of range of each other, the spell ends.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/shield-other-greater/\">Shield Other, Greater</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/shield-other/\">Shield Other</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!XKXz3GxTj4s3YfE6",
+  "flags": {}
+}

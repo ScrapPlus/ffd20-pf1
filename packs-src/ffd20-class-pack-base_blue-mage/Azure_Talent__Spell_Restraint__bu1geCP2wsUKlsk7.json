@@ -1,0 +1,33 @@
+{
+  "_id": "bu1geCP2wsUKlsk7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Azure Talent: Spell Restraint*",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Whenever the blue mage casts a spell with an area described as a radius, she may decide to make the radius smaller. She may reduce the radius down by any number of 5-foot increments, to a minimum of a 5-foot-radius.</p> <p>Link to Azure Talents on FFd20</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Azure Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!bu1geCP2wsUKlsk7",
+  "flags": {}
+}

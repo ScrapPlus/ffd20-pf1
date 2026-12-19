@@ -1,0 +1,61 @@
+{
+  "_id": "6h58PIf3FjfGAhMm",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "AZbG8xzdXweuBESU",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Negative Reaction",
+  "system": {
+    "actions": [
+      {
+        "_id": "yaCYyHSMJBhOCRVk",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds(1 round/level)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target's actions and words fail to impress. The target of this spell takes a -10 penalty on any Bluff, Diplomacy, and Intimidate checks as well as any performance combat checks it attempts.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/n/negative-reaction/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p><hr /><p>@UUID[Compendium.ffd20-pf1.ffd20-buffs_and_effects.eCPI8r31Wt5RB90V]{Negative Reaction}</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Illusionist": 1
+      }
+    },
+    "school": "ill",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "charm"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!6h58PIf3FjfGAhMm",
+  "flags": {}
+}

@@ -1,0 +1,53 @@
+{
+  "_id": "vAF4xtrxkFb9SzRX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Chosen Destiny (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "fbk88QGnpukVcd5Y",
+        "activation": {
+          "type": "immediate"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 16th level, the astrologian is the master of her own destiny. Whenever the astrologian makes a saving throw against an enfeebling spell or effect, she may roll twice and take the better result. In addition, once per day, the astrologian can treat any one d20 roll as if the result were a natural 20. She must declare the use of this ability before the roll is made.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Rolls"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "1",
+      "per": "charges",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!vAF4xtrxkFb9SzRX",
+  "flags": {}
+}

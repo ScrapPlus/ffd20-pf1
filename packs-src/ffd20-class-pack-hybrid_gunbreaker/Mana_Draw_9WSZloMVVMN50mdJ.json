@@ -1,0 +1,33 @@
+{
+  "_id": "9WSZloMVVMN50mdJ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Mana Draw",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>At 10th level, when the sorceress knight expends magicked ammo by firing his gun arm or using gun arm techniques, he leaves a magical residue in the air that the ward can draw upon. As long as the ward is within 30 feet, the ward can draw upon the sorceress knights magical residue left behind. For every 3 magicked ammo spent, the next spell cast by the ward has its MP cost lowered by 1. This cost is factored in after all other costs such as metamagic feat increases. This doesn't allow the ward to cast spells of a higher level than normally able due to MP cost. This residue lasts until the beginning of the sorceress knight's next turn.</p> <p>This ability replaces continuation.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!9WSZloMVVMN50mdJ",
+  "flags": {}
+}

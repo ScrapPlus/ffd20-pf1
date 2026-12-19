@@ -1,0 +1,51 @@
+{
+  "_id": "9cZY8HS3mOjVZJ7h",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/waist/sash-cloth-purple.webp",
+  "name": "Black Belt",
+  "system": {
+    "changes": [
+      {
+        "_id": "xcjq6jrc",
+        "formula": "4",
+        "target": "str",
+        "type": "enh"
+      },
+      {
+        "_id": "xocq961s",
+        "formula": "4",
+        "target": "con",
+        "type": "enh"
+      }
+    ],
+    "description": {
+      "unidentified": "<p>Hefty strip of back cloth, long enough to wear as a belt.</p>",
+      "value": "<p>This belt grants a +4 enhancement bonus to Strength and Constitution, and prevents the wearer from being inflicted with Poison status.</p> <p>Aura Moderate enhancing</p> <p>CL: 12th</p> <p>Spells Needed: Lesser Galka's Strength, Lesser Dwarf's Endurance, Bar-Status</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 56000,
+    "proficient": true,
+    "slot": "belt",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Strip of black cloth"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!9cZY8HS3mOjVZJ7h",
+  "flags": {}
+}

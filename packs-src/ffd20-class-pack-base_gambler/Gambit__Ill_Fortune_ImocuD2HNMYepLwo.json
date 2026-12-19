@@ -1,0 +1,63 @@
+{
+  "_id": "ImocuD2HNMYepLwo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gambit: Ill Fortune",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "AKc0cJ2RJnhCOYMp",
+        "actionType": "save",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+@classes.gambler.level+@abilities.cha.mod",
+          "description": "Will Negates",
+          "type": "will"
+        },
+        "tag": "Gambit",
+        "target": {
+          "value": "One Target"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending a luck point, as a swift action, the gambler imparts a streak of bad luck on the target. Any actions the target takes in the next round have a 50% chance of failing. A successful Will save (DC 10 + half of the gambler's level + his Charisma modifier) negates this effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/gambler-gambits/\">All Gambits</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Gambit",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ImocuD2HNMYepLwo",
+  "flags": {}
+}

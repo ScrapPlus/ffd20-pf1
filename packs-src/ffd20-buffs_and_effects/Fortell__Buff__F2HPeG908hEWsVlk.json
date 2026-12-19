@@ -1,0 +1,51 @@
+{
+  "_id": "F2HPeG908hEWsVlk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Fortell (Buff)",
+  "system": {
+    "changes": [
+      {
+        "_id": "kz3l70hr",
+        "formula": "2",
+        "target": "allChecks",
+        "type": "luck"
+      },
+      {
+        "_id": "hti8bejn",
+        "formula": "2",
+        "target": "skills",
+        "type": "luck"
+      },
+      {
+        "_id": "07x3sfgr",
+        "formula": "2",
+        "target": "attack",
+        "type": "luck"
+      },
+      {
+        "_id": "eukde5f1",
+        "formula": "2",
+        "target": "allSavingThrows",
+        "type": "luck"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "sr",
+        "text": "+2 on caster level checks."
+      }
+    ],
+    "description": {
+      "value": "<p>Gain a +2 luck bonus on ability checks, attack rolls, caster level checks, saving throws, and skill checks.</p>"
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!F2HPeG908hEWsVlk",
+  "flags": {}
+}

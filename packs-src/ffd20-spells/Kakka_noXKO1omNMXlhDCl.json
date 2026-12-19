@@ -1,0 +1,68 @@
+{
+  "_id": "noXKO1omNMXlhDCl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Y08JxOinv0UTbZSi",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-ninja.svg",
+  "name": "Kakka",
+  "system": {
+    "actions": [
+      {
+        "_id": "XfmY1Gfy6gv7izwr",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[(floor(@cl/3))]] rounds(1 round/3 levels)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-ninja.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This ninjutsu functions as <a href=\"https://www.finalfantasyd20.com/magic/spells/a/aura-break/\">Aura Break</a>, but only effect the ninja.</p> <hr /> <p>You infuse a target with all the determination and adrenaline of one who is close to death in heated combat, shrouding them in a yellow hue.</p> <p>A target affected by this spell can activate a Limit Break regardless if they are below 50% of their maximum HP. Once a Limit Break has been activated while under the effect of Aura Break the spell ends immediately. A creature cannot benefit from this spell more than once per hour.</p> <p>This spell counters and dispels <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#cursed\">curse</a>.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/k/kakka/\">Kakka</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aura-break/\">Aura Break</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Ninja": 5
+      }
+    },
+    "level": 5,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!noXKO1omNMXlhDCl",
+  "flags": {
+    "ffd20-pf1": {
+      "srInfo": "harmless"
+    }
+  }
+}

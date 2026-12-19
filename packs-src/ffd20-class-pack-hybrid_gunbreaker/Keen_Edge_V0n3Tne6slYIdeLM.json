@@ -1,0 +1,62 @@
+{
+  "_id": "V0n3Tne6slYIdeLM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Keen Edge",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "rskfWLGfzr4pWhpG",
+        "activation": {
+          "type": "passive",
+          "unchained": {
+            "type": "passive"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "personal"
+        },
+        "tag": "keenEdge",
+        "target": {
+          "value": "Self"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>At 2nd level, the gunbreaker gains the ability to use his gun arm to help defend himself. When wielding a gun arm, he gains a +1 shield bonus to AC. This bonus increases by 1 for every four gunbreaker levels after 2nd. This stacks with other shield bonuses.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Defencive"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!V0n3Tne6slYIdeLM",
+  "flags": {}
+}

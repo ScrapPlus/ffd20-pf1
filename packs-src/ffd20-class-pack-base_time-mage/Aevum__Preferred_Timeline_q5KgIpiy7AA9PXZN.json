@@ -1,0 +1,65 @@
+{
+  "_id": "q5KgIpiy7AA9PXZN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Aevum: Preferred Timeline",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "z2BnfvpKkxkVz5Uo",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "hour",
+          "value": "1"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "personal",
+          "units": "personal"
+        },
+        "tag": "aevumPreferredTimeline"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>The time mage can rewind time by small amounts to erase any minor mistakes he makes as a result of distraction around him. By spending an aevum, the time mage can use skills reliably even under adverse conditions. Once he spends the aevum, he can take 10 on any skill check made over the next hour, even if stress and distractions would normally prevent him from doing so.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor([[@classes.timeMage.level]]-1/4)",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!q5KgIpiy7AA9PXZN",
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "eJqxoou3mtZnc0t4",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Gadget: Alchemical Sprayer",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Worn on the back, this set of dual tanks is attached by a sturdy rubber hose to a hollow steel wand, which must be held in two hands. A backpack and alchemical sprayer cannot be worn at the same time. The right tank holds pressurized air, while the left holds up to 12 flasks or bottles of any liquid substance. As an attack, the engineer can spray the substance in a 15-foot cone, affecting those hit with it. Any creatures that succeed on a Reflex save (DC 10 + half of the engineer's level + his Dexterity modifier) are not affected. As a move action, the engineer can switch the alchemical sprayer into stream mode. In this mode, the sprayer fires a concentrated stream up to 30 feet at one target against its touch AC. Each attack made with the sprayer consumes a single bottle or flask of the substance. Substances cannot be mixed without dire consequences, so the engineer must completely clean the alchemical sprayer before using a different substance. Cleaning the sprayer takes 1 hour of work. Refueling the alchemical sprayer's liquid tanks requires 1 minute of careful funneling and attunement. After 12 discharges of the sprayer, the pressurized air tank must be recharged with 1 minute of working the attached hand pump. The alchemical sprayer has hardness 8 and 15 hit points, and it weighs 30 pounds.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!eJqxoou3mtZnc0t4",
+  "flags": {}
+}

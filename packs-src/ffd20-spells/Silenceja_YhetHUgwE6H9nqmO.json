@@ -1,0 +1,61 @@
+{
+  "_id": "YhetHUgwE6H9nqmO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Silenceja",
+  "system": {
+    "actions": [
+      {
+        "_id": "D4zCLg3DD0wWwM6M",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature/two levels (maximum of 10)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/s/silencega/\">Silencega</a>, except it affects one creature per two levels (maximum of 10) within 50 feet of each other.</p> <p> </p> <p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/s/silence/\">silence</a>, except it affects one creature per two levels (maximum of 5) within 30 feet of each other.</p> <p> </p> <p>The target of this spell receives the Silence status effect. The victim is unable to cast spells until cured. Casters with the Silent Spell feat can bypass this status effect if used with spells.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/silenceja/\">Silenceja</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/silencega/\">Silencega</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/silence/\">Silence</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 6,
+        "White Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!YhetHUgwE6H9nqmO",
+  "flags": {}
+}

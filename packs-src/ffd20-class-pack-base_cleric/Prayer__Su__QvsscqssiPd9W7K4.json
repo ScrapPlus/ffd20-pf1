@@ -1,0 +1,68 @@
+{
+  "_id": "QvsscqssiPd9W7K4",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Prayer (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "6hQEa0fIcj7H27gW",
+        "actionType": "heal",
+        "activation": {
+          "type": "minute"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(1+floor(@classes.cleric.level/2))d6",
+              "types": [
+                "Temp HP"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "hour",
+          "value": "1"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            ""
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p>At 7th level, by spending 1 minute praying a cleric can spend one use of channel energy to give living or undead creatures in the channel burst temporary hit points equal to the amount that ability normally heals. These temporary hit points last for no more than 1 hour.</p><hr><p>Link to Channel Energy under Links&gt;Charges</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "per": "charges",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!QvsscqssiPd9W7K4",
+  "flags": {}
+}

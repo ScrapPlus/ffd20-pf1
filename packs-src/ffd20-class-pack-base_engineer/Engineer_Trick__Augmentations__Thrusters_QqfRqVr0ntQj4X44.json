@@ -1,0 +1,33 @@
+{
+  "_id": "QqfRqVr0ntQj4X44",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Augmentations: Thrusters",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>The automaton increases its current fly speed by 10 feet and increase its maneuverability by one step. If the automaton did not have a fly speed before taking this trick, it now has a maneuverability of clumsy and the Fly skill as a class skill. Each time the engineer takes this engineer trick, improve his automaton's fly speed by an additional 10 feet and its maneuverability by one step. This engineer trick can be taken up to three times.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!QqfRqVr0ntQj4X44",
+  "flags": {}
+}

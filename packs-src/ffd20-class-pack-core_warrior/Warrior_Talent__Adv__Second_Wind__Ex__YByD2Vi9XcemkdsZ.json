@@ -1,0 +1,56 @@
+{
+  "_id": "YByD2Vi9XcemkdsZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Talent, Adv: Second Wind (Ex)",
+  "system": {
+    "actions": [
+      {
+        "_id": "5b5taqflq4uvolKu",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "@classes.warrior.level*2+@abilities.con.mod"
+            }
+          ]
+        },
+        "description": "<p>Once per encounter, as a standard action, the warrior may regain a number of hit points equal to twice his warrior level plus his Constitution modifier. Any hit points he would gain from this ability over his maximum total are lost.</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/warrior-talents/\">Warrior Talents on FFd20</a> This version updated on 09/23/2023</p><hr><h2>Second Wind (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h2><h3>—</h3><p>Once per encounter, as a standard action, the warrior may regain a number of hit points equal to twice his warrior level plus his Constitution modifier. Any hit points he would gain from this ability over his maximum total are lost.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Warrior Talent, Adv"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!YByD2Vi9XcemkdsZ",
+  "flags": {}
+}

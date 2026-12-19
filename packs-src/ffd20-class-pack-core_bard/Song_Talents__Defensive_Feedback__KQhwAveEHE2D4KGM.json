@@ -1,0 +1,52 @@
+{
+  "_id": "KQhwAveEHE2D4KGM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Song Talents: Defensive Feedback*",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "rgQw2y4f1ZEHJCUg",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "defensiveFeedback"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>Rather than dissipate damaging energy, the bard can redirect some of it back to its source. When an enhancing song the bard performs prevents damage (with damage reduction or elemental resistance), if the attacking creature is within 30 feet of the protected creature, the foe takes 1d6 points of damage for every 10 points of damage prevented.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Song Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!KQhwAveEHE2D4KGM",
+  "flags": {}
+}

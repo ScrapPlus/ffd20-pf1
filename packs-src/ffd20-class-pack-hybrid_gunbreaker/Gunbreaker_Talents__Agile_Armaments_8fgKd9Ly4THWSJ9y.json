@@ -1,0 +1,33 @@
+{
+  "_id": "8fgKd9Ly4THWSJ9y",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gunbreaker Talents: Agile Armaments",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>The gunbreaker chooses one kind of light or one-handed gun arm. When wielding his chosen weapon one-handed, he can add his Dexterity modifier instead of his Strength modifier to that weapon's damage. The weapon must be one appropriate for his size. He only gains this benefit by having his off-hand (or hands) free or wielding nothing but a light shield or buckler.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunbreaker Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!8fgKd9Ly4THWSJ9y",
+  "flags": {}
+}

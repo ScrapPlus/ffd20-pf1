@@ -1,0 +1,81 @@
+{
+  "_id": "6wuMY4T7Al9jWfIk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/swords/sword-guard-engraved.webp",
+  "name": "Sword, Knight",
+  "system": {
+    "actions": [
+      {
+        "_id": "HTrO68yjEr4fXift",
+        "ability": {
+          "attack": "str",
+          "critRange": 19,
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 10, @size)",
+              "types": [
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/swords/sword-guard-engraved.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A knight sword is too large to use in one hand without special training; thus, it is an exotic weapon. A character can use a knight sword two-<wbr />handed as a martial weapon. A knight treats a knight sword as a martial weapon.</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 53,
+    "proficient": true,
+    "showInQuickbar": false,
+    "subType": "exotic",
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "1h",
+    "weight": {
+      "value": 6
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!6wuMY4T7Al9jWfIk",
+  "flags": {}
+}

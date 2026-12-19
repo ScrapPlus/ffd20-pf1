@@ -1,0 +1,26 @@
+{
+  "_id": "FCsHAm9R1MaKkoxu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Bouncing Spell",
+  "system": {
+    "description": {
+      "value": "<p>You can direct a failed spell against a different target.</p> <h5>BENEFIT</h5> <p>Whenever a bouncing spell targeting a single creature has no effect on its intended target (whether due to spell resistance or a successful saving throw) you may, as a swift action, redirect it to target another eligible creature within range. The redirected spell behaves in all ways as if its new target were the original target for the spell. Spells that affect a target in any way (including a lesser effect from a successful saving throw) may not be redirected in this manner.</p> <p>MP Increase: +1 (a bouncing spell costs 1 additional MP more than the actual MP cost of the spell.)</p> <p><a href=\"https://www.finalfantasyd20.com/feats/metamagic-feats/bouncing-spell/\">Bouncing Spell</a></p>"
+    },
+    "tags": [
+      "Metamagic"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!FCsHAm9R1MaKkoxu",
+  "flags": {}
+}

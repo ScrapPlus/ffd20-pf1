@@ -1,0 +1,208 @@
+{
+  "_id": "s8sEJB2L45HsNDhE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/gems/materia-red.PNG",
+  "name": "Bahamut Materia",
+  "system": {
+    "actions": [
+      {
+        "_id": "6Doy4CQfNBR29tOF",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "(@item.flags.dictionary.Level*3)"
+        },
+        "name": "Summon Bahamut",
+        "uses": {
+          "autoDeductChargesCost": "0",
+          "self": {
+            "maxFormula": "@item.flags.dictionary.Level",
+            "per": "day",
+            "value": 1
+          }
+        }
+      },
+      {
+        "_id": "P7Q5lmnDSxkElur1",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Cast Graviga",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "medium"
+        },
+        "save": {
+          "dc": "0",
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature above 1 HP/2 levels (maximum of 5)"
+        }
+      },
+      {
+        "_id": "O6P6Iffnujc48eh2",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30-ft.-radius spread",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 20))d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Cast Scathe",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "long"
+        },
+        "save": {
+          "dc": "0",
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      },
+      {
+        "_id": "rreazma5iat1SagY",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "60-ft.-radius spread",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 20))d12",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "color": "#6f42b3",
+          "size": "60",
+          "type": "circle"
+        },
+        "name": "Cast Ultima",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 18,
+    "description": {
+      "instructions": "<p>A materia can cast three spells per day, but provide no passive bonuses if no charges are left.</p><p>When Slotted and item is equiped, check equipped box.</p><p>Change Dictionary Flag Level from 1 to 2 or 3 as materia level and slotted equipment allow</p><p>Change Price to reflect correct level</p><p>Slotted in Armor: Add elemental resitance to Attributes page of your character</p><p>Slotted in Weapon: Change/add extra damage for the weapon</p>",
+      "unidentified": "<p>Small red crystal orb that seems to contain power.</p>",
+      "value": "<p><strong>Type</strong> summon; <strong>Rarity</strong> legendary<br /><strong>Price (Materia Level)</strong> 40,000 gil (L1); 70,000 gil (L2); 100,000 gil (L3)<br /><strong>Attachable Slot</strong> weapon or armor<br /><strong>Aura</strong> strong elemental; <strong>Caster Level</strong> 18th<br /><strong>Activation</strong> 1 <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a> to change element type (weapon); 1 <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#full-round\">full-round action</a> to summon Bahamut</p><p>This materia provides the user the ability to change the weapon damage to any elemental damage type or gain an elemental resistance to all elements. This also allows the user to summon Bahamut for a short period of time using the caster level of the item as the Summoner class level for purposes of determining HD of the Avatar. Once attuned with the Use Magic Device skill, the user can cast greater Graviga, Scathe, and Ultima spells.</p><h5>ARMOR BONUS</h5><ul><li><strong>Level 1:</strong> This grants the user elemental resistance 5.</li><li><strong>Level 2:</strong> This grants the user elemental resistance 10.</li><li><strong>Level 3:</strong> This grants the user elemental resistance 15.</li></ul><h5>WEAPON BONUS</h5><ul><li><strong>Level 1:</strong> This changes the user's weapon damage to any elemental damage.</li><li><strong>Level 2:</strong> This changes the user's weapon damage to any elemental damage and adds an extra 1d6 points of any elemental damage to the weapon's damage.</li><li><strong>Level 3:</strong> This changes the user's weapon damage to any elemental damage and adds an extra 2d6 points of any elemental damage to the weapon's damage.</li></ul><h5>SPELLS</h5><ul><li><strong>Level 1:</strong> @UUID[Compendium.ffd20-pf1.ffd20-spells.Item.p01dbjgP6JT1KwLT]{Graviga}</li><li><strong>Level 2:</strong> @UUID[Compendium.ffd20-pf1.ffd20-spells.Item.2l7irlCr8keBLtjw]{Scathe}</li><li><strong>Level 3:</strong> @UUID[Compendium.ffd20-pf1.ffd20-spells.Item.aVYCcx8CkXDSsjit]{Ultima}</li></ul><h5>SUMMONS</h5><ul><li><strong>Level 1:</strong> Summon Bahamut for 3 rounds (1/day).</li><li><strong>Level 2:</strong> Summon Bahamut for 6 rounds (2/day).</li><li><strong>Level 3:</strong> Summon Bahamut for 9 rounds (3/day).</li></ul>"
+    },
+    "equipmentSubtype": "summon",
+    "equipped": false,
+    "flags": {
+      "dictionary": {
+        "Level": "1",
+        "Materia Level": "1"
+      }
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 40000,
+    "proficient": true,
+    "showInCombat": true,
+    "showInQuickbar": true,
+    "slot": "weaponarmor",
+    "sources": [
+      {
+        "date": "2025-03-13",
+        "pages": "https://www.finalfantasyd20.com/magical-items/materia/independent-materia/ability-boost-materia/",
+        "title": "FFd20 Website"
+      }
+    ],
+    "subType": "materia",
+    "unidentified": {
+      "name": "Small red crystal orb"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!s8sEJB2L45HsNDhE",
+  "flags": {
+    "ffd20-pf1": {
+      "materiaRarity": "legendary",
+      "materia": true,
+      "materiaType": "summon",
+      "materiaSlot": "weaponarmor"
+    }
+  }
+}

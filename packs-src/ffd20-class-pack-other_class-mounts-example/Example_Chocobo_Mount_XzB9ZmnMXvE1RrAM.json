@@ -1,0 +1,807 @@
+{
+  "_id": "XzB9ZmnMXvE1RrAM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Mount-Minion/01_Mount/legacy_chocobo.png",
+  "items": [
+    {
+      "_id": "QnyMheR9rqvcsQrg",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/misc/ClassPrototype.png",
+      "name": "Mount - Class HD",
+      "system": {
+        "bab": "high",
+        "classSkills": {
+          "acr": true,
+          "clm": true,
+          "esc": true,
+          "fly": true,
+          "int": true,
+          "per": true,
+          "ste": true,
+          "sur": true,
+          "swm": true
+        },
+        "description": {
+          "value": "<p>This should be 3/4th the level of the Chocobo Knight</p> <p>A chocobo knight gains the service of a loyal and trusty yellow chocobo to carry him into battle. This chocobo functions as a beastmaster's animal companion, using the chocobo knight's level as his effective beastmaster level. A chocobo knight's mount does not gain the shared saves special ability. If a chocobo knight enhances his chocobo mount with <a href=\"https://www.finalfantasyd20.com/equipment/chocobo-food/\">chocobo food</a>, all permanent food buffs carry over in advancements. But if the chocobo knight's chocobo mount dies, all permanent food buffs are lost if he summons a new one.<br />Unlike normal chocobos of its kind, a chocobo's Hit Dice, abilities, skills, and feats advance as the chocobo knight advances in level. If a character receives a companion from more than one source, his effective chocobo knight levels stack for the purposes of determining the statistics and abilities of the companion.</p> <h2>Table: Chocobo Mount Base Statistics</h2> <table> <thead> <tr> <th>Class Level</th> <th>HD</th> <th>BAB</th> <th>Fort</th> <th>Ref</th> <th>Will</th> <th>Skills</th> <th>Feats</th> </tr> </thead> <tbody> <tr> <td>1st</td> <td>1</td> <td>+1</td> <td>+2</td> <td>+2</td> <td>+0</td> <td>1</td> <td>1</td> </tr> <tr> <td>2nd</td> <td>2</td> <td>+2</td> <td>+3</td> <td>+3</td> <td>+0</td> <td>2</td> <td>1</td> </tr> <tr> <td>3rd</td> <td>3</td> <td>+3</td> <td>+3</td> <td>+3</td> <td>+1</td> <td>3</td> <td>2</td> </tr> <tr> <td>4th</td> <td>3</td> <td>+3</td> <td>+3</td> <td>+3</td> <td>+1</td> <td>3</td> <td>2</td> </tr> <tr> <td>5th</td> <td>4</td> <td>+4</td> <td>+4</td> <td>+4</td> <td>+1</td> <td>4</td> <td>2</td> </tr> <tr> <td>6th</td> <td>5</td> <td>+5</td> <td>+4</td> <td>+4</td> <td>+1</td> <td>5</td> <td>3</td> </tr> <tr> <td>7th</td> <td>6</td> <td>+6</td> <td>+5</td> <td>+5</td> <td>+2</td> <td>6</td> <td>3</td> </tr> <tr> <td>8th</td> <td>6</td> <td>+6</td> <td>+5</td> <td>+5</td> <td>+2</td> <td>6</td> <td>3</td> </tr> <tr> <td>9th</td> <td>7</td> <td>+7</td> <td>+5</td> <td>+5</td> <td>+2</td> <td>7</td> <td>4</td> </tr> <tr> <td>10th</td> <td>8</td> <td>+8</td> <td>+6</td> <td>+6</td> <td>+2</td> <td>8</td> <td>4</td> </tr> <tr> <td>11th</td> <td>9</td> <td>+9</td> <td>+6</td> <td>+6</td> <td>+3</td> <td>9</td> <td>5</td> </tr> <tr> <td>12th</td> <td>9</td> <td>+9</td> <td>+6</td> <td>+6</td> <td>+3</td> <td>9</td> <td>5</td> </tr> <tr> <td>13th</td> <td>10</td> <td>+11</td> <td>+7</td> <td>+7</td> <td>+3</td> <td>10</td> <td>5</td> </tr> <tr> <td>14th</td> <td>11</td> <td>+11</td> <td>+7</td> <td>+7</td> <td>+3</td> <td>11</td> <td>6</td> </tr> <tr> <td>15th</td> <td>12</td> <td>+12</td> <td>+8</td> <td>+8</td> <td>+4</td> <td>12</td> <td>6</td> </tr> <tr> <td>16th</td> <td>12</td> <td>+12</td> <td>+8</td> <td>+8</td> <td>+4</td> <td>12</td> <td>6</td> </tr> <tr> <td>17th</td> <td>13</td> <td>+13</td> <td>+8</td> <td>+8</td> <td>+4</td> <td>13</td> <td>7</td> </tr> <tr> <td>18th</td> <td>14</td> <td>+14</td> <td>+9</td> <td>+9</td> <td>+4</td> <td>14</td> <td>7</td> </tr> <tr> <td>19th</td> <td>15</td> <td>+15</td> <td>+9</td> <td>+9</td> <td>+5</td> <td>15</td> <td>8</td> </tr> <tr> <td>20th</td> <td>15</td> <td>+15</td> <td>+9</td> <td>+9</td> <td>+5</td> <td>15</td> <td>8</td> </tr> </tbody> </table> <p> </p> <p>Class Level: The character's chocobo knight level. The chocobo knight's class levels stack with levels of any other classes that are entitled to a companion for the purpose of determining the companion's statistics.</p> <p>HD: This is the total number of ten-<wbr />sided (d10) Hit Dice the animal companion possesses, each of which gains a Constitution modifier, as normal.</p> <p>BAB: This is the animal companion's base attack bonus. Chocobos do not gain additional attacks using their natural weapons for a high base attack bonus.</p> <p>Fort/Ref/Will: These are the chocobo's base saving throw bonuses. A chocobo has good Fortitude and Reflex saves.</p> <p>Skills: This lists the total skill ranks for the chocobo. Chocobos can assign skill ranks to any skill listed below. If a chocobo increases its Intelligence to 10 or higher, it gains bonus skill ranks as normal. Animal companions with an Intelligence of 3 or higher can purchase ranks in any skill. A chocobo cannot have more ranks in a skill than it has Hit Dice.</p> <p>Chocobos can have ranks in any of the following skills:</p> <p>Acrobatics* (Dex), Climb* (Str), Escape Artist (Dex), Fly* (Dex), Intimidate (Cha), Perception* (Wis), Stealth* (Dex), Survival (Wis), and Swim* (Str).</p> <p>All of the skills marked with an (*) are class skills for chocobos. Chocobos with an Intelligence of 3 or higher can put ranks into any skill.</p> <p>Feats: This is the total number of feats possessed by a chocobo. Chocobos should select their feats from those listed below. Chocobos can select other feats, although they are unable to utilize some feats (such as Martial Weapon Proficiency).</p> <p>Chocobos can select from the following feats:</p> <p>Acrobatic, Agile Maneuvers, Armor Proficiency (light, medium, and heavy), Athletic, Blind-<wbr />Fight, Combat Reflexes, Diehard, Dodge, Endurance, Great Fortitude, Improved Bull Rush, Improved Initiative, Improved Natural Armor, Improved Natural Attack, Improved Overrun, Intimidating Prowess, Iron Will, Lightning Reflexes, Mobility, Power Attack, Run, Skill Focus, Spring Attack, Stealthy, Toughness, Weapon Finesse, and Weapon Focus.</p> <p>Chocobos with an Intelligence of 3 or higher can select any feat they are physically capable of using. GMs might expand this list to include feats from other sources.</p>"
+        },
+        "hd": 10,
+        "hp": 10,
+        "savingThrows": {
+          "fort": {
+            "value": "high"
+          },
+          "ref": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 1,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!XzB9ZmnMXvE1RrAM.QnyMheR9rqvcsQrg",
+      "flags": {
+        "ffd20-pf1": {
+          "mp": {
+            "auto": "no"
+          },
+          "parentClass": "Summoner"
+        }
+      }
+    },
+    {
+      "_id": "Dia3Pg408CbVE7ER",
+      "_stats": {
+        "compendiumSource": "Item.5gl0AYypINYVIGHd",
+        "coreVersion": "12.331"
+      },
+      "flags": {
+        "ffd20-pf1": {
+          "legacy": {
+            "links": {
+              "classAssociations": {
+                "iMnCLeubyuGtZJ4t": 1,
+                "zYfpQowzz0SPEQFv": 1
+              }
+            }
+          },
+          "mp": {
+            "auto": "no"
+          }
+        }
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/misc/ClassPrototype.png",
+      "name": "Mount - Class - Chocobo - Abilities",
+      "system": {
+        "bab": "",
+        "description": {
+          "value": "<p>A chocobo knight gains the service of a loyal and trusty yellow chocobo to carry him into battle. This chocobo functions as a beastmaster's animal companion, using the chocobo knight's level as his effective beastmaster level. A chocobo knight's mount does not gain the shared saves special ability. If a chocobo knight enhances his chocobo mount with <a href=\"https://www.finalfantasyd20.com/equipment/chocobo-food/\">chocobo food</a>, all permanent food buffs carry over in advancements. But if the chocobo knight's chocobo mount dies, all permanent food buffs are lost if he summons a new one.<br />Unlike normal chocobos of its kind, a chocobo's Hit Dice, abilities, skills, and feats advance as the chocobo knight advances in level. If a character receives a companion from more than one source, his effective chocobo knight levels stack for the purposes of determining the statistics and abilities of the companion.</p> <h2>Table: Chocobo Mount Base Statistics</h2> <table> <thead> <tr> <th>Class Level</th> <th>Chocobo Advancements</th> </tr> </thead> <tbody> <tr> <td>1st</td> <td>Attack: bite (1d8), claw (1d6); Special Qualities: darkvision 60 ft, scent, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-cure\">Choco Cure</a> (1/day).</td> </tr> <tr> <td>2nd</td> <td> </td> </tr> <tr> <td>3rd</td> <td> </td> </tr> <tr> <td>4th</td> <td>Ability Scores Str +2, Dex +2, Con +2, Wis +2. Special Attacks: <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-guard\">Choco Guard</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-dark\">Choco Dark</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-flame\">Choco Flame</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-ice\">Choco Ice</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-light\">Choco Light</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-stone\">Choco Stone</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-thunder\">Choco Thunder</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-water\">Choco Water</a>, or <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-wind\">Choco Wind</a>. (2/day), chosen when the chocobo knight gains 4th level.</td> </tr> <tr> <td>5th</td> <td> </td> </tr> <tr> <td>6th</td> <td> </td> </tr> <tr> <td>7th</td> <td> </td> </tr> <tr> <td>8th</td> <td>AC +2 natural armor; Ability Scores Str +2, Dex +2, Con +2. Special Attacks: <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-guard\">Choco Guard</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-dark\">Choco Dark</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-flame\">Choco Flame</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-ice\">Choco Ice</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-light\">Choco Light</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-stone\">Choco Stone</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-thunder\">Choco Thunder</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-water\">Choco Water</a>, or <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-wind\">Choco Wind</a>. (2/day), chosen when the chocobo knight gains 8th level. If ability picked is the same at the 4th level, it instead increases the number of usages by 2.</td> </tr> <tr> <td>9th</td> <td> </td> </tr> <tr> <td>10th</td> <td> </td> </tr> <tr> <td>11th</td> <td> </td> </tr> <tr> <td>12th</td> <td>Ability Scores Str +2, Dex +2, Con +2, Wis +2. Special Qualities: <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-meteor\">Choco Meteor</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-barrier\">Choco Barrie</a>r, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-esuna\">Choco Esuna</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-life\">Choco Life</a>, or <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-recharge\">Choco Recharge</a>. (1/day), chosen when the chocobo knight gains 12th level.</td> </tr> <tr> <td>13th</td> <td> </td> </tr> <tr> <td>14th</td> <td> </td> </tr> <tr> <td>15th</td> <td> </td> </tr> <tr> <td>16th</td> <td>AC +2 natural armor; Ability Scores Str +2, Dex +2, Con +2. Special Qualities: <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-meteor\">Choco Meteor</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-barrier\">Choco Barrie</a>r, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-esuna\">Choco Esuna</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-life\">Choco Life</a>, or <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-recharge\">Choco Recharge</a>. (1/day), chosen when the chocobo knight gains 12th level. If ability picked is the same at the 12th level, it instead increases the number of usages by 1.</td> </tr> <tr> <td>17th</td> <td> </td> </tr> <tr> <td>18th</td> <td> </td> </tr> <tr> <td>19th</td> <td> </td> </tr> <tr> <td>20th</td> <td>Ability Scores Str +2, Dex +2, Con +2, Wis +2. Special Attacks: <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-halo\">Choco Halo</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-trishot\">Choco Trishot</a>, or <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-omnishot\">Choco Omnishot</a>. (1/day), chosen when the chocobo knight gains 20th level.</td> </tr> </tbody> </table>"
+        },
+        "hd": 0,
+        "hp": 0,
+        "links": {
+          "classAssociations": [
+            {
+              "level": 1,
+              "name": "Chocobo Bite",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.iBVUphdKa36xmHAE"
+            },
+            {
+              "level": 1,
+              "name": "Chocobo Claw",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.BpF78uRKogSAvGWM"
+            },
+            {
+              "level": 4,
+              "name": "Mount - Chocobo - 04th lvl adv",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.0jgDUVilHwX5Uqim"
+            },
+            {
+              "level": 8,
+              "name": "Mount - Chocobo - 08th lvl adv",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.VGutR8JZVcuZXzPC"
+            },
+            {
+              "level": 12,
+              "name": "Mount - Chocobo - 12th lvl adv",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.OL2hneImySwUFzDk"
+            },
+            {
+              "level": 16,
+              "name": "Mount - Chocobo - 16th lvl adv",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.vjpHfqmgfZ24AKFW"
+            },
+            {
+              "level": 20,
+              "name": "Mount - Chocobo - 20th lvl adv",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.pH71coJAiuVOWkmI"
+            }
+          ]
+        },
+        "savingThrows": {
+          "fort": {
+            "value": ""
+          },
+          "ref": {
+            "value": ""
+          },
+          "will": {
+            "value": ""
+          }
+        },
+        "subType": "npc"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!XzB9ZmnMXvE1RrAM.Dia3Pg408CbVE7ER"
+    },
+    {
+      "_id": "iMnCLeubyuGtZJ4t",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/01_Orders/01/free_stance.png",
+      "name": "Chocobo Bite",
+      "system": {
+        "actions": [
+          {
+            "_id": "hYoxCDoWWeXzykHM",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d8",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/01_Orders/01/free_stance.png",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "tag": "chocoboBite"
+          }
+        ],
+        "description": {
+          "value": "<p>The peck of a chocobo</p>"
+        },
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!XzB9ZmnMXvE1RrAM.iMnCLeubyuGtZJ4t",
+      "flags": {}
+    },
+    {
+      "_id": "zYfpQowzz0SPEQFv",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/01_Orders/01/free_stance.png",
+      "name": "Chocobo Claw",
+      "system": {
+        "actions": [
+          {
+            "_id": "z5r5ywfotxnUdUOT",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6",
+                  "types": [
+                    "slashing"
+                  ]
+                }
+              ]
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/01_Orders/01/free_stance.png",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "tag": "chocoboClaw"
+          }
+        ],
+        "description": {
+          "value": "<p>The claw of a chocobo</p>"
+        },
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!XzB9ZmnMXvE1RrAM.zYfpQowzz0SPEQFv",
+      "flags": {}
+    },
+    {
+      "_id": "uW0jNbVmWRy229Ab",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "flags": {
+        "ffd20-pf1": {
+          "legacy": {
+            "links": {
+              "classAssociations": {
+                "RIZIRFsF7mopCXAp": 1,
+                "jS06RvBZhSAFJTAx": 1
+              }
+            }
+          },
+          "mp": {
+            "auto": "no"
+          },
+          "parentClass": "Avatar"
+        }
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/misc/ClassPrototype.png",
+      "name": "Mount - Class Abilities",
+      "system": {
+        "bab": "",
+        "changes": [
+          {
+            "_id": "wfdjsdp6",
+            "formula": "floor(@classes.mountClassAbilities.level/3)*2",
+            "target": "nac",
+            "type": "untyped"
+          },
+          {
+            "_id": "zo8oaibq",
+            "formula": "floor(@classes.mountClassAbilities.level/3)",
+            "target": "str",
+            "type": "untyped"
+          },
+          {
+            "_id": "o6epwu3d",
+            "formula": "floor(@classes.mountClassAbilities.level/3)",
+            "target": "dex",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "<p>This should be the level of the Chocobo Knight</p> <p>A chocobo knight gains the service of a loyal and trusty yellow chocobo to carry him into battle. This chocobo functions as a beastmaster's animal companion, using the chocobo knight's level as his effective beastmaster level. A chocobo knight's mount does not gain the shared saves special ability. If a chocobo knight enhances his chocobo mount with <a href=\"https://www.finalfantasyd20.com/equipment/chocobo-food/\">chocobo food</a>, all permanent food buffs carry over in advancements. But if the chocobo knight's chocobo mount dies, all permanent food buffs are lost if he summons a new one.<br />Unlike normal chocobos of its kind, a chocobo's Hit Dice, abilities, skills, and feats advance as the chocobo knight advances in level. If a character receives a companion from more than one source, his effective chocobo knight levels stack for the purposes of determining the statistics and abilities of the companion.</p> <h2>Table: Chocobo Mount Base Statistics</h2> <table> <thead> <tr> <th>Class Level</th> <th>Natural Armor Bonus</th> <th>Str/Dex Bonus</th> <th>Bonus Tricks</th> <th>Special</th> </tr> </thead> <tbody> <tr> <td>1st</td> <td>+0</td> <td>+0</td> <td>1</td> <td>Link, Endurance</td> </tr> <tr> <td>2nd</td> <td>+0</td> <td>+0</td> <td>1</td> <td>&mdash;</td> </tr> <tr> <td>3rd</td> <td>+2</td> <td>+1</td> <td>2</td> <td>Evasion</td> </tr> <tr> <td>4th</td> <td>+2</td> <td>+1</td> <td>2</td> <td>&mdash;</td> </tr> <tr> <td>5th</td> <td>+2</td> <td>+1</td> <td>2</td> <td>Ability score increase</td> </tr> <tr> <td>6th</td> <td>+4</td> <td>+2</td> <td>3</td> <td>Devotion</td> </tr> <tr> <td>7th</td> <td>+4</td> <td>+2</td> <td>3</td> <td>&mdash;</td> </tr> <tr> <td>8th</td> <td>+4</td> <td>+2</td> <td>3</td> <td>Multiattack</td> </tr> <tr> <td>9th</td> <td>+6</td> <td>+3</td> <td>4</td> <td>&mdash;</td> </tr> <tr> <td>10th</td> <td>+6</td> <td>+3</td> <td>4</td> <td>Ability score increase</td> </tr> <tr> <td>11th</td> <td>+6</td> <td>+3</td> <td>4</td> <td>&mdash;</td> </tr> <tr> <td>12th</td> <td>+8</td> <td>+4</td> <td>5</td> <td>&mdash;</td> </tr> <tr> <td>13th</td> <td>+8</td> <td>+4</td> <td>5</td> <td>&mdash;</td> </tr> <tr> <td>14th</td> <td>+8</td> <td>+4</td> <td>5</td> <td>&mdash;</td> </tr> <tr> <td>15th</td> <td>+10</td> <td>+5</td> <td>6</td> <td>Ability score increase, Improved Evasion</td> </tr> <tr> <td>16th</td> <td>+10</td> <td>+5</td> <td>6</td> <td>&mdash;</td> </tr> <tr> <td>17th</td> <td>+10</td> <td>+5</td> <td>6</td> <td>&mdash;</td> </tr> <tr> <td>18th</td> <td>+12</td> <td>+6</td> <td>7</td> <td>Blood Bond</td> </tr> <tr> <td>19th</td> <td>+12</td> <td>+6</td> <td>7</td> <td>&mdash;</td> </tr> <tr> <td>20th</td> <td>+12</td> <td>+6</td> <td>+7</td> <td>&mdash;</td> </tr> </tbody> </table> <p><br />A chocobo knight does not take an armor check penalty on Ride checks while riding his mount. The mount is always considered combat trained, and begins play with Endurance as a bonus feat. A chocobo knight's bond with his mount is strong, with the pair learning to anticipate each other's moods and moves. Should a chocobo knight's mount die, the chocobo knight may find another chocobo to serve him after 1 week of mourning. This new mount does not gain the link, evasion, devotion, improved evasion, or blood bond special abilities until the next time the chocobo knight gains a level.</p> <p>Class Level: The character's chocobo knight level. The chocobo knight's class levels stack with levels of any other classes that are entitled to a companion for the purpose of determining the companion's statistics.</p> <ul> <li>Natural Armor Bonus: The number noted here is an improvement to the chocobo's existing natural armor bonus.</li> <li>Str/Dex Bonus: Add this value to the chocobo's Strength and Dexterity scores.</li> <li>Bonus Tricks: The value given in this column is the total number of \"bonus\" tricks that the animal knows in addition to any that the chocobo knight might choose to teach it (see the Handle Animal skill). These bonus tricks don't require any training time or Handle Animal checks, and they don't count against the normal limit of tricks known by the chocobo. The chocobo knight selects these bonus tricks, and once selected, they can't be changed.</li> <li>Link (Ex): A chocobo knight can handle his companion as a free action, or push it as a move action, even if he doesn't have any ranks in the Handle Animal skill. The chocobo knight gains a +4 competence bonus on all Handle Animal checks made regarding his chocobo.</li> <li>Evasion (Ex): If the chocobo is subjected to an attack that normally allows a Reflex saving throw for half damage, it takes no damage if it makes a successful saving throw.</li> <li>Devotion (Ex): The chocobo gains a +4 morale bonus on Will saves against enfeebling spells and effects.</li> <li>Ability Score Increase (Ex): The chocobo adds +1 to any one of its ability scores.</li> <li>Multiattack: The chocobo gains Multiattack as a bonus feat even though it does not have three or more natural attacks. The chocobo instead gains a second attack with its primary natural weapon, albeit at a -5 penalty.</li> <li>Improved Evasion (Ex): When subjected to an attack that normally allows a Reflex saving throw for half damage, the chocobo takes no damage if it makes a successful saving throw and half damage if the saving throw fails.</li> <li>Blood Bond (Ex): After a chocobo knight has achieved 18th level, the bond between him and his chocobo grows so strong that the chocobo gains a +2 bonus on all attack rolls, checks and saves if it witnesses the chocobo knight being threatened or harmed. This bonus lasts as long as the threat is immediate and apparent.</li> </ul>"
+        },
+        "hd": 0,
+        "hp": 0,
+        "links": {
+          "classAssociations": [
+            {
+              "level": 1,
+              "name": "Endurance",
+              "uuid": "Compendium.pf1.feats.Item.ehqx8txNRGMaNOPt"
+            },
+            {
+              "level": 5,
+              "name": "Ability score increase",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.mXaoRZ3hzbQWb7JQ"
+            },
+            {
+              "level": 1,
+              "name": "Link",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.kZv08W7Fz7kymWej"
+            },
+            {
+              "level": 3,
+              "name": "Evasion",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.2U6bGYZsdTipercM"
+            },
+            {
+              "level": 6,
+              "name": "Devotion",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.yZTwyNyFyMxgX6CR"
+            },
+            {
+              "level": 8,
+              "name": "Multiattack",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.SuHu2zAHKSALi54R"
+            },
+            {
+              "level": 15,
+              "name": "Improved Evasion",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.AzC0T2pAaMv4tvFl"
+            },
+            {
+              "level": 18,
+              "name": "Blood Bond",
+              "uuid": "Compendium.ffd20-pf1.ffd20-class-mounts.KqwpDmkiwg4JyMkH"
+            }
+          ]
+        },
+        "savingThrows": {
+          "fort": {
+            "value": ""
+          },
+          "ref": {
+            "value": ""
+          },
+          "will": {
+            "value": ""
+          }
+        }
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!XzB9ZmnMXvE1RrAM.uW0jNbVmWRy229Ab"
+    },
+    {
+      "_id": "jS06RvBZhSAFJTAx",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/endurance.png",
+      "name": "Endurance",
+      "system": {
+        "description": {
+          "value": "                <i>Harsh conditions or long exertions do not easily tire you.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain a +4 bonus on the following checks and saves: Swim checks made to resist nonlethal damage from exhaustion; Constitution checks made to continue running; Constitution checks made to avoid nonlethal damage from a forced march; Constitution checks made to hold your breath; Constitution checks made to avoid nonlethal damage from starvation or thirst; Fortitude saves made to avoid nonlethal damage from hot or cold environments; and Fortitude saves made to resist damage from suffocation.</p><p>You may sleep in light or medium armor without becoming fatigued.</p></p>\n            <br />\n                <p><b>Normal</b></p>\n                <p><p> A character without this feat who sleeps in medium or heavier armor is fatigued the next day.</p></p>"
+        },
+        "tags": [
+          "General"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!XzB9ZmnMXvE1RrAM.jS06RvBZhSAFJTAx",
+      "flags": {}
+    },
+    {
+      "_id": "RIZIRFsF7mopCXAp",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Link",
+      "system": {
+        "abilityType": "ex",
+        "associations": {
+          "classes": [
+            "Avatar"
+          ]
+        },
+        "description": {
+          "value": "<p>A chocobo knight can handle his companion as a free action, or push it as a move action, even if he doesn't have any ranks in the Handle Animal skill. The chocobo knight gains a +4 competence bonus on all Handle Animal checks made regarding his chocobo.</p>"
+        },
+        "subType": "classFeat",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!XzB9ZmnMXvE1RrAM.RIZIRFsF7mopCXAp",
+      "flags": {}
+    },
+    {
+      "_id": "Rwy6WPuwHHUn6tKr",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/chocobo/Company_Chocobo_Mount_yellow.png",
+      "name": "Mount - Race - Yellow Chocobo",
+      "system": {
+        "changes": [
+          {
+            "_id": "di7titwh",
+            "formula": "8",
+            "target": "str",
+            "type": "racial"
+          },
+          {
+            "_id": "eddmmljh",
+            "formula": "4",
+            "target": "dex",
+            "type": "racial"
+          },
+          {
+            "_id": "pyouzuvo",
+            "formula": "6",
+            "target": "con",
+            "type": "racial"
+          },
+          {
+            "_id": "th1th0z0",
+            "formula": "-8",
+            "target": "int",
+            "type": "racial"
+          },
+          {
+            "_id": "9pzkxyod",
+            "formula": "2",
+            "target": "wis",
+            "type": "racial"
+          },
+          {
+            "_id": "gd04rx0v",
+            "formula": "-4",
+            "target": "cha",
+            "type": "racial"
+          },
+          {
+            "_id": "4ec2vqci",
+            "formula": "2",
+            "target": "nac",
+            "type": "racial"
+          },
+          {
+            "_id": "kfb5pcgy",
+            "formula": "30",
+            "target": "landSpeed",
+            "type": "racial"
+          },
+          {
+            "_id": "b3xpme0g",
+            "formula": "3",
+            "target": "skill.acr",
+            "type": "racial"
+          },
+          {
+            "_id": "iwvv0seo",
+            "formula": "3",
+            "target": "skill.per",
+            "type": "racial"
+          }
+        ],
+        "creatureTypes": [
+          "magicalBeast"
+        ],
+        "description": {
+          "value": "<p>A bird-like creature with a pleasant temperament. Its choco cure can mend the wounds of its allies. The yellow chocobo can be found almost anywhere and are the most common bred type.</p> <h5>STARTING STATISTICS</h5> <p>Size: Large; Speed: 60 ft.; AC: +2 natural armor; Attack: bite (1d8), claw (1d6); Ability Scores: Str 18, Dex 14, Con 16, Int 2, Wis 12, Cha 6; Special Qualities: darkvision 60 ft, scent, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-cure\">Choco Cure</a> (1/day).</p>"
+        },
+        "flags": {
+          "dictionary": {
+            "Size": "Large"
+          }
+        }
+      },
+      "type": "race",
+      "effects": [],
+      "_key": "!actors.items!XzB9ZmnMXvE1RrAM.Rwy6WPuwHHUn6tKr",
+      "flags": {}
+    }
+  ],
+  "name": "Example Chocobo Mount",
+  "prototypeToken": {
+    "actorLink": true,
+    "height": 2,
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Mount-Minion/01_Mount/legacy_chocobo.png"
+    },
+    "width": 2
+  },
+  "system": {
+    "attributes": {
+      "quadruped": false,
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Primary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "quaternary": {
+            "name": "Quaternary"
+          },
+          "secondary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared"
+          },
+          "tertiary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          }
+        }
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "senses": {
+        "custom": "Scent, Darkvision 60'"
+      },
+      "size": "lg"
+    }
+  },
+  "type": "character",
+  "effects": [],
+  "_key": "!actors!XzB9ZmnMXvE1RrAM",
+  "flags": {}
+}

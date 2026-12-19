@@ -1,0 +1,40 @@
+{
+  "_id": "2UoSfPm1xOxudUx5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/conditions/entangled.png",
+  "name": "Entangled",
+  "system": {
+    "changes": [
+      {
+        "_id": "74YMYt4u",
+        "formula": "-4",
+        "target": "dexPen",
+        "type": "untyped"
+      },
+      {
+        "_id": "aO0tWZQz",
+        "formula": "-2",
+        "target": "attack",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "spellEffect",
+        "text": "An entangled character who attempts to cast a spell must make a concentration check (DC 15 + spell level) or lose the spell."
+      }
+    ],
+    "description": {
+      "value": "<p>The character is ensnared. Being entangled impedes movement, but does not entirely prevent it unless the bonds are anchored to an immobile object or tethered by an opposing force. An entangled creature moves at half speed, cannot run or charge, and takes a -2 penalty on all attack rolls and a -4 penalty to Dexterity. An entangled character who attempts to cast a spell must make a concentration check (DC 15 + spell level) or lose the spell.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!2UoSfPm1xOxudUx5",
+  "flags": {}
+}

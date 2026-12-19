@@ -1,0 +1,58 @@
+{
+  "_id": "SBitgv23eLeFVgqm",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Deflect",
+  "system": {
+    "actions": [
+      {
+        "_id": "p09nS4b44k1m9vfu",
+        "activation": {
+          "type": "immediate",
+          "unchained": {
+            "type": "reaction"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 round or until discharged"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You project a field of invisible force, creating a short-lived protective barrier. You gain a +4 deflection bonus to your AC against a single attack; this bonus increases by +1 per three caster levels. You can cast this spell even when it's not your turn; however, you must cast it before your opponent makes his attack roll to gain the benefit.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/deflect/\">Deflect</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Red Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!SBitgv23eLeFVgqm",
+  "flags": {}
+}

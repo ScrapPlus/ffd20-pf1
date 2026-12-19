@@ -1,0 +1,61 @@
+{
+  "_id": "yFsr98OcGT7Kq2Il",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/creatures/claws/claw-talons-glowing-purple.webp",
+  "name": "Claws",
+  "system": {
+    "actions": [
+      {
+        "_id": "7QGgL5mrUpqj6bxl",
+        "ability": {
+          "damage": "str",
+          "damageMult": 1.5
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack",
+          "unchained": {
+            "type": "attack"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d4",
+              "types": [
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "extraAttacks": {
+          "formula": {
+            "count": "2"
+          },
+          "type": "custom"
+        },
+        "img": "icons/creatures/claws/claw-talons-glowing-purple.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        }
+      }
+    ],
+    "proficient": true,
+    "subType": "weapon",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "attack",
+  "effects": [],
+  "_key": "!items!yFsr98OcGT7Kq2Il",
+  "flags": {}
+}

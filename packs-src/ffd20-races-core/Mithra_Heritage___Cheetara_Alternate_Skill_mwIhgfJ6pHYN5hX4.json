@@ -1,0 +1,46 @@
+{
+  "_id": "mwIhgfJ6pHYN5hX4",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Mithra Heritage - Cheetara Alternate Skill",
+  "system": {
+    "changes": [
+      {
+        "_id": "r6faTKop",
+        "formula": "2",
+        "target": "skill.acr",
+        "type": "racial"
+      },
+      {
+        "_id": "VkvKwz4U",
+        "formula": "2",
+        "target": "skill.clm",
+        "type": "racial"
+      },
+      {
+        "_id": "WIrihJqc",
+        "formula": "2",
+        "target": "skill.esc",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<p>Replacing the Natural Hunter trait from the base heritage, please remember that any trait that replace Natural Hunter would replace this, or is unable to be swapped.</p><h2>Cheetara Alternate Skill Modifiers:</h2><p>+2 racial bonus on Acrobatics, Climb, Escape Artist</p>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Mithra"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!mwIhgfJ6pHYN5hX4",
+  "flags": {}
+}

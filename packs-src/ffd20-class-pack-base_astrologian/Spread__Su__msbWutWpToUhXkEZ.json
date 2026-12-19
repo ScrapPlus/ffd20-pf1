@@ -1,0 +1,61 @@
+{
+  "_id": "msbWutWpToUhXkEZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/spread.png",
+  "name": "Spread (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "izO895DMe6qryMYh",
+        "activation": {
+          "type": "free"
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/spread.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal"
+        },
+        "target": {
+          "value": "The currently held card."
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 8th level, the astrologian's studies into astromancy has led her to a better understanding of reading fortunes. As a free action after using the Draw ability, the astrologian may set a drawn card aside for later use. This card is added to her spread and can be activated as a free action during her turn. The card sits in her spread until used and may only have 1 card at a time in her spread. The card in the spread expires anytime the astrologian is unconscious.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Cards"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!msbWutWpToUhXkEZ",
+  "flags": {}
+}

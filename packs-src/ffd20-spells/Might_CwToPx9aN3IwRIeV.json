@@ -1,0 +1,60 @@
+{
+  "_id": "CwToPx9aN3IwRIeV",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Might",
+  "system": {
+    "actions": [
+      {
+        "_id": "dOeABtt2kvrKT1sD",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] hours (D) or until discharged"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell creates an aura of magical energy that grants you a +4 enhancement bonus to Strength. As an immediate action, you can discharge Might to gain a +10 enhancement bonus to Strength for 1 round.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/might/\">Might</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Red Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!CwToPx9aN3IwRIeV",
+  "flags": {}
+}

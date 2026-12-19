@@ -1,0 +1,47 @@
+{
+  "_id": "S6VWGOKkDIcI39br",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Aggressor",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "SsWJeiAQJ3EugvEd",
+        "activation": {
+          "type": "free"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "description": {
+      "value": "<h3><strong>Aggressor (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>)</strong></h3><p>At 11th level, the warrior is able to leave himself open to attack to allow for a better angle at attacking his foes. As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a>, the warrior may reduce his AC by an amount up to his Constitution modifier, adding this as a <a href=\"https://www.d20pfsrd.com/basics-ability-scores/glossary#TOC-Circumstance-Bonus\">circumstance</a> bonus to his attack rolls. This penalty and bonus last until the beginning of his next turn.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/#aggressor\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-core_warrior.lKObv1nesPkw86XI]{Aggressor Buff}</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!S6VWGOKkDIcI39br",
+  "flags": {}
+}

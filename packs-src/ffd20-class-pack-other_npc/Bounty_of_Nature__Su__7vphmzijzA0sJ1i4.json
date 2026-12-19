@@ -1,0 +1,52 @@
+{
+  "_id": "7vphmzijzA0sJ1i4",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fPCyDvZI1CYRysvq",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Bounty of Nature (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "kTbxFwMFBbJIRgK2",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Disciple of the Land"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"bounty-of-nature\">Bounty of Nature (Su)</h3><p>Once per day at 15th level, the disciple of the land can bless a meal of fishes, fruits, grains, or vegetables so that, when consumed prior to resting, it increases the amount of natural healing from which a creature benefits after an eight-hour rest. This blessing can affect a number of creatures equal to half his disciple of the land level plus his Wisdom modifier. Each affected creature regains 2 hit points per Hit Die and one additional point of ability damage to a single ability score of its choice after resting. At 20th level, each affected creature regains 3 hit points per Hit Die and one additional point of ability damage to every ability score that has been damaged after resting.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-20",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/npc-classes/disciple-of-the-land/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "1",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!7vphmzijzA0sJ1i4",
+  "flags": {}
+}

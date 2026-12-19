@@ -1,0 +1,86 @@
+{
+  "_id": "0xEet2lorVLDIQ42",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/thrown/shuriken-blue.webp",
+  "name": "Fuma Shuriken",
+  "system": {
+    "actions": [
+      {
+        "_id": "obfy2HWz402Uv1tb",
+        "ability": {
+          "attack": "str",
+          "critMult": 3,
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(2, 4, @size)",
+              "types": [
+                "piercing",
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/thrown/shuriken-blue.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee",
+          "value": "30"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The Fuma Shuriken, also known as Ninja Star, Ninja Shuriken, Magic Shuriken, Pinwheel and Fuuma, is a weapon commonly seen used by Ninja who must certainly kill their target or have to resort to more brash means of assassination. Fuma shuriken are large, four-bladed projectile weapons, similar to normal throwing shuriken stars, but are around 2 to 3 feet in diameter.</p> <p>You can wield the fuma shuriken as a melee weapon, but it is not designed for such use; you take a -1 penalty on your attack roll with the weapon and must succeed at a DC 15 Reflex save or cut yourself on the blade (half damage, no Strength modifier). You do not need to make this save if wearing heavy armor.</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 72,
+    "proficient": true,
+    "properties": {
+      "thr": true
+    },
+    "showInQuickbar": false,
+    "subType": "exotic",
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "1h",
+    "weight": {
+      "value": 12
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!0xEet2lorVLDIQ42",
+  "flags": {}
+}

@@ -1,0 +1,84 @@
+{
+  "_id": "EWOdtI6b5FuDjiCK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Y08JxOinv0UTbZSi",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-ninja.svg",
+  "name": "Katon-Ni",
+  "system": {
+    "actions": [
+      {
+        "_id": "f6RrEZ1ffHW6bpiH",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "attackName": "Vs Touch",
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6 + @ablMod + (min(@cl, 10))",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1d4]] rounds(1d4)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-ninja.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude partial (see text)",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You direct a powerful blast of flames at your opponent. Requires a ranged touch attack roll to hit that deals 3d6 points of fire damage + your casting modifier (Wisdom) + 1 point per ninja level (maximum +10) and grants the Imperil (water) status effect to the target on a failed Fortitude save, lasting for 1d4 rounds.</p><p>Imperil: This status effect lowers a creature's elemental resistance of an element (as described by the spell or ability) by one step (Absorb &gt; Immune &gt; Resist &gt; None &gt; Weakness). Creatures that are reduced from Immune to Resist are assumed to have Resist 20 for that respective element. Creatures with Weakness to an element receive 1.5x damage from that element as well as suffer a -2 penalty from saving throws associated with that element. This status effect stacks with itself, so long as each application is of a different element.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/k/katon-ni/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Ninja": 2
+      }
+    },
+    "level": 2,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "fire"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!EWOdtI6b5FuDjiCK",
+  "flags": {
+    "ffd20-pf1": {
+      "srInfo": "object"
+    }
+  }
+}

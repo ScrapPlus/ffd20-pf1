@@ -1,0 +1,30 @@
+{
+  "_id": "MqfXY4KaCHkMkj9X",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/MeleeRollAction/arm%27s_length.png",
+  "name": "Mark",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Thief"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, a thief gains the ability to measure a creature's capabilities with a look, sizing him up as a potential target for cons, robbery, or combat. The thief must spend a full-round action observing a target, and must succeed at a Perception check against a DC of 10 + the target's character level or HD. If she succeeds, the thief learns the target's class, level, and ability modifiers. If the target is in disguise and its Disguise check exceeds 10 + its character level, the Perception DC is instead equal to the Disguise check. Failure at this check means the thief is not able to accurately gauge her target, while failure by 5 or more leads to false information.</p> <p>Observing someone in this manner also designates that person as the thief's mark, granting the thief a number of bonuses against them. A thief gains a +2 bonus to Perception, Bluff, Sleight of Hand, and Steal combat maneuver checks made against her mark. A thief also gains a +2 bonus to attack and damage rolls made against her mark. These bonuses increases to +3 at 7th level, +4 at 13th level, and +5 at 19th level.</p> <p>A thief must keep her attention focused on her mark, and suffers a -2 penalty to her AC except against attacks made by her mark, and also suffers a -4 penalty to Perception checks made against anyone but her mark. Once a thief has designated a mark, she must maintain that creature as her mark each round with a free action.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!MqfXY4KaCHkMkj9X",
+  "flags": {}
+}

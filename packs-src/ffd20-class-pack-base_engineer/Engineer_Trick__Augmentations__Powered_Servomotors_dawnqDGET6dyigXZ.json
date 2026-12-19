@@ -1,0 +1,33 @@
+{
+  "_id": "dawnqDGET6dyigXZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Augmentations: Powered Servomotors",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>The automaton is capable of fantastic feats of agility. Automatons with this engineer trick gain a +15 bonus to Acrobatics made to perform a long jump or high jump. In addition, they are always considered to have a running start when jumping.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!dawnqDGET6dyigXZ",
+  "flags": {}
+}

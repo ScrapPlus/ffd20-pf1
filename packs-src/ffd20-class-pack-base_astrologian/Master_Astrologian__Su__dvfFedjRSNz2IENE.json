@@ -1,0 +1,39 @@
+{
+  "_id": "dvfFedjRSNz2IENE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Master Astrologian (Su)",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "will",
+        "text": "You are immune to all fear effects."
+      }
+    ],
+    "description": {
+      "value": "<p>Upon achieving 20th level, the astrologian's rapport with the heavens grants her perfect harmony with the universe. She receives an insight bonus on all saving throws equal to her Wisdom modifier. She automatically stabilizes if she is below 0 hit points, is immune to fear effects and to critical hits. Should the astrologian die, she is reborn 3 days later in the form of a star child, who matures over the course of 7 days (treat as the <a href=\"https://www.finalfantasyd20.com/magic/spells/r/raise/\">raise</a> spell).</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Capstone"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!dvfFedjRSNz2IENE",
+  "flags": {}
+}

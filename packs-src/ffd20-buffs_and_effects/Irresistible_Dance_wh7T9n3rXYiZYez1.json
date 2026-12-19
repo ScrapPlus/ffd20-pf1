@@ -1,0 +1,41 @@
+{
+  "_id": "wh7T9n3rXYiZYez1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Bard-Song-Debuff.png",
+  "name": "Irresistible Dance",
+  "system": {
+    "changes": [
+      {
+        "_id": "4p3psg40",
+        "formula": "-4",
+        "target": "ac",
+        "type": "untyped"
+      },
+      {
+        "_id": "o66ksibm",
+        "formula": "-10",
+        "target": "ref",
+        "type": "untyped"
+      },
+      {
+        "_id": "w4964z22",
+        "formula": "0",
+        "operator": "set",
+        "target": "sac",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>The effect imposes a -4 penalty to Armor Class and a -10 penalty on Reflex saves, and it negates any Armor Class bonus granted by a shield the target holds. The dancing subject provokes attacks of opportunity each round on its turn.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!wh7T9n3rXYiZYez1",
+  "flags": {}
+}

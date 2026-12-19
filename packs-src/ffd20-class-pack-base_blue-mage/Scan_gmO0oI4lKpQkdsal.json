@@ -1,0 +1,51 @@
+{
+  "_id": "gmO0oI4lKpQkdsal",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Scan",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "naxEWSBykALZWhlZ",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "target": {
+          "value": "One creature within 60 feet"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 2nd level, as a swift action, the blue mage can scan a creature within 60 feet to find out if it has a supernatural ability she can learn from. The blue mage must make a DC 20 Knowledge (of the appropriate type) skill check to know what abilities can be learned.</p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#scan\">Link to Scan on FFd20</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!gmO0oI4lKpQkdsal",
+  "flags": {}
+}

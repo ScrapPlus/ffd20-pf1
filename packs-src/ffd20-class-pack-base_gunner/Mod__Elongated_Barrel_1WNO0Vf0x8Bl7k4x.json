@@ -1,0 +1,35 @@
+{
+  "_id": "1WNO0Vf0x8Bl7k4x",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mod: Elongated Barrel",
+  "system": {
+    "changes": [
+      {
+        "_id": "mpxulebn",
+        "formula": "1",
+        "target": "rattack",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p><strong>Cost:</strong> 1,500 gil</p> <p>The elongated barrel allows for surer aim and grants +1 bonus to firearm attack rolls.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunsmith Modification"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!1WNO0Vf0x8Bl7k4x",
+  "flags": {}
+}

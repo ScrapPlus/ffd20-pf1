@@ -1,0 +1,61 @@
+{
+  "_id": "5isZ5nybAuQO0p1W",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Shelter Outside of Time",
+  "system": {
+    "actions": [
+      {
+        "_id": "juLLJvmcoQTb51yl",
+        "activation": {
+          "cost": 10,
+          "type": "minute",
+          "unchained": {
+            "cost": 10,
+            "type": "minute"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[6*@cl]] hours"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "one 5 ft. cube of space"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>During the spell, you inscribe runes around a single square of space. All creatures and objects within that square at the conclusion of the casting of this spell are instantly transferred to a temporary extradimensional space in which time does not pass and are considered in stasis. Creatures or objects that are only partially within the space are not transferred. Once the spell ends, the extradimensional space disappears, and any creatures or objects in the extradimensional space appear in the nearest unoccupied space to the original square exactly the same as when they left. You cannot dismiss this spell once it has been cast.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/shelter-outside-of-time/\">Shelter Outside of Time</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!5isZ5nybAuQO0p1W",
+  "flags": {}
+}

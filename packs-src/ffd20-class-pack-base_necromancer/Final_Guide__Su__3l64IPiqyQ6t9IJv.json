@@ -1,0 +1,57 @@
+{
+  "_id": "3l64IPiqyQ6t9IJv",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/skills/light_04.jpg",
+  "name": "Final Guide (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "6HHACjsWCEbk6ZlL",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "img": "systems/pf1/icons/skills/light_04.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "target": {
+          "value": "a slain creature"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<h3>Final Guide ( <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su </a>)</h3><p>At 19th level, a necromancer can actually guide the spirit of a slain creature back to its body a number of times per day equal to the necromancer's Charisma modifier, restoring the creature to life. This is only possible if the spirit is nearby, and thus this power must be used within 10 minutes since the creature's death. This functions like the <a href=\"https://www.finalfantasyd20.com/magic/spells/a/arise/\"><em>Arise </em></a>spell except the casting time is 1 full round. Once a creature has been restored to life by a necromancer's final guide ability, that creature cannot benefit from that ability again (from any necromancer) until 24 hours has passed.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/#final-guide\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!3l64IPiqyQ6t9IJv",
+  "flags": {}
+}

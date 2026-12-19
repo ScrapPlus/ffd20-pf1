@@ -1,0 +1,55 @@
+{
+  "_id": "S0ST9Kzexa89G7xG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/neck/amulet-carved-stone-spiral.webp",
+  "name": "Rune Amulet",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "f9xo6lho",
+        "formula": "2",
+        "target": "con",
+        "type": "enh"
+      },
+      {
+        "_id": "c7rbscp0",
+        "formula": "2",
+        "target": "wis",
+        "type": "enh"
+      }
+    ],
+    "cl": 8,
+    "description": {
+      "unidentified": "<p>A simple looking rune carved into a stone.</p>",
+      "value": "<p>This amulet grants a +2 enhancement bonus to Wisdom and Constitution.</p> <p>Aura: moderate enhancing</p> <p>CL: 8th</p> <p>Spell Needed: Lesser Moogle's Wisdom, Lesser Dwarf's Endurance</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 10000,
+    "proficient": true,
+    "slot": "neck",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Stone pendent"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!S0ST9Kzexa89G7xG",
+  "flags": {}
+}

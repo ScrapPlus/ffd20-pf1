@@ -1,0 +1,50 @@
+{
+  "_id": "1XjcaSBBM1cN1OmW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/09_NIN/shukuchi.png",
+  "name": "Trapfinding",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Thief"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "69ggycr1",
+        "formula": "max(1,floor(([[@classes.thief.level]])/2)",
+        "target": "skill.per",
+        "type": "untyped"
+      },
+      {
+        "_id": "owmgwxlp",
+        "formula": "max(1,floor(([[@classes.thief.level]])/2)",
+        "target": "skill.dev",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skill.dev",
+        "text": "A thief can use Disable Device to disarm magic traps. A thief who beats a trap's DC by 10 or more with a Disable Device check can study a trap, figure out how it works, and bypass it (with her party) without disarming it."
+      }
+    ],
+    "description": {
+      "value": "<p>A thief adds half her level to Perception skill checks made to locate traps and to Disable Device skill checks (minimum +1). A thief can use Disable Device to disarm magic traps. A magic trap generally has a DC of 25 + the level of the spell used to create it. A thief who beats a trap's DC by 10 or more with a Disable Device check can study a trap, figure out how it works, and bypass it (with her party) without disarming it.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!1XjcaSBBM1cN1OmW",
+  "flags": {}
+}

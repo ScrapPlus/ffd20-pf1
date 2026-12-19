@@ -1,0 +1,60 @@
+{
+  "_id": "QNFTrmhYdjG0UfeH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Evasive Maneuvers",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "UXidHcmzo96DEmnB",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "turn",
+          "value": "(floor(((@classes.gunner.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break allows the gunner dodge all incoming range attacks (including ranged touch). Any range attacks automatically miss unless a natural roll of 20 is rolled, and even then, the critical threat is unconfirmed unless another natural roll of 20 is rolled. Any spells that require a Reflex saving throw are automatically made. This ability only dodges a number of attacks and spells equal to the gunner's Dexterity modifier per round. This lasts for a duration of 1 round + 1 round per four gunner levels after 1st. </p><p>This limit break requires only a swift action.</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor(((@attributes.hd.total) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!QNFTrmhYdjG0UfeH",
+  "flags": {}
+}

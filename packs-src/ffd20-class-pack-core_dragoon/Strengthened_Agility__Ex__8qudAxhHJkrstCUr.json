@@ -1,0 +1,35 @@
+{
+  "_id": "8qudAxhHJkrstCUr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Strengthened Agility (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "skill.acr",
+        "text": "+[[@abilities.str.mod]] bonus (minimum 0) on any Acrobatics skill checks made to jump"
+      }
+    ],
+    "description": {
+      "value": "<h3>Strengthened Agility (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Beginning at 1st level, a dragoon adds his Strength modifier as a bonus (minimum 0) on any <a href=\"https://www.d20pfsrd.com/skills/acrobatics/\">Acrobatics</a> skill checks made to <a href=\"https://www.d20pfsrd.com/skills/Acrobatics/#Jumping_and_Falling\">jump</a>.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!8qudAxhHJkrstCUr",
+  "flags": {}
+}

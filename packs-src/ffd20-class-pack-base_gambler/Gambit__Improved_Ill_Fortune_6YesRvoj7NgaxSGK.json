@@ -1,0 +1,58 @@
+{
+  "_id": "6YesRvoj7NgaxSGK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gambit: Improved Ill Fortune",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "04D0Rl1P8O68saSy",
+        "actionType": "save",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1+floor(@classes.gambler.level/3)"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+@classes.gambler.level+@abilities.cha.mod",
+          "description": "Will Negates",
+          "type": "will"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite(s):</strong> Ill-Fortune gambler gambit<br />By spending a luck point, as a swift action, a gambler steals all the luck a creature possesses and gives it all of his bad luck. If he makes a successful attack (successful attack roll, and/or a failed saving throw), he permanently negates any and all luck bonuses the target benefits from and negates any luck penalties the gambler currently suffers from. In addition, any action the opponent takes has a 50% chance of failing that lasts for a duration of 1 round plus 1 round per three gambler levels. A successful Will saves (DC 10 + half of the gambler's level + his Charisma modifier) negates this effect. The curse bestowed by this ability cannot be dispelled, but it can be removed with an esuna spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/gambler-gambits/\">All Gambits</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!6YesRvoj7NgaxSGK",
+  "flags": {}
+}

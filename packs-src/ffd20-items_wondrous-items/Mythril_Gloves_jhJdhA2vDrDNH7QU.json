@@ -1,0 +1,55 @@
+{
+  "_id": "jhJdhA2vDrDNH7QU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/hand/gauntlet-tooled-leather-blue.webp",
+  "name": "Mythril Gloves",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "j4odc70o",
+        "formula": "2",
+        "target": "int",
+        "type": "enh"
+      },
+      {
+        "_id": "fi1qli1y",
+        "formula": "2",
+        "target": "con",
+        "type": "enh"
+      }
+    ],
+    "cl": 8,
+    "description": {
+      "unidentified": "<p>Blue gloves that almost seem to be made from silk</p>",
+      "value": "<p>These gloves grant a +2 enhancement bonus to Intelligence and Constitution.</p> <p>Aura: moderate enhancing</p> <p>CL: 8th</p> <p>Spell Needed: Lesser Tarutaru's Cunning, Lesser Dwarf's Endurance</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 10000,
+    "proficient": true,
+    "slot": "hands",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Nice blue gloves"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!jhJdhA2vDrDNH7QU",
+  "flags": {}
+}

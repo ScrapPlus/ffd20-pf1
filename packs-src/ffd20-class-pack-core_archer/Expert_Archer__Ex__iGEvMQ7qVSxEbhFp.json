@@ -1,0 +1,38 @@
+{
+  "_id": "iGEvMQ7qVSxEbhFp",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "OnjSNS9JSXu5ghly",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-JobIcons/03_DPS/Class/Archer.png",
+  "name": "Expert Archer (Ex)",
+  "system": {
+    "associations": {
+      "classes": [
+        "Archer"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Add (floor(@classes.archer.level/4)) as a bonus to attack rolls and damage for bows and crossbows</p>",
+      "value": "<h3 id=\"expert-archer\">Expert Archer (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 4th level, an archer gains a +1 bonus on ranged attack and damage rolls with bows and crossbows. This bonus increases by +1 for every four levels beyond 4th.</p><p>Bonus: +[[(floor(@classes.archer.level/4))]]</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-09",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/archer/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!iGEvMQ7qVSxEbhFp",
+  "flags": {}
+}

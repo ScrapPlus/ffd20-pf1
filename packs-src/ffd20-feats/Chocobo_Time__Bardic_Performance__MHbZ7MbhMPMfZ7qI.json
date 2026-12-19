@@ -1,0 +1,32 @@
+{
+  "_id": "MHbZ7MbhMPMfZ7qI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/ice-aura.svg",
+  "name": "Chocobo Time (Bardic Performance)",
+  "system": {
+    "changes": [
+      {
+        "_id": "ARSNyM8J",
+        "formula": "10",
+        "target": "landSpeed",
+        "type": "enh"
+      }
+    ],
+    "description": {
+      "value": "<p>This bright and spritely tune mimics the sound of chocobo feet, slowly building to a steady, ground-eating pace. When you complete this performance, you affect one ally in hearing range per bard level. This feat increases the affected target's base land speed by 10 feet for 1 hour. This adjustment is treated as an enhancement bonus. There is no effect on other modes of movement, such as burrow, climb, fly, or swim. As with any effect that increases your speed, this ability affects your jumping distance (see Athletics).</p><hr><p><a href=\"https://www.finalfantasyd20.com/feats/bard-feats/chocobo-time/\">Link to Feat on FFd20</a> This version updated on 09/13/2023</p>"
+    },
+    "duration": {
+      "units": "hour",
+      "value": "1"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!MHbZ7MbhMPMfZ7qI",
+  "flags": {}
+}

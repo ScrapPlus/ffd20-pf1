@@ -1,0 +1,66 @@
+{
+  "_id": "RravduNaoNDWtaZF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Carbuncle 2 Claws",
+  "system": {
+    "actions": [
+      {
+        "_id": "gmel0ysEqw8GTLXe",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 0.5
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d2",
+              "types": [
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "extraAttacks": {
+          "formula": {
+            "count": "1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "melee",
+          "units": "melee"
+        }
+      }
+    ],
+    "proficient": true,
+    "subType": "natural",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "attack",
+  "effects": [],
+  "_key": "!items!RravduNaoNDWtaZF",
+  "flags": {}
+}

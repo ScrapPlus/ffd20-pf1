@@ -1,0 +1,54 @@
+{
+  "_id": "vyezwECXdgzGMlG7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Y08JxOinv0UTbZSi",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Know the Enemy",
+  "system": {
+    "actions": [
+      {
+        "_id": "wbqCZmUbb68LaZcI",
+        "activation": {
+          "type": "minute"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You reflect on one type of creature you encountered in the last day. You may make a Knowledge check regarding that creature type with a +10 insight bonus. </p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/k/know-the-enemy/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!vyezwECXdgzGMlG7",
+  "flags": {}
+}

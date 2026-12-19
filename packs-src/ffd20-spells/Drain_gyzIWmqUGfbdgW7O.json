@@ -1,0 +1,76 @@
+{
+  "_id": "gyzIWmqUGfbdgW7O",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Drain",
+  "system": {
+    "actions": [
+      {
+        "_id": "IOWfHpe2tD9gij4X",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "msak",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(floor(@cl /2)), 5)d6",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>With but a touch, you siphon life from your victim and increase your own. The target must make a Fortitude save or take 1d6 points of shadow damage per two caster levels (maximum of 5d6). If the save fails, the caster gains that many in hit points.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/drain/\">Drain</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 5,
+        "Necromancer": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!gyzIWmqUGfbdgW7O",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

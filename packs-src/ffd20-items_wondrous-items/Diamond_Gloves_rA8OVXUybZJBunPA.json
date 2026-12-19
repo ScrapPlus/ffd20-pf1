@@ -1,0 +1,55 @@
+{
+  "_id": "rA8OVXUybZJBunPA",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/hand/gauntlet-clawed-steel-blue.webp",
+  "name": "Diamond Gloves",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "spb3iryp",
+        "formula": "4",
+        "target": "int",
+        "type": "enh"
+      },
+      {
+        "_id": "y0l90awn",
+        "formula": "4",
+        "target": "con",
+        "type": "enh"
+      }
+    ],
+    "cl": 12,
+    "description": {
+      "unidentified": "<p>These gloves seem almost studded with diamonds from how they catch the light.</p>",
+      "value": "<p>These gloves grant a +4 enhancement bonus to Intelligence and Constitution, and prevents the wearer from being inflicted with Silence status.</p> <p>Aura: moderate enhancing</p> <p>CL: 12th</p> <p>Spell Needed: Tarutaru's Cunning, Dwarf's Endurance, Bar Status</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 56000,
+    "proficient": true,
+    "slot": "hands",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Fine blue gloves"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!rA8OVXUybZJBunPA",
+  "flags": {}
+}

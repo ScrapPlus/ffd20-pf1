@@ -1,0 +1,41 @@
+{
+  "_id": "K8j4X93qeEfGW55v",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Talent: Extreme Effort (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "changes": [
+      {
+        "_id": "2C1SRqG7",
+        "formula": "@abilities.str.mod*(1+max(0,floor(((@attributes.hd.total)-6)/5)))",
+        "target": "strChecks",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "strChecks",
+        "text": "The warrior may always take 10 on any Strength checks."
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/warrior-talents/\">Warrior Talents on FFd20</a> This version updated on 09/23/2023</p><hr><h2>Extreme Effort (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h2><h3>Strength 15</h3><p>A warrior that selects this talent may perform feats of extreme physical effort. When making a Strength check, the warrior doubles his strength bonus. At 11th level, triple the strength bonus, and at 16th level, quadruple the strength bonus. The warrior may always take 10 on any Strength checks.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Warrior Talent"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!K8j4X93qeEfGW55v",
+  "flags": {}
+}

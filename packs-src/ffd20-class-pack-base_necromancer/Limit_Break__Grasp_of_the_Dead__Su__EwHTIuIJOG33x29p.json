@@ -1,0 +1,93 @@
+{
+  "_id": "EwHTIuIJOG33x29p",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Grasp of the Dead (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "ZqEZ8hPCgsCZFYwg",
+        "actionType": "save",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "[@classes.necromancer.level]d6",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "if failed foe is unable to move for 1 round."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "save": {
+          "dc": "10+floor(@classes.necormancer.level/2)+@abilites.cha.mod",
+          "description": "Reflex half damage and free to move",
+          "type": "ref"
+        },
+        "target": {
+          "value": "Foes in 20 ft burst within 60 ft"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p><em>Grasp of the Dead ( </em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\"><em>Su </em></a><em>): </em>This Limit Break causes a swarm of skeletal arms to burst from the ground to rip and tear at the necromancer's foes within 60 feet. The skeletal arms erupt from the ground in a 20-foot-radius burst. Enemies within the area of effect take 1d6 points of shadow damage per necromancer level. Those caught in the area receive a Reflex save (DC 10 + half of the necromancer's level + his Charisma modifier) for half damage. Those who fail the save are unable to move for 1 round. The skeletal arms disappear after 1 round. The arms must burst up from a solid surface.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/#class-features\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!EwHTIuIJOG33x29p",
+  "flags": {}
+}

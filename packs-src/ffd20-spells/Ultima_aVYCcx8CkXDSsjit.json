@@ -1,0 +1,72 @@
+{
+  "_id": "aVYCcx8CkXDSsjit",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Bwi8Z5hE1k3UOalu",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Ultima",
+  "system": {
+    "actions": [
+      {
+        "_id": "EfPklp57DURlKiAP",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "60-ft.-radius spread",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 20))d12",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "measureTemplate": {
+          "color": "#6f42b3",
+          "size": "60",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This ultimate destruction spell erupts from the center in a large explosion of raw magical energy dealing 1d12 points of non-elemental damage per caster level (maximum 20d12) to every creature within the area.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/u/ultima/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "nel",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!aVYCcx8CkXDSsjit",
+  "flags": {}
+}

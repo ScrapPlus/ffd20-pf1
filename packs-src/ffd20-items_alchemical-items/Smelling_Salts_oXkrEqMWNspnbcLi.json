@@ -1,0 +1,81 @@
+{
+  "_id": "oXkrEqMWNspnbcLi",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/materials/powder-grey.webp",
+  "name": "Smelling Salts",
+  "system": {
+    "actions": [
+      {
+        "_id": "O0dFjTShdv0OuD6N",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/materials/powder-grey.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Cures Sleep status."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "smellingSalts",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 7,
+    "description": {
+      "unidentified": "<p>A small amount of powder wrapped in waxed paper.</p>",
+      "value": "<p>Cures Sleep status.</p>\n<p>Usage: inhaled</p>\n<p>Aura: faint healing</p>\n<p>CL: 7th</p>\n<p>Spell Needed: Esuna</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 300,
+    "subType": "alchInhaled",
+    "unidentified": {
+      "name": "a dose of powder"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!oXkrEqMWNspnbcLi",
+  "flags": {}
+}

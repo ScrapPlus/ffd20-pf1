@@ -1,0 +1,52 @@
+{
+  "_id": "1pzbxXGRY3OCFlcc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Fortell (Debuff)",
+  "system": {
+    "changes": [
+      {
+        "_id": "yyxetunx",
+        "formula": "-2",
+        "target": "allChecks",
+        "type": "untyped"
+      },
+      {
+        "_id": "sjbdpmuh",
+        "formula": "-2",
+        "target": "allSavingThrows",
+        "type": "untyped"
+      },
+      {
+        "_id": "6jknlk5q",
+        "formula": "-2",
+        "target": "attack",
+        "type": "untyped"
+      },
+      {
+        "_id": "za6tk4cn",
+        "formula": "-2",
+        "target": "skills",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "sr",
+        "text": "-2 on caster level checks."
+      }
+    ],
+    "description": {
+      "value": "<p>Take a -2 penalty on ability checks, attack rolls, caster level checks, saving throws, and skill checks.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!1pzbxXGRY3OCFlcc",
+  "flags": {}
+}

@@ -1,0 +1,37 @@
+{
+  "_id": "paSe39TrjJDjd0wn",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Bard-Song-Debuff.png",
+  "name": "Lullaby",
+  "system": {
+    "changes": [
+      {
+        "_id": "7ecrdous",
+        "formula": "-5",
+        "target": "skill.per",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "will",
+        "text": "-2 penalty to will saves vs sleep effects"
+      }
+    ],
+    "description": {
+      "value": "<p>-<wbr />5 penalty on Perception checks and a -<wbr />2 penalty on Will saves against sleep effects</p>"
+    },
+    "level": null,
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!paSe39TrjJDjd0wn",
+  "flags": {}
+}

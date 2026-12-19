@@ -1,0 +1,77 @@
+{
+  "_id": "cTWRcKh1BCb5YsnT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Goblin's Punch",
+  "system": {
+    "actions": [
+      {
+        "_id": "ytFKmAFhlfuGDjRG",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "area": "cone-shaped burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(5,@cl))d6",
+              "types": [
+                "wind"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "15"
+        },
+        "save": {
+          "description": "Reflex half"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Goblin, a small ugly creature with fangs and big ears who launches a blast of wind at your enemies. Creatures in the cone take 1d6 points of wind damage per level (maximum 5d6).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/goblins-punch/\">Goblin's Punch</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!cTWRcKh1BCb5YsnT",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "ele"
+      ]
+    }
+  }
+}

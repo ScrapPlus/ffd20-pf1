@@ -1,0 +1,71 @@
+{
+  "_id": "NKx78puuahzlFUlu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Bestow Grace",
+  "system": {
+    "actions": [
+      {
+        "_id": "8D5caOA0nIKk7Btg",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one good creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>With this spell you can bestow your holy grace on another good creature for a short amount of time, infusing that creature with a portion of your holy virtue. When you touch the subject, you grant that creature a sacred bonus to its saving throws equal to its Charisma bonus (if any) on all saving throws.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Paladin": 2
+      }
+    },
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2025-03-24",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/b/bestow-grace/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!NKx78puuahzlFUlu",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "lit"
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "_id": "fliv0pdyaV8voxZh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "icons/svg/lightning.svg",
+  "name": "Rolling Thunder",
+  "system": {
+    "actions": [
+      {
+        "_id": "bRpSRZj96p9OIg1W",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6",
+              "types": [
+                "rounds"
+              ]
+            }
+          ]
+        },
+        "effect": "Allies within the area of effect add 1d6 lightning damage to their weapon damage rolls.",
+        "img": "icons/svg/lightning.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates Ramuh's lightning granting ability upon his/her allies. Allies within the area of effect add 1d6 lightning damage to their weapon damage rolls.</p><p> </p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "descriptors": [
+      "Lightning"
+    ],
+    "learnedAt": null,
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!fliv0pdyaV8voxZh",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "ele"
+      ]
+    }
+  }
+}

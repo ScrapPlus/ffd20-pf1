@@ -1,0 +1,75 @@
+{
+  "_id": "6h7bgNjbX9YejhGJ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Deathblow",
+  "system": {
+    "actions": [
+      {
+        "_id": "JjEpMhtRRIB2k41r",
+        "actionType": "rsak",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d4",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude partial"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Choco/Mog, a unique duo of a moogle riding a chocobo that charges a single enemy. The target takes 5d4 points of non-elemental damage and must make a Fortitude save or be stunned for 1 round.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/deathblow/\">Deathblow</a></p>"
+    },
+    "descriptors": [
+      "Non-Elemental"
+    ],
+    "learnedAt": {
+      "class": {
+        "Summoner": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!6h7bgNjbX9YejhGJ",
+  "flags": {}
+}

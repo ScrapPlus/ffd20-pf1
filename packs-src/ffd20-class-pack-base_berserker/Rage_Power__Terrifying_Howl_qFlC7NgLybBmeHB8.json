@@ -1,0 +1,30 @@
+{
+  "_id": "qFlC7NgLybBmeHB8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Terrifying Howl",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 8, Intimidating Glare rage power</p> <p> </p> <p>The berserker unleashes a terrifying howl as a standard action. All enemies that have been shaken by the berserker (usually through the Intimidate skill) within 30 feet must succeed at a Will save (DC 10 + half of the berserker's level + his Strength modifier) or be panicked for 1d4+1 rounds. Once an enemy has attempted a save versus this ability (whether successful or not), it's immune to this power for 24 hours.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!qFlC7NgLybBmeHB8",
+  "flags": {}
+}

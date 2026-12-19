@@ -1,0 +1,90 @@
+{
+  "_id": "Ne844j5jJPyJArdU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/tools/scribal/ink-quill-red.webp",
+  "name": "Squid Ink",
+  "system": {
+    "actions": [
+      {
+        "_id": "jWpMpM07LF5OA5hS",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/tools/scribal/ink-quill-red.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "footer": [
+            "Inflicts Blind status for [[1d4]] rounds (DC 11 Will save)."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "11",
+          "type": "will"
+        },
+        "tag": "squidInk",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 3,
+    "description": {
+      "unidentified": "<p>bottle of black liquid</p>",
+      "value": "<p>Inflicts Blind status for 1d4 rounds (DC 11 Will save).</p>\n<p>Usage contact</p>\n<p>Aura: faint ienfeebling</p>\n<p>CL: 3rd </p>\n<p>Spell Needed: Blind </p>\n<p>' bottle of black liquid'</p>\n<p> </p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 100,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Bottle of ink"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!Ne844j5jJPyJArdU",
+  "flags": {}
+}

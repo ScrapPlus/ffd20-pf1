@@ -1,0 +1,56 @@
+{
+  "_id": "ZyCcLu6MUwQ7EFy7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Discern Location",
+  "system": {
+    "actions": [
+      {
+        "_id": "CZyhQwweLKdBL2XY",
+        "activation": {
+          "cost": 10,
+          "type": "minute"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "unlimited"
+        },
+        "target": {
+          "value": "one creature or object"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A discern location spell is among the most powerful means of locating creatures or objects. Nothing short of a direct intervention of a deity keeps you from learning the exact location of a single individual or object. Discern location circumvents normal means of protection from scrying or location. The spell reveals the name of the creature or object's location (place, name, business name, building name, or the like), community, county (or similar political division), country, continent, and the plane of existence where the target lies.</p> <p> </p> <p>To find a creature with the spell, you must have seen the creature or have some item that once belonged to it. To find an object, you must have touched it at least once.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/discern-location/\">Discern Location</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ZyCcLu6MUwQ7EFy7",
+  "flags": {}
+}

@@ -1,0 +1,45 @@
+{
+  "_id": "cyoAiRQ22byZpble",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Sylph: Thunderborn",
+  "system": {
+    "actions": [
+      {
+        "_id": "m6gp3zakTRIOkhKV",
+        "description": "<p>Once per day when you cast a spell that deals lightning damage, you can choose to make half of the damage lightning damage and the other half non-elemental damage.</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The rumble in your voice and the spark in your eyes hint at a lineage of lightning and thunder, possibly tracing back to lightning elementals from the Plane of Air, or else to a magic-touched birth during a powerful thunderstorm.</p><h1>BENEFIT</h1><p>Once per day when you cast a spell that deals lightning damage, you can choose to make half of the damage lightning damage and the other half non-elemental damage.</p><hr><p><a href=\"https://www.finalfantasyd20.com/traits/race-traits/thunderborn-sylph/\">Link to Trait on FFd20</a>This version updated on 09/12/2023</p>"
+    },
+    "subType": "trait",
+    "tags": [
+      "Sylph"
+    ],
+    "traitType": "race",
+    "uses": {
+      "maxFormula": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!cyoAiRQ22byZpble",
+  "flags": {}
+}

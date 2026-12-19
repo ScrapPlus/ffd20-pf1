@@ -1,0 +1,33 @@
+{
+  "_id": "Q1kIY2lozaLvPqH2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Royal Guard",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>At 11th level, the gunbreaker is adept at protecting his nearby allies, bestowing his magical aura to those nearest him. Adjacent allies gain the effects of the gunbreaker's Heart of Stone and Heart of Light abilities. At 15th level, the range increases to allies within 10 feet and at 20th level, all allies within 20 feet gain these effects. If the gunbreaker is unconscious, helpless, or otherwise unable to act, this bonus to allies is lost.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Defencive"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Q1kIY2lozaLvPqH2",
+  "flags": {}
+}

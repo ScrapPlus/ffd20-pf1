@@ -1,0 +1,51 @@
+{
+  "_id": "WyM7dcgY1ihdLnWa",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Dance of Fury",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "rWu1cAoEOKKQynTC",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 12th level, a dancer can attack more than once as she moves while performing a battle dance. She can combine a full-attack action with a single move, taking the attacks at any point during her movement, but must move at least 5 feet between each attack. This movement provokes attacks of opportunity as normal.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Offense"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!WyM7dcgY1ihdLnWa",
+  "flags": {}
+}

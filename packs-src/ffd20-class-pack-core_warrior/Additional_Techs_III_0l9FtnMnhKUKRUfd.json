@@ -1,0 +1,69 @@
+{
+  "_id": "0l9FtnMnhKUKRUfd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Additional Techs III",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "7Tm5IJkb2c1bubej",
+        "activation": {
+          "type": "full"
+        },
+        "description": "<p>The warrior can initiate a backswing attack, as part of a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#full-round\">full-round action</a>, at the cost of 2 stamina. The warrior makes a full-attack with a weapon from his chosen weapon group, and adds double his Strength bonus on damage rolls for all attacks after the first with a two-handed weapon, 1 1/2 times his Strength bonus with a one-handed weapon, and full Strength bonus on all off-handed attacks. This ability doesn't stack with any other ability that applies a different ability score (or ability score as a different type) to damage, nor abilities that alter the calculation of your Strength bonus on damage.</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Backswing (Ex)",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "2"
+        }
+      },
+      {
+        "_id": "eLtORuXHAfF9GQoe",
+        "activation": {
+          "type": "swift"
+        },
+        "description": "<p>The warrior puts his full force behind a single attack, or one made within a full-attack, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a> that costs 1 stamina. If the attack hits, it deals double damage.</p>",
+        "img": "icons/svg/book.svg",
+        "name": "Beatdown (Ex)",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "description": {
+      "value": "<h3><strong>Additional Techs III (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>)</strong></h3><p>At 7th level, the warrior can make use of the following warrior techniques:</p><ul><li><strong>Backswing (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>):</strong> The warrior can initiate a backswing attack, as part of a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#full-round\">full-round action</a>, at the cost of 2 stamina. The warrior makes a full-attack with a weapon from his chosen weapon group, and adds double his Strength bonus on damage rolls for all attacks after the first with a two-handed weapon, 1 1/2 times his Strength bonus with a one-handed weapon, and full Strength bonus on all off-handed attacks. This ability doesn't stack with any other ability that applies a different ability score (or ability score as a different type) to damage, nor abilities that alter the calculation of your Strength bonus on damage.</li><li><strong>Beatdown (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>):</strong> The warrior puts his full force behind a single attack, or one made within a full-attack, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a> that costs 1 stamina. If the attack hits, it deals double damage.</li></ul><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/#additional-techs-iii\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p><hr><p>Programming note</p><p>This ability use the Stamina pool granted by @UUID[Compendium.ffd20-pf1.ffd20-class-pack-core_warrior.IDSRC6TtlpYtwKzi]{Warrior Techniques} and should be linked to it under its links&gt;charges.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!0l9FtnMnhKUKRUfd",
+  "flags": {}
+}

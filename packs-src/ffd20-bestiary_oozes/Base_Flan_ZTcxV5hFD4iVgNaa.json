@@ -1,0 +1,273 @@
+{
+  "_id": "ZTcxV5hFD4iVgNaa",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/terror.svg",
+  "items": [
+    {
+      "_id": "g7GSc4voaAuVofzx",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.racial-hd.Item.D1vugd9jeyAQrLVX",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/green_30.jpg",
+      "name": "Ooze",
+      "system": {
+        "bab": "med",
+        "description": {
+          "value": "<p>An ooze is an amorphous or mutable creature, usually mindless.</p> <h2>Features</h2> <p>An ooze has the following features.</p> <ul> <li>d8 Hit Die.</li> <li>Base attack bonus equal to 3/4 total Hit Dice (medium progression).</li> <li>No good saving throws.</li> <li>Skill points equal to 2 + Int modifier (minimum 1) per Hit Die. However, most oozes are mindless and gain no skill points or feats. Oozes do not have any class skills.</li> </ul> <h2>Traits</h2> <p>An ooze possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li>Mindless: No <em>Intelligence</em> score, and immunity to all mind-affecting effects (charms, compulsions, phantasms, patterns, and morale effects). An ooze with an <em>Intelligence</em> score loses this trait.</li> <li>Blind (but have the blindsight special quality), with immunity to gaze attacks, visual effects, illusions, and other attack forms that rely on sight.</li> <li>Immunity to poison, sleep effects, paralysis, polymorph, and stunning.</li> <li>Some oozes have the ability to deal acid damage to objects. In such a case, the amount of damage is equal to 10 + 1/2 ooze's HD + ooze's <em>Con</em> modifier per full round of contact.</li> <li>Not subject to critical hits or flanking. Does not take additional damage from precision-based attacks, such as sneak attack.</li> <li>Proficient with its natural weapons only.</li> <li>Proficient with no armor.</li> <li>Oozes eat and breathe, but do not sleep.</li> </ul>"
+        },
+        "hp": 9,
+        "level": 2,
+        "skillsPerLevel": 2,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!ZTcxV5hFD4iVgNaa.g7GSc4voaAuVofzx",
+      "flags": {
+        "ffd20-pf1": {
+          "mp": {
+            "progression": "fullCaster",
+            "auto": "no",
+            "castingStat": "cha",
+            "manual": 2
+          }
+        }
+      }
+    },
+    {
+      "_id": "lsHW0D5nWo2fLFpI",
+      "_stats": {
+        "compendiumSource": "Compendium.pf-content.pf-feats.dY5ekySFVpHUAbJ8",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/blood_04.jpg",
+      "name": "Toughness",
+      "system": {
+        "changes": [
+          {
+            "_id": "uq62b5wc",
+            "formula": "max(3, @attributes.hd.total)",
+            "priority": -1,
+            "target": "mhp",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "<em>You have enhanced physical stamina.</em><br/><br/><b>Benefits</b><br/>You gain +3 hit points. For every Hit Die you possess beyond 3, you gain an additional +1 hit point. If you have more than 3 Hit Dice, you gain +1 hit points whenever you gain a Hit Die (such as when you gain a level)."
+        },
+        "tags": [
+          "PFS",
+          "General"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!ZTcxV5hFD4iVgNaa.lsHW0D5nWo2fLFpI",
+      "flags": {}
+    },
+    {
+      "_id": "IBOXNJzliEitknnJ",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/explosion.svg",
+      "name": "Slam",
+      "system": {
+        "actions": [
+          {
+            "_id": "bDBm15wqnU2enpUM",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Slam",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d4",
+                  "types": [
+                    "bludgeoning"
+                  ]
+                },
+                {
+                  "formula": "1",
+                  "types": [
+                    "Elemental"
+                  ]
+                }
+              ]
+            },
+            "img": "icons/svg/explosion.svg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "range": {
+              "units": "melee"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!ZTcxV5hFD4iVgNaa.IBOXNJzliEitknnJ",
+      "flags": {}
+    },
+    {
+      "_id": "TGSfiJYLZ15AUrDq",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/explosion.svg",
+      "name": "Critical Attack",
+      "system": {
+        "actions": [
+          {
+            "_id": "1yXPBmydhYXb29sj",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1.5
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "attackName": "Slam",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d4+floor(1d4/2)",
+                  "types": [
+                    "bludgeoning"
+                  ]
+                },
+                {
+                  "formula": "1",
+                  "types": [
+                    "Elemental"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "seeText"
+            },
+            "img": "icons/svg/explosion.svg",
+            "name": "Slam",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "range": {
+              "units": "melee"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Once every 1d4 rounds as a standard action, the small flan can inflict more pain than normal. If they succeed at hitting with their slam attack, the damage is 1d4+2 plus another 1d4+2 divided by half.</p>"
+        },
+        "proficient": true,
+        "subType": "racialAbility",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!ZTcxV5hFD4iVgNaa.TGSfiJYLZ15AUrDq",
+      "flags": {}
+    }
+  ],
+  "name": "Base Flan",
+  "prototypeToken": {
+    "texture": {
+      "src": "icons/svg/terror.svg"
+    }
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 13
+      },
+      "con": {
+        "value": 13
+      },
+      "dex": {
+        "value": 8
+      },
+      "int": {
+        "value": 4
+      },
+      "str": {
+        "value": 14
+      },
+      "wis": {
+        "value": 11
+      }
+    },
+    "attributes": {
+      "naturalAC": 4,
+      "quadruped": false,
+      "speed": {
+        "land": {
+          "base": 20
+        }
+      }
+    },
+    "details": {
+      "cr": {
+        "base": 1
+      }
+    },
+    "skills": {
+      "per": {
+        "rank": 2
+      }
+    },
+    "traits": {
+      "di": [
+        "Element type"
+      ],
+      "dv": [
+        "Opposite element of its type"
+      ],
+      "eres": {
+        "custom": "Strong Forward element of its type;Physical"
+      },
+      "senses": {
+        "custom": "Perception +2",
+        "dv": {
+          "value": 60
+        }
+      },
+      "size": "sm"
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!ZTcxV5hFD4iVgNaa",
+  "flags": {}
+}

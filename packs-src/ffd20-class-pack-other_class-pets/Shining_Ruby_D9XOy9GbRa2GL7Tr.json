@@ -1,0 +1,69 @@
+{
+  "_id": "D9XOy9GbRa2GL7Tr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Shining Ruby",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "EmochX5QQ8VaacMq",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "2d4"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "tag": "shiningRuby"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Avatar"
+      ]
+    },
+    "description": {
+      "value": "<p>At 6th level, Carbuncle grants nearby allies a magical protection. All allies get a +3 deflection bonus to Armor Class and a +3 resistance bonus to saving throws for 2d4 rounds. The allies must be within 30 feet of Carbuncle when he uses this ability to receive these bonuses. This consumes 3 MP from the summoner. Blue mages may learn this ability as a 3rd level spell (Knowledge: Planes DC 21).</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Defence",
+      "Avatar"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!D9XOy9GbRa2GL7Tr",
+  "flags": {}
+}

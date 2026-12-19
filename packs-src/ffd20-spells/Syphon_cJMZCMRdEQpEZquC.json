@@ -1,0 +1,77 @@
+{
+  "_id": "cJMZCMRdEQpEZquC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Syphon",
+  "system": {
+    "actions": [
+      {
+        "_id": "ISp6Z5cjoVTLcKrK",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(8, (floor(@cl/2))))d6",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>With but a touch, you siphon MP from your victim and increase your own. The target must make a Fortitude save or lose 1d6 points of MP per two caster levels (maximum of 5d6). If the save fails, the caster gains that many in MP. If used against enemy summoned creatures it is less effective, the target takes full MP damage whereas the caster only drains half on a failed save. This spell does not work when used on an allied summoned creature, either through a Summon spell, Limit Break, or other summon ability.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/syphon/\">Syphon</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 6,
+        "Necromancer": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!cJMZCMRdEQpEZquC",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

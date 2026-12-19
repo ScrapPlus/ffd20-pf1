@@ -1,0 +1,33 @@
+{
+  "_id": "BJA56bLsuPoywWcE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Abdomen Tear",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>At 16th level, the gunbreaker's attacks become stronger with each passing swing, and firing. When making a full attack with a gun arm, he ignores a cumulative 2 points of damage reduction for each successful attack for the round. For example, the first successful attack ignores 2 points of DR, the second successful attack ignores 4 points of DR, and so on.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Offiencive"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!BJA56bLsuPoywWcE",
+  "flags": {}
+}

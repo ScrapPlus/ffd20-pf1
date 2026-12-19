@@ -1,0 +1,48 @@
+{
+  "_id": "yTqY7UhT6vt5g8Zp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Resolve",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "R5kSG4xlcXTHggNf",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Samurai"
+      ]
+    },
+    "description": {
+      "value": "<p>Starting at 3rd level, the samurai gains resolve that he can call upon to endure even the most devastating wounds and afflictions. He can spend 1 kenki as the listed action type to use resolve in a number of ways.</p> <ul> <li>Determined: As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, the samurai can spend 1 kenki to remove the <a href=\"http://www.d20pfsrd.com/gamemastering/conditions#TOC-Fatigued\">fatigued</a>, <a href=\"http://www.d20pfsrd.com/gamemastering/conditions#TOC-Shaken\">shaken</a>, or <a href=\"http://www.d20pfsrd.com/gamemastering/conditions#TOC-Sickened\">sickened</a> If the samurai is at least 8th level, he can alternatively remove the <a href=\"http://www.d20pfsrd.com/gamemastering/conditions#TOC-Exhausted\">exhausted</a>, <a href=\"http://www.d20pfsrd.com/gamemastering/conditions#TOC-Frightened\">frightened</a>, <a href=\"http://www.d20pfsrd.com/gamemastering/conditions#TOC-Nauseated\">nauseated</a>, or <a href=\"http://www.d20pfsrd.com/gamemastering/conditions#TOC-Staggered\">staggered</a> condition. If the condition has a duration longer than 1 hour or is permanent, this ability removes the condition for 1 hour, at which time the condition returns.</li> <li>Resolute: Whenever the samurai is required to make a <a href=\"http://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> or <a href=\"http://www.d20pfsrd.com/gamemastering/combat#TOC-Will\">Will</a> save, he can spend 1 kenki, as an <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#immediate\">immediate action</a>, to gain the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#lucky\">lucky</a> status effect for this one roll. He must decide to use this ability before he rolls the saving throw.</li> <li>Unstoppable: When the samurai is reduced to fewer than 0 <a href=\"http://www.d20pfsrd.com/gamemastering/combat#TOC-Hit-Points\">hit points</a> but not slain, he can spend 1 kenki, as an <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#immediate\">immediate action</a>, to instantly stabilize and remain conscious. He is <a href=\"http://www.d20pfsrd.com/gamemastering/conditions#TOC-Staggered\">staggered</a>, but he does not fall <a href=\"http://www.d20pfsrd.com/gamemastering/conditions#TOC-Unconscious\">unconscious</a> and begin <a href=\"http://www.d20pfsrd.com/gamemastering/conditions#TOC-Dying\">dying</a> if he takes a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>. He does fall <a href=\"http://www.d20pfsrd.com/gamemastering/conditions#TOC-Unconscious\">unconscious</a> if he takes additional damage from any source.</li> </ul> <p> </p> <p>Link to Kenki Pool</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!yTqY7UhT6vt5g8Zp",
+  "flags": {}
+}

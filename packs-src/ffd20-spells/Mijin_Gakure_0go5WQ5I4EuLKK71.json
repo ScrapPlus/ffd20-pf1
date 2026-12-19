@@ -1,0 +1,72 @@
+{
+  "_id": "0go5WQ5I4EuLKK71",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Mijin Gakure",
+  "system": {
+    "actions": [
+      {
+        "_id": "O4hpNNiuqRkCfDvV",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "30-ft.-radius burst from self",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(floor((@abilities.con.total) / 2)) * @cl"
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "Instantaneous"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You channel your life energy and cause it to overflow into an explosion, dealing half your Constitution score times your ninja level as fire damage to all creatures within 30 feet. A Reflex save can half this damage. The ninja of this ninjutsu makes a Fortitude save, the DC equal to the DC of the ninjutsu. If successful, the ninja's HP drops to -1, falls unconscious and is bleeding. If you fail, you die.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/mijin-gakure\">Mijin Gakure</a></p>"
+    },
+    "descriptors": [
+      "fire"
+    ],
+    "learnedAt": {
+      "class": {
+        "Ninja": 4
+      }
+    },
+    "level": 4,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!0go5WQ5I4EuLKK71",
+  "flags": {}
+}

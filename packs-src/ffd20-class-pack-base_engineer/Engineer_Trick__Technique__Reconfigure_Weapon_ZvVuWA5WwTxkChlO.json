@@ -1,0 +1,33 @@
+{
+  "_id": "ZvVuWA5WwTxkChlO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Technique: Reconfigure Weapon",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>The engineer can reconfigure a melee or ranged weapon, improving one aspect of it. Reconfiguring a weapon requires 1 hour of work and a successful Craft check (DC 20). An engineer may take 10 or take 20 on this check. Weapons can be reconfigured multiple times; each time a weapon is reconfigured, it imparts a new benefit. Undoing an engineer's weapon reconfiguration requires 1 hour and a successful Disable Device check (DC 20 + half of the engineer's level). The reconfiguration imposes a -1 penalty on attack rolls made with the weapon but grants one of the following benefits indefinitely:</p> <p> </p> <p>Changed Rate of Fire: The reconfiguration changes the weapon's rate of fire. A semiautomatic-only weapon switches to an automatic-only weapon, or vice versa. This benefit applies only to a ranged weapon with either a semiautomatic or automatic fire setting.</p> <p>Greater Ammo Capacity: The reconfigured weapon can hold 50% more ammunition than normal. This benefit applies only to weapons that take ammunition.</p> <p>Greater Concealment: The reconfiguration grants a +2 bonus on Sleight of Hand checks made to conceal the reconfigured weapon.</p> <p>Greater Range Increment: The reconfigured weapon's range increment increases by 1 range increment. This benefit applies only to weapons with range increments.</p> <p>Signature Shooter: The weapon is reconfigured for a single individual's use only and is treated as a unique exotic weapon. Anyone else who uses the weapon takes a -4 non-proficient penalty on attack rolls.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ZvVuWA5WwTxkChlO",
+  "flags": {}
+}

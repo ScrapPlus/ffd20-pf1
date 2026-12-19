@@ -1,0 +1,62 @@
+{
+  "_id": "zerW2nGAUfflBS5i",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Time Sight",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "wVrBQf64PLqBHIpL",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "timeSight"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 13th level, the time mage can peer through the mists of time to see things as they truly are, as if using the <a href=\"https://www.finalfantasyd20.com/magic/spells/t/true-seeing/\">true seeing</a> spell. At 16th level, this functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/m/moment-of-prescience\">moment of prescience</a>. At 19th level, this functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/f/foresight\">foresight</a>. The time mage can use this ability for a number of minutes per day equal to his time mage level, but these minutes do not need to be consecutive.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@classes.timeMage.level",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!zerW2nGAUfflBS5i",
+  "flags": {}
+}

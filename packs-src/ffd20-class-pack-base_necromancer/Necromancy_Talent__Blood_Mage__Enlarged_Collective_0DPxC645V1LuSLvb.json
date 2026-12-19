@@ -1,0 +1,55 @@
+{
+  "_id": "0DPxC645V1LuSLvb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent, Blood Mage: Enlarged Collective",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "9c8hyjyojp7kEqdZ",
+        "activation": {
+          "type": "passive",
+          "unchained": {
+            "type": "passive"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer",
+        "Blood Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>The range of the blood mage's collective is now long range (400 ft. + 40 ft. per class level). Additionally the range of his collective becomes unlimited at 12th level and planar at 16th level. At 19th level, if a member of his collective would be removed from being in his collective due to dying or their Wisdom being reduced to 0, they remain in his collective for 24 hours, although they are still dead or have a 0 Wisdom and remain unconscious, as appropriate. However, the blood mage does not suffer any penalties while they remain in his collective.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!0DPxC645V1LuSLvb",
+  "flags": {}
+}

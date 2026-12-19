@@ -1,0 +1,52 @@
+{
+  "_id": "LU10SgLpsJXgFbAQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Blood of the Dragon (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "6dFelRWzhlqKno1v",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "description": {
+      "value": "<h3>Blood of the Dragon (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 3rd level, dragon's blood has coalesced with the dragoon's own, enabling him to achieve supernatural feats of power. The number of dragon blood points in the dragoon's blood is equal to half his dragoon level + his Constitution modifier. Dragon blood points are replenished once per day when the dragoon rests for a full 8 hours. Additionally, the dragoon may perform the Lancet ability. The dragoon unlocks additional Blood of the Dragon abilities as he levels up.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p><hr><p>Programming note</p><p>Link other Blood of the Dragon abilities to this under Links&gt;charges to ensure proper Blood of the Dragon daily use.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "@abilities.con.mod+floor(@classes.dragoon.level/2)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!LU10SgLpsJXgFbAQ",
+  "flags": {}
+}

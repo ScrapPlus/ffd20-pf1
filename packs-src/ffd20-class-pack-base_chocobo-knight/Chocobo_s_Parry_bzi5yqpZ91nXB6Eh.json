@@ -1,0 +1,52 @@
+{
+  "_id": "bzi5yqpZ91nXB6Eh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Chocobo's Parry",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "jFc4AsWI3Pj8wdzC",
+        "activation": {
+          "type": "immediate"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "chocobosParry"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 13th level, a chocobo knight has mastered using his steed to deflect attacks. As an immediate action, a chocobo knight may expend 2 rounds of their commander's aura to attempt a Ride check to turn his mount to absorb the blow for him. The DC of this check is equal to the result of the attack roll made against him. If successful, the attack hits the mount instead, dealing half of its normal damage. A chocobo knight must decide to use this ability after the attack has been rolled, but before the result has been revealed.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Mount"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!bzi5yqpZ91nXB6Eh",
+  "flags": {}
+}

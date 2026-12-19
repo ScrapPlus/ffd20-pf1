@@ -1,0 +1,58 @@
+{
+  "_id": "6Y4bg9Lr9GZdWMBO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fhzn37nr08JeKq1c",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Insect Plague",
+  "system": {
+    "actions": [
+      {
+        "_id": "vYR06agRQde3BeMM",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes"
+        },
+        "effect": "one swarm of wasps per three levels, each of which must be adjacent to at least one other swarm",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "long"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You summon a number of swarms of wasps (one per three levels, to a maximum of six swarms at 18th level). The swarms must be summoned so that each one is adjacent to at least one other swarm (that is, the swarms must fill one contiguous area). You may summon the wasp swarms so that they share the area of other creatures. Each swarm attacks any creatures occupying its area. The swarms are stationary after being summoned, and won't pursue creatures that flee.</p> <p><a title=\"Insect Plague\" href=\"https://www.finalfantasyd20.com/magic/spells/i/insect-plague/\" target=\"_blank\">Insect Plague</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Druid": 5,
+        "Summoner": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!6Y4bg9Lr9GZdWMBO",
+  "flags": {}
+}

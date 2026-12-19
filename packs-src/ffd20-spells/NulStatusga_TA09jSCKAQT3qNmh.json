@@ -1,0 +1,66 @@
+{
+  "_id": "TA09jSCKAQT3qNmh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "AZbG8xzdXweuBESU",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "NulStatusga",
+  "system": {
+    "actions": [
+      {
+        "_id": "rQrTRlimycwpyyJO",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds (D) or until discharge(1 round/level)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "close",
+          "value": "30"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "One or more creatures, no two of which can be more than 30 ft. apart"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/n/nulstatusra\">NulStatusra</a>, but can pick from the status effects from the <a href=\"https://www.finalfantasyd20.com/magic/spells/n/nulstatus-ii\">NulStatus II</a> spell instead.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/n/nulstatusga/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p><hr /><p>The subject of this spell is protected by floating silver orbs with random symbols on it. The caster can choose one from a list of ailments to block: bleed, blind, burning, charm, cursed, daze, dazzled, deafened, deprotect, deshell, dimmed, disable, disease, drenched, entangled, fascinated, fear, frog, frozen, gravity, immobilize, imperil, mini, nauseated, paralysis, petrify, poison, sapped, sickened, silence, slow, static, stunned, squalled, weighted, and zombie. The subject, when hit with that status effect, is nullified and discharges the effect. </p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/n/nulstatus-ii/\">Link to Spell on FFd20</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 9,
+        "White Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!TA09jSCKAQT3qNmh",
+  "flags": {
+    "ffd20-pf1": {
+      "srInfo": "harmless"
+    }
+  }
+}

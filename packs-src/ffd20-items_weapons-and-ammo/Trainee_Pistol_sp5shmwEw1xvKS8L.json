@@ -1,0 +1,84 @@
+{
+  "_id": "sp5shmwEw1xvKS8L",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Trainee Pistol",
+  "system": {
+    "actions": [
+      {
+        "_id": "CRmXmyr3EfZw1Sat",
+        "ability": {
+          "attack": "dex",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "rwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 8, @size)",
+              "types": [
+                "piercing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "units": "ft",
+          "value": "20"
+        },
+        "tag": "traineePistol"
+      }
+    ],
+    "description": {
+      "value": "<p>A shoddy 3-shot pistol used mostly for training. Often seen as an old flintlock pistol.</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 200,
+    "proficient": true,
+    "showInQuickbar": false,
+    "size": "sm",
+    "subType": "exotic",
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "ranged",
+    "weight": {
+      "value": 4
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!sp5shmwEw1xvKS8L",
+  "flags": {}
+}

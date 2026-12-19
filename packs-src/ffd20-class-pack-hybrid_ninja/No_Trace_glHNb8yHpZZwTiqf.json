@@ -1,0 +1,52 @@
+{
+  "_id": "glHNb8yHpZZwTiqf",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NeslaF9QYbYUbkeY",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/hide.png",
+  "name": "No Trace",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "skill.ste",
+        "text": "The DC to track a ninja using the Survival skill increases by +[[floor((@classes.ninja.level)/3)]]"
+      },
+      {
+        "target": "skill.dis",
+        "text": "+[[floor((@classes.ninja.level)/3)]] insight bonus on Disguise skill checks whenever she is stationary and does not take any action for at least 1 round."
+      },
+      {
+        "target": "skill.ste",
+        "text": "+[[floor((@classes.ninja.level)/3)]] insight bonus on opposed Stealth checks whenever she is stationary and does not take any action for at least 1 round."
+      }
+    ],
+    "description": {
+      "value": "<h3 id=\"no-trace\">No Trace (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 3rd level, a ninja learns to cover her tracks, remain hidden, and conceal her presence. The DC to track a ninja using the Survival skill increases by +[[floor(@classes.ninja.level/3)]]. In addition, her training gives her a +[[floor(@classes.ninja.level/3)]] insight bonus on Disguise skill checks and on opposed Stealth checks whenever she is stationary and does not take any action for at least 1 round.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-12",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/#no-trace"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!glHNb8yHpZZwTiqf",
+  "flags": {}
+}

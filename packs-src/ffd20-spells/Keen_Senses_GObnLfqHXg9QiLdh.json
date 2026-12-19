@@ -1,0 +1,60 @@
+{
+  "_id": "GObnLfqHXg9QiLdh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Y08JxOinv0UTbZSi",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Keen Senses",
+  "system": {
+    "actions": [
+      {
+        "_id": "TIFiMNB15H5DJNSO",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "[[@cl]] minutes (D) (1 minute/level)",
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The subject gains a +2 competence bonus on Perception checks and gains low-light vision. Subjects that have low-light vision double the distance they can see under the effects of this spell.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/k/keen-senses/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p><hr /><p>@UUID[Compendium.ffd20-pf1.ffd20-buffs_and_effects.AweOjNOk40TKVvmG]{Keen Senses}</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Druid": 1
+      }
+    },
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!GObnLfqHXg9QiLdh",
+  "flags": {
+    "ffd20-pf1": {
+      "srInfo": "harmless"
+    }
+  }
+}

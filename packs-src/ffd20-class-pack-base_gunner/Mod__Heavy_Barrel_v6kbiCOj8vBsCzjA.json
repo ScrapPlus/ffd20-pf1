@@ -1,0 +1,40 @@
+{
+  "_id": "v6kbiCOj8vBsCzjA",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mod: Heavy Barrel",
+  "system": {
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "plfkuh3i",
+        "formula": "1",
+        "target": "wdamage",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p><strong>Cost:</strong> 1,500 gil</p> <p>The heavy barrel allows a stronger powder charge without danger of warping. This provides +1 bonus damage on firearm damage rolls. This cannot be used with Adamantine Barrel, Elongated Barrel, Exotic Metal Barrel, or Molybdenum Barrel.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunsmith Modification"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!v6kbiCOj8vBsCzjA",
+  "flags": {}
+}

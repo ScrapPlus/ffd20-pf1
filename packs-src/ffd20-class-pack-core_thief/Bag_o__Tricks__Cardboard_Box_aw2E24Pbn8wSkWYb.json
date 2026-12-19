@@ -1,0 +1,69 @@
+{
+  "_id": "aw2E24Pbn8wSkWYb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/containers/boxes/crate-wooden-yellow.webp",
+  "name": "Bag o’ Tricks: Cardboard Box",
+  "system": {
+    "actions": [
+      {
+        "_id": "hkD9ioKjk8Z59Bqc",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "img": "icons/containers/boxes/crate-wooden-yellow.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Thief",
+        "Solid Snake"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "wr8io4tk",
+        "formula": "2+(floor((@classes.thief.level-1)/2))",
+        "target": "skill.ste",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skill.ste",
+        "text": "must make a Bluff check versus any enemies that “sees” him"
+      }
+    ],
+    "description": {
+      "value": "<p>This inconspicuous item allows the solid snake to sneak past enemies with relative ease. Requiring a standard action to put on or take off, while wearing the cardboard box, the snake gains a +2 bonus on Stealth checks plus an additional +2 per two thief levels after 1st, but must make a Bluff check versus any enemies that \"sees\" him.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Equipment"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!aw2E24Pbn8wSkWYb",
+  "flags": {}
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "HcASoc1JPr3APt05",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Gearbreaker",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Smasher rage power</p> <p> </p> <p>Once per round while raging, whenever the berserker makes an attack against a construct, he can ignore an amount of that construct's hardness equal to his berserker level. This ability must be used before the attack roll is made.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!HcASoc1JPr3APt05",
+  "flags": {}
+}

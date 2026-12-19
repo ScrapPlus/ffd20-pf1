@@ -1,0 +1,52 @@
+{
+  "_id": "ZJxnKdJCqFJG67vN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/neck/pendant-rough-blue.webp",
+  "name": "Crystal Amulet",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "og2bdyqd",
+        "formula": "6",
+        "target": "wis",
+        "type": "enh"
+      },
+      {
+        "_id": "vzjaixdz",
+        "formula": "6",
+        "target": "con",
+        "type": "enh"
+      }
+    ],
+    "cl": 18,
+    "description": {
+      "unidentified": "<p>A crystal pendant hanging off a simple leather cord.</p>",
+      "value": "<p>This amulet grants a +6 enhancement bonus to Wisdom and Constitution, and prevents the wearer from being inflicted with Silence and Immobilize status.</p> <p>Aura Strong enhancing</p> <p>CL: 18th</p> <p>Spell Needed: Moogle's Wisdom, Dwarf's Endurance, Bar-status</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 122000,
+    "proficient": true,
+    "slot": "neck",
+    "subType": "wondrous",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!ZJxnKdJCqFJG67vN",
+  "flags": {}
+}

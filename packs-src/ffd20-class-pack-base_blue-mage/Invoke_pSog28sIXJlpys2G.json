@@ -1,0 +1,58 @@
+{
+  "_id": "pSog28sIXJlpys2G",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Invoke",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "4rYBxgBB8fJ2iLGh",
+        "actionType": "save",
+        "activation": {
+          "type": "move"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "save": {
+          "dc": "10+floor((@classes.blueMage.level)/2)+@abilities.int.mod",
+          "description": "This is a mind-affecting effect. Will to resist.",
+          "type": "will"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 6th level, the blue mage can invoke a creature to use its spell-like or supernatural ability. The blue mage must know what the creature possesses for abilities by using the <em>scan</em> ability. If a creature has more than one ability, the blue mage can decide which one she wants the creature to use. The creature gets a Will save (DC 10 + half of the blue mage's level + her Intelligence modifier) to negate this ability, if it fails, on its next turn, it will use its ability. This ability has a range of 60 feet and requires a move action which doesn't provoke attacks of opportunity. This is a <a href=\"https://www.finalfantasyd20.com/magic/#mind-affecting\">mind-affecting</a> effect.</p> <p> </p> <p>At 12th level, the blue mage's ability to invoke a creature to use its abilities improves. The blue mage can use this ability as a swift action.</p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#armored-mage\">Link to Armored Mage on FFd20</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!pSog28sIXJlpys2G",
+  "flags": {}
+}

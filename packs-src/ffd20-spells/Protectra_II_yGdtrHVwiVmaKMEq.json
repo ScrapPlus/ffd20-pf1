@@ -1,0 +1,63 @@
+{
+  "_id": "yGdtrHVwiVmaKMEq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Protectra II",
+  "system": {
+    "actions": [
+      {
+        "_id": "umlF8BS1Tmg7ul94",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "20-ft.-radius burst",
+        "duration": {
+          "units": "spec",
+          "value": "3 rounds + [[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/p/protectra/\">Protectra</a>, except the targets gain a +4 deflection bonus to Armor Class for the duration of the spell.</p> <p> </p> <p>Allies within the area of effect are protected by a shield that helps deflect physical attacks. The targets gain a +2 deflection bonus to Armor Class for the duration of the spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/protectra-ii/\">Protectra II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/protectra/\">Protectra</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 5,
+        "White Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!yGdtrHVwiVmaKMEq",
+  "flags": {}
+}

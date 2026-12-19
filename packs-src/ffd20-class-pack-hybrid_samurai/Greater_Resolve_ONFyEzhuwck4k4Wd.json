@@ -1,0 +1,48 @@
+{
+  "_id": "ONFyEzhuwck4k4Wd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Greater Resolve",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "7kCItkxJscrujmUK",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Samurai"
+      ]
+    },
+    "description": {
+      "value": "<p>At 9th level, a samurai can spend his kenki to negate some of his most grievous wounds. After a critical hit is confirmed against him, the samurai can spend 1 kenki as an <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#immediate\">immediate action</a> to treat that critical hit as a normal hit. Effects that only trigger on a critical hit do not trigger when the samurai uses this ability.</p> <h3></h3> <p> </p> <p>Link to Kenki Pool</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ONFyEzhuwck4k4Wd",
+  "flags": {}
+}

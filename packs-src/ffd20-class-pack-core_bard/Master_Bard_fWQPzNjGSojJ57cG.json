@@ -1,0 +1,55 @@
+{
+  "_id": "fWQPzNjGSojJ57cG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Master Bard",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "RRUBiJQ7nTQdTreT",
+        "activation": {
+          "type": "free"
+        },
+        "duration": {
+          "units": "round",
+          "value": "@attributes.CHA.mod"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "masterBard"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>At 20th level, a bard becomes a master of the bardic arts. The DCs of all songs and bardic performances are increased by 2. In addition, once per day, a bard can double the effects of a single minor and major aura for a number of rounds equal to his Charisma modifier.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "1",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!fWQPzNjGSojJ57cG",
+  "flags": {}
+}

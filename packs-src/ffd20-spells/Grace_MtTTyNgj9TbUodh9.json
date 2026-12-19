@@ -1,0 +1,59 @@
+{
+  "_id": "MtTTyNgj9TbUodh9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Grace",
+  "system": {
+    "actions": [
+      {
+        "_id": "eXmAqq4aVqwR7q5L",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "self"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Until the end of your turn, your movement does not provoke attacks of opportunity.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/grace/\">Grace</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Red Mage": 2,
+        "White Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!MtTTyNgj9TbUodh9",
+  "flags": {}
+}

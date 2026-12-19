@@ -1,0 +1,58 @@
+{
+  "_id": "WupGtp5wzDa5j2cg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Summon Monster III",
+  "system": {
+    "actions": [
+      {
+        "_id": "HscvJFBF9jA2bsbB",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds"
+        },
+        "effect": "one summoned creature",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        }
+      }
+    ],
+    "description": {
+      "value": "<h2>Table: Summon Monster III</h2> <table> <thead> <tr> <th>Creature</th> <th>Subtype(s)</th> </tr> </thead> <tbody> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/summoned-creatures/summoned-creature-albino-snake/\">Albino Snake*</a></td> <td>(Reptilian, [holy/shadow])</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/outsiders/hedgehog-pie-family/dark-hedgehog/\">Dark Hedgehog</a></td> <td>(Daemon, Evil, Extraplanar)</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/summoned-creatures/summoned-creature-giant-crab/\">Giant Crab*</a></td> <td>(Aquatic, [holy/shadow])</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/summoned-creatures/summoned-creature-hundlegs/\">Hundlegs*</a></td> <td>[(holy/shadow)]</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/outsiders/imp-family/imp-devil/\">Imp Devil</a></td> <td>(Devil, Evil, Extraplanar, Lawful)</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/summoned-creatures/summoned-creature-poison-bat/\">Poison Bat*</a></td> <td>(Avian, [holy/shadow])</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/summoned-creatures/summoned-creature-raldo/\">Raldo*</a></td> <td>[(holy/shadow)]</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/summoned-creatures/summoned-creature-shark/\">Shark*</a></td> <td>(Aquatic, [holy/shadow])</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/summoned-creatures/summoned-creature-warg-wolf/\">Warg Wolf*</a></td> <td>[(holy/shadow)]</td> </tr> </tbody> </table> <p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-monster-i/\">Summon Monster I</a>, except that you can summon one creature from the 3rd-level list with a CR rating of 2 or lower, 1d3 creatures of the same kind from the <a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-monster-ii\">2nd-level list</a>, or 1d4+1 creatures of the same kind from the <a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-monster-i\">1st-level list</a>.</p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-monster-iii/\">Summon Monster III</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 3,
+        "Summoner": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!WupGtp5wzDa5j2cg",
+  "flags": {}
+}

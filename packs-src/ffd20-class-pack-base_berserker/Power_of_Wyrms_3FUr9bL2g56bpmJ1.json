@@ -1,0 +1,43 @@
+{
+  "_id": "3FUr9bL2g56bpmJ1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Power of Wyrms",
+  "system": {
+    "associations": {
+      "classes": [
+        "Dragoner"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "allSavingThrows",
+        "text": "Has immunity to paralysis and sleep"
+      },
+      {
+        "target": "skill.per",
+        "text": "Blindsense 60 feet"
+      }
+    ],
+    "description": {
+      "value": "<p>At 19th level, the dragoner's draconic heritage becomes manifest. He gains immunity to paralysis and sleep. He also gains blindsense 60 feet.</p> <p>This ability replaces unstoppable.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Senses",
+      "Resistances"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!3FUr9bL2g56bpmJ1",
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "XoJLvlsaKkupPRKl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Technique: Percussive Maintenance",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Sometimes, the engineer just has to give it a smack to get it working, or to stop it working. The engineer can make a single attack as a standard action using a melee weapon, using his ranks in Repair in place of his base attack bonus, and adds his Intelligence modifier instead of Strength or Dexterity. This only works on constructs and machines.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!XoJLvlsaKkupPRKl",
+  "flags": {}
+}

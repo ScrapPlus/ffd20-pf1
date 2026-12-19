@@ -1,0 +1,33 @@
+{
+  "_id": "E53XCmPi2KcvM3cS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Bardic Performance: Funeral Ballad",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>Once per day, a bard of 18th level or higher can use his performance to create an effect equivalent to Arise on a dead creature, using the bard's level as the caster level. Using this ability requires 10 rounds of continuous performance, and the target must be within 10 feet of the bard for the entire performance. Funeral ballad relies on audible and visual components.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Bardic Performance"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!E53XCmPi2KcvM3cS",
+  "flags": {}
+}

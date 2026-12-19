@@ -1,0 +1,61 @@
+{
+  "_id": "rVMgKvrotn5A6S6w",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Summon Minor Food and Water",
+  "system": {
+    "actions": [
+      {
+        "_id": "8Jdmew5rgj9XEDuN",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[10*@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "object touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The food that this spell summons is simple fare of your choice-highly nourishing, if rather bland. Food so summoned decays and becomes inedible after 1 minute, although it can be kept fresh for another minute by casting a purify food and drink spell on it. The water summoned by this spell is just like clean rain water, and it doesn't go bad as the food does.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-minor-food-and-water/\">Summon Minor Food and Water</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Removed": 0,
+        "Summoner": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!rVMgKvrotn5A6S6w",
+  "flags": {}
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "n1M5RD7mpgs0Naun",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Additional Song",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>Starting at 5th level, a bard can perform an additional song, allowing him to perform two songs. At 10th level, the bard can perform three songs and at 20th level, the bard can perform four songs. The Perform check is needed for each song (DC 15 + double the song's level), with a +4 to the perform DC for each song after the first, for a max of +12 for a fourth song. The bard may start these songs in subsequent rounds, but not in the same round.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!n1M5RD7mpgs0Naun",
+  "flags": {}
+}

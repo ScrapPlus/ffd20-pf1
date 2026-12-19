@@ -1,0 +1,75 @@
+{
+  "_id": "Vk4i0N2Z3MfA8gc5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "AZbG8xzdXweuBESU",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Negative Eruption",
+  "system": {
+    "actions": [
+      {
+        "_id": "zsoO3SdHPliFW5iV",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "all creatures within a 30-ft.-burst, centered on target point",
+        "damage": {
+          "parts": [
+            {
+              "formula": "min(150,(@cl*10))",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[@cl]] minutes(1 minute/level)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Fortitude half (object)",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell deals 10 points of shadow damage per caster level (to a maximum of 150 points at 15th level) to all creatures within a 30 feet radius. Additionally, all affected undead creatures heal for that much instead and gain +2 bonus to attack rolls, damage rolls, and Will saving throws.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/n/negative-eruption/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p><hr /><p>@UUID[Compendium.ffd20-pf1.ffd20-buffs_and_effects.N5QbYsoKPn7WVego]{Negative Eruption}</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 9
+      }
+    },
+    "level": 9,
+    "school": "nec",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Vk4i0N2Z3MfA8gc5",
+  "flags": {
+    "ffd20-pf1": {
+      "srInfo": "object"
+    }
+  }
+}

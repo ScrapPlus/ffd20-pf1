@@ -1,0 +1,79 @@
+{
+  "_id": "GXpSHRUPkow3udDv",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Tornado II",
+  "system": {
+    "actions": [
+      {
+        "_id": "tHUbm06paTBnyetK",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 20))d8",
+              "types": [
+                "wind"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Reflex half — see description",
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/t/tornado/\">Tornado</a>, except it deals 1d8 points of wind damage per caster level (maximum 20d8) and inflicts the Squalled status effect for 2d4 rounds.</p> <p> </p> <p>Gushing jets of wind streak towards the targeted creature, bursting into a torrential vortex dealing 1d6 points of wind damage per caster level (maximum 15d6) and inflicting the Squalled status effect for 1d6 rounds. A successful Reflex save reduces the damage by half and negates the status effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/tornado-ii/\">Tornado II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/tornado/\">Tornado</a></p>"
+    },
+    "descriptors": [
+      "Wind"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!GXpSHRUPkow3udDv",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

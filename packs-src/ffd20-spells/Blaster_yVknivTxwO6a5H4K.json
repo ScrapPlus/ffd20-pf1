@@ -1,0 +1,83 @@
+{
+  "_id": "yVknivTxwO6a5H4K",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "icons/svg/lightning.svg",
+  "name": "Blaster",
+  "system": {
+    "actions": [
+      {
+        "_id": "IytUOHCb7VFrwaO3",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Blaster",
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6",
+              "types": [
+                "lightning"
+              ]
+            },
+            {
+              "formula": "1d4",
+              "types": [
+                "rounds (immobilize)"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1d4]] rounds"
+        },
+        "effect": "the target takes 3d6 points of lightning damage and must make a Fortitude save or be inflicted with Immobilize status for 1d4 rounds.",
+        "img": "icons/svg/lightning.svg",
+        "name": "Use",
+        "save": {
+          "description": "no immobilize",
+          "type": "fort"
+        },
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates a Coeurl by releasing a pulse of electricity through his/her fingertips at a single target within 30 ft. The caster must make a ranged touch attack, if it hits, the target takes 3d6 points of lightning damage and must make a Fortitude save or be inflicted with Immobilize status for 1d4 rounds.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "descriptors": [
+      "lightning"
+    ],
+    "learnedAt": null,
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!yVknivTxwO6a5H4K",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "4mzgXhMfdMOUZhPW",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gunbreaker Talents: Elemental Infuse",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>When the gunbreaker loads his weapon or takes time to create magicked ammo within the gun arm, he can change the elemental damage of the bullets (if any). If the bullets are not of another element, he can instead make the bonus damage to his magicked ammo a particular element of choice.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunbreaker Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!4mzgXhMfdMOUZhPW",
+  "flags": {}
+}

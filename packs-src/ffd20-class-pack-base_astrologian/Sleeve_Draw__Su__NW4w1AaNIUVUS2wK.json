@@ -1,0 +1,51 @@
+{
+  "_id": "NW4w1AaNIUVUS2wK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/sleeve_draw.png",
+  "name": "Sleeve Draw (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "dnAIyJinYlyncwCH",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/sleeve_draw.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 11th level, the astrologian can draw multiple of cards. As a swift action, the astrologian draws 2 cards of the same type. At 15th and 19th level, the number of cards drawn increases by 1.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Cards"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!NW4w1AaNIUVUS2wK",
+  "flags": {}
+}

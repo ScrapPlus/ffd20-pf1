@@ -1,0 +1,1181 @@
+{
+  "_id": "IMplWQrpcvkBzLGQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "effects": [
+    {
+      "_id": "vSsmUWVJW8Jovx7w",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "duration": {
+        "startTime": 0
+      },
+      "flags": {
+        "ffd20": {
+          "show": true
+        }
+      },
+      "img": "icons/svg/ice-aura.svg",
+      "name": "Errors",
+      "sort": 0,
+      "tint": "#ffffff",
+      "type": "base",
+      "_key": "!actors.effects!IMplWQrpcvkBzLGQ.vSsmUWVJW8Jovx7w"
+    }
+  ],
+  "img": "modules/ffd20-pf1/assets/bestiary/Sahagin.webp",
+  "items": [
+    {
+      "_id": "rx2xpoW0b3DFc6sT",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.racial-hd.Item.6Uh8PAjR3BE7dult",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/blue_32.jpg",
+      "name": "Monstrous Humanoid",
+      "system": {
+        "bab": "high",
+        "classSkills": {
+          "clm": true,
+          "crf": true,
+          "fly": true,
+          "int": true,
+          "per": true,
+          "rid": true,
+          "ste": true,
+          "sur": true,
+          "swm": true
+        },
+        "description": {
+          "value": "<p>Monstrous humanoids are similar to humanoids, but with monstrous or animalistic features. They often have magical abilities as well.</p> <h2>Features</h2> <p>A monstrous humanoid has the following features.</p> <ul> <li>d10 Hit Die.</li> <li>Base attack bonus equal to total Hit Dice (fast progression).</li> <li>Good <em>Reflex</em> and <em>Will</em> Saves.</li> <li>Skill points equal to 4 + Int modifier (minimum 1) per Hit Die. The following are class skills for monstrous humanoids: <em>Climb</em>, <em>Craft</em>, <em>Fly</em>, <em>Intimidate</em>, <em>Perception</em>, <em>Ride</em>, <em>Stealth</em>, <em>Survival</em>, and <em>Swim</em>.</li> </ul> <h2>Traits</h2> <p>A monstrous humanoid possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li><em>Darkvision</em> 60 feet.</li> <li>Proficient with all simple weapons and any weapons mentioned in its entry.</li> <li>Proficient with whatever type of armor (light, medium, or heavy) it is described as wearing, as well as all lighter types. Monstrous humanoids not indicated as wearing armor are not proficient with armor. Monstrous humanoids are proficient with shields if they are proficient with any form of armor.</li> <li>Monstrous humanoids breathe, eat, and sleep.</li> </ul>"
+        },
+        "hd": 10,
+        "hp": 5,
+        "savingThrows": {
+          "ref": {
+            "value": "high"
+          },
+          "will": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 4,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!IMplWQrpcvkBzLGQ.rx2xpoW0b3DFc6sT",
+      "flags": {}
+    },
+    {
+      "_id": "J1iUKLbRpafM20YC",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/hazard.svg",
+      "name": "Errors",
+      "system": {
+        "active": true,
+        "changes": [
+          {
+            "_id": "fNlV064n",
+            "formula": "1",
+            "target": "skill.han",
+            "type": "untyped"
+          },
+          {
+            "_id": "hgRsxJrL",
+            "formula": "1",
+            "target": "skill.per",
+            "type": "untyped"
+          },
+          {
+            "_id": "8rS68AIF",
+            "formula": "1",
+            "target": "skill.rid",
+            "type": "untyped"
+          },
+          {
+            "_id": "hzGXo2iE",
+            "formula": "1",
+            "target": "skill.ste",
+            "type": "untyped"
+          },
+          {
+            "_id": "Np9d2Rz8",
+            "formula": "1",
+            "target": "skill.swm",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "<p>All skills with ranks are 1 higher then they should be</p>"
+        },
+        "level": null,
+        "subType": "misc"
+      },
+      "type": "buff",
+      "effects": [],
+      "_key": "!actors.items!IMplWQrpcvkBzLGQ.J1iUKLbRpafM20YC",
+      "flags": {}
+    },
+    {
+      "_id": "yFE8GgaxvsAo8eGX",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.feats.Item.fVRnBIHR4Jq6btvm",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/great-fortitude.jpg",
+      "name": "Great Fortitude",
+      "system": {
+        "changes": [
+          {
+            "_id": "0rubibb4",
+            "formula": "2",
+            "target": "fort",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "<i>You are resistant to poisons, diseases, and other maladies.</i>\n<p><b>Benefits</b></p>\n<p>You get a +2 bonus on all Fortitude saving throws.</p>"
+        },
+        "tag": "feat_greatFortitude",
+        "tags": [
+          "General",
+          "Saving Throw",
+          "Defensive"
+        ],
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IMplWQrpcvkBzLGQ.yFE8GgaxvsAo8eGX",
+      "flags": {}
+    },
+    {
+      "_id": "jBa9TJ3C4SeWQxS6",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/book.svg",
+      "name": "Amphibious (Ex)",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<p>Sahagins have been blessed by their god, allowing them to breathe both in and out of the water making it ideal to fish and gather materials off of the sea floor for trading purposes.</p>"
+        },
+        "subType": "racial",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IMplWQrpcvkBzLGQ.jBa9TJ3C4SeWQxS6",
+      "flags": {}
+    },
+    {
+      "_id": "B2zgWd2nk8yuK6zn",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/book.svg",
+      "name": "Blood Frenzy (Ex)",
+      "system": {
+        "abilityType": "ex",
+        "actions": [
+          {
+            "_id": "tkTzELIHkrBfjy0N",
+            "activation": {
+              "type": "special"
+            },
+            "duration": {
+              "units": "minute",
+              "value": "1"
+            },
+            "img": "icons/svg/book.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>1/day, a sahagin that takes damage in combat can fly into a frenzy in the following round. It gains +2 Constitution and +2 Strength, but takes a -2 penalty to its AC. The frenzy lasts as long as the battle or 1 minute, whichever is shorter.</p>"
+        },
+        "subType": "racial",
+        "uses": {
+          "maxFormula": "1",
+          "per": "day",
+          "value": 1
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IMplWQrpcvkBzLGQ.B2zgWd2nk8yuK6zn",
+      "flags": {}
+    },
+    {
+      "_id": "DRCh3VYrApx7uylY",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/ice-aura.svg",
+      "name": "Blood Frenzy (Ex)",
+      "system": {
+        "changes": [
+          {
+            "_id": "Sf1aT8cb",
+            "formula": "2",
+            "target": "con",
+            "type": "untyped"
+          },
+          {
+            "_id": "V3dsrLiS",
+            "formula": "2",
+            "target": "str",
+            "type": "untyped"
+          },
+          {
+            "_id": "Hh7HIo3o",
+            "formula": "-2",
+            "target": "ac",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "<p>1/day, a sahagin that takes damage in combat can fly into a frenzy in the following round. It gains +2 Constitution and +2 Strength, but takes a -2 penalty to its AC. The frenzy lasts as long as the battle or 1 minute, whichever is shorter.</p>"
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "level": null
+      },
+      "type": "buff",
+      "effects": [],
+      "_key": "!actors.items!IMplWQrpcvkBzLGQ.DRCh3VYrApx7uylY",
+      "flags": {}
+    },
+    {
+      "_id": "O8PfgqzwPXXCEX3M",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/book.svg",
+      "name": "Bond to the Depths (Ex)",
+      "system": {
+        "abilityType": "ex",
+        "contextNotes": [
+          {
+            "target": "ac",
+            "text": "Sahagin gains a +2 dodge bonus to AC when in shallow and deep water terrain."
+          }
+        ],
+        "description": {
+          "value": "<p>Sahagin gains a +2 dodge bonus to AC when in shallow and deep water terrain.</p>"
+        },
+        "subType": "racial",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IMplWQrpcvkBzLGQ.O8PfgqzwPXXCEX3M",
+      "flags": {}
+    },
+    {
+      "_id": "sWpZjwWBWj8NlKhv",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/book.svg",
+      "name": "Leviathan's Fury (Su)",
+      "system": {
+        "abilityType": "su",
+        "actions": [
+          {
+            "_id": "MAG6wgD4iJaHLh8n",
+            "activation": {
+              "type": "standard"
+            },
+            "duration": {
+              "units": "round",
+              "value": "2"
+            },
+            "img": "icons/svg/book.svg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>1/day, Sahagin shares the power of Leviathan gaining Enwater for 2 turns or until discharged on his weapon or fist. This effect deals an extra 2 points of water damage. The weapon loses this property if its wielder drops it or otherwise loses contact with it.</p>"
+        },
+        "subType": "racial",
+        "uses": {
+          "maxFormula": "1",
+          "per": "day",
+          "value": 1
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IMplWQrpcvkBzLGQ.sWpZjwWBWj8NlKhv",
+      "flags": {}
+    },
+    {
+      "_id": "x9d5kuZJQduB7KRe",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/book.svg",
+      "name": "Martial Weapon Proficiency Trident (Ex)",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<p>Sahagins have been trained at birth to use tridents in hand to hand combat. They have been known to track and board trading ships throughout the generations and some have formed pirate crews to attack said ships.</p>"
+        },
+        "subType": "racial",
+        "uses": {
+          "value": 0
+        },
+        "weaponProf": [
+          "Trident"
+        ]
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IMplWQrpcvkBzLGQ.x9d5kuZJQduB7KRe",
+      "flags": {}
+    },
+    {
+      "_id": "v0mi1J4kFMD6ScJT",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/book.svg",
+      "name": "Mist Child (Ex)",
+      "system": {
+        "abilityType": "ex",
+        "contextNotes": [
+          {
+            "target": "ac",
+            "text": "Deriving from the oceans and fog, whenever a sahagin has concealment or total concealment, the miss chance of attacks against her increases by 5%."
+          }
+        ],
+        "description": {
+          "value": "<p>Deriving from the oceans and fog, whenever a sahagin has concealment or total concealment, the miss chance of attacks against her increases by 5%.</p>"
+        },
+        "subType": "racial",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!IMplWQrpcvkBzLGQ.v0mi1J4kFMD6ScJT",
+      "flags": {}
+    },
+    {
+      "_id": "hPg0CFwk771XLDyH",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/explosion.svg",
+      "name": "Water Gun (Su)",
+      "system": {
+        "actions": [
+          {
+            "_id": "SZDq5RmNBDvGYhPE",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Water Projectile",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6+2",
+                  "types": [
+                    "water"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "seeText"
+            },
+            "img": "icons/svg/explosion.svg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "range": {
+              "units": "ft",
+              "value": "30"
+            },
+            "save": {
+              "dc": "12",
+              "description": "Fortitude save or be inflicted with the Drenched status effect for [[1d4]] rounds",
+              "type": "fort"
+            },
+            "target": {
+              "value": "single target"
+            },
+            "touch": true
+          }
+        ],
+        "description": {
+          "value": "<p>1/day, a sahagin can shoot water out of its mouth towards a single target with an water projectile within 30 ft. The sahagin must make a ranged touch attack (+2), if it hits, the attack deals 1d6+2 water damage and must make a Fortitude save (DC 12) or be inflicted with the Drenched status effect for 1d4 rounds. </p><p>Blue mages may learn this ability as a 1st level spell (Knowledge: Local DC 17).</p><p>@UUID[Compendium.ffd20-pf1.ffd20-spells.knW8uPyv9Hf1CvBg]{Water Gun}</p>"
+        },
+        "proficient": true,
+        "subType": "racialAbility",
+        "uses": {
+          "maxFormula": "1",
+          "per": "day",
+          "value": 1
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!IMplWQrpcvkBzLGQ.hPg0CFwk771XLDyH",
+      "flags": {}
+    },
+    {
+      "_id": "Zfxc75oUDKNKXC1W",
+      "_stats": {
+        "compendiumSource": "Compendium.ffd20-pf1.ffd20-items_alchemical-items.ftdfEn9GYhAy7oCY",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/potions/minor-green.jpg",
+      "name": "Cure Potion",
+      "system": {
+        "actions": [
+          {
+            "_id": "sulQ75udx94A8Ryt",
+            "actionType": "heal",
+            "activation": {
+              "type": "standard",
+              "unchained": {
+                "cost": 2,
+                "type": "action"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6+1",
+                  "types": [
+                    "healing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "systems/pf1/icons/items/potions/minor-green.jpg",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "maxIncrements": 5,
+              "minUnits": "touch",
+              "units": "ft",
+              "value": "10"
+            },
+            "tag": "curePotion",
+            "target": {
+              "value": "Single Target"
+            }
+          }
+        ],
+        "aura": {
+          "school": "heal"
+        },
+        "cl": 1,
+        "description": {
+          "unidentified": "<p>A vial of green-colored energy drink</p>",
+          "value": "<p>Price 50 gil; Slot -; CL 1st; Weight 0.1 lb; Aura faint enhancing</p> <h5>DESCRIPTION</h5> <p>A vial of green-colored energy drink infused with magical powers, able to close wounds and heal minor injuries.</p> <h5>EFFECTS</h5> <p>Once imbibed, the user restores 1d6+1 hit points.</p> <h5>CONSTRUCTION REQUIREMENTS</h5> <p>Cost 25 gil; Feats <a href=\"https://www.finalfantasyd20.com/feats/item-creation-feats/craft-alchemical-item/\">Craft Alchemical Item</a>; Spells <a href=\"https://www.finalfantasyd20.com/magic/spells/c/cure/\">Cure</a></p>"
+        },
+        "hp": {
+          "base": 10
+        },
+        "price": 50,
+        "subType": "alchIngested",
+        "unidentified": {
+          "name": "Unknown Potion"
+        },
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "per": "single",
+          "value": 0
+        },
+        "weight": {
+          "value": 0.1
+        }
+      },
+      "type": "consumable",
+      "effects": [],
+      "_key": "!actors.items!IMplWQrpcvkBzLGQ.Zfxc75oUDKNKXC1W",
+      "flags": {}
+    },
+    {
+      "_id": "NgwhEdlO9p1ccQZf",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.weapons-and-ammo.Item.2mw29eyL5mzZgKqR",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/weapons/trident.PNG",
+      "name": "Trident",
+      "system": {
+        "actions": [
+          {
+            "_id": "xzamnmf2rl7rxs0w",
+            "ability": {
+              "attack": "str",
+              "damage": "str"
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack",
+              "unchained": {
+                "type": "nonaction"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "sizeRoll(1, 8, @size)",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "extraAttacks": {
+              "type": "standard"
+            },
+            "img": "systems/pf1/icons/items/weapons/trident.PNG",
+            "name": "Attack",
+            "range": {
+              "units": "melee",
+              "value": "10"
+            }
+          }
+        ],
+        "baseTypes": [
+          "Trident"
+        ],
+        "description": {
+          "value": "<p><b>Source</b> <em>Ultimate Equipment pg. 18</em>, <em>PRPG Core Rulebook pg. 142</em></p><h3>Statistics</h3><p><b>Damage</b> 1d6 (small), 1d8 (medium); <b>Critical</b> x2; <b>Range</b> 10 ft.; <b>Type</b> P</p><p><b>Weapon Groups</b> Spears; Thrown</p><h3>Description</h3><p>A trident has three metal prongs at end of a 4-foot-long shaft. This weapon can be thrown.</p>"
+        },
+        "hardness": 10,
+        "hp": {
+          "base": 5
+        },
+        "links": {
+          "children": [
+            {
+              "name": "Trident",
+              "uuid": ".Item.9em3AqFrZMREvThg"
+            }
+          ]
+        },
+        "price": 15,
+        "proficient": true,
+        "properties": {
+          "brc": true
+        },
+        "showInQuickbar": false,
+        "subType": "martial",
+        "tags": [
+          "PFS"
+        ],
+        "uses": {
+          "value": 0
+        },
+        "weaponGroups": [
+          "spears",
+          "thrown"
+        ],
+        "weaponSubtype": "1h",
+        "weight": {
+          "value": 4
+        }
+      },
+      "type": "weapon",
+      "effects": [],
+      "_key": "!actors.items!IMplWQrpcvkBzLGQ.NgwhEdlO9p1ccQZf",
+      "flags": {}
+    },
+    {
+      "_id": "ksL9wZj5CP2GEpTq",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.weapons-and-ammo.Item.vqF4kshibBDN624D",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/weapons/crossbow-heavy.PNG",
+      "name": "Heavy Crossbow",
+      "system": {
+        "actions": [
+          {
+            "_id": "of1tefbsu4rw5zgh",
+            "ability": {
+              "attack": "dex",
+              "critRange": 19
+            },
+            "actionType": "rwak",
+            "activation": {
+              "type": "attack"
+            },
+            "ammo": {
+              "type": "bolt"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "sizeRoll(1, 10, @size)",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "extraAttacks": {
+              "type": "standard"
+            },
+            "img": "systems/pf1/icons/items/weapons/crossbow-heavy.PNG",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "range": {
+              "units": "ft",
+              "value": "120"
+            }
+          }
+        ],
+        "ammo": {
+          "type": "bolt"
+        },
+        "baseTypes": [
+          "Heavy Crossbow"
+        ],
+        "description": {
+          "value": "<p><b>Source</b> <em>Ranged Tactics Toolbox pg. 0</em>, <em>PRPG Core Rulebook pg. 142</em>, <em>Ultimate Equipment pg. 17</em></p><h3>Statistics</h3><p><b>Damage</b> 1d8 (small), 1d10 (medium); <b>Critical</b> 19-20/x2; <b>Range</b> 120 ft.; <b>Type</b> P</p><p><b>Weapon Groups</b> Crossbows</p><h3>Description</h3><p>You draw a heavy crossbow back by turning a small winch. Loading a heavy crossbow is a full-round action that provokes attacks of opportunity. A heavy crossbow fires crossbow bolts.</p><p>Normally, operating a heavy crossbow requires two hands. However, you can shoot, but not load, a heavy crossbow with one hand at a -4 penalty on attack rolls. You can shoot a heavy crossbow with each hand, but you take a penalty on attack rolls as if attacking with two one-handed weapons. This penalty is cumulative with the penalty for one-handed firing.</p>"
+        },
+        "hardness": 5,
+        "hp": {
+          "base": 5
+        },
+        "links": {
+          "children": [
+            {
+              "name": "Heavy Crossbow",
+              "uuid": ".Item.8VdBhliLzXRY42QV"
+            }
+          ]
+        },
+        "price": 50,
+        "proficient": true,
+        "showInQuickbar": false,
+        "tags": [
+          "PFS"
+        ],
+        "uses": {
+          "value": 0
+        },
+        "weaponGroups": [
+          "crossbows"
+        ],
+        "weaponSubtype": "ranged",
+        "weight": {
+          "value": 8
+        }
+      },
+      "type": "weapon",
+      "effects": [],
+      "_key": "!actors.items!IMplWQrpcvkBzLGQ.ksL9wZj5CP2GEpTq",
+      "flags": {}
+    },
+    {
+      "_id": "p4eJFLBq95wcvWvI",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.weapons-and-ammo.Item.v04yeRzoqrhYx0G7",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/weapons/bolt.PNG",
+      "name": "Crossbow Bolt",
+      "system": {
+        "description": {
+          "value": "<p><b>Source</b> <em>Ultimate Equipment pg. 22</em>, <em>PRPG Core Rulebook pg. 142</em>, <em>PRPG Core Rulebook pg. 143</em></p> <h3>Statistics</h3> <h3>Description</h3> <p>A crossbow bolt used as a melee weapon is treated as a light improvised weapon (-4 penalty on attack rolls) and deals damage as a dagger of its size (critical multiplier x2). Bolts come in a case or quiver that holds 10 bolts. All crossbows except repeating crossbows use these kinds of crossbow bolts, which are sometimes called \"quarrels.\"</p>"
+        },
+        "equipped": false,
+        "extraType": "bolt",
+        "hardness": 5,
+        "hp": {
+          "base": 1
+        },
+        "price": 0.1,
+        "quantity": 20,
+        "subType": "ammo",
+        "tags": [
+          "PFS"
+        ],
+        "unidentified": {
+          "price": 0.1
+        },
+        "weight": {
+          "value": 0.1
+        }
+      },
+      "type": "loot",
+      "effects": [],
+      "_key": "!actors.items!IMplWQrpcvkBzLGQ.p4eJFLBq95wcvWvI",
+      "flags": {}
+    },
+    {
+      "_id": "4WyYFFc72qGo6yvk",
+      "_stats": {
+        "compendiumSource": "Compendium.pf1.armors-and-shields.Item.6YCQkebsf4vR508H",
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/armor/leather.PNG",
+      "name": "Leather Armor",
+      "system": {
+        "armor": {
+          "dex": 6,
+          "value": 2
+        },
+        "baseTypes": [
+          "Leather Armor"
+        ],
+        "description": {
+          "value": "<p>Leather armor is made up of multiple overlapping pieces of leather, boiled to increase their natural toughness and then deliberately stitched together. Although not as sturdy as metal armor, the flexibility it allows wearers makes it among the most widely used types of armor.</p>"
+        },
+        "hardness": 2,
+        "hp": {
+          "base": 10
+        },
+        "price": 10,
+        "proficient": true,
+        "slot": "armor",
+        "spellFailure": 10,
+        "uses": {
+          "value": 0
+        },
+        "weight": {
+          "value": 15
+        }
+      },
+      "type": "equipment",
+      "effects": [],
+      "_key": "!actors.items!IMplWQrpcvkBzLGQ.4WyYFFc72qGo6yvk",
+      "flags": {}
+    },
+    {
+      "_id": "8VdBhliLzXRY42QV",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/weapons/crossbow-heavy.PNG",
+      "name": "Heavy Crossbow",
+      "system": {
+        "actions": [
+          {
+            "_id": "ZauI7XVcdBqpfW9I",
+            "ability": {
+              "attack": "dex",
+              "critRange": 19
+            },
+            "actionType": "rwak",
+            "activation": {
+              "type": "attack"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "sizeRoll(1, 10, @size)",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "extraAttacks": {
+              "type": "standard"
+            },
+            "img": "systems/pf1/icons/items/weapons/crossbow-heavy.PNG",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "range": {
+              "units": "ft",
+              "value": "120"
+            }
+          }
+        ],
+        "ammo": {
+          "type": "bolt"
+        },
+        "baseTypes": [
+          "Heavy Crossbow"
+        ],
+        "proficient": true,
+        "subType": "weapon",
+        "tags": [
+          "PFS"
+        ],
+        "uses": {
+          "value": 0
+        },
+        "weaponGroups": [
+          "crossbows"
+        ]
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!IMplWQrpcvkBzLGQ.8VdBhliLzXRY42QV",
+      "flags": {}
+    },
+    {
+      "_id": "9em3AqFrZMREvThg",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/items/weapons/trident.PNG",
+      "name": "Trident",
+      "system": {
+        "actions": [
+          {
+            "_id": "MbeNRoXsyFZ90fKw",
+            "ability": {
+              "attack": "str",
+              "damage": "str"
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack",
+              "unchained": {
+                "type": "nonaction"
+              }
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "sizeRoll(1, 8, @size)",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "extraAttacks": {
+              "type": "standard"
+            },
+            "img": "systems/pf1/icons/items/weapons/trident.PNG",
+            "name": "Attack",
+            "range": {
+              "units": "melee",
+              "value": "10"
+            }
+          }
+        ],
+        "baseTypes": [
+          "Trident"
+        ],
+        "proficient": true,
+        "subType": "weapon",
+        "tags": [
+          "PFS"
+        ],
+        "uses": {
+          "value": 0
+        },
+        "weaponGroups": [
+          "spears",
+          "thrown"
+        ]
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!IMplWQrpcvkBzLGQ.9em3AqFrZMREvThg",
+      "flags": {}
+    },
+    {
+      "_id": "CiF4SUvwrz9hoHXk",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/explosion.svg",
+      "name": "Bite  after trident",
+      "system": {
+        "actions": [
+          {
+            "_id": "A5as1mBm3JQPH2fN",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "special"
+            },
+            "attackBonus": "-5",
+            "attackName": "Bite",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d4",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "extraAttacks": {
+              "formula": {
+                "count": "0"
+              },
+              "type": "custom"
+            },
+            "img": "icons/svg/explosion.svg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "range": {
+              "units": "melee"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!IMplWQrpcvkBzLGQ.CiF4SUvwrz9hoHXk",
+      "flags": {}
+    },
+    {
+      "_id": "dqWmdKh1nSVtlk9D",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/explosion.svg",
+      "name": "2 claws, Bite",
+      "system": {
+        "actions": [
+          {
+            "_id": "vIifSxkUNkqIZqAa",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "attackName": "Claw",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d4",
+                  "types": [
+                    "piercing",
+                    "slashing"
+                  ]
+                }
+              ]
+            },
+            "extraAttacks": {
+              "manual": [
+                {
+                  "formula": "0",
+                  "name": "Claw"
+                },
+                {
+                  "formula": "0",
+                  "name": "Bite"
+                }
+              ],
+              "type": "custom"
+            },
+            "img": "icons/svg/explosion.svg",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "range": {
+              "units": "melee"
+            }
+          }
+        ],
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!IMplWQrpcvkBzLGQ.dqWmdKh1nSVtlk9D",
+      "flags": {}
+    }
+  ],
+  "name": "Sahagin",
+  "prototypeToken": {
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/bestiary/Sahagin.webp"
+    }
+  },
+  "system": {
+    "abilities": {
+      "cha": {
+        "value": 9
+      },
+      "con": {
+        "value": 14
+      },
+      "dex": {
+        "value": 13
+      },
+      "int": {
+        "value": 14
+      },
+      "str": {
+        "value": 14
+      },
+      "wis": {
+        "value": 13
+      }
+    },
+    "attributes": {
+      "quadruped": false,
+      "speed": {
+        "swim": {
+          "base": 30
+        }
+      }
+    },
+    "details": {
+      "alignment": "le",
+      "cr": {
+        "base": 0.5
+      },
+      "notes": {
+        "value": "<h1><a href=\"https://www.finalfantasyd20.com/bestiary/monstrous-humanoids/sahuagin-family/classic-sahagin/sahagin/\">Sahagin</a></h1><p>This scaly humanoid has a long, fish-like tail. Its arms and legs end in webbed claws, and its piscine head features a toothy maw.<br></p><h3>Sahagin (CR 1/2)</h3><p>XP 200<br>LE Medium Monstrous Humanoid (Aquatic)<br>Init +1; Senses Darkvision 60 ft., low-light vision; Perception +5</p><h5>DEFENSE</h5><p>AC 13 (15), touch 11 (13), flat-footed 12 (+2 armor, +1 dex, +2 dodge in water terrains)<br>hp 6 [11] (1d10+2)<br>Fort +4, Ref +3, Will +3<br>Defensive Abilities Bond of the Depths, Mist Child; Resist water 5<br>Weakness Lightning</p><h5>OFFENSE</h5><p>Speed 30 ft, swim 30 ft<br>Melee Trident +3 (1d8+2), bite -2 (1d4+1) or 2 claws +3 (1d4+2), bite +3 (1d4+2)<br>Ranged Heavy Crossbow +2 (1d10/19-20)<br>Special Attacks Blood Frenzy, Water Gun</p><h5>STATISTICS</h5><p>Str 14, Dex 13, Con 14, Int 14, Wis 13, Cha 9<br>Base Atk +1; CMB +3; CMD 14<br>Feats Great Fortitude<br>Skills Handle Animal +1, Perception +6, Ride +6, Stealth +6, Survival +6, Swim +15<br>Languages Aquan, Common, and Sahagin<br>SQ Amphibious, Bond to the Depths, Martial Weapon Proficiency Trident, Mist Child<br>Gear cure potion (1), Trident, heavy crossbow, 20 bolts, leather armor</p><h5>SPECIAL ABILITIES</h5><h3>Amphibious (Ex)</h3><p>Sahagins have been blessed by their god, allowing them to breathe both in and out of the water making it ideal to fish and gather materials off of the sea floor for trading purposes.</p><h3>Blood Frenzy (Ex)</h3><p>1/day, a sahagin that takes damage in combat can fly into a frenzy in the following round. It gains +2 Constitution and +2 Strength, but takes a -2 penalty to its AC. The frenzy lasts as long as the battle or 1 minute, whichever is shorter.</p><h3>Bond to the Depths (Ex)</h3><p>Sahagin gains a +2 dodge bonus to AC when in shallow and deep water terrain.</p><h3>Leviathan's Fury (Su)</h3><p>1/day, Sahagin shares the power of Leviathan gaining Enwater for 2 turns or until discharged on his weapon or fist. This effect deals an extra 2 points of water damage. The weapon loses this property if its wielder drops it or otherwise loses contact with it.</p><h3>Martial Weapon Proficiency Trident (Ex)</h3><p>Sahagins have been trained at birth to use tridents in hand to hand combat. They have been known to track and board trading ships throughout the generations and some have formed pirate crews to attack said ships.</p><h3>Mist Child (Ex)</h3><p>Deriving from the oceans and fog, whenever a sahagin has concealment or total concealment, the miss chance of attacks against her increases by 5%.</p><h3>Water Gun (Su)</h3><p>1/day, a sahagin can shoot water out of its mouth towards a single target with an water projectile within 30 ft. The sahagin must make a ranged touch attack (+2), if it hits, the attack deals 1d6+2 water damage and must make a Fortitude save (DC 12) or be inflicted with the Drenched status effect for 1d4 rounds. Blue mages may learn this ability as a 1st level spell (Knowledge: Local DC 17).</p>"
+      }
+    },
+    "skills": {
+      "han": {
+        "rank": 1
+      },
+      "per": {
+        "rank": 1
+      },
+      "rid": {
+        "rank": 1
+      },
+      "ste": {
+        "rank": 1
+      },
+      "sur": {
+        "rank": 1
+      },
+      "swm": {
+        "rank": 1
+      }
+    },
+    "traits": {
+      "dv": [
+        "lightning"
+      ],
+      "eres": {
+        "value": [
+          {
+            "amount": 5,
+            "operator": true,
+            "types": [
+              "water",
+              ""
+            ]
+          }
+        ]
+      },
+      "languages": [
+        "aquan",
+        "common",
+        "sahagin"
+      ],
+      "senses": {
+        "dv": {
+          "value": 60
+        },
+        "ll": {
+          "enabled": true
+        }
+      }
+    }
+  },
+  "type": "npc",
+  "_key": "!actors!IMplWQrpcvkBzLGQ",
+  "flags": {}
+}

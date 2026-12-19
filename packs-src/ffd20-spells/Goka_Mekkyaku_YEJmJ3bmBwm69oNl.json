@@ -1,0 +1,82 @@
+{
+  "_id": "YEJmJ3bmBwm69oNl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Goka Mekkyaku",
+  "system": {
+    "actions": [
+      {
+        "_id": "67VzLgMuwZs8tcpb",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "20-ft.-radius",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d6",
+              "types": [
+                "half fire/half earth"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1d4]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You summon a ball of fire that explodes on impact and raising the earth with the explosion, dealing 1d6 damage (half fire/half earth) per ninja level (maximum of 15d6) and inflicts the Confuse status effect for 1d4 rounds those in the radius.  A Reflex save can half this damage and negate the status effect.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/goka-mekkyaku\">Goka Mekkyaku</a></p>"
+    },
+    "descriptors": [
+      "fire/earth"
+    ],
+    "learnedAt": {
+      "class": {
+        "Ninja": 6
+      }
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!YEJmJ3bmBwm69oNl",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

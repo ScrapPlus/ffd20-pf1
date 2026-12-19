@@ -1,0 +1,33 @@
+{
+  "_id": "7L0zmgUCHuFRXtSP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Technique: Explosives Expert",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite(s): Engineer 8</p> <p>The engineer learns to trigger explosives and similar effects in such a way as to create the most havoc. Whenever the engineer uses an item that deals damage in a radius they may add +2 to any DC's for Reflex saves on that effect. In addition, they may add their Intelligence modifier as a luck bonus to any damage dealt by the effect.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!7L0zmgUCHuFRXtSP",
+  "flags": {}
+}

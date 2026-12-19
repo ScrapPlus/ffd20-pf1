@@ -1,0 +1,50 @@
+{
+  "_id": "UNDKK7QZbDQcBORH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith Talent: Defensive Feedback (Su)*",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "0LtjKXRCdms8bIu6",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p><hr><p>Defensive Feedback (Su)*</p><p>—</p><p>Rather than dissipate damaging energy, the cleric can redirect some of it back to its source. When an enhancing spell the cleric casts prevents damage (with damage reduction or energy resistance), if the attacking creature is within 30 feet of the protected creature, the foe takes 1d6 points of damage (of the same element or damage type that was prevented) for every 10 points of damage prevented.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!UNDKK7QZbDQcBORH",
+  "flags": {}
+}

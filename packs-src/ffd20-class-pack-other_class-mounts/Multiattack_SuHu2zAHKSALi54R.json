@@ -1,0 +1,36 @@
+{
+  "_id": "SuHu2zAHKSALi54R",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Multiattack",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Avatar"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "ref",
+        "text": "When subjected to an attack that allows a Reflex saving throw for half damage, an avatar takes no damage if it makes a successful saving throw and only half damage if the saving throw fails."
+      }
+    ],
+    "description": {
+      "value": "<p>The chocobo gains Multiattack as a bonus feat even though it does not have three or more natural attacks. The chocobo instead gains a second attack with its primary natural weapon, albeit at a -5 penalty.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!SuHu2zAHKSALi54R",
+  "flags": {}
+}

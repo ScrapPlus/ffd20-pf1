@@ -1,0 +1,40 @@
+{
+  "_id": "pqcV2TtcFC7N5Z2l",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Overdrive Buff",
+  "system": {
+    "changes": [
+      {
+        "_id": "37Og9fGf",
+        "formula": "(floor(((@item.level) +3)/4))*2",
+        "target": "str",
+        "type": "untyped"
+      },
+      {
+        "_id": "379LuNCz",
+        "formula": "(floor(((@item.level) +3)/4))*2",
+        "target": "dex",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "DR bonus: [[(floor(((@item.level) +3)/4))*2]]/-"
+      }
+    ],
+    "description": {
+      "value": "<p>This Limit Break increases the overall combat effectiveness of the engineer's automaton. For the duration of 1 round + 1 round per four engineer levels after 1st, the automaton gains a 2/- DR and +2 enhancement bonus to Strength and Dexterity. These bonuses increase by said amount per four engineer levels after 1st.</p><hr><p>DR bonus: [[(floor(((@item.level) +3)/4))*2]]/-</p><p>Str and Dex Bonus: [[(floor(((@item.level) +3)/4))*2]]</p><hr><p>Set level of this buff to that of the Engineer</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!pqcV2TtcFC7N5Z2l",
+  "flags": {}
+}

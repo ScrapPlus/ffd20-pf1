@@ -1,0 +1,40 @@
+{
+  "_id": "ddETR7vjgs4ZC36a",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/gems/materia-purple.PNG",
+  "name": "Evasion Materia",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 7,
+    "description": {
+      "value": "<p>Type independent; Rarity rare<br />Price (Materia Level) 15,000 gil (L1); 25,000 gil (L2); 40,000 gil (L3)<br />Attachable Slot armor or shield<br />Aura moderate enhancing; Caster Level 7th<br />Activation &mdash;</p> <p>When affixed to a shield or armor currently being worn, this materia provides the user evasion abilities of a thief.</p> <h5>ARMOR/SHIELD BONUS</h5> <ul> <li>Level 1: This grants the user the Uncanny Dodge class feature as per the thief class.</li> <li>Level 2: This grants the user the Evasion class feature as per the thief class.</li> <li>Level 3: This grants the user the Improved Evasion class feature as per the thief class.</li> </ul>"
+    },
+    "equipmentSubtype": "",
+    "hp": {
+      "base": 10
+    },
+    "price": 7500,
+    "proficient": true,
+    "slot": "armorShield",
+    "subType": "materia",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!ddETR7vjgs4ZC36a",
+  "flags": {
+    "ffd20-pf1": {
+      "materia": true,
+      "materiaSlot": "armorShield"
+    }
+  }
+}

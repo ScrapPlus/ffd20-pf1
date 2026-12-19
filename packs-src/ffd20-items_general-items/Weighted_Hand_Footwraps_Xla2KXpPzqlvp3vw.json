@@ -1,0 +1,81 @@
+{
+  "_id": "Xla2KXpPzqlvp3vw",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/hand/glove-simple-cloth-white.webp",
+  "name": "Weighted Hand/Footwraps",
+  "system": {
+    "actions": [
+      {
+        "_id": "STSOVgQdGha9QPYK",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1",
+              "types": [
+                "bludgeoning"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/equipment/hand/glove-simple-cloth-white.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>These wraps provide extra hitting power thanks to its weight and the materials used to construct it. Anyone who expects to get into a fistfight or a brawl probably wants to wear these wraps. The weighted hand/footwraps provide a +1 bonus to damage on a successful unarmed strike attack. A strike with these wraps are otherwise considered an unarmed attack. These wraps are two sizes smaller than their wearer (for example, a pair of weighted hand/footwraps designed for a Hume are Tiny). Because of how they are worn, these wraps can't be disarmed or dropped. A character can't benefit from both handwraps and other items that provide enhancement bonuses or weapon special abilities (such as an amulet of mighty fists) on the same attack.</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 10,
+    "proficient": true,
+    "properties": {
+      "mnk": true
+    },
+    "showInQuickbar": false,
+    "uses": {
+      "value": 0
+    },
+    "weight": {
+      "value": 2
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!Xla2KXpPzqlvp3vw",
+  "flags": {}
+}

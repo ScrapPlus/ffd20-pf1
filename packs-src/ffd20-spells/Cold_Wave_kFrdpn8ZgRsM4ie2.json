@@ -1,0 +1,55 @@
+{
+  "_id": "kFrdpn8ZgRsM4ie2",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "icons/svg/ice-aura.svg",
+  "name": "Cold Wave",
+  "system": {
+    "actions": [
+      {
+        "_id": "9G05uir9ea3eOZqV",
+        "damage": {
+          "parts": [
+            {
+              "formula": "floor(@cl, 12)d4",
+              "types": [
+                "ice"
+              ]
+            }
+          ]
+        },
+        "effect": "an area of extreme cold extending outward from the caster's hands in a cone",
+        "img": "icons/svg/item-bag.svg",
+        "measureTemplate": {
+          "size": "45",
+          "type": "cone"
+        },
+        "name": "Use"
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates huge ice elemental creating an area of extreme cold extending outward from the caster's hands in a cone. It drains heat, dealing 1d4 points of ice damage per caster level (maximum 12d4) and [[1d2]] points of Dexterity damage.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "learnedAt": null,
+    "level": 4,
+    "school": "multi",
+    "subschool": [
+      "ice"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!kFrdpn8ZgRsM4ie2",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

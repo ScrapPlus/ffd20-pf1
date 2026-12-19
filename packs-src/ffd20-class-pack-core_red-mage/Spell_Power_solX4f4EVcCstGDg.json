@@ -1,0 +1,33 @@
+{
+  "_id": "solX4f4EVcCstGDg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Spell Power",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Red Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Starting at 4th level, the red mage can more easily overcome the spell resistance of any opponent he successfully injures with a melee attack. If he has injured an opponent with a melee attack, he gains a +2 bonus on his caster level check to overcome spell resistance for the remainder of the encounter. This bonus increases to +3 at 9th level, to +4 at 14th level, and to +5 at 19th level.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!solX4f4EVcCstGDg",
+  "flags": {}
+}

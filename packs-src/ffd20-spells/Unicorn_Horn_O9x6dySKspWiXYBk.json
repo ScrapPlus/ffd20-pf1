@@ -1,0 +1,73 @@
+{
+  "_id": "O9x6dySKspWiXYBk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Bwi8Z5hE1k3UOalu",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-summon.svg",
+  "name": "Unicorn Horn",
+  "system": {
+    "actions": [
+      {
+        "_id": "nGmhKyXOMK83h3uG",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "area": "20-ft.-radius burst",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-summon.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth a majestic Unicorn, who cures status ailments affecting your allies. This spell functions similar to Esuna, except it cures all status effects up to 4th level or lower on all allies within the area of effect, and requiring a caster level check for each status effect.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/u/unicorn-horn/\">Link to Spell on FFd20</a> This version updated on 03/30/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!O9x6dySKspWiXYBk",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "heal"
+      ],
+      "srInfo": "harmless"
+    }
+  }
+}

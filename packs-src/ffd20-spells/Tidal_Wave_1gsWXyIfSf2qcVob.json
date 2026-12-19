@@ -1,0 +1,81 @@
+{
+  "_id": "1gsWXyIfSf2qcVob",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Tidal Wave",
+  "system": {
+    "actions": [
+      {
+        "_id": "VKpxVWGbqeeoBbNy",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "area": "cone-shaped burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(15,@cl))d6",
+              "types": [
+                "water"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; see text"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Reflex half — see description"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Leviathan, a massive sea serpent that effortlessly controls water and rules all who dwell in the oceans. Leviathan sends a large wave of water in a 30-ft.-cone dealing 1d6 points of water damage per caster level (maximum 15d6) to every enemy within the area and are inflicted with the Drenched status effect, a Reflex save for half damage and negates the status effect.</p> <p><a title=\"Tidal Wave\" href=\"https://www.finalfantasyd20.com/magic/spells/t/tidal-wave/\" target=\"_blank\">Tidal Wave</a></p>"
+    },
+    "descriptors": [
+      "water"
+    ],
+    "learnedAt": {
+      "class": {
+        "Summoner": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!1gsWXyIfSf2qcVob",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "ele"
+      ]
+    }
+  }
+}

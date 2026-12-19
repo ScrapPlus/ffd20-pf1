@@ -1,0 +1,58 @@
+{
+  "_id": "7NC6bKYAqQUQ6KHC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NUfIn4LDYA5Nya0d",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Wind Back the Key",
+  "system": {
+    "actions": [
+      {
+        "_id": "KLkKLksKv5ViTPKr",
+        "activation": {
+          "type": "hour",
+          "unchained": {
+            "type": "hour"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "one object of up to [[1*@cl]] lbs."
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You reverse the flow of time around an item, restoring it to its original, undamaged state. Any damage the item has is repaired. If the item has been destroyed, then this spell restores it to full, working order.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/wind-back-the-key/\">Wind Back the Key</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!7NC6bKYAqQUQ6KHC",
+  "flags": {}
+}

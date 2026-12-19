@@ -1,0 +1,29 @@
+{
+  "_id": "ymnOSDAqPRAAs0Ks",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Alchemical Savant (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Chemist"
+      ]
+    },
+    "description": {
+      "value": "<h3>Alchemical Savant (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 6th level, the chemist has become accustomed to crafting alchemical items. The amount of alchemical items he is allowed to craft per day increases to 2, as opposed to the limit of 1 magic item per day limit, as long as he would have the time to do so. (A 6th level chemist could make two tier 1 items in 1 day as that only takes 2 hours. A 15th level chemist can only make two tier 4 items unless he can speed up the creation process.) This increases to 3/day at 9th level, 4/day at 12th level, and 5/day at 15th level.</p><p>Current limit: [[min(5,floor(@classes.chemist.level/3))]]</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#alchemical-savant\">Link to Ability on FFd20 </a>This version updated on 02/15/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ymnOSDAqPRAAs0Ks",
+  "flags": {}
+}

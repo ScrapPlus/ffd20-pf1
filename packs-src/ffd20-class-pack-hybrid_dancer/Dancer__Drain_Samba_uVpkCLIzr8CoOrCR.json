@@ -1,0 +1,30 @@
+{
+  "_id": "uVpkCLIzr8CoOrCR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/downgrade.svg",
+  "name": "Dancer: Drain Samba",
+  "system": {
+    "contextNotes": [
+      {
+        "target": "attack",
+        "text": "Heals for [[@item.level d4]] points of HP."
+      },
+      {
+        "target": "attack",
+        "text": "Deals [[@item.level d4]] additional points of non-elemental damage"
+      }
+    ],
+    "description": {
+      "value": "<p>Granted by Drain Samba.</p>\n<p>Level 1: 1d4 attack and health</p>\n<p>Level 2: 2d4 attack and health</p>\n<p>Level 3: 3d4 attack and health</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!uVpkCLIzr8CoOrCR",
+  "flags": {}
+}

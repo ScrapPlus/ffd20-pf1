@@ -1,0 +1,73 @@
+{
+  "_id": "8A2SKaJfuoSAPhW5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "nTZKzMx5Hj6rlezA",
+  "img": "icons/svg/book.svg",
+  "name": "Blitz Techniques: Meteor Strike",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "XlKAiQnbRBsuKjFp",
+        "ability": {
+          "damage": "str",
+          "damageMult": 1.5
+        },
+        "actionType": "mcman",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "attackBonus": "floor(@classes.monk.level/2)",
+        "attackName": "grapple combat maneuver check",
+        "damage": {
+          "parts": [
+            {
+              "formula": "floor(@classes.monk.level/2)d10",
+              "types": [
+                "bludgeoning"
+              ]
+            }
+          ]
+        },
+        "name": "Use",
+        "range": {
+          "units": "melee"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "description": {
+      "instructions": "<p>All Blitz techniques need to be linked under Ki pool as <strong>Links&gt;Charges</strong></p>",
+      "value": "<h3>Blitz Techniques (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a> or <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 3rd level and every third level thereafter, the monk can select one blitz technique. These powerful techniques employ the monk’s ki, expending 1 ki point on usage, to accomplish amazing feats of mystical power and strength. Once a blitz technique is selected, it cannot be changed later. Unless otherwise noted, a monk cannot select an individual blitz technique more than once.</p><hr /><p>Meteor Strike (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</p><p>—</p><p>Suplex your foe crashing into the ground. Make a grapple combat maneuver check (this does not provoke attacks of opportunity) against an adjacent creature no more than one size larger than yourself with a bonus equal to half your monk level. If successful, you may reposition that creature to an open square adjacent to you, knocking them prone and dealing 1d10 per two monk levels + 1.5x your Strength modifier in bludgeoning damage to them.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/blitz-techniques/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Blitz Techniques"
+    ],
+    "uses": {
+      "per": "charges"
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!8A2SKaJfuoSAPhW5",
+  "flags": {}
+}

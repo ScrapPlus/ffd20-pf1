@@ -1,0 +1,55 @@
+{
+  "_id": "w7vQMmhrIEtDUr4y",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Talent: Warrior Spirit (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "chtimTOOS67NSgmE",
+        "activation": {
+          "type": "swift"
+        },
+        "description": "<p>While wielding a weapon from his chosen weapon group, as a swift action, he can spend 1 point of spiritual energy to grant the weapon an enhancement bonus equal to his chosen weapon bonus. Enhancement bonuses gained by this talent ability stack with those of the weapon, to a maximum of +5. The warrior can also imbue the weapon with any one weapon special ability with an equivalent enhancement bonus less than or equal to his maximum bonus by reducing the granted enhancement bonus by the amount of the equivalent enhancement bonus. The item must have an enhancement bonus of at least +1 (from the item itself or from warrior spirit) to gain a weapon special ability. In either case, these bonuses last for 1 minute.</p>",
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/warrior-talents/\">Warrior Talents on FFd20</a> This version updated on 09/23/2023</p><hr><h2>Warrior Spirit (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h2><h3>Warrior 6</h3><p>The warrior can forge a spiritual bond with his chosen weapon, allowing him to unlock the weapon's potential. Each day, he designates his chosen weapon group and gains a number of points of spiritual energy equal to 1 + his chosen weapon bonus. While wielding a weapon from his chosen weapon group, as a swift action, he can spend 1 point of spiritual energy to grant the weapon an enhancement bonus equal to his chosen weapon bonus. Enhancement bonuses gained by this talent ability stack with those of the weapon, to a maximum of +5. The warrior can also imbue the weapon with any one weapon special ability with an equivalent enhancement bonus less than or equal to his maximum bonus by reducing the granted enhancement bonus by the amount of the equivalent enhancement bonus. The item must have an enhancement bonus of at least +1 (from the item itself or from warrior spirit) to gain a weapon special ability. In either case, these bonuses last for 1 minute.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Warrior Talent"
+    ],
+    "uses": {
+      "maxFormula": "1+(floor(((@classes.warrior.level) +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!w7vQMmhrIEtDUr4y",
+  "flags": {}
+}

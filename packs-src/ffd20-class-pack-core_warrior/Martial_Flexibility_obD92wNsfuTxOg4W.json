@@ -1,0 +1,53 @@
+{
+  "_id": "obD92wNsfuTxOg4W",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Martial Flexibility",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "k6qmHG0EtxTwwQEi",
+        "activation": {
+          "type": "special"
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "gain benefit of a combat feat",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "description": {
+      "value": "<h3>Martial Flexibility (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>A warrior can take a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a> to gain the benefit of a combat feat he doesn't possess. This effect lasts for 1 minute. The warrior must meet all the feat's prerequisites. He may use this ability a number of times per day equal to 3 + half his warrior level. The warrior can use this ability again before the duration expires in order to replace the previous combat feat with another choice. If a combat feat has a daily use limitation (such as Stunning Fist), any uses of that combat feat while using this ability count toward that feat's daily limit.</p><p>At 6th level, a warrior can use this ability to gain the benefit of two combat feats at the same time. He may select one feat as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a> or two feats as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a>. He may use one of these feats to meet a prerequisite of the second feat; doing so means that he cannot replace a feat currently fulfilling another's prerequisite without also replacing those feats that require it. Each individual feat selected counts toward his daily uses of this ability.</p><p>At 10th level, a warrior can use this ability to gain the benefit of three combat feats at the same time. He may select one feat as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#free\">free action</a>, two feats as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, or three feats as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a>. He may use one of the feats to meet a prerequisite of the second and third feats, and use the second feat to meet a prerequisite of the third feat. Each individual feat selected counts toward his daily uses of this ability.</p><p>At 12th level, a warrior can use this ability to gain the benefit of one combat feat as an <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#immediate\">immediate action</a> or three combat feats as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>. Each individual feat selected counts toward his daily uses of this ability.</p><p>At 20th level, a warrior can use this ability to gain the benefit of any number of combat feats as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>. Each feat selected counts toward his daily uses of this ability.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/#martial-flexibility\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "3+floor(@classes.warrior.level/2)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!obD92wNsfuTxOg4W",
+  "flags": {}
+}

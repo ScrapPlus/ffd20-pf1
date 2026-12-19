@@ -1,0 +1,33 @@
+{
+  "_id": "dgnM1k7SxAkJZ8PB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Technique: Construct Smite",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>As a swift action, the engineer can channel one use of his repair ability through a melee or ranged attack to gain an insight bonus to attack rolls equal to his Intelligence modifier and deal additional damage equal to the engineer's level to constructs. If the engineer has the repair flesh trick, he can also deal half of this additional damage to any living creature.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!dgnM1k7SxAkJZ8PB",
+  "flags": {}
+}

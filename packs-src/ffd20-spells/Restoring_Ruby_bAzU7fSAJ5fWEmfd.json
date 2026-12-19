@@ -1,0 +1,48 @@
+{
+  "_id": "bAzU7fSAJ5fWEmfd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "icons/svg/holy-shield.svg",
+  "name": "Restoring Ruby",
+  "system": {
+    "actions": [
+      {
+        "_id": "TdxhtMH2dspbfGo9",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "15d8",
+              "types": [
+                "Healing"
+              ]
+            }
+          ]
+        },
+        "img": "icons/svg/holy-shield.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use"
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the powerful healing ability of Carbuncle. All allies within 30 ft. are healed for 15d8 points of damage and are cured of 1 negative status effect of 4th level spell or lower.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "learnedAt": null,
+    "level": 7,
+    "school": "heal"
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!bAzU7fSAJ5fWEmfd",
+  "flags": {}
+}

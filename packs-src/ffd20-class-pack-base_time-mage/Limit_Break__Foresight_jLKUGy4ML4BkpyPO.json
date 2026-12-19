@@ -1,0 +1,72 @@
+{
+  "_id": "jLKUGy4ML4BkpyPO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Foresight",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "jGLTr2XKPZlAF8kc",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "(floor(((@classes.timeMage.level) +3)/4))"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "nonlethal": true,
+        "notes": {
+          "effect": [
+            "[[(1+floor((@classes.timeMage.level-1) / 4))*2]] insight bonus to AC and to Reflex saves."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "limitBreakForesight"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>This Limit Break grants the time mage a powerful temporal sixth sense in relation to himself. The time mage receives instantaneous warnings of impending danger or harm. For a duration of 1 round + 1 round per four time mage levels after 1st, the time mage can't be surprised or flat-footed. In addition, the limit break gives the time mage a general idea of what action the character might take to best protect himself (duck, jump right, close the eyes, and so on) and gives the time mage a +2 insight bonus to AC and to Reflex saves. This bonus improves by 2 per four time mage levels after 1st. This insight bonus is lost whenever the time mage would lose a Dexterity bonus to AC.</p><p>This limit break requires only a swift action.</p><hr><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_time-mage.dVYYkj8S0gGMq6Bn]{Limit Break: Foresight Buff}</p><hr><p>Instructions for setup</p><p>Link this Limit Break to <strong>Limit Break: Second Wind</strong> under in links&gt;charges</p>"
+    },
+    "showInQuickbar": true,
+    "subType": "classFeat",
+    "tags": [
+      "Limit Break"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!jLKUGy4ML4BkpyPO",
+  "flags": {}
+}

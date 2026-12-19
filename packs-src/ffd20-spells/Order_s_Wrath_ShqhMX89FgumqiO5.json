@@ -1,0 +1,115 @@
+{
+  "_id": "ShqhMX89FgumqiO5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "osIS8aOwRvXtoQqO",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Order's Wrath",
+  "system": {
+    "actions": [
+      {
+        "_id": "ZEnWlTmDXxSysAJj",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30-ft. cube",
+        "damage": {
+          "parts": [
+            {
+              "formula": "min(5,floor(@cl/2))d8",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous (1 round); see text"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "rect"
+        },
+        "name": "Use(normal)",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will partial — see description",
+          "type": "will"
+        }
+      },
+      {
+        "_id": "Hajhkba4Hw7A1G6T",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30-ft. cube",
+        "damage": {
+          "parts": [
+            {
+              "formula": "min(10,@cl)d6",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous (1 round); see text"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "rect"
+        },
+        "name": "Use(vs outsiders)",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will partial — see description",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You channel lawful power to smite enemies. The power takes the form of a three-dimensional grid of energy. Only chaotic and neutral (not lawful) creatures are harmed by the spell.</p><p>The spell deals 1d8 points of holy damage per two caster levels (maximum 5d8) to chaotic creatures (or 1d6 points of holy damage per caster level, maximum 10d6, to chaotic outsiders) and causes them to be dazed for 1 round. A successful Will save reduces the damage to half and negates the daze effect.</p><p>The spell deals only half damage to creatures who are neither chaotic nor lawful, and they are not dazed. They can reduce the damage in half again (down to one-quarter of the roll) with a successful Will save.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/o/orders-wrath/\">Link to Spell on FFd20</a> This version updated on 03/27/2023</p>"
+    },
+    "descriptors": [
+      "lawful"
+    ],
+    "learnedAt": {
+      "class": {
+        "Cleric": 4
+      }
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ShqhMX89FgumqiO5",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enflit"
+      ]
+    }
+  }
+}

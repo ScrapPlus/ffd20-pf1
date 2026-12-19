@@ -1,0 +1,52 @@
+{
+  "_id": "iV0NIRVtBZprO8oI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "1 MP Spell",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "pogNY62kR8OUYxqF",
+        "activation": {
+          "type": "free"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 18th level, three times per day, as a free action, a time mage can reduce the cost of his next spell to 1 MP. This MP reduction is applied after any metamagic cost increases. Additional metamagic cannot be applied after this cost reduction.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 3
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!iV0NIRVtBZprO8oI",
+  "flags": {}
+}

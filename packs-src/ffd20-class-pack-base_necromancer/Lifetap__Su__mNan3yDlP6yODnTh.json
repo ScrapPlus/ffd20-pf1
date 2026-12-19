@@ -1,0 +1,57 @@
+{
+  "_id": "mNan3yDlP6yODnTh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Lifetap (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "Pljo5w9dPiVKHphI",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "special"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "spellEffect",
+        "text": "whenever the necromancer casts single-target spells that deals shadow damage to a living creature, he gains health back equal to spell level of the spell + [[@abilities.cha.mod]]. If this would put him above his normal hit point total, he can transfer the excess to his bone commander. Any excess left over on the bone commander above its normal hit point total dissipates."
+      }
+    ],
+    "description": {
+      "value": "<h3>Lifetap (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 3rd level, whenever the necromancer casts single-target spells that deals shadow damage to a living creature, he gains health back equal to spell level of the spell + his Charisma modifier. If this would put him above his normal hit point total, he can transfer the excess to his bone commander. Any excess left over on the bone commander above its normal hit point total dissipates.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/#lifetap\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!mNan3yDlP6yODnTh",
+  "flags": {}
+}

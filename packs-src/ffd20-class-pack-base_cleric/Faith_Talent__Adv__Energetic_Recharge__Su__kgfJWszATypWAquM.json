@@ -1,0 +1,55 @@
+{
+  "_id": "kgfJWszATypWAquM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith Talent, Adv: Energetic Recharge (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "a9bJ51JEef1v2sgO",
+        "activation": {
+          "type": "immediate"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p><hr><p>Energetic Recharge (Su)</p><p>—</p><p>Once per day, as an immediate action, when the cleric would take damage from earth, fire, ice, lightning, water, or wind damage, he can convert the damage into MP, at a rate of 1 MP per 10 damage. He suffers none of the converted damage, but may not gain more than his spell level in MP. For example, if a 14th level cleric suffers 80 points of ice damage, he may convert up to 50 points of that damage into 5 MP. He takes the remaining 30 points of ice damage as normal.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "maxFormula": "1",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!kgfJWszATypWAquM",
+  "flags": {}
+}

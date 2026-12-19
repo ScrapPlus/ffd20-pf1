@@ -1,0 +1,33 @@
+{
+  "_id": "MOQbQbXxVVDqQimA",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Augmentations: Hover Stabilizers",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite: Automaton (Quadruped/Treaded), Powered Servomotors engineer trick</p> <p>Automatons with this ability gain hardy landing, as the dragoon ability, except they do not need an adjacent surface to activate it. Treat the engineer's level as his dragoon level to determine the total distance negated by this ability.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!MOQbQbXxVVDqQimA",
+  "flags": {}
+}

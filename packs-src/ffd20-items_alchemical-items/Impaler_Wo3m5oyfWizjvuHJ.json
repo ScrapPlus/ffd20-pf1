@@ -1,0 +1,88 @@
+{
+  "_id": "Wo3m5oyfWizjvuHJ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/biological/stinger-insect-pink.webp",
+  "name": "Impaler",
+  "system": {
+    "actions": [
+      {
+        "_id": "ByfblIVN5IO16Ekt",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/biological/stinger-insect-pink.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Inflicts target with the Frog status for [[1d6]] rounds"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "18",
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 7,
+    "description": {
+      "unidentified": "<p>A strange stinger</p>",
+      "value": "<p>Inflicts target with the Frog status for 1d6 rounds (DC 18 Fortitude save).</p> <p>Aura: moderate enfeebling</p> <p>CL: 7th</p> <p>Spell Needed: Frog</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1400,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Strange stinger"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!Wo3m5oyfWizjvuHJ",
+  "flags": {}
+}

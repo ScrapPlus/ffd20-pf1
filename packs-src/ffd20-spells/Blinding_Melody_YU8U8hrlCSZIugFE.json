@@ -1,0 +1,65 @@
+{
+  "_id": "YU8U8hrlCSZIugFE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Blinding Melody",
+  "system": {
+    "actions": [
+      {
+        "_id": "c1c61vJLDEIFjf3U",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30 ft radius",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "all enemies within 30 feet"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This song functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/b/blurring-melody/\">Blurring Melody</a>, except it affects all enemies within 30 feet of the bard.</p> <p> </p> <p>You play a soft melody, blurring an enemy's vision. Each round this song is in effect, an enemy within 30 feet of the bard suffers the Blind status effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blinding-melody/\">Blinding Melody</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blurring-melody/\">Blurring Melody</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!YU8U8hrlCSZIugFE",
+  "flags": {}
+}

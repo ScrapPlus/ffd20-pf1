@@ -1,0 +1,33 @@
+{
+  "_id": "b2R2l92jPR6A6YXC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Victor's Rally",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 15th level, the sight of chocobo knight's triumph can inspire his allies to greatness. When a chocobo knight reduces a creature to 0 or fewer hit points, the chocobo knight can select an ally (other than themselves or his mount) within the radius of his commander's aura, allowing that ally to either immediately make an attack with a weapon they're wielding or move up to their movement speed (this movement does not provoke attacks of opportunity). Reducing a creature with fewer HD than half the chocobo knight's level does not activate this effect, and an ally can only be affected by this class feature once every five minutes.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!b2R2l92jPR6A6YXC",
+  "flags": {}
+}

@@ -1,0 +1,43 @@
+{
+  "_id": "xEf3eGW5HVYAO9TB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Fast Swimming (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "eVFhErm2",
+        "formula": "2",
+        "target": "skill.swm",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skill.swm",
+        "text": "a sea wolf may swim half his speed as a move action or his normal speed as a full-round action with a successful Swim check."
+      }
+    ],
+    "description": {
+      "value": "<h3>Fast Swimming (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Starting at 7th level, a sea wolf may swim half his speed as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a> or his normal speed as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#full-round\">full-round action</a> with a successful Swim check. The sea wolf gains a +2 bonus on Swim checks.</p><p>This ability replaces additional techs III and modifies war cry.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/archetypes/sea-wolf/#fast-swimming\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p><hr><p>Programming note</p><p>This ability use the Stamina pool granted by @UUID[Compendium.ffd20-pf1.ffd20-class-pack-core_warrior.IDSRC6TtlpYtwKzi]{Warrior Techniques} and should be linked to it under its links&gt;charges.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!xEf3eGW5HVYAO9TB",
+  "flags": {}
+}

@@ -1,0 +1,42 @@
+{
+  "_id": "Xfamxtm6gi21RA49",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "d4z3WxTIKTrLhXN2",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/14_SMN/guard.png",
+  "name": "Greater Guarding Presence",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Summoner"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Base Guarding Presence can be used for all allys, and the summoner's buff can be adjusted up</p>",
+      "value": "<h3 id=\"greater-guarding-presence\">Greater Guarding Presence (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 11th level, whenever an ally is within an avatar's reach, the ally receives a +2 shield bonus to its Armor Class and a +2 circumstance bonus on its saving throws. If this ally is the summoner, these bonuses increase to +4. This bonus does not apply if the avatar is grappled, helpless, paralyzed, stunned, or unconscious.</p><p>@UUID[Item.F30XOXjnlxYvtXoU]{Guarding Presence}</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-20",
+        "title": "FFd20 Site",
+        "url": "https://finalfantasyd20.com/classes/base-classes/summoner/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Summon Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Xfamxtm6gi21RA49",
+  "flags": {}
+}

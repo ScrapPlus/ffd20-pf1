@@ -1,0 +1,47 @@
+{
+  "_id": "9uLLLVIkoVxumkJa",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fPCyDvZI1CYRysvq",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Unarmed Proficiency (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Martial Arts Student"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "EHSfHPw4",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "instructions": "<p>Make sure to take the correct feat by drag and drop</p>",
+      "value": "<h3 id=\"unarmed-proficiency\"><strong>Unarmed Proficiency (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>)</strong></h3><p>At 1st level, a martial arts student gains @UUID[Compendium.pf1.feats.Item.2aTFNMs3pW6nUBlr]{Improved Unarmed Strike} as a bonus feat. A martial arts student may attack with fists, elbows, knees, and feet. This means that a martial arts student may make unarmed strikes with their hands full. A Martial Arts Student applies their full Strength modifier (not half) on damage rolls for all of their unarmed strikes. Usually, a martial arts student’s unarmed strikes deal lethal damage, but they can choose to deal nonlethal damage instead with no penalty on their attack roll. They have the same choice to deal lethal or nonlethal damage while grappling. A martial arts student’s unarmed strike is treated as both a manufactured weapon and a natural weapon for the purpose of spells and effects that modify either manufactured weapons or natural weapons.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-20",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/npc-classes/martial-arts-student/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!9uLLLVIkoVxumkJa",
+  "flags": {}
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "OiMlLf51iLZ5JeDx",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "TgKcLQ7Kdsr8SejQ",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Ninjutsu: Shadow Clone",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "z63KNVy9XBEzQUtS",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "ninjutsuShadowClone"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "description": {
+      "value": "<p>The ninja can create 1d4 shadowy duplicates of herself that conceal her true location. This ability functions as <a href=\"https://www.finalfantasyd20.com/magic/spells/m/mirror-image\">Mirror Image</a>, using the ninja's level as her caster level. Using this ability is a standard action that uses up 1 ki point.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!OiMlLf51iLZ5JeDx",
+  "flags": {}
+}

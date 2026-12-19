@@ -1,0 +1,65 @@
+{
+  "_id": "NU8hiZaHs7F4EAEU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Enfeeblement",
+  "system": {
+    "actions": [
+      {
+        "_id": "mQ72VDViA0tCk9t0",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A coruscating blast springs from your hand. The subject takes a penalty to Strength equal to 1d6 + 1 per two caster levels (maximum 1d6+5). The subject's Strength score cannot drop below 1. This penalty does not stack with itself. Apply the highest penalty instead.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/enfeeblement/\">Enfeeblement</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage - Archived": 1,
+        "Dark Knight - Archived": 1,
+        "Necromancer - Archived": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!NU8hiZaHs7F4EAEU",
+  "flags": {}
+}

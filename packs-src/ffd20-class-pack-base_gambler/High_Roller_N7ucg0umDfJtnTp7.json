@@ -1,0 +1,50 @@
+{
+  "_id": "N7ucg0umDfJtnTp7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "High Roller",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "2cXDZaiGvoUYXl6c",
+        "activation": {
+          "type": "free"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>At 9th level, when the gambler hits a creature with a weapon attack, but does not score a critical hit, he can try to attempt to turn it into one. Starting with the number shown on the triggering attack roll, as an immediate action, the gambler chooses higher or lower and rolls the dice again. If he successfully guesses the outcome three times in a row, the original attack becomes a critical hit. The gambler can use this ability a number of times per day equal to 3 + his Charisma modifier.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/#high-roller\">High Roller</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!N7ucg0umDfJtnTp7",
+  "flags": {}
+}

@@ -1,0 +1,46 @@
+{
+  "_id": "PFH58hxZ47nMwJr4",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Alchemy",
+  "system": {
+    "associations": {
+      "classes": [
+        "Chemist"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "4M4UWAtm",
+        "formula": "@classes.chemist.level",
+        "target": "skill.crf",
+        "type": "competence"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skill.crf",
+        "text": "Can use Craft (alchemy) to identify alchemical items."
+      },
+      {
+        "target": "skill.crf",
+        "text": "Delete this after adjusting the bonuses under changes to the Craft (alchemy)"
+      }
+    ],
+    "description": {
+      "value": "<h3>Alchemy</h3><p>At 1st level, the chemist adds his chemist level as a competence bonus on all Craft (alchemy) checks and can use Craft (alchemy) to identify <a href=\"https://www.finalfantasyd20.com/magical-items/alchemical-items/\">alchemical items</a> .</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#alchemy\">Link to Ability on FFd20 </a>This version updated on 02/15/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!PFH58hxZ47nMwJr4",
+  "flags": {}
+}

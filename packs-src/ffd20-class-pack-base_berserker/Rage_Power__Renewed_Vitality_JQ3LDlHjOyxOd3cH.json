@@ -1,0 +1,30 @@
+{
+  "_id": "JQ3LDlHjOyxOd3cH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Renewed Vitality",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>The berserker ignores the effect of 1 point of ability penalty or ability damage per 2 levels he has (maximum 10). At 6th level, the berserker can also ignore 1 negative level per four levels he has. He takes the full effects of the ability penalties, ability damage, or negative levels once his rage ends.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!JQ3LDlHjOyxOd3cH",
+  "flags": {}
+}

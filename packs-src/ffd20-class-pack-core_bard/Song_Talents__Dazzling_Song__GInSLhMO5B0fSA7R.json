@@ -1,0 +1,54 @@
+{
+  "_id": "GInSLhMO5B0fSA7R",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Song Talents: Dazzling Song*",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "q7AbP46uYKpTquct",
+        "activation": {
+          "type": "free"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "dazzlingSong"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>As a free action, the bard adds an element of bright energy to a song he is performing. Any target that fails its save against the song is dazzled for 1 round per level of the song. The bard may use this ability a number of times per day equal to 3 + his Charisma modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Song Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!GInSLhMO5B0fSA7R",
+  "flags": {}
+}

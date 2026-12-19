@@ -1,0 +1,81 @@
+{
+  "_id": "nPGgKrwLw4nLLq2m",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fhzn37nr08JeKq1c",
+  "img": "icons/svg/frozen.svg",
+  "name": "Ice Roar",
+  "system": {
+    "actions": [
+      {
+        "_id": "g2JmIjX2lGu9pDGu",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "cone-shaped burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "10d6",
+              "types": [
+                "ice"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1d6]] rounds"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "cone"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates an ice gigas roaring an icy cone. Any creature in the area of the roar takes 10d6 points of ice damage and are inflicted with the Frozen status effect for 1d6 rounds. A successful Reflex save reduces the damage by half and negates the status effect.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "learnedAt": null,
+    "level": 5,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "ice"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!nPGgKrwLw4nLLq2m",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

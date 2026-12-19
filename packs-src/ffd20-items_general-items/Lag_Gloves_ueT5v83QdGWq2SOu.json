@@ -1,0 +1,41 @@
+{
+  "_id": "ueT5v83QdGWq2SOu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/hand/glove-studded-leather-steel-brown.webp",
+  "name": "Lag Gloves",
+  "system": {
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 6,
+    "description": {
+      "unidentified": "<p>Stiff leather gloves that seem hard to move</p>",
+      "value": "<p>These gloves grant your melee/ranged attacks a chance to inflict Slow status (Fortitude DC 14) for 1d4 rounds. Firearms, gunblades, bows, crossbows, and slings bestow the enfeebling energy upon their ammunition. </p> <p>Aura: moderate enfeebling</p> <p>CL: 6th</p> <p>Spell Needed Slow</p> <p> </p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 18000,
+    "proficient": true,
+    "slot": "hands",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Stiff leather Gloves"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!ueT5v83QdGWq2SOu",
+  "flags": {}
+}

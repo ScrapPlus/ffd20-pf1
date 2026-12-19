@@ -1,0 +1,41 @@
+{
+  "_id": "DKesbCNh268BmdUN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Talent, Adv: Defensive Weapon Training (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "changes": [
+      {
+        "_id": "tw6GKgck",
+        "formula": "1+floor((@classes.warrior.level)/13)",
+        "target": "sac",
+        "type": "untyped"
+      },
+      {
+        "_id": "PnRPNGV9",
+        "formula": "0",
+        "target": "sac",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/warrior-talents/\">Warrior Talents on FFd20</a> This version updated on 09/23/2023</p><hr><h2>Defensive Weapon Training (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h2><h3>—</h3><p>While wielding a weapon with which he is proficient, the warrior gains a +1 shield bonus to his Armor Class and adds half his weapon's enhancement bonus (if any) to this shield bonus. When his chosen weapon bonus reaches +4, this shield bonus increases to +2. This shield bonus is lost if the warrior is immobilized or helpless.</p><hr><p>Programming note</p><p>This talent assumes you are always using a weapon you are proficient. You do need to change the value of the bonus from enhancement on the changes tab.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Warrior Talent, Adv"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!DKesbCNh268BmdUN",
+  "flags": {}
+}

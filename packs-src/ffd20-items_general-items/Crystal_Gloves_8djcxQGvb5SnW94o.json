@@ -1,0 +1,55 @@
+{
+  "_id": "8djcxQGvb5SnW94o",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/hand/glove-leather-blue-gold.webp",
+  "name": "Crystal Gloves",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "drl166ym",
+        "formula": "6",
+        "target": "int",
+        "type": "enh"
+      },
+      {
+        "_id": "3hdkngcx",
+        "formula": "6",
+        "target": "con",
+        "type": "enh"
+      }
+    ],
+    "cl": 18,
+    "description": {
+      "unidentified": "<p>A pair of supple and elegant blue gloves</p>",
+      "value": "<p>These gloves grant a +6 enhancement bonus to Intelligence and Constitution, and prevents the wearer from being inflicted with Poison and Silence status</p> <p>Aura: strong enhancing</p> <p>CL: 18th</p> <p>Spell Needed:  Tarutaru's Cunning, Dwarf's Endurance, Bar Status</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 122000,
+    "proficient": true,
+    "slot": "hands",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Elegant blue gloves"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!8djcxQGvb5SnW94o",
+  "flags": {}
+}

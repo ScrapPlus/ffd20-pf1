@@ -1,0 +1,58 @@
+{
+  "_id": "F4F1By4dr8HVJMPT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith Talent, Adv: Spell Diligence (Su)*",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "rgcvHRAUiP3WRpna",
+        "activation": {
+          "type": "free"
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p><hr><p>Spell Diligence (Su)*</p><p>—</p><p>As a free action, the cleric may focus all his attention on casting a single spell. Only spells with a casting time of 1 standard action and a range of personal or touch may be cast in this way. The cleric adds his level to any concentration check made to cast a spell when using spell diligence. The cleric may use this ability a number of times per day equal to 3 + his Charisma modifier.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "maxFormula": "3+@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!F4F1By4dr8HVJMPT",
+  "flags": {}
+}

@@ -1,0 +1,88 @@
+{
+  "_id": "rsj0uxoNqCpH73dg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/cloth/yarn-skein-white-red.webp",
+  "name": "Spider Web",
+  "system": {
+    "actions": [
+      {
+        "_id": "3XRhUb7S49pd71uO",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Ranged Touch attack",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/cloth/yarn-skein-white-red.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Inflicts Immobilize status for [[1d6]] rounds."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "15",
+          "description": "Will negates",
+          "type": "will"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 5,
+    "description": {
+      "unidentified": "<p>A bundle of sticky threads</p>",
+      "value": "<p>Inflicts Immobilize status for 1d6 rounds (DC 15 Will save).</p>\n<p>Aura: moderate enfeebling</p>\n<p>CL: 5th</p>\n<p>Spell Needed: Immobilize</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 750,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Handful of threads"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!rsj0uxoNqCpH73dg",
+  "flags": {}
+}

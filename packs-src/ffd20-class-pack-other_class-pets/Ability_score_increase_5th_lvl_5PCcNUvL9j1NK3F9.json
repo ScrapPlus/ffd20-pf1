@@ -1,0 +1,38 @@
+{
+  "_id": "5PCcNUvL9j1NK3F9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Ability score increase 5th lvl",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Avatar"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "k9dq5otl",
+        "formula": "1",
+        "target": "str",
+        "type": "untypedPerm"
+      }
+    ],
+    "description": {
+      "value": "<p>Ability Score Increase (Ex): The avatar adds +1 to one of its ability scores.</p> <p>Once on a avatar go into changes to apply this to the correct ability scores, default is <strong>Str</strong>. Additional stats can be accounted for by adding them.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!5PCcNUvL9j1NK3F9",
+  "flags": {}
+}

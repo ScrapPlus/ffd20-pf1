@@ -1,0 +1,32 @@
+{
+  "_id": "gQkcAWlgNRqQBN1v",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/ice-aura.svg",
+  "name": "Gunnery Talent: Defensive Shot (Ex)",
+  "system": {
+    "changes": [
+      {
+        "_id": "Ts5ZeTHB",
+        "formula": "1",
+        "target": "ac",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gunner/gunnery-talents/\">Link to Ability on FFd20</a> This version updated on 02/11/2024</p><hr><p>Defensive Shot (Ex)</p><p>—</p><p>When the gunner makes a ranged attack with a firearm, all allies within 30 feet of her when she made the attack gain a +1 bonus to AC until the start of her next turn. Allies within range don't need to be within her line of sight to gain the bonus.</p><p></p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!gQkcAWlgNRqQBN1v",
+  "flags": {}
+}

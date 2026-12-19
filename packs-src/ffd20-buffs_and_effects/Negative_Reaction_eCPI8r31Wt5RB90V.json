@@ -1,0 +1,49 @@
+{
+  "_id": "eCPI8r31Wt5RB90V",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/downgrade.svg",
+  "name": "Negative Reaction",
+  "system": {
+    "changes": [
+      {
+        "_id": "rswQfFo4",
+        "formula": "-10",
+        "target": "skill.blf",
+        "type": "untyped"
+      },
+      {
+        "_id": "mPtIrOrX",
+        "formula": "-10",
+        "target": "skill.dip",
+        "type": "untyped"
+      },
+      {
+        "_id": "aR5nuqFZ",
+        "formula": "-10",
+        "target": "skill.int",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skill.prf",
+        "text": "-10 penalty to any performance combat checks it attempts"
+      }
+    ],
+    "description": {
+      "value": "<p>The target's actions and words fail to impress. The target of this spell takes a -10 penalty on any Bluff, Diplomacy, and Intimidate checks as well as any performance combat checks it attempts.</p><hr><p>@UUID[Compendium.ffd20-pf1.ffd20-spells.6h58PIf3FjfGAhMm]{Negative Reaction}</p>"
+    },
+    "duration": {
+      "units": "round"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!eCPI8r31Wt5RB90V",
+  "flags": {}
+}

@@ -1,0 +1,50 @@
+{
+  "_id": "vv2n6vRtaLU6mH9i",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/ice-aura.svg",
+  "name": "Faith Talent, Adv: Shining Light",
+  "system": {
+    "changes": [
+      {
+        "_id": "QBU9ayRJ",
+        "formula": "2",
+        "target": "allChecks",
+        "type": "sacred"
+      },
+      {
+        "_id": "GYmAZDTR",
+        "formula": "2",
+        "target": "attack",
+        "type": "sacred"
+      },
+      {
+        "_id": "2QLAhgfh",
+        "formula": "2",
+        "target": "allSavingThrows",
+        "type": "sacred"
+      },
+      {
+        "_id": "uMNCN9r4",
+        "formula": "2",
+        "target": "skills",
+        "type": "sacred"
+      }
+    ],
+    "description": {
+      "value": "<p>Good creatures within this burst are healed 1d6 points of damage per two cleric levels and receive a +2 sacred bonus on ability checks, attack rolls, saving throws, and skill checks for 1 round.</p>"
+    },
+    "duration": {
+      "units": "round",
+      "value": "1"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!vv2n6vRtaLU6mH9i",
+  "flags": {}
+}

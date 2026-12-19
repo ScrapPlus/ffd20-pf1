@@ -1,0 +1,57 @@
+{
+  "_id": "BqvJODjyeGnn5ROc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Magic Finale",
+  "system": {
+    "actions": [
+      {
+        "_id": "OWCGvHCHbQbhOobo",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You play a song of disruption, stripping an opponent of magical effects cast upon him. Each round this song is in effect, an enemy within 30 feet of the bard is affected by a Dispel spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/magic-finale/\">Magic Finale</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!BqvJODjyeGnn5ROc",
+  "flags": {}
+}

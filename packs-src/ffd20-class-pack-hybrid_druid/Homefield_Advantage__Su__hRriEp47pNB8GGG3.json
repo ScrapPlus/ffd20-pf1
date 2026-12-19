@@ -1,0 +1,59 @@
+{
+  "_id": "hRriEp47pNB8GGG3",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "moufgi2fN8rj2YNT",
+  "img": "icons/svg/book.svg",
+  "name": "Homefield Advantage (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "c3bpSuumxODUTBRk",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "measureTemplate": {
+          "size": "min(6,floor((@classes.druid.level+8)/4))*10",
+          "type": "circle"
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Druid"
+      ]
+    },
+    "description": {
+      "value": "<h2 id=\"class-features\">Class Features</h2><p>All of the following are class features of the druid.</p><h3 id=\"homefield-advantage\">Homefield Advantage (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 4th level, a druid has learned to access her favored terrain, wherever she may be. Once per day, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, she may treat the area within a 30-ft radius burst centered on her as one of her favored terrain (chosen upon activation). This ability lasts for 1 round per druid level. She gains an additional use of this ability at 8th, 12th, 16th and 20th level.</p><p>At 8th level, a druid’s homefield advantage radius increases by 10-ft.</p><p>At 12th level, the homefield advantage’s radius increases by another 10-ft. The duration for this ability is now in minutes per druid level.</p><p>At 16th level, the homefield advantage’s radius increases by another 10-ft.</p><p>At 20th level, the duration for this ability is now 10 minutes per druid level.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-07-03",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/druid/#homefield-advantage"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor(@classes.druid.level/4)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!hRriEp47pNB8GGG3",
+  "flags": {}
+}

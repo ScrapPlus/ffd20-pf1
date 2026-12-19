@@ -1,0 +1,70 @@
+{
+  "_id": "gcUZB6vYg7i4I8an",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Blackfire",
+  "system": {
+    "actions": [
+      {
+        "_id": "oV7DEMjj3cPQN2qz",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d4",
+              "types": [
+                "constitution damage"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude partial and Reflex negates — see description",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>With the dark words still on your tongue, a ray of black energy springs from your hand to wrap the indicated target in black flames that absorb heat rather than create it. The blackfire crackles and hisses, emanating the smells of hot metal and sulfur. You must succeed on a ranged touch attack with the ray to strike a target. On a successful attack, a living target is engulfed in chill black flames that feed on the fuel of their victim's life force. A creature engulfed in blackfire must make a successful Fortitude save each round that the spell is in effect or take 1d4 points of Constitution damage and become nauseated. A creature that makes its Fortitude save takes no damage for that round and is sickened instead. In addition to its effects on the subject, blackfire can spread rapidly. Each round on its turn, any living creature adjacent to a creature engulfed in blackfire must succeed on a Reflex save or become engulfed itself. Any creature that has its Constitution reduced to 0 or lower by the spell is turned into a pile of black ash and can be returned to life only by full-life, the caster of which must succeed on a DC 30 caster level check to restore the victim to life. If a creature succeeds on its Fortitude save in 3 consecutive rounds, the blackfire affecting it gutters out. The black flames cannot otherwise be extinguished by normal means (such as immersion in water or smothering), but a successful dispel snuffs it out.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/blackfire/\">Blackfire</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 8
+      }
+    },
+    "level": 8,
+    "school": "nec",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!gcUZB6vYg7i4I8an",
+  "flags": {}
+}

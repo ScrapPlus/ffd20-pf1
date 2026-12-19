@@ -1,0 +1,31 @@
+{
+  "_id": "Uk0T656xZ5rcPAxr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Werewolf's Fury",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker",
+        "Werewolf"
+      ]
+    },
+    "description": {
+      "value": "<p>At 15th level, a werewolf gains the ability to make several ferocious attacks with the same natural weapon. Instead of attacking with all her natural weapons, the werewolf can choose a single natural weapon and make a full attack with that natural weapon, gaining a second iterative attack at a -5 as if it was a manufactured weapon, gaining a third iterative attack at a -10, and gaining a fourth iterative attack at -15. When she does so, all her other natural attacks count as secondary attacks.</p> <p>This ability replaces rage strike.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Uk0T656xZ5rcPAxr",
+  "flags": {}
+}

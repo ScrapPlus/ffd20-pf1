@@ -1,0 +1,51 @@
+{
+  "_id": "5OoD42Hxid2r8627",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Undead Mastery (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "BkdcpshjRG7juY5e",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "special"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<h3>Undead Mastery (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>All undead creatures created by a necromancer who has reached 11th level or higher gain a +4 enhancement bonus to Strength and Dexterity and 2 additional hit points per Hit Die.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/#undead-mastery\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!5OoD42Hxid2r8627",
+  "flags": {}
+}

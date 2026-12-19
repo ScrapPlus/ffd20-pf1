@@ -1,0 +1,58 @@
+{
+  "_id": "TeecW8Pek4S97gOO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mystic Dance: Building Flourish",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "eTylCPBQmXqxZnWc",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "floor(@classes.dancer.level/2)"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite(s):</strong> Desperate Flourish<br /><br />A dancer can perform a dance that grants a bonus on Attack Rolls for all allies within 30 feet. For a duration of 1 round + 1 round per two dancer levels after 2nd, allies within range are granted a +1 bonus on Attack Rolls per four dancer levels after 2nd.</p> <p> </p> <p>Attack Bonus: [[floor((@classes.dancer.level -2)/4)]]</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Mystic Dance",
+      "Buff"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@resources.kiPool.value",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!TeecW8Pek4S97gOO",
+  "flags": {}
+}

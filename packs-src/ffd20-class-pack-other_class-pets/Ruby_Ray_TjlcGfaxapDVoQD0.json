@@ -1,0 +1,79 @@
+{
+  "_id": "TjlcGfaxapDVoQD0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Ruby Ray",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "UzwzHms1sXotVLzE",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d6 + 8"
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "ray"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "tag": "rubyRay"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Avatar"
+      ]
+    },
+    "description": {
+      "value": "<p>At 12th level, every 1d4+1 rounds, Carbuncle may fire a beam of energy from the ruby in his forehead as a standard action. Carbuncle may make a ranged touch attack against up to two visible targets, all within 30 feet. Each ray deals 2d6+8 points of non-elemental damage, and no two rays can strike the same target.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Attack",
+      "Avatar"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!TjlcGfaxapDVoQD0",
+  "flags": {}
+}

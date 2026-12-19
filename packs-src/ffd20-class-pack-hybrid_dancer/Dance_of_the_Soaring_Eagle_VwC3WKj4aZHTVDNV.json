@@ -1,0 +1,57 @@
+{
+  "_id": "VwC3WKj4aZHTVDNV",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Dance of the Soaring Eagle",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "0YO1XV2sNaxnrQCN",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "attack",
+        "text": "+4 if attacking from the air, +2 Damage to all attacks from the air."
+      }
+    ],
+    "description": {
+      "value": "<p>At 17th level, a dancer, while performing a battle dance, gains a fly speed equal to her base land speed with average maneuverability. If a flying dancer charges an opponent below her, she gains a +4 bonus on attack rolls and a +2 bonus on damage in place of the normal benefits of charging. She may use her dance of the springing tiger in conjunction with an aerial charge.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Flight"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!VwC3WKj4aZHTVDNV",
+  "flags": {}
+}

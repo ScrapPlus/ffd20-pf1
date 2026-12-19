@@ -1,0 +1,92 @@
+{
+  "_id": "UsZQq2WxQ01S9RcC",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "j0oxehmxFHWLPkVr",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/broil_mastery.png",
+  "name": "Grimoire",
+  "system": {
+    "actions": [
+      {
+        "_id": "jTCUe04WHOfdN4Gw",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rwak",
+        "activation": {
+          "type": "attack",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d4+max(@abilities.int.mod,@abilities.wis.mod)",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "extraAttacks": {
+          "type": "standard"
+        },
+        "name": "Dark Arts Attack",
+        "range": {
+          "units": "close"
+        },
+        "touch": true
+      },
+      {
+        "_id": "Lig0nFwandnpuGnw",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rwak",
+        "activation": {
+          "type": "attack",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d4+max(@abilities.int.mod,@abilities.wis.mod)",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "extraAttacks": {
+          "type": "standard"
+        },
+        "name": "Light Arts Attack",
+        "range": {
+          "units": "close"
+        },
+        "touch": true
+      }
+    ],
+    "description": {
+      "value": "<h3 id=\"grimoire\">Grimoire (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>Beginning of 1st level, books and tomes become deadly weapons in the hands of a scholar. Functioning only in the hands of a scholar, a book or tome read by a scholar deals 1d4 + her highest mental ability score modifier points of shadow damage while under Dark Arts and 1d4 + her highest mental ability score modifier points of holy damage while under Light Arts. The scholar must make a ranged touch attack that has a range of 25 feet + 5 feet per two scholar levels after 1st. A book or tome can be enchanted as a magic weapon.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "ability"
+  },
+  "type": "attack",
+  "effects": [],
+  "_key": "!items!UsZQq2WxQ01S9RcC",
+  "flags": {}
+}

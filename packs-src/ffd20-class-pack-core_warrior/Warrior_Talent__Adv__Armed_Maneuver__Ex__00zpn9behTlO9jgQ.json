@@ -1,0 +1,33 @@
+{
+  "_id": "00zpn9behTlO9jgQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Talent, Adv: Armed Maneuver (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "contextNotes": [
+      {
+        "target": "cmb",
+        "text": "+[[(floor(((@classes.warrior.level) +3)/4))]] bonus on all combat maneuver checks he makes with the following maneuvers: None picked"
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/warrior-talents/\">Warrior Talents on FFd20</a> This version updated on 09/23/2023</p><hr><h2>Armed Maneuver (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h2><h3>—</h3><p>The warrior chooses one of the following combat maneuvers: bull rush, dirty trick, grapple, overrun, or steal. He adds his chosen weapon bonus on all combat maneuver checks he makes with that maneuver. In addition, if the warrior has the Improved maneuver feat associated with that combat maneuver, he can make use of certain weapons to aid him when attempting such a maneuver. When wielding such a weapon he adds the weapon's enhancement bonus to attack rolls on the maneuver check. The maneuvers and weapon types are listed in the table below:</p><ul><li><p>Bull rush or overrun: Any shield the warrior can shield bash with, two-handed weapons, or one-handed weapons wielded in two hands</p></li><li><p>Dirty trick: Light weapons, weapons the warrior can use with Weapon Finesse, or weapons with the distracting special feature</p></li><li><p>Grapple: Weapons with the grapple special feature</p></li><li><p>Steal: Weapons with the disarm special feature</p></li></ul><p><br>The warrior can choose this option more than once, each time it applies to a new maneuver.</p><hr><p>Programming note</p><p>add chosen maneuver to the context note on the changes tab.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Warrior Talent, Adv"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!00zpn9behTlO9jgQ",
+  "flags": {}
+}

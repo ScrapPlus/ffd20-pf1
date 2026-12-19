@@ -1,0 +1,59 @@
+{
+  "_id": "O421eCBpTx4S9wQe",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Summon Monster II",
+  "system": {
+    "actions": [
+      {
+        "_id": "q2B1UM8NadM3YgR9",
+        "activation": {
+          "type": "round",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "effect": "one summoned creature",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        }
+      }
+    ],
+    "description": {
+      "value": "<h2>Table: Summon Monster II</h2> <table> <thead> <tr> <th>Creature</th> <th>Subtype(s)</th> </tr> </thead> <tbody> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/summoned-creatures/summoned-creature-centipede/\">Centipede*</a></td> <td>[(holy/shadow)]</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/summoned-creatures/summoned-creature-cave-bat/\">Cave Bat*</a></td> <td>(Avian, [holy/shadow])</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/summoned-creatures/summoned-creature-cobra/\">Cobra*</a></td> <td>(Reptilian, [holy/shadow])</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/outsiders/elemental-family/\">Elemental (Minor)</a></td> <td>(Elemental, Extraplanar)</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/outsiders/hedgehog-pie-family/hedgehog-pie/\">Hedgehog Pie</a></td> <td>(Daemon, Evil, Extraplanar)</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/outsiders/imp-family/gremlin/\">Gremlin</a></td> <td>(Devil, Evil, Extraplanar, Lawful)</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/outsiders/imp-family/imp/\">Imp</a></td> <td>(Devil, Evil, Extraplanar, Lawful)</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/summoned-creatures/summoned-creature-tarantula/\">Tarantula*</a></td> <td>[(holy/shadow)]</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/summoned-creatures/summoned-creature-wolf/\">Wolf*</a></td> <td>[(holy/shadow)]</td> </tr> <tr> <td><a href=\"https://www.finalfantasyd20.com/bestiary/summoned-creatures/summoned-creature-vulture/\">Vulture*</a></td> <td>(Avian, [holy/shadow])</td> </tr> </tbody> </table> <p> </p> <p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-monster-i\">Summon Monster I</a>, except that you can summon one creature from the 2nd-level list with a CR rating of 1 or lower, or 1d3 creatures of the same kind from the <a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-monster-i\">1st-level list</a>.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/summon-monster-ii/\">Summon Monster II</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 2,
+        "Summoner": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!O421eCBpTx4S9wQe",
+  "flags": {}
+}

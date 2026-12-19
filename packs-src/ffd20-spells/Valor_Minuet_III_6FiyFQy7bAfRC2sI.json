@@ -1,0 +1,66 @@
+{
+  "_id": "6FiyFQy7bAfRC2sI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "WORyR1H3LhXUM6Qn",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-musical.svg",
+  "name": "Valor Minuet III",
+  "system": {
+    "actions": [
+      {
+        "_id": "Nez7NRnUMr0kG6SQ",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30ft radius",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds(1 + Cha mod)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-musical.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "allies within 30ft"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You play the song of valor, granting allies a bonus to weapon damage rolls. Each round this song is in effect, allies within 30 feet of the bard gain a +6 morale bonus to weapon damage rolls. </p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/v/valor-minuet-iii/\">Link to Spell on FFd20</a> This version updated on 03/31/2023</p><hr /><p>@UUID[Compendium.ffd20-pf1.ffd20-buffs_and_effects.Qk2fDwiDFTtGQ6hb]{Valor Minuet}</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!6FiyFQy7bAfRC2sI",
+  "flags": {
+    "ffd20-pf1": {
+      "srInfo": "harmless"
+    }
+  }
+}

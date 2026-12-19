@@ -1,0 +1,68 @@
+{
+  "_id": "qZIsHrH5DjlAKflm",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Bioja",
+  "system": {
+    "actions": [
+      {
+        "_id": "SKHMuo0GPGTnQn4k",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "4d4 + @ablMod",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "One creature/two levels (maximum of 10)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/b/bio\">Bio</a>, except it deals 4d4 + casting modifier (Intelligence or Charisma) points of non-elemental damage per round and it affects one creature per two levels (maximum of 10) within 50 feet of each other.</p> <p> </p> <p>The target of this spell receives the Sap status effect. The victim will take 2d4 + casting modifier (Intelligence or Charisma) points of non-elemental damage per round.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/bioja/\">Bioja</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/bio/\">Bio</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 9,
+        "Necromancer": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!qZIsHrH5DjlAKflm",
+  "flags": {}
+}

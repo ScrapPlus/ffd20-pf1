@@ -1,0 +1,58 @@
+{
+  "_id": "0qTQNUonWspvwDsi",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/assassinate.png",
+  "name": "Assassinate",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "lDVq1al3KIBzooOU",
+        "actionType": "save",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "special"
+          }
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/assassinate.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+(floor((@classes.thief.level)/2))+@abilites.int.mod",
+          "description": "Save or Die",
+          "type": "fort"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Thief",
+        "Solid Snake"
+      ]
+    },
+    "description": {
+      "value": "<p>At 10th level, a solid snake can kill foes that are unable to defend themselves. To attempt to assassinate a target, the solid snake must first study his target for 1 round as a standard action. On the following round, if the solid snake makes a sneak attack against the target and that target is denied its Dexterity bonus to AC, the sneak attack has the additional effect of possibly killing the target. This attempt automatically fails if the target recognizes the solid snake as an enemy. If the sneak attack is successful, the target must attempt a Fortitude saving throw with a DC equal to 10 + half of the thief's level + his Intelligence modifier. If the target fails this save, it dies; otherwise, the target takes the sneak attack damage as normal and is then immune to that solid snake's assassinate ability for 24 hours.</p> <p> </p> <p>This ability replaces mug.</p> <p> </p> <p>At 19th level, once per day, a solid snake can use his assassinate ability against a foe without studying the foe beforehand. He must still sneak attack his foe using a melee weapon that deals damage.</p> <p> </p> <p>This ability replaces shadow step.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!0qTQNUonWspvwDsi",
+  "flags": {}
+}

@@ -1,0 +1,59 @@
+{
+  "_id": "pABmEJkq46idj1a9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Frightful Dance",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "EBmHWzxqtJ2mYJkY",
+        "actionType": "save",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Creatures targetted by this ability cannot be affected again for 24 hours."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "@abilities.cha.mod+10+floor(@classes.dancer.level/2)",
+          "description": "Negate Shaken/Panicked",
+          "type": "will"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 11th level, a dancer can perform a battle dance to scare her enemies. Whenever the dancer starts or maintains a frightful dance, all enemies within 30 feet who can see her must succeed on a Will save (DC 10 + half of the dancer's level + her Charisma modifier) or be shaken for as long as she maintains the dance. Creatures failing this save that are already shaken become frightened, and those that are already frightened become panicked. A creature can't be affected again by your frightful dance effect for 24 hours whether or not it succeeds on the saving throw.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!pABmEJkq46idj1a9",
+  "flags": {}
+}

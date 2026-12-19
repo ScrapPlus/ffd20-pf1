@@ -1,0 +1,30 @@
+{
+  "_id": "iOg7ONCJtAKz8fLB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Fight Response",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>When a berserker with this rage power attempts a saving throw against a fear effect, he can enter a rage as an immediate action (as long as he would normally be able to enter rage). This consumes 3 rounds of the berserker's daily allotment of rage rounds, but the berserker can maintain the rage each round on his turn normally. Any benefits from the berserker's rage apply immediately, so he gains his bonus on Will saves against the effect that required the initial saving throw. Unlike most rage powers, this rage power's effects are useful only when the berserker is not raging.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!iOg7ONCJtAKz8fLB",
+  "flags": {}
+}

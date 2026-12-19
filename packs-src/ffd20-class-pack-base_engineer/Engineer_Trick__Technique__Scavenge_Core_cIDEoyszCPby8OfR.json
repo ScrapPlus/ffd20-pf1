@@ -1,0 +1,33 @@
+{
+  "_id": "cIDEoyszCPby8OfR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Technique: Scavenge Core",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>The engineer learns to harden the core of his automaton and even imbue it with the magical energies of its constituent item. If the engineer's automaton is destroyed or dismantled, the engineer can harvest the core from the wreckage and place it into a new automaton. This new automaton gains all the magical enhancements of the old one, including enhancement bonuses and other properties. However, these enhancements override all magical enchantments provided by items used to construct the new automaton.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!cIDEoyszCPby8OfR",
+  "flags": {}
+}

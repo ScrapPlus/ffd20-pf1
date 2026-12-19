@@ -1,0 +1,29 @@
+{
+  "_id": "JF6HF8JU0NNPoExf",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Creature Magic",
+  "system": {
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>A blue mage has the power to gain new spells from creatures that have supernatural abilities by learning from them. The blue mage must witness the creature use its abilities for the blue mage to learn by making an appropriate Knowledge (see below) skill check or learn by being struck by the ability (she learns the spell automatically if she is struck by the spell, even if she makes a save), she cannot learn by observing blue mage spells via the use of wondrous items or being cast by another blue mage. The initial skill check is DC 15 + 2 per spell level of the ability. A blue mage begins play with 2 1st level blue mage spells of her choice. Each time a character attains a new blue mage level, she gains one spell of her choice to add to her list of spells (the free spell must be of a spell level she can cast). In addition, if a blue mage is created beyond the 1st level, she gains an additional spell of her highest spell level she has access to for each blue mage level after the 1st. Unlike the other mages, a blue mage cannot purchase or find scrolls to add spells to her spells known list, but she can learn new blue mage spells from another blue mage.</p> <ul> <li>Arcana (dragons, magical beasts)</li> <li>Dungeoneering (aberrations, oozes)</li> <li>Engineering or Technology (constructs)</li> <li>Local (humanoids, monstrous humanoids)</li> <li>Nature (animals, fey, plants, vermin)</li> <li>Planes (outsiders)</li> <li>Religion (undead)</li> </ul> <p>Once learned, the ability becomes a spell in the <a href=\"https://www.finalfantasyd20.com/magic/spells-by-class/blue-mage/\">blue mage's known spells list</a>. See the monster's description to find out the spell level of a creature's supernatural abilities. The blue mage can learn spells above her spell level, but cannot cast those spells until she has attain the level to be able to cast them. The only limitation to this is the blue mage cannot learn Limit Breaks through the use of this ability. Any supernatural abilities learned through this ability that doesn't have a duration will have a duration of 1 round per blue mage level. When a blue mage casts a spell that is always centered on herself, and is either a burst, spread, or has a radius, she may exclude herself from its effects.</p> <p> </p> <p>To learn or cast a spell, the blue mage must have an Intelligence score equal to at least 10 + the spell level (Int 11 for 1st-<wbr />level spells, Int 12 for 2nd-<wbr />level spells, and so forth). The Difficulty Class for a saving throw against a blue mage's spell is 10 + the spell level + the blue mage's Intelligence modifier. In addition, a blue mage gains additional MP for having a high attribute (Intelligence&mdash;see <strong>Table: Bonus MP per Day (by Spell Level)</strong> on the <a href=\"https://www.finalfantasyd20.com/system-rules/mp-system/\">MP System page</a>).</p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#creature-magic\">Link to Creature Magic on FFd20</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!JF6HF8JU0NNPoExf",
+  "flags": {}
+}

@@ -1,0 +1,57 @@
+{
+  "_id": "pcsvVReKm8V9Yrc7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Alluring Air",
+  "system": {
+    "actions": [
+      {
+        "_id": "pP00xB9QorAx0B8B",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You play a soft melody, causing an enemy to be confused. Each round this song is in effect, an enemy within 30 feet of the bard suffers the Confuse status effect.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/alluring-air/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!pcsvVReKm8V9Yrc7",
+  "flags": {}
+}

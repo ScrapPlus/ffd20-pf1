@@ -1,0 +1,65 @@
+{
+  "_id": "n7GwWLrj4JSOxIBX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Bwi8Z5hE1k3UOalu",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+  "name": "Unholy Nimbus",
+  "system": {
+    "actions": [
+      {
+        "_id": "keURYxPIdcUM05gG",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "swift"
+        },
+        "area": "60-ft.-radius burst centered on you",
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1d10]] rounds; see text (1d10 rounds)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+        "measureTemplate": {
+          "size": "60",
+          "type": "circle"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Will negate",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster can emulate the unholy nimbus of a nalfeshnee demon. The caster can create a nimbus of unholy light, causing nauseating beams of writhing color to play around his body. One round later, the light bursts in a 60-foot radius. Any non-demon creature caught within this area must succeed on a Will save or be dazed for 1d10 rounds as visions of madness hound it. The caster is immune to this effect.</p><hr /><p><strong>Learned From</strong> nalfeshnee demon</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/u/unholy-nimbus/\">Link to Spell on FFd20</a> This version updated on 03/30/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 8
+      }
+    },
+    "level": 8,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!n7GwWLrj4JSOxIBX",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

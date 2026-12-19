@@ -1,0 +1,31 @@
+{
+  "_id": "DoyPa3oxMhYRgZ4j",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Hume Trait - Skilled",
+  "system": {
+    "changes": [
+      {
+        "_id": "FhC89klp",
+        "formula": "@attributes.hd.total",
+        "target": "bonusSkillRanks",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<p>Humes gain an additional skill rank at first level and one additional rank whenever they gain a level.</p>"
+    },
+    "subType": "racial",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!DoyPa3oxMhYRgZ4j",
+  "flags": {}
+}

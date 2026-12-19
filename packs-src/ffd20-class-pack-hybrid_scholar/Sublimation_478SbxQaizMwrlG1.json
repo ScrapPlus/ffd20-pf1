@@ -1,0 +1,113 @@
+{
+  "_id": "478SbxQaizMwrlG1",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ESpqdWEkW4HH9cSb",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+  "name": "Sublimation",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "XGpfLguy3mnpMub0",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "@classes.scholar.level"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/energy_drain.png",
+        "name": "Activate",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "sublimation"
+      },
+      {
+        "_id": "zMO36UAdnMNUEVMj",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "4"
+            }
+          ]
+        },
+        "name": "HP drain",
+        "target": {
+          "value": "Self"
+        },
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      },
+      {
+        "_id": "qEAFBI0RreVF5hD0",
+        "actionType": "heal",
+        "activation": {
+          "type": "nonaction",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "name": "MP Gain",
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Scholar"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Remember to activate both HP drain and MP gain at the start of your turn as long as the effect is in place</p>",
+      "value": "<h3 id=\"sublimation\">Sublimation (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 10th level, 3 times per day, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, a scholar may activate this ability which lasts 1 round per scholar level. Each round, the scholar is drained of 4 HPs and gains 1 MP. Once activated, it cannot be stopped and either runs its course, or the caster falls unconscious, which cancels this ability.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 3
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!478SbxQaizMwrlG1",
+  "flags": {}
+}

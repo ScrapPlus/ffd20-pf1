@@ -1,0 +1,33 @@
+{
+  "_id": "4kd5ozaPcibwRmOI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Temporal Talents: Steady Hand",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>The time mage can rewind time by small amounts to erase any minor mistakes he makes as a result of distraction around him. By spending a mote, the time mage may use skills reliably even under adverse conditions. Once he spends the mote, he may take 10 on any single skill check made before the end of his next round, even if stress and distractions would normally prevent him from doing so.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Temporal Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!4kd5ozaPcibwRmOI",
+  "flags": {}
+}

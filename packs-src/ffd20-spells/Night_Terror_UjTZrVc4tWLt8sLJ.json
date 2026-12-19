@@ -1,0 +1,111 @@
+{
+  "_id": "UjTZrVc4tWLt8sLJ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "AZbG8xzdXweuBESU",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+  "name": "Night Terror",
+  "system": {
+    "actions": [
+      {
+        "_id": "fpKnFsmwPHdNyirz",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "15d4",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "Instantaneous; see text"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "100"
+        },
+        "save": {
+          "description": "Will negates, failure Frightened status effect for [[1d6]] rounds",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      },
+      {
+        "_id": "p09h3WufRFjlXq6D",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "15d8",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "Instantaneous; see text"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+        "name": "Use (Sleeping Target)",
+        "range": {
+          "units": "ft",
+          "value": "100"
+        },
+        "save": {
+          "description": "Will negates, failure Panicked status effect for [[1d8]] rounds",
+          "type": "will"
+        },
+        "target": {
+          "value": "one sleeping creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates Diabolos's ability to inflict an inner nightmare within a target creature. The subject must make a Will save or take 15d4 points of shadow damage and is inflicted with Frightened status effect for 1d6 rounds. If the victim is asleep, the target takes 15d8 points of shadow damage and is inflicted with the Panicked status effect for 1d8 rounds instead.</p><hr /><p><strong>Learned From</strong> diabolos</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/n/night-terror/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 7
+      }
+    },
+    "level": 7,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!UjTZrVc4tWLt8sLJ",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "NzhyviKZMdF9XzaO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Forms: Elemental Rage",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Elemental Rage (Su): When a berserker enters a rage, he chooses an element type (earth, fire, ice, lightning, water, or wind). While in a rage, he gains an elemental aura of the chosen element type. Creatures within five feet of the berserker at start of his turn take 1d6 points of element damage of the selected type. The berserker's attacks deal an additional 1d6 points of element damage of the selected type.</p> <p>Greater Elemental Rage (Su): At 11th level, a berserker's elemental aura deals 2d6 points of element damage.</p> <p>Mighty Elemental Rage (Su): At 20th level, a berserker's elemental aura deals 4d6 points of element damage.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!NzhyviKZMdF9XzaO",
+  "flags": {}
+}

@@ -1,0 +1,35 @@
+{
+  "_id": "6EkKdOTbsHKzQPDj",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Dragoon Talent: Glide (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "changes": [
+      {
+        "_id": "6QuGeTw1",
+        "formula": "@item.level",
+        "target": "bonusSkillRanks",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/dragoon-talents/\">Dragoon Talents on FFd20</a> This version updated on 09/27/2023</p><h2>Glide (Ex)</h2><h3>Deadly Lancer class feature</h3><h4>A dragoon with this talent gains 5 feet of horizontal range for every 5 feet of altitude achieved for his dive attack.</h4>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Dragoon Talent"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!6EkKdOTbsHKzQPDj",
+  "flags": {}
+}

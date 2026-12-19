@@ -1,0 +1,76 @@
+{
+  "_id": "oyO2fTrkrkIrThBe",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Detect Magic",
+  "system": {
+    "actions": [
+      {
+        "_id": "GgIum3juxgY8fVOP",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "cone-shaped emanation",
+        "duration": {
+          "concentration": true,
+          "units": "minute",
+          "value": "@cl"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You detect magical auras. The amount of information revealed depends on how long you study a particular area or subject.</p> <p><em>1st Round</em>: Presence or absence of magical auras.</p> <p><em>2nd Round</em>: Number of different magical auras and the power of the most potent aura.</p> <p><em>3rd Round</em>: The strength and location of each aura. If the items or creatures bearing the auras are in line of sight, you can make Knowledge (arcana) skill checks to determine the school of magic involved in each. (Make one check per aura: DC 15 + spell level, or 15 + 1/2 caster level for a nonspell effect.) If the aura emanates from a magic item, you can attempt to identify its properties (see Spellcraft). Magical areas, multiple types of magic, or strong local magical emanations may distort or conceal weaker auras.</p><p><em>Aura Strength</em>: An aura's power depends on a spell's functioning spell level or an item's caster level; see the accompanying table. If an aura falls into more than one category, <em>detect magic</em> indicates the stronger of the two.</p><h2>Table: Detect Magic Aura Power</h2> <table><thead><tr><td>Spell or Object</td><th colspan=\"4\">Aura Power</th> </tr></thead><tbody><tr><td></td><td>Faint</td><td>Moderate</td> <td>Strong</td><td>Overwhelming</td></tr><tr><td>Functioning spell (spell level)</td><td>3rd or lower</td><td>4th-6th</td><td>7th-9th</td> <td>10th+ (deity-level)</td></tr><tr><td>Magic item (caster level)</td> <td>5th or power</td><td>6th-11th</td><td>12th-20th</td> <td>21st+ (artifact)</td></tr></tbody></table> <p>Lingering Aura: A magical aura lingers after its original source dissipates (in the case of a spell) or is destroyed (in the case of a magic item). If detect magic is cast and directed at such a location, the spell indicates an aura strength of dim (even weaker than a faint aura). How long the aura lingers at this dim level depends on its original power:</p> <table><thead><tr><td>Original Strength</td> <td>Duration of Lingering Aura</td></tr></thead><tbody><tr> <td>Faint</td><td>1d6 rounds</td></tr><tr><td>Moderate</td> <td>1d6 minutes</td></tr><tr><td>Strong</td><td>1d6x10 minutes</td> </tr><tr><td>Overwhelming</td><td>1d6 days</td></tr></tbody></table> <p>Outsiders and elementals are not magical in themselves, but if they are summoned, the conjuration spell registers. Each round, you can turn to detect magic in a new area. The spell can penetrate barriers, but 1 foot of stone, 1 inch of common metal, a thin sheet of lead, or 3 feet of wood or dirt blocks it.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 0,
+        "Black Mage": 0,
+        "Blue Mage": 0,
+        "Druid": 0,
+        "Geomancer": 0,
+        "Illusionist": 0,
+        "Necromancer": 0,
+        "Red Mage": 0,
+        "Summoner": 0,
+        "Time Mage": 0,
+        "White Mage": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2025-03-18",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/d/detect-magic/"
+      }
+    ],
+    "sr": false,
+    "subschool": [
+      "divination"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!oyO2fTrkrkIrThBe",
+  "flags": {}
+}

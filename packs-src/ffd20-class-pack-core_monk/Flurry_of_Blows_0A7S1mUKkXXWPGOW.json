@@ -1,0 +1,35 @@
+{
+  "_id": "0A7S1mUKkXXWPGOW",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "zIWonj1m6jgjcs35",
+  "img": "icons/svg/book.svg",
+  "name": "Flurry of Blows",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "description": {
+      "instructions": "<p>System does not play well for mixing weapons into a single attack so each iteration will need to be programmed individually. when using only a single weapon or unarmed only the extra attacks can be added by setting extra attacks to [[Iterative + Custom]] and adding (1+floor(@classes.monk.level/11)) to the attack count formula</p>",
+      "value": "<h3>Flurry of Blows (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 1st level, a monk can make a flurry of blows as a full-attack action. When making a flurry of blows, the monk can make one additional attack at his highest base attack bonus. This additional attack stacks with the bonus attacks from <a href=\"https://www.finalfantasyd20.com/magic/spells/h/haste/\">Haste</a> and other similar effects. When using this ability, the monk can make these attacks with any combination of his unarmed strikes and weapons that have the monk special weapon quality. He takes no penalty for using multiple weapons when making a flurry of blows, but he does not gain any additional attacks beyond what’s already granted by the flurry for doing so. (He can still gain additional attacks from a high base attack bonus, from this ability, and from <a href=\"https://www.finalfantasyd20.com/magic/spells/h/haste/\">Haste</a><em>&nbsp;</em>and similar effects).</p><p>At 11th level, a monk can make an additional attack at his highest base attack bonus whenever he makes a flurry of blows. This stacks with the first attack from this ability and additional attacks from <a href=\"https://www.finalfantasyd20.com/magic/spells/h/haste/\">Haste</a>&nbsp;and similar effects.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/"
+      }
+    ],
+    "subType": "classFeat"
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!0A7S1mUKkXXWPGOW",
+  "flags": {}
+}

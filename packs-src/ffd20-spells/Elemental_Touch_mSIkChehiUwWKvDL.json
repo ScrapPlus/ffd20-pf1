@@ -1,0 +1,73 @@
+{
+  "_id": "mSIkChehiUwWKvDL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Elemental Touch",
+  "system": {
+    "actions": [
+      {
+        "_id": "wOxlkCDqG41aAQry",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "See description"
+        },
+        "target": {
+          "value": "self"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Upon completing the casting of this spell, elemental energy infuses your hands.</p> <p>Choose an elemental type: earth, fire, ice, lightning, water, or wind. You gain a melee touch attack causing 1d6 points of damage of that elemental type, along with a special effect described below. You also deal elemental damage and the related special effect when you attack with your hands using an unarmed strike, a single claw, or a single slam attack. This bonus damage can never apply to multiple weapons.</p> <p>Earth: Your touch attack inflicts a creature with the Weighted status effect, a Fortitude save to negate.<br />Fire: Your touch attack inflicts a creature with the Burning status effect, a Reflex save to negate.<br />Ice: Your touch attack inflicts a creature with the Frozen status effect, a Fortitude save to negate.<br />Lightning: Your touch attack inflicts a creature with the Static status effect, a Reflex save to negate.<br />Water: Your touch attack inflicts a creature with the Drenched status effect, a Fortitude save to negate.<br />Wind: Your touch attack inflicts a creature with the Squalled status effect, a Reflex save to negate.</p> <p>Subsequent attacks inflict the normal damage, but the additional effects do not stack. This spell grants no special protection to anything held in or worn on your hands. When you cast this spell to deal earth, fire, ice, lightning, water, or wind damage, it is a spell of that type.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/elemental-touch/\">Elemental Touch</a></p>"
+    },
+    "descriptors": [
+      "All"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 2,
+        "Geomancer": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!mSIkChehiUwWKvDL",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "ele"
+      ]
+    }
+  }
+}

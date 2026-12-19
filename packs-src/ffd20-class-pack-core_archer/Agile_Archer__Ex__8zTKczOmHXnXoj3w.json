@@ -1,0 +1,39 @@
+{
+  "_id": "8zTKczOmHXnXoj3w",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "OnjSNS9JSXu5ghly",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-JobIcons/03_DPS/Class/Archer.png",
+  "name": "Agile Archer (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Archer"
+      ]
+    },
+    "description": {
+      "instructions": "<p>To properly apply this each weapon attack needs to be configured with using dex as bonus to damage.</p>",
+      "value": "<h3 id=\"agile-archer\">Agile Archer (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Starting at 3rd level, when making a ranged attack an archer may add his Dexterity modifier (this bonus is halved if he has a level in another non-prestige class and this is not his favored class) to the damage roll while using a bow or crossbow. If an effect or item would allow an archer to use his Strength for ranged weapon damage rolls, he instead uses Dexterity, but it doesn’t stack. For example, an archer using a composite longbow can decide to use his STR modifier up to the rating of the bow, or use all of his DEX modifier to damage regardless of the composite bow’s rating.</p><p>An archer still takes the <a href=\"https://www.d20pfsrd.com/BASICS-ABILITY-SCORES/ability-scores/#Strength_Str\">penalty to damage</a> from having a STR modifier lower than 0 made with non-composite bows, as well as the -2 penalty on attacks rolls and damage penalty when having a STR modifier lower than the <a href=\"https://www.d20pfsrd.com/equipment/weapons/weapon-descriptions/longbow-composite\">composite</a> value of a composite bow.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-09",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/archer/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!8zTKczOmHXnXoj3w",
+  "flags": {}
+}

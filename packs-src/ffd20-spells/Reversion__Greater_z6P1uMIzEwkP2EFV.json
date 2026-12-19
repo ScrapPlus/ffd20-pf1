@@ -1,0 +1,78 @@
+{
+  "_id": "z6P1uMIzEwkP2EFV",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Reversion, Greater",
+  "system": {
+    "actions": [
+      {
+        "_id": "QBxkfA5lyu7tOggW",
+        "actionType": "heal",
+        "activation": {
+          "cost": 20,
+          "type": "minute",
+          "unchained": {
+            "cost": 20,
+            "type": "minute"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d8 + min(@cl, 15)",
+              "types": [
+                "hit points"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "hour",
+          "value": "24"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You create an imperfect replica of yourself within the time stream at the time the spell is cast. You must currently have a number of hit points equal to or greater than half your maximum hit points to cast the spell. If at any time during the duration of the spell you are brought below half your maximum hit points, you can end this spell as an immediate action to absorb strength from your replica and immediately regain a number of hit points equal to 3d8 plus 1 point per caster level (maximum +15).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/reversion-greater/\">Reversion, Greater</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!z6P1uMIzEwkP2EFV",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "crnheal"
+      ]
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "_id": "nnLAqWL3rvp3ieha",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NUfIn4LDYA5Nya0d",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Woundra",
+  "system": {
+    "actions": [
+      {
+        "_id": "CeIIQq69IIYHJKSa",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "10-ft.-radius burst",
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[2d6]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "10",
+          "type": "circle"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Fortitude partial",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Your opponents' skin and muscle split all over, as though being cut into by a storm of invisible knives, dealing 5d6 points of non-elemental damage. Creatures who fail the saving throw take 2d4 bleed damage per round for the duration of the spell or until they receive magical healing. Success negates the bleed damage.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/woundra/\">Woundra </a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 4
+      }
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!nnLAqWL3rvp3ieha",
+  "flags": {}
+}

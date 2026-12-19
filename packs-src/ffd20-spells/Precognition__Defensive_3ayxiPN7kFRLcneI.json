@@ -1,0 +1,63 @@
+{
+  "_id": "3ayxiPN7kFRLcneI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Precognition, Defensive",
+  "system": {
+    "actions": [
+      {
+        "_id": "QSsnj1OyQ3IoyRYc",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You grant the subject's awareness to extend a fraction of a second into the future, allowing them to better evade an opponent's blows. The subject gains a +1 insight bonus to AC and on all saving throws. If caught in a situation where their Dexterity bonus isn't applied to their Armor Class, this bonus to AC and saving throws does not apply.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/precognition-defensive/\">Precognition, Defensive</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!3ayxiPN7kFRLcneI",
+  "flags": {}
+}

@@ -1,0 +1,90 @@
+{
+  "_id": "LlRNvHF68V9wJMRm",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Moomba",
+  "system": {
+    "changes": [
+      {
+        "_id": "1pwyw965",
+        "formula": "2",
+        "target": "con",
+        "type": "racial"
+      },
+      {
+        "_id": "h72exlo1",
+        "formula": "2",
+        "target": "cha",
+        "type": "racial"
+      },
+      {
+        "_id": "vthl6ed5",
+        "formula": "-2",
+        "target": "int",
+        "type": "racial"
+      },
+      {
+        "_id": "4tssp7ez",
+        "formula": "50",
+        "operator": "set",
+        "target": "landSpeed",
+        "type": "racial"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "conChecks",
+        "text": "Desert Runner: Moombas receive a +4 racial bonus on Constitution checks and Fortitude saves to avoid fatigue and exhaustion, as well as any other ill effects from running, forced marches, starvation, thirst, and hot or cold environments."
+      },
+      {
+        "target": "cmd",
+        "text": "Stability: Moombas receive a +4 racial bonus to their CMD when resisting bull rush or trip attempts while standing on the ground."
+      },
+      {
+        "target": "fort",
+        "text": "Desert Runner: Moombas receive a +4 racial bonus on Constitution checks and Fortitude saves to avoid fatigue and exhaustion, as well as any other ill effects from running, forced marches, starvation, thirst, and hot or cold environments."
+      },
+      {
+        "target": "skill.dip",
+        "text": "Choco / Mog buddies: Moombas are incredibly close with moogles and chocobos, gaining a +4 bonus on any Diplomacy, Bluff, Wild Empathy and Ride checks with them."
+      },
+      {
+        "target": "skill.blf",
+        "text": "Choco / Mog buddies: Moombas are incredibly close with moogles and chocobos, gaining a +4 bonus on any Diplomacy, Bluff, Wild Empathy and Ride checks with them."
+      },
+      {
+        "target": "skill.han",
+        "text": "Choco / Mog buddies: Moombas are incredibly close with moogles and chocobos, gaining a +4 bonus on any Diplomacy, Bluff, Wild Empathy and Ride checks with them."
+      },
+      {
+        "target": "skill.rid",
+        "text": "Choco / Mog buddies: Moombas are incredibly close with moogles and chocobos, gaining a +4 bonus on any Diplomacy, Bluff, Wild Empathy and Ride checks with them."
+      },
+      {
+        "target": "skill.dip",
+        "text": "Broken Language: Moombas cannot speak any language fully and so take a -4 when using Diplomacy, except against moombas, shumi, moogles, and chocobos."
+      }
+    ],
+    "creatureSubtypes": [
+      "moomba",
+      "Base Race"
+    ],
+    "creatureTypes": [
+      "humanoid"
+    ],
+    "description": {
+      "value": "<p>Moombas are cute bipedal/quadrupedal lion-like creatures with opposable thumbs and with fur that spikes at the ends of their heads, tails and elbows. Their fur colors range from light browns and oranges to deep reds. They stand at around 3 feet and 3 inches tall on average though are often seen on all fours when in movement. Their paws are of a larger size than normal, which leads to them being capable predators if not for their soft nature.</p> <p>As one of the many final stages in the evolving life cycle of a shumi, moombas are treated highly within their own settlements, especially by their shumi relatives. While revered by shumi, moombas are often treated as slaves or laborers by non-shumi, this is possibly due to their lack of normal speech or outward intelligence.</p> <p>As the final stage of a shumi, the moombas are generally benign, good-natured and hard-working, this is solidified even more when non-shumi \"force\" them into work beyond their understanding. Within shumi settlements, moombas are regarded as the best of their kind, with plenty of non-vocal communication being had amongst all moomba and shumi.</p> <p><a href=\"https://www.finalfantasyd20.com/races/base-races/moomba/\">View Moomba on the FFd20 site</a></p> <h2>Starting Age</h2> <table> <thead> <tr> <td>Adulthood</td> <td>Intuitive</td> <td>Self-Taught</td> <td>Trained</td> </tr> </thead> <tbody> <tr> <td>0(4) years</td> <td>+1d4 years<br />(1 - 4 years)</td> <td>+2d4 years<br />(2 - 8 years)</td> <td>+3d4 years<br />(3 - 12 years)</td> </tr> </tbody> </table> <ul> <li>Moombas transform from shumi, and thus are fully-grown adults at 0 years old of being a moomba. For overall age combine this with their shumi age.</li> <li>Intuitive includes Astrologians, Beastmasters, Gamblers, Geomancers, Illusionists, and Thieves.</li> <li>Self-Taught includes Archers, Bards, Black Mages, Dragoons, Fighters, Gunners, Necromancers, Summoners, and White Mages.</li> <li>Trained includes Blue Mages, Chemists, Clerics, Dark Knights, Engineers, Holy Knights, Knights, Medics, Monks, Red Mages, and Time Mages.</li> </ul> <h2>Aging</h2> <table> <thead> <tr> <td>Middle Age</td> <td>Old</td> <td>Venerable</td> <td>Maximum Age</td> </tr> </thead> <tbody> <tr> <td>40 years</td> <td>80</td> <td>100</td> <td>+2d20<br />(102 - 140 years)</td> </tr> </tbody> </table> <ul> <li>At middle age, -1 to Str, Dex, and Con scores and +1 to Int, Wis and Cha scores.</li> <li>At old age, -2 to Str, Dex and, Con scores and +1 to Int, Wis and Cha scores.</li> <li>At venerable age, -3 to Str, Dex, and Con scores and +1 to Int, Wis and Cha scores.</li> </ul> <h2>Height and Weight</h2> <table> <thead> <tr> <td>Gender</td> <td>Base Height</td> <td>Height Modifier</td> <td>Base Weight</td> <td>Weight Modifier</td> </tr> </thead> <tbody> <tr> <td>Male</td> <td>2 ft. 7 in.</td> <td>+4d4 in.<br />(2 ft. 11 in. - 3 ft. 11 in.)</td> <td>30 lbs.</td> <td>+(4d4x2 lbs.)<br />(34 - 62 lbs.)</td> </tr> <tr> <td>Female</td> <td>2 ft. 7 in.</td> <td>+4d4 in.<br />(2 ft. 11 in. - 3 ft. 11 in.)</td> <td>25 lbs.</td> <td>+(4d4x2 lbs.)<br />(29 - 57 lbs.)</td> </tr> </tbody> </table> <h2>Standard Racial Traits</h2> <ul> <li>Ability Score Racial Traits: Moombas are used to working long hours and other people have trouble hating them, though their intelligence is somewhat lacking. They gain +2 Constitution, +2 Charisma and -2 Intelligence.</li> <li>Size: Moombas are Small creatures and thus gain a +1 size bonus to their AC, a +1 size bonus on attack rolls, a -1 penalty to their Combat Maneuver Bonus and Combat Maneuver Defense, and a +4 size bonus on Stealth checks.</li> <li>Type: Moombas are Monstrous Humanoid creatures with a moomba subtype.</li> <li>Base Speed: Moombas have a base speed of 50 feet.</li> <li>Languages: Moombas cannot fully speak any language, only being able to converse through body language and specific words, though they can understand languages fully if they spend the time to learn and can even write in those languages. Moombas can communicate flawlessly with other moomba or shumi. Moombas must spend double the ranks to learn a new language, but they may never speak it fully. Moombas begin play understanding common. Moombas with high Intelligence scores can choose from the following: Undercommon, moogle. See the <a href=\"https://www.finalfantasyd20.com/skills/#linguistics\">Linguistics</a> skill page for more information about these languages.</li> </ul> <h3>Defense Racial Traits</h3> <ul> <li>Desert Runner: Moombas receive a +4 racial bonus on Constitution checks and Fortitude saves to avoid fatigue and exhaustion, as well as any other ill effects from running, forced marches, starvation, thirst, and hot or cold environments.</li> <li>Stability: Moombas receive a +4 racial bonus to their CMD when resisting bull rush or trip attempts while standing on the ground.</li> </ul> <h3>Feat and Skill Racial Traits</h3> <ul> <li>Choco / Mog buddies: Moombas are incredibly close with moogles and chocobos, gaining a +4 bonus on any Diplomacy, Bluff, Wild Empathy and Ride checks with them.</li> <li>Prehensile Tail: Members of this race have a long, flexible tail that can be used to carry objects. They cannot wield weapons with their tails, but they can retrieve small, stowed objects carried on their persons as a swift action.</li> </ul> <h3>Offense Racial Traits</h3> <ul> <li>Bite: Moombas have a dangerous natural bite attack, dealing 1d3 points of damage. The bite is a primary attack, or a secondary attack if the creature is wielding manufactured weapons.</li> <li>Claws: Moombas have claws both on their hands and receive two claw attacks that deal 1d3 points of damage. These are primary natural attacks that use their upper arms.</li> <li>Slapping Tail: Moombas have a tail they can use to make attacks of opportunity with a reach of 5 feet. The tail is a secondary natural attack that deals 1d6 points of damage plus the user's Strength modifier.</li> </ul> <h3>Senses Racial Traits</h3> <ul> <li>Darkvision: Moombas have darkvision with a range of 60 feet.</li> </ul> <h3>Weakness Racial Traits</h3> <ul> <li>Broken Language: Moombas cannot speak any language fully and so take a -4 when using Diplomacy, except against moombas, shumi, moogles, and chocobos.</li> <li>Vocal Failure: When casting spells with vocal components, moombas have to overcome their lack of words, they must succeed a linguistics check (DC 15 + double Spell Level) or lose the spell.</li> </ul> <h2>Alternate Racial Traits</h2> <p>The following alternate racial traits may be selected in place of one or more of the standard racial traits above. Consult your GM before selecting any of these new options.</p> <ul> <li>Climb: Having worked within a more mountainous environment the moombas can become adept climbers. Moombas with this trait gain a climb speed of 20 feet, and gain the +8 racial bonus on Climb checks that a climb speed normally grants. This reduces their base land speed to 40 feet.</li> <li>Nimble Attacks: Focusing on weapons over their natural weapons, moombas change their combat style to better combat higher geared opponents. Moombas with this trait receive <a href=\"https://www.d20pfsrd.com/feats/combat-feats/weapon-finesse-combat\">Weapon Finesse</a> as a bonus feat. This racial trait replaces bite.</li> <li>Scent: Following their ability to distinguish between people by their scent or blood, moombas with this trait gain the <a href=\"https://www.d20pfsrd.com/gamemastering/special-abilities/#TOC-Scent\">scent</a> ability. This racial trait replaces darkvision and prehensile tail.</li> <li>Silent Spellcasting: Harmonising the magic within them, moombas learn the ability to cast spells without vocal components. Moombas with this trait gain the <a href=\"https://www.finalfantasyd20.com/feats/metamagic-feats/silent-spell\">Silent Spell</a> metamagic feat. This racial trait replaces desert runner and stability.</li> <li>Vocal Adept: Spending time on learning languages as well as the ability to broadcast a wider vocabulary the moombas can overcome their lack of proper vocals. Moombas with this trait no longer require linguistics checks to cast vocal spells. This trait replaces broken language, vocal failure, bite, claws, and slapping tail.</li> </ul> <h2>Racial Archetypes</h2> <p>The following racial archetypes are available to moombas:</p> <ul> <li><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/archetypes/item_master/\">Item Master</a> (Chemist; Moomba)</li> </ul> <h2>Favored Class Options</h2> <p>The following favoured class options are available to all characters of this race who have the listed favoured class, and unless otherwise stated, the bonus applies each time you select the favoured class reward.</p> <ul> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/beastmaster/\">Beastmaster</a>: Add +1 hit point or +1 skill rank to the beastmaster's animal companion. If the beastmaster ever replaces his companion, the new companion gains these bonus hit points or skill ranks.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/\">Berserker</a>: Reduce AC penalty when raging by 1/5, to a maximum reduction of 2.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/hybrid-classes/black-belt/\">Black Belt</a>: Reduce the hardness of any object made from clay, stone, or metal by 1 whenever the object is struck by the black belt's unarmed strike (minimum 0).</li> <li><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/\">Chemist</a>: Add +1 foot to the range increment of the chemist's thrown splash weapons (including the chemist's bombs). This option has no effect unless the chemist has selected it 5 times (or another increment of 5); a range increment of 24 feet is effectively the same as a range increment of 20 feet, for example.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chocobo-knight/\">Chocobo Knight</a>: Add +1 hit point to the chocobo knight's mount. If the chocobo knight ever replaces his mount, the new mount gains these bonus hit points.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/hybrid-classes/dancer/\">Dancer</a>: Add +1 to the dancer's base speed. In combat this option has no effect unless the dancer has selected it five times (or another increment of five). This bonus stacks with the dancer's fleet class feature and applies under the same conditions as that feature.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/base-classes/engineer/\">Engineer</a>: Add +1/2 bonus to Craft skill checks.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/fighter/\">Fighter</a>: Add +1 to the fighter's CMD when resisting a disarm or sunder attempt.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/monk/\">Monk</a>: Reduce the Hardness of any object made of clay, stone, or metal by 1 whenever the object is struck by the monk's unarmed strike (minimum of 0).</li> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/\">Thief</a>: Add a +1/2 bonus on Stealth checks and Perception checks made in dim light or darkness.</li> </ul>"
+    },
+    "languages": [
+      "common"
+    ]
+  },
+  "type": "race",
+  "effects": [],
+  "_key": "!items!LlRNvHF68V9wJMRm",
+  "flags": {}
+}

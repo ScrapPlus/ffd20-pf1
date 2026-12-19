@@ -1,0 +1,58 @@
+{
+  "_id": "uKcjdhwMbPKF0pNu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Hop",
+  "system": {
+    "actions": [
+      {
+        "_id": "Bp8k4EEj3zWmDUfE",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You instantly teleport to a distance of 5 feet per two caster levels. The destination must be an unoccupied space within line of sight.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/hop/\">Hop</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Red Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!uKcjdhwMbPKF0pNu",
+  "flags": {}
+}

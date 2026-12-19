@@ -1,0 +1,54 @@
+{
+  "_id": "roNA3h2MkvLvpnOs",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Primal Magic",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "GmVUWzlDy88smTPk",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Black Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, an arcanist may attempt to channel primal magic as a swift action to cast a spell without spending MP. Essentially, an arcanist is forcing primal magic into the world and attempting to shape it into a specific spell effect. To use this ability, she casts the spell as she would normally, but as the spell's effects take place, she makes a concentration check (DC 20 + double the spell's level). If she fails this check, she expends the MP normally as if she had cast it, but its actual effects are replaced by a primal magic event (see rules for primal magic at: <a href=\"http://www.d20pfsrd.com/magic/variant-magic-rules/primal-magic\">http://www.d20pfsrd.com/magic/variant-magic-rules/primal-magic</a>) with a CR equal to her caster level and she is staggered for 1 round per level of the spell she was attempting to cast. If she makes this check, she casts the spell normally and the MP is not spent. The arcanist may use primal magic in this manner once per day. At 5th, 9th, 13th, and 17th level, she can use it an additional time per day.</p> <p>This ability replaces black magery.</p> <p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/black-mage/archetypes/arcanist/\">Primal Magic on FFD20</a></p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "MP",
+      "Wild Magic"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor((@classes.blackMage.level +3)/4)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!roNA3h2MkvLvpnOs",
+  "flags": {}
+}

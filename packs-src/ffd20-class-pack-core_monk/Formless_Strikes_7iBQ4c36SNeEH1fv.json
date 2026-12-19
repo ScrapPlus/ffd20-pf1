@@ -1,0 +1,55 @@
+{
+  "_id": "7iBQ4c36SNeEH1fv",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "zIWonj1m6jgjcs35",
+  "img": "icons/svg/book.svg",
+  "name": "Formless Strikes",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "RsN1x1gJoUXA7vY6",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "floor(@classes.monk.level/2)"
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "description": {
+      "value": "<h3>Formless Strikes (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 10th level, the monk gains the ability to change his physical strikes into pure energy, bypassing an enemy’s defenses. As a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, he can convert his unarmed strike damage into non-elemental damage lasting for a number of rounds equal to half his monk level.</p><p>The monk can use this ability once a day, gaining an additional usage at 17th level.</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-core_monk.Item.IKwX5QRkW7Hfcvn8]{Formless Strikes Buff}</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "1 + if(gte(@classes.monk.level, 17), 1)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!7iBQ4c36SNeEH1fv",
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "OZGJeI52FmQQdzjO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Dragoon Talent: Acrobatic Maneuvers (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "contextNotes": [
+      {
+        "target": "skill.acr",
+        "text": "+[[floor(@classes.dragoon.level/2)]] to his Acrobatics skill check when jumping through threatened squares"
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/dragoon-talents/\">Dragoon Talents on FFd20</a> This version updated on 09/27/2023</p><h2>Acrobatic Maneuvers (Ex)</h2><h3>—</h3><h4>A dragoon with this talent gains a +1 bonus for every two dragoon levels he possesses to his Acrobatics skill check when jumping through threatened squares.</h4>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Dragoon Talent"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!OZGJeI52FmQQdzjO",
+  "flags": {}
+}

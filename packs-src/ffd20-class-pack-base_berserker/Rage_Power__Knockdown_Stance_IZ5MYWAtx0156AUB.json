@@ -1,0 +1,30 @@
+{
+  "_id": "IZ5MYWAtx0156AUB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Knockdown Stance",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>The berserker can focus on toppling his foes. Once per round, he can make a trip attack against one target in place of a melee attack. If he succeeds, the target is knocked prone. This trip attempt doesn't provoke an attack of opportunity. This is a stance rage power.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!IZ5MYWAtx0156AUB",
+  "flags": {}
+}

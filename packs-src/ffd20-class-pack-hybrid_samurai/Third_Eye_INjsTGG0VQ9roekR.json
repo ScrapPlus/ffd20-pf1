@@ -1,0 +1,55 @@
+{
+  "_id": "INjsTGG0VQ9roekR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Third Eye",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "8cZyOX1PoOzCHehI",
+        "activation": {
+          "type": "immediate"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "[[1d20+@skills.acr.mod]] vs the opponent’s attack roll"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Samurai"
+      ]
+    },
+    "description": {
+      "value": "<h3>At 11th level, the samurai's senses are so keen that he is able to predict where to dodge an opponent's attacks. Once per round, the samurai may attempt an Acrobatics check (as an <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#immediate\">immediate action</a>) to negate the hit. The hit is negated if his Acrobatics check result is greater than the opponent's attack roll. The samurai can use this ability a number of times per day equal to 3 + his Charisma modifier.</h3>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!INjsTGG0VQ9roekR",
+  "flags": {}
+}

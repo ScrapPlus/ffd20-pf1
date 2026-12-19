@@ -1,0 +1,63 @@
+{
+  "_id": "D94CXM1WBnxkxEmd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "wlE2G6JcfTLnLapk",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "24 Hours",
+  "system": {
+    "actions": [
+      {
+        "_id": "EKGXgtpxX158M8K5",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell greatly accelerates time for a single creature. In an instant, the creature experiences a single day's worth of rest and relaxation. The target receives all the benefits of a single day of rest, including hit point recovery, ability damage repair, etc., except for MP recovery and daily abilities. As a by-product, the creature ages one full day. Spells and other external forces with a fixed duration do not experience the day but poisons, diseases and other internal forces progress as if a day had passed. If 24 hours was cast on a bleeding individual, for example, this spell would kill them.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2025-03-24",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/t/24-hours/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!D94CXM1WBnxkxEmd",
+  "flags": {}
+}

@@ -1,0 +1,40 @@
+{
+  "_id": "sdoZZtoICRIBz6xk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/gems/materia-purple.PNG",
+  "name": "Undead Materia",
+  "system": {
+    "aura": {
+      "school": "drk"
+    },
+    "cl": 7,
+    "description": {
+      "value": "<p>Type independent; Rarity uncommon<br />Price (Materia Level) 15,000 gil (L1); 25,000 gil (L2); 40,000 gil (L3)<br />Attachable Slot weapon<br />Aura moderate dark/enhancing; Caster Level 7th<br />Activation &mdash;</p> <p>When affixed to a weapon currently being used, this materia aids the user in dealing with the undead.</p> <h5>BONUS</h5> <ul> <li>Level 1: This adds an extra 1d6 points of damage to the weapon's damage versus undead.</li> <li>Level 2: This allows the user to attack incorporeal undead without halving damage.</li> <li>Level 3: This adds the bane magic weapon special ability versus undead.</li> </ul>"
+    },
+    "equipmentSubtype": "",
+    "hp": {
+      "base": 10
+    },
+    "price": 7500,
+    "proficient": true,
+    "slot": "weapon",
+    "subType": "materia",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!sdoZZtoICRIBz6xk",
+  "flags": {
+    "ffd20-pf1": {
+      "materia": true,
+      "materiaSlot": "weapon"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "ZfVtCJpyncJcRhr9",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NeslaF9QYbYUbkeY",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/ninjutsu.png",
+  "name": "Ninjutsu",
+  "system": {
+    "abilityType": "sp",
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Use a spell list for Ninjutsu as they use mp now</p>",
+      "value": "<p>A ninja performs ninjutsus which are drawn from the ninja <a href=\"https://www.finalfantasyd20.com/magic/spells-by-class/ninja/\">ninjutsu list</a>. A ninja begins play with 2 1st level ninja ninjutsus of her choice. Each time a character attains a new ninja level, she gains one ninjutsu of her choice to add to her list of ninjutsus. This free ninjutsu must be of ninjutsu level she can perform. Unlike most mages, a ninja cannot find or purchase scrolls with ninjutsus to add to her repertoire. Ninjutsus does not count as spells but like spells, ninjutsus can be modified by metamagic feats. A ninja doesn’t have a caster level, but for ninjutsus, her ninja level is considered to be her caster level. In addition, only a ninja with ranks in Spellcraft can identify another ninja’s ninjutsus. Starting at 2nd level, a ninja can substitute MP for Ki points to perform ninjutsus, but not with metamagic feats.</p><p>To perform a ninjutsu, the ninja must have a Wisdom score equal to at least 10 + the ninjutsu level (Wis 11 for 1st-level ninjutsus, Wis 12 for 2nd-level ninjutsus, and so forth). Unlike spells, ninjutsus only require somatic gestures (typically mudra hand gestures) to cast. The Difficulty Class for a saving throw against a ninja’s ninjutsu is 10 + the ninjutsu level + the ninja’s Wisdom modifier. In addition, a ninja gains additional MP for having a high attribute (Wisdom).</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-12",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/#ninjutsus"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ZfVtCJpyncJcRhr9",
+  "flags": {}
+}

@@ -1,0 +1,68 @@
+{
+  "_id": "K0mi9G83R0QAOjB1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Blast Punch",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "UmswDNYp7qcBcXAZ",
+        "ability": {
+          "damage": "cha",
+          "damageMult": 1
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "swift"
+        },
+        "attackName": "Ranged Touch Attack",
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d4",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "round",
+          "value": "1d4+1"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "melee",
+          "units": "ft",
+          "value": "60"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>At 2nd level, every 1d4+1 rounds as a swift action, Alexander can attempt a ranged touch attack roll against a target within 60 feet. If the attack is successful, the target takes an amount of holy damage equal to 1d4 + Alexander's Charisma modifier.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!K0mi9G83R0QAOjB1",
+  "flags": {}
+}

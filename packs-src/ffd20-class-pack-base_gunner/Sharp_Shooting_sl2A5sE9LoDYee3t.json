@@ -1,0 +1,33 @@
+{
+  "_id": "sl2A5sE9LoDYee3t",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/12_MCH/PhysicalRangedRollAction/head_graze.png",
+  "name": "Sharp-Shooting",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 3rd level, a gunner gains the ability to score hits that others would miss due to the target's cover. If the gunner attacks the target using cover, the cover bonus to the target's AC is reduced by 2.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Offense"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!sl2A5sE9LoDYee3t",
+  "flags": {}
+}

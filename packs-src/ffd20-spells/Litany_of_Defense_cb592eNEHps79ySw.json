@@ -1,0 +1,71 @@
+{
+  "_id": "cb592eNEHps79ySw",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "wyj6osq73CzmDKro",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Litany of Defense",
+  "system": {
+    "actions": [
+      {
+        "_id": "nFK34cXPUAOt2Mln",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "notes": {
+          "effect": [
+            "immune to fear",
+            "While subject to this spell, the target cannot be the target of another spell that has the word “litany” in the title"
+          ]
+        },
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Invoking this litany strengthens your defenses. Any enhancement bonus your armor has is doubled and you are immune to fear. While subject to this spell, the target cannot be the target of another spell that has the word “litany” in the title. </p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/l/litany-of-defense/\">Link to Spell on FFd20</a> This version updated on 03/24/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Paladin": 2
+      }
+    },
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!cb592eNEHps79ySw",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "lit"
+      ]
+    }
+  }
+}

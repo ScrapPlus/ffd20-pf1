@@ -1,0 +1,74 @@
+{
+  "_id": "kXoYqDKrIB90Oqx6",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/potions/unique-2.jpg",
+  "name": "Fantasia",
+  "system": {
+    "actions": [
+      {
+        "_id": "scdlmMYs6nyNj79E",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/items/potions/unique-2.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 17,
+    "description": {
+      "unidentified": "<p>A strange potion, thick and you dont think its meant to be drunk.</p>",
+      "value": "<p>Revives a dead ally in a new body, as Reincarnate spell. Can also be used on the living.</p> <p>Usage: contact</p> <p>Aura: strong chronomancy</p> <p>CL: 17th</p> <p>Spell Needed: Reincarnate</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1650,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "potion"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!kXoYqDKrIB90Oqx6",
+  "flags": {}
+}

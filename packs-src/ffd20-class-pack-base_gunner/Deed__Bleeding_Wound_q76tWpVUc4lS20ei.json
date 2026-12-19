@@ -1,0 +1,33 @@
+{
+  "_id": "q76tWpVUc4lS20ei",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Deed: Bleeding Wound",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 11th level, when the gunner hits a living creature with a firearm attack, he can spend 1 grit point as a free action to have that attack deal extra bleed damage. The amount of bleed damage is equal to the gunner's Dexterity modifier. Alternatively, the gunner can spend 2 grit points to deal 1 point of Strength, Dexterity, or Constitution bleed damage (gunner's choice) instead. Creatures that are immune to sneak attacks are also immune to these types of bleed damage.</p> <p> </p> <p>Bleed Damage: [[@abilities.dex.mod]]</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Deed"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!q76tWpVUc4lS20ei",
+  "flags": {}
+}

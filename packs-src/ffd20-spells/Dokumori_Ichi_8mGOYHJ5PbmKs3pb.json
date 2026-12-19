@@ -1,0 +1,60 @@
+{
+  "_id": "8mGOYHJ5PbmKs3pb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Dokumori-Ichi",
+  "system": {
+    "actions": [
+      {
+        "_id": "48A9AZA4Amcny7vo",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target of this ninjutsu receives the Poison status effect. The target takes 1d6 points of non-elemental damage + your casting modifier per round. Additionally, the target takes a -2 penalty on saving throws against poisons applied from weapons or ingested.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dokumori-ichi/\">Dokumori-Ichi</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Ninja": 2
+      }
+    },
+    "level": 2,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!8mGOYHJ5PbmKs3pb",
+  "flags": {}
+}

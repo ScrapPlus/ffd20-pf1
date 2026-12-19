@@ -1,0 +1,63 @@
+{
+  "_id": "NHEBcI5HBSo374U3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Hasteja",
+  "system": {
+    "actions": [
+      {
+        "_id": "4teYGTvsAn9zkmn9",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30-ft.-radius burst",
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/h/hastega\">Hastega</a>, except it affects an enhanced version of the Haste status effect. The subjects receives a +2 bonus on Attack rolls, +2 bonus on Reflex saves, +60 foot movement, and an extra attack if the subjects use a full-attack option.</p> <p> </p> <p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/h/haste/\">Haste</a>, but it affects all allies within the area of effect.</p> <p> </p> <p>The target of this spell receives the Haste status effect. When making a full attack action, a hasted creature may make one extra attack with one natural or manufactured weapon. The attack is made using the creature's full base attack bonus, plus any modifiers appropriate to the situation. (This effect is not cumulative with similar effects, such as that provided by a <a href=\"https://www.d20pfsrd.com/magic-items/magic-weapons#TOC-Speed\">speed</a> weapon, nor does it actually grant an extra action, so you can't use it to cast a second spell or otherwise take an extra action in the round.)</p> <p>A hasted creature gains a +1 bonus on attack rolls and a +1 dodge bonus to AC and <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Reflex\">Reflex</a> saves. Any condition that makes you lose your <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Dexterity-Dex-\">Dexterity</a> bonus to Armor Class (if any) also makes you lose dodge bonuses.</p> <p>All of the hasted creature's modes of movement (including land movement, <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules#TOC-Burrow-Ex-\">burrow</a>, climb, fly, and swim) increase by 30 feet, to a maximum of twice the subject's normal speed using that form of movement. This increase counts as an enhancement bonus, and it affects the creature's jumping distance as normal for increased speed. Multiple haste effects don't stack. Haste dispels and counters <a href=\"https://www.finalfantasyd20.com/magic/spells/s/slow/\">slow</a>.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/hasteja/\">Hasteja</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/hastega/\">Hastega</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/haste/\">Haste</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 9,
+        "Time Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!NHEBcI5HBSo374U3",
+  "flags": {}
+}

@@ -1,0 +1,74 @@
+{
+  "_id": "7VrIjmDU6mxd71WF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Radiant Breath",
+  "system": {
+    "actions": [
+      {
+        "_id": "RR2ZW3GiSlkJpT55",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "area": "cone-shaped burst",
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; see text"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "cone"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Reflex half — see description"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth the Mist Dragon, a legendary dragon that breathes a blast of light upon your enemies within a 30-ft.-cone. Creatures within the area of effect take 1d6 points of holy damage per level (maximum 10d6) and are inflicted with the Dazzled status effect for 1 round per level, a Reflex save for half damage and negates the status effect.</p> <p><a title=\"Radiant Breath\" href=\"https://www.finalfantasyd20.com/magic/spells/r/radiant-breath/\" target=\"_blank\">Radiant Breath</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!7VrIjmDU6mxd71WF",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "lit",
+        "sum"
+      ]
+    }
+  }
+}

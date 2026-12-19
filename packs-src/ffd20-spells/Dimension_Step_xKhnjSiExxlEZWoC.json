@@ -1,0 +1,66 @@
+{
+  "_id": "xKhnjSiExxlEZWoC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Dimension Step",
+  "system": {
+    "actions": [
+      {
+        "_id": "7vUK14g6H6X8fHBT",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "harmless": true,
+          "type": "fort"
+        },
+        "target": {
+          "value": "one willing creature/3 levels, no two of which are more than 30 ft. apart"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>All the creatures you target with this spell gain a dark, shimmering pattern of runes on their shoes and feet. The runes blaze with arcane light for a moment. Less than a second later, the targets have shifted position on the battlefield. This spell allows your allies to make a short teleport. All creatures targeted by this spell can teleport a distance equal to their base land speed. A target can teleport to any square within its line of sight. This movement does not provoke attacks of opportunity. A creature can teleport up to a ledge, down to the base of a flight of stairs, and so forth as long as it observes the restrictions and limits given above.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dimension-step/\">Dimension Step</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "teleportation"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!xKhnjSiExxlEZWoC",
+  "flags": {}
+}

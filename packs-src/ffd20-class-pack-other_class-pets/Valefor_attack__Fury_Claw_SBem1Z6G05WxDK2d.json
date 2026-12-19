@@ -1,0 +1,73 @@
+{
+  "_id": "SBem1Z6G05WxDK2d",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/explosion.svg",
+  "name": "Valefor attack: Fury Claw",
+  "system": {
+    "actions": [
+      {
+        "_id": "SeOnDba9FuLCsENT",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackBonus": "-5",
+        "attackName": "Fury Claw",
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 4, @size)",
+              "types": [
+                "slashing"
+              ]
+            },
+            {
+              "formula": "1d4",
+              "types": [
+                "wind"
+              ]
+            }
+          ]
+        },
+        "extraAttacks": {
+          "formula": {
+            "count": "2",
+            "label": "Fury Claw {0}"
+          },
+          "type": "custom"
+        },
+        "img": "icons/svg/explosion.svg",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        }
+      }
+    ],
+    "attackNotes": [
+      "Useable again in [[1d4+1]] rounds"
+    ],
+    "description": {
+      "value": "<h3>Fury Claw (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 6th level, every 1d4+1 rounds as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, Valefor makes an attack that hits three times with her claw attack with a -5 penalty. Valefor adds 1d4 wind damage to each attack.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/summoner/avatars/valefor/\">Link to this summon on FFd20</a> This version updated on 09/24/2023</p>"
+    },
+    "proficient": true,
+    "subType": "natural",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "attack",
+  "effects": [],
+  "_key": "!items!SBem1Z6G05WxDK2d",
+  "flags": {}
+}

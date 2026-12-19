@@ -1,0 +1,55 @@
+{
+  "_id": "n1ujAkKCPRSRcTuH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Time Spellsurge",
+  "system": {
+    "actions": [
+      {
+        "_id": "SD7TUHxTUKi2IOTx",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Green and yellow sparks fly off your body as a light breeze picks up, lifting loose debris and swirling around with a faint howl. This spell speeds the flow of magic through you, hastening your spellcasting ability. Casting times for chronomancy spells are reduced as follows:</p> <table> <tbody> <tr> <td>Normal Casting Time</td> <td>New Casting Time</td> </tr> <tr> <td>1 Standard Action</td> <td>1 Swift Action</td> </tr> <tr> <td>1 Full-Round Action</td> <td>1 Standard Action</td> </tr> <tr> <td>2-10 Rounds</td> <td>1 round less than normal</td> </tr> </tbody> </table> <p>Time spellsurge has no effect on any spell with a casting time of greater than 1 minute or a casting time not listed on the table. You can't choose to ignore this effect; that is, you can't opt to cast a spell using its normal casting time. Thus, if all your spells normally have casting times of 1 standard action, they take 1 swift action instead, and because you can't take more than one swift action in a round, you won't be able to cast multiple spells per round while under the effect of time spellsurge. (If you have available spells with casting times of 1 full round, you are still able to cast more than one of those spells per round). This spell doesn't stack with any other effect that reduces a spell's casting time.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/time-spellsurge/\">Time Spellsurge</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!n1ujAkKCPRSRcTuH",
+  "flags": {}
+}

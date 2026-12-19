@@ -1,0 +1,46 @@
+{
+  "_id": "WHdh8H2MH45gK9rN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Mithra Heritage - Jagara Alternate Skill",
+  "system": {
+    "changes": [
+      {
+        "_id": "tfmo24sK",
+        "formula": "2",
+        "target": "skill.kar",
+        "type": "racial"
+      },
+      {
+        "_id": "2A58cgvA",
+        "formula": "2",
+        "target": "skill.spl",
+        "type": "racial"
+      },
+      {
+        "_id": "3OKjzzzd",
+        "formula": "2",
+        "target": "skill.umd",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<p>Replacing the Natural Hunter trait from the base heritage, please remember that any trait that replace Natural Hunter would replace this, or is unable to be swapped.</p><h2>Jagara Alternate Skill Modifiers:</h2><p>+2 racial bonus on Knowledge (Arcana), Spellcraft, Use Magic Device</p>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Mithra"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!WHdh8H2MH45gK9rN",
+  "flags": {}
+}

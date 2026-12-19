@@ -1,0 +1,52 @@
+{
+  "_id": "raBPAhdxLo3S5lK0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Song Talents, Adv: Improved Competence",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "FuQrGaXVP6kU81zO",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "improvedCompetence"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite:</strong> Inspired Competence class feature<br />The bard adds half his Charisma modifier to the bonuses provided by the inspired competence ability.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Song Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!raBPAhdxLo3S5lK0",
+  "flags": {}
+}

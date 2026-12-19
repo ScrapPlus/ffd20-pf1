@@ -1,0 +1,61 @@
+{
+  "_id": "lB84gILviI65VUxf",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "wyj6osq73CzmDKro",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Learned Etude II",
+  "system": {
+    "actions": [
+      {
+        "_id": "BCcL5zX3fLeJ4DKu",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one ally"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This song functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/l/learned-etude/\">Learned Etude</a>, except it provides a +4 morale bonus to Intelligence.</p> <p> </p> <p>You play a song of knowledge, enhancing one ally's Intelligence to great effect. Each round this song is in effect, the target gains a +2 morale bonus to Intelligence.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/l/learned-etude-ii/\">Learned Etude II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/l/learned-etude/\">Learned Etude</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!lB84gILviI65VUxf",
+  "flags": {}
+}

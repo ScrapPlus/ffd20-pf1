@@ -1,0 +1,58 @@
+{
+  "_id": "KQK2cCuiGhpllkSd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gun Arm Techniques: Fire Cross",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "X6Fw8kRLMD19VaAg",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "gunArmTechniquesFireCross"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>As a standard action, the gunbreaker swings his gun arm in front of him to form an X of fire that floats in front of him and flies forward after the second swing. The gunbreaker makes a ranged touch attack against a target in 30 feet and, if successful, he deals 1d12 points of fire damage for every two gunbreaker levels that he possesses. and inflicts the Burning status effect for a number of rounds equal to the gunbreaker's Wisdom modifier. A successful Reflex save (DC 10 + half of the gunbreaker's level + his Wisdom modifier) negates the status effect.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gun Arm Techniques"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!KQK2cCuiGhpllkSd",
+  "flags": {}
+}

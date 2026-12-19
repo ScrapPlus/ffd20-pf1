@@ -1,0 +1,79 @@
+{
+  "_id": "5nhAB3wOp4R6qDGM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Shadowflare",
+  "system": {
+    "actions": [
+      {
+        "_id": "iotokmQVpkHwuN6C",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 15))d6",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Reflex half — see description",
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A bolt of shadow streaks towards the targeted creature, exploding into intense black flame dealing 1d6 points of shadow damage per caster level (maximum 15d6) and inflicting the Dimmed status effect for 1d6 rounds. A successful Reflex save reduces the damage by half and negates the status effect.<br /><br />From Shadowflare Page: The caster emulates the shadowy explosion ability of the Ruby Weapon. This spell functions exactly like <a href=\"https://www.finalfantasyd20.com/magic/spells/f/flare/\">Flare</a> but the elemental damage is shadow, not fire and inflicts the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#dimmed\">Dimmed</a> status effect instead.</p><p> </p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "descriptors": [
+      "Dark"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!5nhAB3wOp4R6qDGM",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "_id": "cl58R8MlvvF69ccl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/staves/staff-simple-gold.webp",
+  "name": "Power Pole, Gaia Powered",
+  "system": {
+    "actions": [
+      {
+        "_id": "x9UkYWN37SCwDXVK",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 1.5
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 6, @size)",
+              "types": [
+                "Pick Element"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/staves/staff-simple-gold.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        },
+        "tag": "powerPole"
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 12,
+    "description": {
+      "value": "<p>An enchanted pole that changes normal physical damage for elemental, allowing the wielder to deal elemental energy to a target. A power pole requires a melee touch attack and must be wielded in 2 hands but instead deals extra elemental damage equal to the wielder's casting modifier (capped by their caster level) multiplied by 1.5 (ex: CL of 3 with a casting modifier of +5 would equal +4 elemental damage). When created or bought, they only deal one elemental type of damage (Earth, Fire, Holy, Ice, Lightning, Shadow, Water, or Wind) and are named as such (Fire Pole, Ice Pole, etc). They have 5 Hardness and HP 10.</p>"
+    },
+    "hardness": 5,
+    "hp": {
+      "base": 10
+    },
+    "price": 8200,
+    "proficient": true,
+    "showInQuickbar": false,
+    "subType": "power",
+    "unidentified": {
+      "name": "A simple staff"
+    },
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "2h",
+    "weight": {
+      "value": 8
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!cl58R8MlvvF69ccl",
+  "flags": {}
+}

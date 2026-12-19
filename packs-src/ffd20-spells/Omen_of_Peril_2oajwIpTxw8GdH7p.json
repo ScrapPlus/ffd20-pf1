@@ -1,0 +1,58 @@
+{
+  "_id": "2oajwIpTxw8GdH7p",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "osIS8aOwRvXtoQqO",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Omen of Peril",
+  "system": {
+    "actions": [
+      {
+        "_id": "UrdXQIHoUJDNld7Z",
+        "activation": {
+          "type": "round",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "self"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A brief glimpse into the future gives you a vision that hints at how dangerous the immediate future is likely to be. Based on an assessment of your immediate surroundings and chosen path of travel, you receive one of three visions that reflect the next hour's journey: safety, peril, or great danger. The base chance for receiving an accurate reply is 70% +1% per caster level, to a maximum of 90%; the DM makes the roll secretly. If the omen of peril is successful, you get one of three visions, which lasts just a second or two.</p><p>Vision Chance: [[min(90,70+ @cl)]]%</p><ul><li><p><strong>Safety</strong>: You aren't in any immediate danger. If you continue on your present course (or remain where you are if you have been stationary for some time before casting the spell), you will face no significant monsters, traps, or other challenges for the next hour or so.</p></li><li><p><strong>Peril</strong>: You will face challenges typical of an adventure: challenging but not overwhelming monsters, dangerous traps, and other hazards for the next hour or so.</p></li><li><p><strong>Great Danger</strong>: Your very life is at grave risk. You will likely face powerful NPCs or deadly traps in the next hour. If the roll fails, you get one of the two incorrect results, determined randomly by the DM, and you don't necessarily know that you failed because the DM rolls secretly.</p></li></ul><p> Choosing which vision is “correct” takes some educated guesswork on the part of the DM, who should assess the characters' likely courses of action and what dangers they're likely to face. </p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/o/omen-of-peril/\">Link to Spell on FFd20</a> This version updated on 03/27/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!2oajwIpTxw8GdH7p",
+  "flags": {}
+}

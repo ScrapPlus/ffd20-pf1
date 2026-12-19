@@ -1,0 +1,54 @@
+{
+  "_id": "yAB4hl3UN4UlEV0k",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Death Shot",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "gFR0SKpY3VlKS1oa",
+        "actionType": "save",
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor(classes.gunner.level /2) + @abilities.dex.mod",
+          "description": "Negate Death / Incapacitation",
+          "type": "fort"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 18th level, once per day, a gunner can make an attack with his firearm that is a guaranteed critical and has the chance of killing or incapacitating a target. After three rounds studying the target to line up a good shot, the gunner may decide whether to kill or incapacitate the target before the shot is fired, and the target is entitled to a Fortitude save (DC 10 + half of the gunner's level + his Dexterity modifier). If the target fails his save, the target either dies or is incapacitated (brought to -1 hit points, but stabilized).</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Death"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!yAB4hl3UN4UlEV0k",
+  "flags": {}
+}

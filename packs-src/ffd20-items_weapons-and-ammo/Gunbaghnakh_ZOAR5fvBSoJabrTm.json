@@ -1,0 +1,90 @@
+{
+  "_id": "ZOAR5fvBSoJabrTm",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/guns/rifle-white.webp",
+  "name": "Gunbaghnakh",
+  "system": {
+    "actions": [
+      {
+        "_id": "1BemKfJz3sywoIWq",
+        "ability": {
+          "attack": "str",
+          "critMult": 3,
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 6, @size)",
+              "types": [
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/guns/rifle-white.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        },
+        "tag": "gunbladeStandard"
+      }
+    ],
+    "description": {
+      "unidentified": "<p>A strange chunk of metal with engravings.</p>",
+      "value": "<p>This special gun arm is a gauntlet with large barrel attached to the forearm with a blade attached further on the barrels that curves outward from the wielders arm, almost like a tonfa. While the blade is small and makes for quick strikes with the arm, the firearm however has a short but powerful range. When wielding this weapon the wielder hand is considered free but to use the gun arm either for melee or range, the hand must be empty. This weapon is considered a light weapon for the purpose of determining bonuses to two weapon fighting. This gun arm comes in pairs. This weapon is a combination of gauntlet and shotgun, requiring a move action to reload.</p>"
+    },
+    "hardness": 8,
+    "hp": {
+      "base": 10
+    },
+    "price": 430,
+    "proficient": true,
+    "properties": {
+      "blc": true,
+      "dis": true
+    },
+    "showInQuickbar": false,
+    "unidentified": {
+      "name": "Technological device"
+    },
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "",
+    "weight": {
+      "value": 6
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!ZOAR5fvBSoJabrTm",
+  "flags": {}
+}

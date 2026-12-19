@@ -1,0 +1,31 @@
+{
+  "_id": "BAwu7e3AucFLBJT0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Trap Saboteur",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Thief",
+        "Cat Burglar"
+      ]
+    },
+    "description": {
+      "value": "<p>At 8th level, a cat burglar becomes a master of avoiding and manipulating traps and locks. She can attempt to open a lock as a standard action and takes 1/2 the normal amount of time to disable traps (minimum 1 round). When she has bypassed a trap without disarming it, she can also choose to suppress its trigger for up to 1 minute. If she does, she can also choose to end this suppression prematurely as a free action.</p> <p>This ability replaces improved uncanny dodge.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!BAwu7e3AucFLBJT0",
+  "flags": {}
+}

@@ -1,0 +1,37 @@
+{
+  "_id": "GFdNAlhkdttwhJi7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Sea Wolf Tricks (Ex) - Classic Duelist (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "2B1TaY1I",
+        "formula": "0",
+        "target": "mattack",
+        "type": "competence"
+      }
+    ],
+    "description": {
+      "value": "<h3>Sea Wolf Tricks (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>As a sea wolf develops his skill, he learns a number of tricks that aid him in his work. he gains a sea wolf trick at 4th level and every two warrior levels thereafter. A sea wolf cannot select an individual trick more than once.</p><p><strong>Classic Duelist (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>):</strong> The sea wolf gains a +1 competence bonus on attack rolls made with a cutlass, rapier, or short sword.</p><p>These abilities may replace warrior talents and advanced warrior talents.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/archetypes/sea-wolf/#sea-wolf-tricks\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p><hr><p>Programming note</p><p>You can either apply this bonus directly to the weapon, or if you only plan on using those weapons you can program in the bonus under changes by changes the 0 to a 1</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!GFdNAlhkdttwhJi7",
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "efqo1Bqak1wYTplo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/tech/pipe-cylinder.webp",
+  "name": "Bag o’ Tricks: Silencer",
+  "system": {
+    "associations": {
+      "classes": [
+        "Thief",
+        "Solid Snake"
+      ]
+    },
+    "description": {
+      "value": "<p>This item can be applied to any simple or advanced firearm and it silences any firearm so it does not make a sound. This also grants the solid snake a bonus equal to half his thief level (minimum 1) on Stealth checks when sniping.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Equipment"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!efqo1Bqak1wYTplo",
+  "flags": {}
+}

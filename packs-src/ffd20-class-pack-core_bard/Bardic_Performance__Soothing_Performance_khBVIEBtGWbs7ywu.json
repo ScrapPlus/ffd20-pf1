@@ -1,0 +1,33 @@
+{
+  "_id": "khBVIEBtGWbs7ywu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Bardic Performance: Soothing Performance",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>A bard of 12th level or higher can use his performance to create an effect equivalent to the <em>cura</em> spell, using the bard's level as the caster level. In addition, this performance removes the fatigued, sickened, and shaken condition from all those affected. Using this ability requires 4 continuous performance, and the targets must be able to see and hear the bard throughout the performance. Soothing performance relies on audible and visual components.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Bardic Performance"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!khBVIEBtGWbs7ywu",
+  "flags": {}
+}

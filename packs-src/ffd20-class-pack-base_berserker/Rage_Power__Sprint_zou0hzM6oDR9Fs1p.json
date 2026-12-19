@@ -1,0 +1,30 @@
+{
+  "_id": "zou0hzM6oDR9Fs1p",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Sprint",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 4, Swift Foot rage power</p> <p> </p> <p>The berserker adds 1/2 his speed to the distance he can move when he runs or charges.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!zou0hzM6oDR9Fs1p",
+  "flags": {}
+}

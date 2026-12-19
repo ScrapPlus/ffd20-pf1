@@ -1,0 +1,82 @@
+{
+  "_id": "p741E1j6jgFW4Pns",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Potions/faint-green.png",
+  "name": "Hi-Potion",
+  "system": {
+    "actions": [
+      {
+        "_id": "FXSPY8jFqliolaEl",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6+4",
+              "types": [
+                "healing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/Potions/faint-green.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "personal",
+          "value": "10"
+        },
+        "tag": "antidote",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 3,
+    "description": {
+      "unidentified": "<p>A slender bottle of green-colored fluid.</p>",
+      "value": "<p>Price 600 gil; Slot -; CL 3rd; Weight 0.1 lb; Aura moderate enhancing</p> <h5>DESCRIPTION</h5> <p>A slender bottle of green-colored energy drink infused with magical powers, able to close wounds and heal moderate injuries.</p> <h5>EFFECTS</h5> <p>Once imbibed, the user restores 3d6+4 hit points. </p> <h5>CONSTRUCTION REQUIREMENTS</h5> <p>Cost 300 gil; Feats <a href=\"https://www.finalfantasyd20.com/feats/item-creation-feats/craft-alchemical-item/\">Craft Alchemical Item</a>; Spells <a href=\"https://www.finalfantasyd20.com/magic/spells/c/cure-ii/\">Cure II</a></p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 600,
+    "subType": "alchIngested",
+    "unidentified": {
+      "name": "Unknown Potion"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!p741E1j6jgFW4Pns",
+  "flags": {}
+}

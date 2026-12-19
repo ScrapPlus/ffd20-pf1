@@ -1,0 +1,61 @@
+{
+  "_id": "v6B2cAuMWqF9WwRT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Deshell V",
+  "system": {
+    "actions": [
+      {
+        "_id": "YAydSf8n1SY8VeYo",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "3 rounds + [[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/d/deshell/\">Deshell</a>, except the target is inflicted with a -10 penalty to Saving Throws versus spells, spell-like abilities, and supernatural abilities for the duration of the spell.</p> <p> </p> <p>The target of this spell has their magical resistance reduced. The target is inflicted with the Deshell status effect that incurs a -2 penalty to Saving Throws versus spells, spell-like abilities, and supernatural abilities for the duration of the spell. Deshell counters and dispels Shell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/deshell-v/\">Deshell V</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/deshell/\">Deshell</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 9,
+        "White Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!v6B2cAuMWqF9WwRT",
+  "flags": {}
+}

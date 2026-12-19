@@ -1,0 +1,65 @@
+{
+  "_id": "f4L1kF0SE0aahodX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Sluggish Movement",
+  "system": {
+    "actions": [
+      {
+        "_id": "0zIhr6bDHVt0DtSE",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "area": "20-ft.-radius burst centered on you",
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "20"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Any creature with 5 Hit Dice or less is slowed for 1 round. Creatures beyond the radius of the burst are not slowed. An affected creature under the effect of a haste spell has the haste spell suppressed (not dispelled) for 1 round.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/sluggish-movement/\">Sluggish Movement</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!f4L1kF0SE0aahodX",
+  "flags": {}
+}

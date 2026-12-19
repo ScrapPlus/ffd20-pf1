@@ -1,0 +1,64 @@
+{
+  "_id": "zoCXPZ510f9sY0q3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Past's Facade",
+  "system": {
+    "actions": [
+      {
+        "_id": "QpwUFw72HRqeJ6vx",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "one hour / level (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "harmless": true,
+          "type": "fort"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell transforms the touched creature's body, returning it to a more youthful form. The creature can be rejuvenated back to its adult age but no further. Only the creature's physical age is affected, its mind remains untouched. Any penalties the creature has experienced due to aging can be undone using this spell. An old hag can be returned to a beautiful and youthful maiden, an aged warrior whose strength has left him can be returned to his physical prime but with all the benefits of his well-earned experience.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/p/pasts-facade/\">Past's Facade</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!zoCXPZ510f9sY0q3",
+  "flags": {}
+}

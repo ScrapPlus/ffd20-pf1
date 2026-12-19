@@ -1,0 +1,55 @@
+{
+  "_id": "b5SFNgMCRdA6l0KD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith Talent, Adv: Steal Spell (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "G1RzFiuseiFkunZT",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p><hr><p>Steal Spell (Su)</p><p>Must have the Dispel spell.</p><p>The cleric can attempt to gain the benefit of a spell currently active on another creature. The cleric must successfully dispel the spell to be stolen, using the dispel spell. If the spell is lower level than the highest level spell the cleric could cast, has a duration greater than 1 round, and the cleric could theoretically have selected it as a spell known, the cleric gains the benefit of the spell. It lasts for a duration of one round per two cleric levels or until its original duration expires, whichever comes first. A cleric may attempt this a number of times per day equal to 3 + his Charisma modifier.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "maxFormula": "3+@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!b5SFNgMCRdA6l0KD",
+  "flags": {}
+}

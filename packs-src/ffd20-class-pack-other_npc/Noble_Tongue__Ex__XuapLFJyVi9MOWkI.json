@@ -1,0 +1,46 @@
+{
+  "_id": "XuapLFJyVi9MOWkI",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fPCyDvZI1CYRysvq",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Noble Tongue (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Influencer"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "v93mvxc7",
+        "formula": "ceil(@classes.influencer.level/5)",
+        "target": "skill.dip",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<h3 id=\"noble-tongue\"><strong>Noble Tongue (</strong><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\"><strong>Ex</strong></a><strong>)</strong></h3><p>The influencer is able to talk to most any folk within settlements, allowing him to easily gain information or have others see his way of things. At 1st level, the influencer gains a +1 bonus on Diplomacy checks, this increases by +1 every 5 levels thereafter.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-20",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/npc-classes/influencer/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!XuapLFJyVi9MOWkI",
+  "flags": {}
+}

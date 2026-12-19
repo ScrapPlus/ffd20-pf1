@@ -1,0 +1,32 @@
+{
+  "_id": "jQiH5IGDCxXYqQc4",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent: Mage Training",
+  "system": {
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p>The necromancer may select an item creation or metamagic feat. The necromancer must still meet all prerequisites for a bonus feat, including caster level minimums. This talent may be taken more than once. Each time, a different feat must be selected.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!jQiH5IGDCxXYqQc4",
+  "flags": {}
+}

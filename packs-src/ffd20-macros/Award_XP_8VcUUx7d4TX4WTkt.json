@@ -1,0 +1,16 @@
+{
+  "_id": "8VcUUx7d4TX4WTkt",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "author": "T9i9xVjdkHeFZC72",
+  "command": "// CONFIGURATION// If one or more tokens are selected, those will be used instead of the listed actors// Leave the actorNames array empty to guess the players// Example actorNames: `actorNames: [\"Bob\", \"John\"],`const c = {  actorNames: [],};// END CONFIGURATIONconst tokens = canvas.tokens.controlled;let actors = tokens.map(o => o.actor);if (!actors.length && c.actorNames.length) actors = game.actors.entities.filter(o => c.actorNames.includes(o.name));if (!actors.length) actors = game.actors.entities.filter(o => o.isPC);actors = actors.filter(o => o.hasPerm(game.user, \"OWNER\"));if (!actors.length) ui.notifications.warn(\"No applicable actor(s) found\");else {  const _action = function(xp) {    if (!isNaN(xp)) {      actors.forEach(o => {        let curXP = getProperty(o.data, \"data.details.xp.value\") || 0;        if (typeof curXP === \"string\") curXP = parseInt(curXP);        o.update({ \"data.details.xp.value\": curXP + xp });      });    }  };  const msg = `Award XP to the following actors: <strong>${actors.map(o => o.name).join(\"</strong>, <strong>\")}</strong>`;  const field = `<input type=\"text\" name=\"xp\" value=\"0\" placeholder=\"XP amount\" style=\"margin-bottom: 8px;\" />`;  new Dialog({    title: \"Roll saving throw\",    content: `<p>${msg}</p>${field}`,    buttons: {      ok: {        label: \"Give All\",        callback: html => {          let xp = parseInt(html.find('input[name=\"xp\"]').val());          _action(xp);        },      },      distribute: {        label: \"Distribute\",        callback: html => {          let xp = parseInt(html.find('input[name=\"xp\"]').val());          xp = Math.floor(xp / actors.length);          _action(xp);        }      }    },  }).render(true);}",
+  "img": "icons/svg/book.svg",
+  "name": "Award XP",
+  "scope": "global",
+  "sort": 0,
+  "type": "script",
+  "_key": "!macros!8VcUUx7d4TX4WTkt"
+}

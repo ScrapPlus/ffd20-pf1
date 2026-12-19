@@ -1,0 +1,59 @@
+{
+  "_id": "lBLo4lGvdaEQ3vXv",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Black Hole",
+  "system": {
+    "actions": [
+      {
+        "_id": "a05Dv8hEqWqGIgGu",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "20-ft.-radius emanation",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 * @cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Reflex partial (see below)",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Creatures and objects within the spell's radius are staggered, cannot move in any direction except towards the center of the spell and are slowly pulled to a single point in the center of the spell's area. Each creature that enters or begins its turn in the spell's area must save until it is crushed in the center of the hole or it escapes the radius. Each creature who fails the save takes 6d6 points of bludgeoning damage and moves 5 feet closer to the center of the spell's area. On a successful save, a creature can move 5 feet away from the spell's center as a move action.</p> <p> </p> <p>A creature that begins its turn at the spell's center and fails the save takes double damage from the spell. A creature that dies while within the spell's area is crushed by the black hole's gravity and vanishes, utterly destroyed in the void.</p> <p> </p> <p>Creatures in the affected area add their size bonus or penalty to CMD on saves against black hole. Each creature that enters or begins its turn in the black hole must save until it is crushed in the center of the hole or it escapes the radius. The black hole distorts space so that creatures inside the area of effect can move through or share spaces without penalty. All ranged attack rolls into the black hole suffer a -10 penalty to hit. Ranged attack rolls out of the black hole with corporeal weapons miss automatically.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/black-hole/\">Black Hole</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!lBLo4lGvdaEQ3vXv",
+  "flags": {}
+}

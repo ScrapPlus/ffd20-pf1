@@ -1,0 +1,40 @@
+{
+  "_id": "BIMTFCoT9Iqet4Fo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/treasure/figurine-idol.webp",
+  "name": "Partner Figurine",
+  "system": {
+    "aura": {
+      "school": "ill"
+    },
+    "cl": 1,
+    "description": {
+      "unidentified": "<p>A small hooded figurine made of shining marble, could be something religious.</p>",
+      "value": "<p>Price 360 gil; Slot none; CL 1st; Weight 2 lbs; Aura faint illusion</p> <p> </p> <p>DESCRIPTION</p> <p>A small hooded figurine made of shining marble, often mistaken for a religious relic or ornament. Staring into the face of the figurine has it shift and mould into that of the creature who looks at it.</p> <p> </p> <p>EFFECTS</p> <p>Once per day, the figurine can be activated by using its command word to feel around in the mind of the user, creating a phantasmal partner just as if by the spell. </p> <p> </p> <p>CONSTRUCTION REQUIREMENTS</p> <p>Cost 180 gil; Feats Craft Wondrous Item; Spells phantasmal partner</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 360,
+    "proficient": true,
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Stone Figure"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 2
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!BIMTFCoT9Iqet4Fo",
+  "flags": {}
+}

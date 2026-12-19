@@ -1,0 +1,59 @@
+{
+  "_id": "b7EqA0Mgzzy9k44d",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Aura Break",
+  "system": {
+    "actions": [
+      {
+        "_id": "epNRlJ4VqodqwLu7",
+        "activation": {
+          "type": "full"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "1 round/3 levels"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "will negates",
+          "harmless": true,
+          "type": "ref"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You infuse a target with all the determination and adrenaline of one who is close to death in heated combat, shrouding them in a yellow hue.</p> <p>A target affected by this spell can activate a Limit Break regardless if they are below 50% of their maximum HP. Once a Limit Break has been activated while under the effect of Aura Break the spell ends immediately. A creature cannot benefit from this spell more than once per hour.</p> <p>This spell counters and dispels <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#cursed\">curse</a>.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 5,
+        "Red Mage": 5,
+        "White Mage": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/aura-break/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!b7EqA0Mgzzy9k44d",
+  "flags": {}
+}

@@ -1,0 +1,67 @@
+{
+  "_id": "ZB0ILRZONRJSELmq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "osIS8aOwRvXtoQqO",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Ohdarkra",
+  "system": {
+    "actions": [
+      {
+        "_id": "Z5asiWX0nzvEoh2F",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds(1 round/level) or until discharge"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "target": {
+          "value": "[[@cl]] creatures(one creature/level), within 30 ft. of each other"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like @UUID[Compendium.ffd20-pf1.ffd20-spells.Gp1P9D9BvrqWsFjT]{Ohdark}, except that it affects multiple creatures.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/o/ohdarkra\">Link to Spell on FFd20</a> This version updated on 03/27/2023</p><hr /><p>Upon casting this spell, the caster infuses the weapon touched with shadow energy. The next time this weapon strikes a creature, it discharges the shadow energy. The weapon deals shadow damage instead of the physical damage it would normally do. The weapon loses this property if its wielder drops it or otherwise loses contact with it.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/o/ohdark/\">Link to Spell on FFd20</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ZB0ILRZONRJSELmq",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "drk"
+      ]
+    }
+  }
+}

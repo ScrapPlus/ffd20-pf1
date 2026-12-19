@@ -1,0 +1,33 @@
+{
+  "_id": "iLTNsTDooI4w09IL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Grit",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "description": {
+      "value": "<p>A gunner makes his mark upon the world with daring deeds. Some gunners claim they belong to a mystical way of the gun, but it's more likely that the volatile nature of firearms simply prunes the unlucky and careless from their ranks. Whatever the reason, all gunners have grit. In game terms, grit is a fluctuating measure of a gunner's ability to perform amazing actions in combat. At the start of each day, a gunner gains a number of grit points equal to his Wisdom modifier (minimum 1). his grit goes up or down throughout the day, but usually cannot go higher than his Wisdom modifier (minimum 1), though some feats and magic items may affect this maximum. A gunner spends grit to accomplish deeds (see below), and regains grit in the following ways.</p> <p><strong>Grit points: </strong>[[@abilities.wis.mod]]</p> <p><em>The two grit powers described in this skill are separate skills with the Grit tag and are granted at the same level as this feature.</em></p> <p> </p> <p><strong>Grit and Panache:</strong> Grit and panache represent two different means by which heroes can gain access to the same heroic pool, using it to accomplish fantastic feats. For characters with a mix of grit and panache, they pool the resources together into a combined pool. For feats, magic items, and other effects, a grit user can spend and gain panache points in place of grit points, and vice versa.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Pool"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!iLTNsTDooI4w09IL",
+  "flags": {}
+}

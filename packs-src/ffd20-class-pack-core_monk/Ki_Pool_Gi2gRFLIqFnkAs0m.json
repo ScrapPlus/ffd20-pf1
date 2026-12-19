@@ -1,0 +1,86 @@
+{
+  "_id": "Gi2gRFLIqFnkAs0m",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "zIWonj1m6jgjcs35",
+  "img": "icons/svg/book.svg",
+  "name": "Ki Pool",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "7Ootdq64rH4gc4m5",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "max(1,@abilities.con.total*floor(@classes.monk.level/3))"
+            }
+          ]
+        },
+        "description": "<p>At 2nd level, by spending 1 point from his ki pool as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, the monk is healed for an amount of damage equal to his Constitution score (not modifier) × (1 per three monk levels attained; minimum 1).</p>",
+        "duration": {
+          "units": "inst"
+        },
+        "name": "Chakra (Su)",
+        "range": {
+          "units": "personal"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Monk"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "effect",
+        "text": "At 2nd level, his unarmed attacks can be treated as magic weapons for the purpose of overcoming damage reduction."
+      },
+      {
+        "target": "effect",
+        "text": "At 7th level, his unarmed attacks are also treated as cold iron and silver for the purpose of overcoming damage reduction."
+      },
+      {
+        "target": "effect",
+        "text": "At 10th level, his unarmed attacks are also treated as being aligned, based upon his alignment. If the monk has an alignment that is not Neutral along either the Law-Chaos or Good-Evil axis, his unarmed attacks count as that alignment (for example, a Lawful Good monk’s unarmed attacks are counted as both Lawfully-aligned and Good-aligned). If the monk’s alignment along either axis is Neutral, he must either choose an end of that axis to count his unarmed strikes as, or he may instead retain his neutrality and count his unarmed strikes as neither alignment."
+      },
+      {
+        "target": "effect",
+        "text": "At 16th level, his unarmed attacks are treated as adamantine weapons for the purpose of overcoming damage reduction and bypassing hardness."
+      }
+    ],
+    "description": {
+      "instructions": "<p>Link any abilities that use Ki under links&gt;Children so they apply the correct change to the pool</p>",
+      "value": "<h3>Ki Pool (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 2nd level, a monk taps into a wellspring of supernatural energy known as ki, granting him the power to perform extraordinary feats of body and spirit through blitz techniques. The number of points in a monk’s ki pool is equal to half his monk level + his Constitution modifier. Additionally, the monk gains the Chakra blitz technique:</p><p><em>Chakra (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\"><em>Su</em></a><em>)</em>: At 2nd level, by spending 1 point from his ki pool as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, the monk is healed for an amount of damage equal to his Constitution score (not modifier) × (1 per three monk levels attained; minimum 1).</p><p>Lastly, as long as the monk has at least 1 point in his ki pool, his unarmed strikes are considered ki strikes, progressively improving as he advances in level:</p><ul><li><strong>At 2nd level</strong>, his unarmed attacks can be treated as magic weapons for the purpose of overcoming damage reduction.</li><li><strong>At 7th level</strong>, his unarmed attacks are also treated as cold iron and silver for the purpose of overcoming damage reduction.</li><li><strong>At 10th level</strong>, his unarmed attacks are also treated as being aligned, based upon his alignment. If the monk has an alignment that is not Neutral along either the Law-Chaos or Good-Evil axis, his unarmed attacks count as that alignment (for example, a Lawful Good monk’s unarmed attacks are counted as both Lawfully-aligned and Good-aligned). If the monk’s alignment along either axis is Neutral, he must either choose an end of that axis to count his unarmed strikes as, or he may instead retain his neutrality and count his unarmed strikes as neither alignment.</li><li><strong>At 16th level</strong>, his unarmed attacks are treated as adamantine weapons for the purpose of overcoming damage reduction and bypassing hardness.</li></ul><p>The ki pool is replenished each morning after 8 hours of rest or meditation; these hours do not need to be consecutive.</p>"
+    },
+    "showInQuickbar": true,
+    "sources": [
+      {
+        "date": "2025-03-28",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/monk/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "floor(@classes.monk.level/2)+@abilities.con.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Gi2gRFLIqFnkAs0m",
+  "flags": {}
+}

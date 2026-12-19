@@ -1,0 +1,40 @@
+{
+  "_id": "rbLPUPQKT6LnuTtO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Shindroid Trait Alt - Heavy Platform",
+  "system": {
+    "changeFlags": {
+      "heavyArmorFullSpeed": true,
+      "mediumArmorFullSpeed": true,
+      "noHeavyEncumbrance": true,
+      "noMediumEncumbrance": true
+    },
+    "changes": [
+      {
+        "_id": "MLIZct51",
+        "formula": "-10",
+        "target": "allSpeeds",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<h2>Alternate Racial Traits</h2><p>The following alternate racial traits may be selected in place of one or more of the standard racial traits above. Consult your GM before selecting any of these new options.</p><h2>Heavy Platform:</h2><p>Some shindroids were constructed to operate heavy machinery and transport heavy loads, being designed with an extra robust “skeleton” analogue. This increases the weight of the Shindroid by +50 lbs and reduces their base speed by -10 ft (from 30 to 20), but in return their speed is never modified by armor or encumbrance.</p><h5>This racial trait replaces the shindroid's movement speed.</h5>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Shindroid"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!rbLPUPQKT6LnuTtO",
+  "flags": {}
+}

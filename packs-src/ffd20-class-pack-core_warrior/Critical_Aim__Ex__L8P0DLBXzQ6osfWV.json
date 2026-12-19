@@ -1,0 +1,29 @@
+{
+  "_id": "L8P0DLBXzQ6osfWV",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Critical Aim (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "description": {
+      "value": "<h3>Critical Aim (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Whenever the sea wolf targets a creature with sea wolf's bane, he and all allies within range gain the bonus to critical hit range versus that creature.</p><p>This ability modifies critical aim.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/#critical-aim\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/archetypes/sea-wolf/#improved-deck-fighting\">Link to Changes on FFd20</a></p><hr><p>Programming note</p><p>This ability cant be automated currently so each character will need to have a version of their attack that has the increased crit range.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!L8P0DLBXzQ6osfWV",
+  "flags": {}
+}

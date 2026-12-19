@@ -1,0 +1,56 @@
+{
+  "_id": "17n4z8quA6D5a8GP",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Balance",
+  "system": {
+    "actions": [
+      {
+        "_id": "f6IWeCgSkCvrjbKI",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You gesture to your wounds with magical power, willing a foe to suffer as you have. The target of your spell must make a Fortitude save or suffer the amount of damage equal to the difference of the caster's current hit points and maximum hit points.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/balance\">Balance</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "nel",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!17n4z8quA6D5a8GP",
+  "flags": {}
+}

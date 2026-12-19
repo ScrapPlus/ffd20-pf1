@@ -1,0 +1,75 @@
+{
+  "_id": "doASydRmmFfJ2QnY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Asura's Boon",
+  "system": {
+    "actions": [
+      {
+        "_id": "cgXrMxoof9ycrfPF",
+        "actionType": "heal",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "3d6 +@ablMod + min(10, @cl)"
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; see text"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature/2 levels (maximum of 5)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Asura, the six-armed Queen of the Avatars with three faces - anger, benevolence, and joy. Roll a d6. 1-2, the Queen shows an angry face and casts <a href=\"https://www.finalfantasyd20.com/magic/spells/p/protect-ii/\">Protect II</a> spell on each creature. 3-4, the Queen shows a pleased face and casts <a href=\"https://www.finalfantasyd20.com/magic/spells/r/raise/\">Raise</a> spell on each creature. 5-6, the Queen shows a happy face and casts <a href=\"https://www.finalfantasyd20.com/magic/spells/c/cure-ii/\">Cure II</a> spell on each creature. Asura uses your casting modifier and spell level for any of the spells.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/asuras-boon/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!doASydRmmFfJ2QnY",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "heal",
+        "enh"
+      ]
+    }
+  }
+}

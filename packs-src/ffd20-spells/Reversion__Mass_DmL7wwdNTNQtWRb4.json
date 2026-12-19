@@ -1,0 +1,74 @@
+{
+  "_id": "DmL7wwdNTNQtWRb4",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Reversion, Mass",
+  "system": {
+    "actions": [
+      {
+        "_id": "nwhaQpO7d0pplvpW",
+        "actionType": "heal",
+        "activation": {
+          "cost": 30,
+          "type": "minute"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 20))d8",
+              "types": [
+                "hit points"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "hour",
+          "value": "24"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "[[1*@cl]] creatures, no two of which can be more than 30 ft. apart"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You create an imperfect replica of yourself within the time stream at the time the spell is cast. Each targeted creature must currently have at least half its hit points. If at any time during the duration of the spell a target is brought below half her maximum hit points, that target can end the spell on herself as an immediate action to absorb strength from her replica and immediately regain a number of hit points equal to 1d8 plus 1 point per caster level (maximum +20).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/reversion-mass/\">Reversion, Mass</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!DmL7wwdNTNQtWRb4",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "crnheal"
+      ]
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "_id": "gjdGICzJPSb1PEdN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/skills/blue_02.jpg",
+  "name": "Wings of the Dragon",
+  "system": {
+    "actions": [
+      {
+        "_id": "NfLX64RcWupRa2Hk",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "systems/pf1/icons/skills/blue_02.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoner"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "toxues2x",
+        "formula": "60",
+        "target": "flySpeed",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>At 15th level, the dragoner can grow a set of leathery dragon wings from his back as a standard action, giving him a fly speed of 60 feet with average maneuverability. He can dismiss the wings as a free action. This ability replaces the gria's flight ability.</p> <p>This ability replaces rage strike.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!gjdGICzJPSb1PEdN",
+  "flags": {}
+}

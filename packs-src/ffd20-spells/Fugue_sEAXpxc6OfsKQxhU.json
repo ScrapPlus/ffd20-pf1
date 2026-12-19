@@ -1,0 +1,71 @@
+{
+  "_id": "sEAXpxc6OfsKQxhU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Fugue",
+  "system": {
+    "actions": [
+      {
+        "_id": "6C5ioHHw2SEYmm2U",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30-ft.-radius spread",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 +@ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "creatures within 30 ft"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Creatures that fail their save become affected by the haunting fugue in semi-random ways. On each affected creature's turn (as long as it remains in the affected area), you make a Perform check. The check result determines how the victim's mind and body are affected by the song. You can select any of the effects for which your Perform check equals or exceeds the required DC.</p> <table> <tbody> <tr> <td data-darkreader-inline-bgcolor>DC</td> <td data-darkreader-inline-bgcolor>Spell Effect</td> </tr> <tr> <td>15</td> <td>Victim takes 3d6 of nonlethal damage.</td> </tr> <tr> <td>20</td> <td>Victim takes 3d6 points of non-elemental damage.</td> </tr> <tr> <td>25</td> <td>Victim is knocked prone.</td> </tr> <tr> <td>30</td> <td>Victim is nauseated for 1 round.</td> </tr> <tr> <td>35</td> <td>Victim is stunned for 1 round.</td> </tr> <tr> <td>40</td> <td>Victim attacks nearest target.</td> </tr> </tbody> </table> <p>All creatures that succeed on their saves against the song are disoriented and take a -2 penalty on attack rolls and skill checks as long as they remain in the affected area.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/fugue/\">Fugue</a></p>"
+    },
+    "descriptors": [
+      "mindAffecting"
+    ],
+    "learnedAt": {
+      "class": {
+        "Bard": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "charm"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!sEAXpxc6OfsKQxhU",
+  "flags": {}
+}

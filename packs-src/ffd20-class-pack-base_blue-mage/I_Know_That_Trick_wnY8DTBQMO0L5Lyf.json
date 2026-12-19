@@ -1,0 +1,36 @@
+{
+  "_id": "wnY8DTBQMO0L5Lyf",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "I Know That Trick",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "allSavingThrows",
+        "text": "the blue mage gains a +[[floor(((@classes.blueMage.level)-4)/3)]] bonus to her saving throws against any ability that she has learned as a blue magic spell."
+      }
+    ],
+    "description": {
+      "value": "<p>At 7th level, the blue mage gains a +1 bonus to her saving throws against any ability that she has learned as a blue magic spell. This bonus increases by +1 for every three additional blue mage levels beyond 7th level (+2 at 10th level, +3 at 13th, +4 at 16th, and +5 at 19th).</p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#armored-mage\">Link to Armored Mage on FFd20</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wnY8DTBQMO0L5Lyf",
+  "flags": {}
+}

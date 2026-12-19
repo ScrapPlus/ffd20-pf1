@@ -1,0 +1,58 @@
+{
+  "_id": "WEXp14ALUmJMWlV5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Aura of Terror",
+  "system": {
+    "actions": [
+      {
+        "_id": "8Pg5AlDnL1u1V6lA",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "30-ft.-radius emanation centered on you",
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates — see description",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You speak a few curt words and your face is briefly overlaid with the image of a violet-shaded skull. The skull fades, but the nimbus of violet light remains around you. You become surrounded by an aura of fear, granting you a frightful presence not unlike that of a dragon. Whenever you charge or attack, you inspire fear in all creatures within 30 feet that have fewer Hit Dice than your caster level. Each potentially affected opponent must succeed on a Will save or become shaken—a condition that lasts until the opponent is out of range. A successful save leaves that opponent immune to your frightful presence for 24 hours. If you cast this spell when you already have the frightful presence ability or a fear aura, the existing ability becomes more effective in the following ways:</p> <p>The radius of the area affected by the ability increases by 10 feet.<br />The DC of your frightful presence ability increases by 2.<br />Creatures that would normally be shaken by your fear aura are frightened instead, and creatures that would normally be frightened are panicked.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 6
+      }
+    },
+    "level": 6,
+    "school": "nec",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/aura-of-terror/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!WEXp14ALUmJMWlV5",
+  "flags": {}
+}

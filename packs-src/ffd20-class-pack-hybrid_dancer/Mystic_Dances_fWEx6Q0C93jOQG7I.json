@@ -1,0 +1,33 @@
+{
+  "_id": "fWEx6Q0C93jOQG7I",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mystic Dances",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>Beginning of 2nd level and every two dancer levels thereafter, a dancer learns a new mystic dance move. Some mystic dances require other mystic dance abilities as prerequisites. Performing a mystic dance requires a standard action that provokes attacks of opportunity and costs one ki point to activate. You can maintain a mystic dance as a free action if it lasts several rounds. You can only have 1 mystic dance active at a time.</p> <p>You should currently have [[floor(@classes.dancer.level/2)]] Mystic Dances.</p> <ul> <li>A complete list of mystic dances can be found here: <a href=\"https://www.finalfantasyd20.com/classes/hybrid-classes/dancer/mystic-dances/\">Mystic Dances</a></li> </ul>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Collection"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!fWEx6Q0C93jOQG7I",
+  "flags": {}
+}

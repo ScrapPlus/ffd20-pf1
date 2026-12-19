@@ -1,0 +1,38 @@
+{
+  "_id": "o8ineSrLpfqvW8N9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mod: Dual-Balanced",
+  "system": {
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "rangedWeapon",
+        "text": "When fighting with two weapons, reduce the penalty for both weapons by 1"
+      }
+    ],
+    "description": {
+      "value": "<p><strong>Cost:</strong> 2,000 gil</p> <p>When wielding two weapons with the dual-balanced modification, reduce any two-weapon fighting penalties by 1 for both weapons.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunsmith Modification"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!o8ineSrLpfqvW8N9",
+  "flags": {}
+}

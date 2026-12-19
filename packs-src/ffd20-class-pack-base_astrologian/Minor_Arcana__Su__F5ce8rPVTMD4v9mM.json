@@ -1,0 +1,56 @@
+{
+  "_id": "F5ce8rPVTMD4v9mM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/minor_arcana.png",
+  "name": "Minor Arcana (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "Vqt1kLDteXbQtP5n",
+        "activation": {
+          "type": "free"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/06_AST/minor_arcana.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "target": {
+          "value": "The currently held card."
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 5th level, as a free action, the astrologian converts the currently drawn card into the Lord of Crowns when Balance, Arrow, or Shield, or the Lady of Crowns when Bole, Ewer, or Spire.</p> <ul> <li> <p>Lord of Crowns (Su): This card grants the bonuses of all three cards of Balance, Arrow, and Shield.</p> </li> <li> <p>Lady of Crowns (Su): This card grants the bonuses of all three cards of Bole, Ewer, and Spire.</p> </li> </ul> <p>The astrologian can use this ability a number of times per day equal to 3 + her Wisdom modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Card"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@abilities.wis.mod + 3",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!F5ce8rPVTMD4v9mM",
+  "flags": {}
+}

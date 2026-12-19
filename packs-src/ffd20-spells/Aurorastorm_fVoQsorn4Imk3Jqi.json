@@ -1,0 +1,68 @@
+{
+  "_id": "fVoQsorn4Imk3Jqi",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Aurorastorm",
+  "system": {
+    "actions": [
+      {
+        "_id": "s2VCzDxxG0fV1TkB",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "area": "30ft-radius",
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use"
+      }
+    ],
+    "description": {
+      "value": "<p>Forming holy auras, lights, and sprites between your hands you thrust them forwards as they explode into a soft swirl of auroras. </p> <p>The aurorastorm creates a 30ft radius of varied-colour auroras that both increase the light level by 2 steps (darkness becomes normal light, dim light and normal light become bright light) and have a chance to affect any light, healing, and dark school spells. </p> <p>Any time a spell with the light, healing, or dark schools is cast within or into the aurorastorm roll a d100, if it lands between 1 - 33, the damage/healing is increased by 10% if holy or healing, and reduced by 10% if dark. If any creature is currently affected by an effect that produces light, like by a <a href=\"https://www.finalfantasyd20.com/magic/spells/t/torchlight/\">torchlight</a> cantrip, the chance of it activating for them increases to 1 - 50.</p> <p>Aurorastorm counters and dispels spells of equal or lower level that reduce the light level of an area like <a href=\"https://www.finalfantasyd20.com/magic/spells/b/blacklight/\">blacklight</a>. Aurorastorm can be countered and dispelled by equal or higher level spells that reduce the light level of an area.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 3,
+        "Geomancer": 3,
+        "White Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/aurorastorm/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!fVoQsorn4Imk3Jqi",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "lit"
+      ]
+    }
+  }
+}

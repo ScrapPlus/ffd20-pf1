@@ -1,0 +1,23 @@
+{
+  "_id": "ZqDviUdlu02S3BpE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Armored Thief",
+  "system": {
+    "description": {
+      "value": "<p>Your specialized training in armor allows you to reduce skill penalties and improves maximum Dexterity bonus.</p> <p>Prerequisite: Armor Focus</p> <h5>BENEFIT</h5> <p>While wearing armor in the weight class selected for Armor Focus, you reduce skill penalties and improve the maximum Dexterity bonus depending on the class of armor.</p> <p> </p> <table> <tbody> <tr> <td data-darkreader-inline-bgcolor=\"\">Class of Armor</td> <td data-darkreader-inline-bgcolor=\"\">ACP</td> <td data-darkreader-inline-bgcolor=\"\">Max Dex</td> </tr> <tr> <td>Light</td> <td>+1</td> <td>+3</td> </tr> <tr> <td>Medium</td> <td>+2</td> <td>+2</td> </tr> <tr> <td>Heavy</td> <td>+3</td> <td>+1</td> </tr> </tbody> </table> <p>Normal: Armor incurs skill penalties and usually have a maximum Dexterity bonus.</p>"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ZqDviUdlu02S3BpE",
+  "flags": {}
+}

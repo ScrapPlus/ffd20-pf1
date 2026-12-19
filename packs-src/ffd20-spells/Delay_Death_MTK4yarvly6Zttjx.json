@@ -1,0 +1,63 @@
+{
+  "_id": "MTK4yarvly6Zttjx",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Delay Death",
+  "system": {
+    "actions": [
+      {
+        "_id": "gPNsczgRqP8XnOst",
+        "activation": {
+          "type": "immediate",
+          "unchained": {
+            "type": "reaction"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The subject of this powerful spell is unable to die from hit point damage. While under the protection of this spell, the normal limit of the negative constitution score before a character dies is extended without limit. A condition or spell that destroys enough of the subject's body so as to not allow raise to work, still kills the creature, as does death brought about by ability score damage, level drain, or a death effect. The spell does not prevent the subject from entering the dying state by dropping to -1 hit points. It merely prevents death as a result of hit point loss. If the subject has fewer than hit points than negative its constitution score when the spell's duration expires, it dies instantly.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/delay-death/\">Delay Death</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!MTK4yarvly6Zttjx",
+  "flags": {}
+}

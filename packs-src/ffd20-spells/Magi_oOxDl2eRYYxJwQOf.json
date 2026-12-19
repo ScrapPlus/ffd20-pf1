@@ -1,0 +1,62 @@
+{
+  "_id": "oOxDl2eRYYxJwQOf",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Magi",
+  "system": {
+    "actions": [
+      {
+        "_id": "C0cXt3oUn5vZCoXU",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full"
+        },
+        "area": "cylinder (30-ft. radius, 40-ft. high); see text",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Reflex half",
+          "type": "ref"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth a storm of colors consisting of all the elements of the world to strike down upon all foes. Roll 1d6 then choose any number of elements (fire, ice, wind, earth, lightning, and water) that doesn't exceed the rolled amount in any order. You can direct each of the cylinders anywhere within this spell's range. Those within the area of effect take 10d4 points of damage (for each element), a Reflex save for half damage. Creatures hit with multiple elemental attacks must make multiple Reflex saves.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/magi/\">Magi</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 9,
+        "Geomancer": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "nel",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!oOxDl2eRYYxJwQOf",
+  "flags": {}
+}

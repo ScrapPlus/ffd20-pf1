@@ -1,0 +1,51 @@
+{
+  "_id": "FtoGPmJSagC2q90D",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Dance of the Floating Step",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "qC8YVsqtivnTtoVB",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>The dancer moves with such grace and speed that she can dance across water. A 9th level dancer, while performing a battle dance, can cross the surface of a liquid, such as water or magma, without taking damage or sinking below the surface. If she ends her movement on such a liquid, she takes damage and sinks as normal. The dancer must begin her movement on a stable, firm surface.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!FtoGPmJSagC2q90D",
+  "flags": {}
+}

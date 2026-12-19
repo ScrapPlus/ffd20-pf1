@@ -1,0 +1,51 @@
+{
+  "_id": "XskwVOCW2C1QGvBb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/finger/ring-band-thin-silver-teal.webp",
+  "name": "Crystal Bracelet",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "gozxozt9",
+        "formula": "6",
+        "target": "wis",
+        "type": "enh"
+      },
+      {
+        "_id": "sjf8qsf3",
+        "formula": "6",
+        "target": "int",
+        "type": "enh"
+      }
+    ],
+    "cl": 18,
+    "description": {
+      "value": "<p>This bracelet grants a +6 enhancement bonus to Wisdom and Intelligence, and prevents the wearer from being inflicted with Poison and Curse status.</p> <p>Aura: strong enhancing</p> <p>CL: 18th</p> <p>Spell Needed: Tarutaru's Cunning, Moogle's Wisdom,</p> <p> </p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 122000,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!XskwVOCW2C1QGvBb",
+  "flags": {}
+}

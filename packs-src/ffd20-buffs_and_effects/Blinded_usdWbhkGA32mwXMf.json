@@ -1,0 +1,53 @@
+{
+  "_id": "usdWbhkGA32mwXMf",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Blind_Marker.png",
+  "name": "Blinded",
+  "system": {
+    "changeFlags": {
+      "loseDexToAC": true
+    },
+    "changes": [
+      {
+        "_id": "ttghoHa9",
+        "formula": "-2",
+        "target": "ac",
+        "type": "untyped"
+      },
+      {
+        "_id": "78f4FpGa",
+        "formula": "-4",
+        "target": "strChecks",
+        "type": "untyped"
+      },
+      {
+        "_id": "nM3ugxDh",
+        "formula": "-4",
+        "target": "dexChecks",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "skills",
+        "text": "All checks and activities that rely on vision (such as reading and Perception checks based on sight) automatically fail."
+      },
+      {
+        "target": "attack",
+        "text": "All opponents are considered to have total concealment (50% miss chance) against the blinded character."
+      }
+    ],
+    "description": {
+      "value": "<p>The creature cannot see. It takes a -2 penalty to Armor Class, loses its Dexterity bonus to AC (if any), and takes a -4 penalty on most Strength- and Dexterity-based skill checks and on opposed Perception skill checks. All checks and activities that rely on vision (such as reading and Perception checks based on sight) automatically fail. All opponents are considered to have total concealment (50% miss chance) against the blinded character. Blind creatures must make a DC 10 Acrobatics skill check to move faster than half speed. Creatures that fail this check fall prone. Characters who remain blinded for a long time grow accustomed to these drawbacks and can overcome some of them.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!usdWbhkGA32mwXMf",
+  "flags": {}
+}

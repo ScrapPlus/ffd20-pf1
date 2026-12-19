@@ -1,0 +1,33 @@
+{
+  "_id": "c0e8D3AfHfG4v7Ih",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Master Engineer",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 17th level, the engineer's expertise with dealing with crafting and repairing becomes exceedingly easy. The engineer is considered always taking 10 on any Craft and Repair checks. The engineer can also take 20 in half the time.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!c0e8D3AfHfG4v7Ih",
+  "flags": {}
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "m2T47yd6AMGlfxA6",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Beast Totem, Lesser",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>While raging, the berserker gains two claw attacks. These attacks are considered primary attacks and are made at the berserker's full base attack bonus. The claws deal 1d6 points of slashing damage (1d4 if Small) plus the berserker's Strength modifier.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!m2T47yd6AMGlfxA6",
+  "flags": {}
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "AsNxWnmxcdvwaxef",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent, Adv: Desecration Zone",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "Xn3xwMKPwHxu9pPj",
+        "activation": {
+          "type": "passive",
+          "unchained": {
+            "type": "passive"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisites:</strong> Fear Aura class feature</p> <hr /> <p>A necromancer's fear aura is imbued with negative energy, affecting only allied undead creatures (and the necromancer, if also undead). Undead within the necromancer's aura gain a profane bonus to all attack rolls, damage rolls, and saving throws equal to the necromancer's Charisma modifier. </p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!AsNxWnmxcdvwaxef",
+  "flags": {}
+}

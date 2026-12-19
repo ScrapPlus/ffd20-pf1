@@ -1,0 +1,76 @@
+{
+  "_id": "IxFxj1gdDlAcsDRT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Engulf II",
+  "system": {
+    "actions": [
+      {
+        "_id": "aMKrcqddI4dTcgJV",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(3 * @ablMod) + min(10, @cl)",
+              "types": [
+                "water"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature afflicted with Drenched status effect"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/e/engulf/\">engulf</a>, but deals water damage equal to your caster level (maximum 10) plus triple your Intelligence modifier per round and requires a DC 20 Swim check to swim free.</p> <p> </p> <p>The target for this spell requires the Drenched status effect to be in effect. Once you cast this spell, the Drenched status effect is removed and the creature is surrounded by a globe of swirling water, taking water damage equal to your caster level (maximum 5) plus your Intelligence modifier per round until freed. The target can break free by spending 1 round and making a DC 15 Swim check to swim free.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/engulf-ii/\">Engulf II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/engulf/\">Engulf</a></p>"
+    },
+    "descriptors": [
+      "water"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!IxFxj1gdDlAcsDRT",
+  "flags": {}
+}

@@ -1,0 +1,49 @@
+{
+  "_id": "p7vb5hv5y0IO93FF",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ESpqdWEkW4HH9cSb",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/indomitability.png",
+  "name": "Dismiss",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "YrG3ZpSGs7W61pjE",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Scholar"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"dismiss\">Dismiss (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 4th level, a scholar can dismiss a spell as a swift action instead of a standard action. Alternatively, the scholar can dismiss a spell that has a duration but isn't normally dismissible.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1"
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!p7vb5hv5y0IO93FF",
+  "flags": {}
+}

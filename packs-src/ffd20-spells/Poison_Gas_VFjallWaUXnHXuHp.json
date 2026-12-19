@@ -1,0 +1,64 @@
+{
+  "_id": "VFjallWaUXnHXuHp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "HFuUyB6JNyXZ0bxg",
+  "img": "icons/svg/poison.svg",
+  "name": "Poison Gas",
+  "system": {
+    "actions": [
+      {
+        "_id": "euOotpNfaAclJEwf",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "creatures within a 30-ft.-radius burst centered on you",
+        "damage": {
+          "parts": [
+            {
+              "formula": "12d6",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous/[[1d6]] rounds"
+        },
+        "img": "icons/svg/poison.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Fortitude half — see description",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates releasing a poison gas from itself like a neochu. Creatures within the area of effect take 12d6 points of non-elemental damage and are inflicted with Poison status for 1d6 rounds. A successful Fortitude save halves the damage and negates the status effects.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "learnedAt": null,
+    "level": 6,
+    "school": "multi"
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!VFjallWaUXnHXuHp",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "nel"
+      ]
+    }
+  }
+}

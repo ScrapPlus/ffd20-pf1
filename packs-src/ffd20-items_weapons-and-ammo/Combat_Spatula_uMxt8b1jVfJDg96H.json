@@ -1,0 +1,87 @@
+{
+  "_id": "uMxt8b1jVfJDg96H",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/tools/cooking/spatula.webp",
+  "name": "Combat Spatula",
+  "system": {
+    "actions": [
+      {
+        "_id": "EVfdMphHnuv23XY0",
+        "ability": {
+          "attack": "str",
+          "critMult": 3,
+          "critRange": 19,
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 6, @size)",
+              "types": [
+                "bludgeoning",
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/tools/cooking/spatula.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Crafted by the culinarians of old who used to have to defend themselves while cooking on the battlefield for the frontline troops. This cast-iron spatula is as big as your head with a handle crafted from the finest oak. The edges of the flat spatula are designed for versatility, one side has a serrated knife edge for killing while the other as a flat edge for flipping a steak. A combat spatula counts as both a weapon and a cooking implement.</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 25,
+    "proficient": true,
+    "properties": {
+      "prf": true,
+      "snd": true
+    },
+    "showInQuickbar": false,
+    "subType": "chef",
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "1h",
+    "weight": {
+      "value": 4
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!uMxt8b1jVfJDg96H",
+  "flags": {}
+}

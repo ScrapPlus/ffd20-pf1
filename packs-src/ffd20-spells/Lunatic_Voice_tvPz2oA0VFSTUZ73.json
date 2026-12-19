@@ -1,0 +1,70 @@
+{
+  "_id": "tvPz2oA0VFSTUZ73",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "wyj6osq73CzmDKro",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Lunatic Voice",
+  "system": {
+    "actions": [
+      {
+        "_id": "b5l8tWYbvGYHpqDe",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Siren, a beautiful woman, carrying a harp who plays a soft tune that causes a single enemy to become silent. The target of this spell receives the Silence status effect. The victim is unable to cast spells until cured. Casters with the Silent Spell feat can bypass this status effect if used with spells.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/l/lunatic-voice/\">Lunatic Voice</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!tvPz2oA0VFSTUZ73",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "enf"
+      ]
+    }
+  }
+}

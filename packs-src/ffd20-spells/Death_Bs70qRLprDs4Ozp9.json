@@ -1,0 +1,73 @@
+{
+  "_id": "Bs70qRLprDs4Ozp9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Death",
+  "system": {
+    "actions": [
+      {
+        "_id": "LtFl8rb9MwK1OY15",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You gather the shadow elemental powers to summon, briefly, the Grim Reaper against your opponent. The target of this spell must make a Fortitude save or his life is snuffed out. If the save is successful, the target suffers 5d6 points of shadow damage.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/death/\">Death</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 9,
+        "Necromancer": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "drk",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "Death"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Bs70qRLprDs4Ozp9",
+  "flags": {}
+}

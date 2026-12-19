@@ -1,0 +1,56 @@
+{
+  "_id": "0qemSK86eumN3Isr",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Dragon Form",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "y8VzvAzwkgCiBmoz",
+        "activation": {
+          "type": "special"
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, a dragoner can assume a dragon form. A dragoner can assume a dragon form for a number of rounds per day equal to 4 + his Constitution modifier. At each level after 1st, he can assume dragon form for 2 additional rounds. Temporary increases to Constitution, such as those gained from dragon form and spells like dwarf's endurance, do not increase the total number of rounds that a dragoner can assume dragon form per day. A dragoner can assume a dragon form as a full-round action. Using a full-round action to assume a dragon form does not count towards the number of rounds a dragoner can stay in his dragon form in a day. The dragoner can also assume a dragon form as an immediate action after taking damage from an attack. The total number of rounds of dragon form per day is renewed after resting for 8 hours, although these hours do not need to be consecutive.</p> <p>When in dragon form, the dragoner becomes a Medium dragon (gaining the dragon type). He gains a +4 size bonus to Strength, a +2 size bonus to Constitution, a +4 natural armor bonus, fly 60 feet (poor), darkvision 60 feet, a breath weapon, and resistance to one element. He also gains one bite (1d8), two claws (1d6), and two wing attacks (1d4). His breath weapon and resistance depend on the type of dragon. He can only use the breath weapon once per day, plus additional times per day when gaining the breath weapon class feature (see below). All breath weapons deal 1d8 points of damage per berserker level and allow a Reflex save (DC 10 + half of the berserker's level + his Constitution modifier) for half damage. In addition, some of the dragon types grant additional abilities, as noted below. He does not gain any spellcasting, extraordinary, or supernatural abilities from this dragon form. All equipment are melded with his dragon form.</p> <ul> <li>Black Dragon: 60-foot line of shadow, resist shadow 30, vulnerability to holy.</li> <li>Blue Dragon: 60-foot line of water, resist water 20, swim 60 feet, vulnerability to lightning.</li> <li>Brown Dragon: 60-foot line of earth, resist earth 20, burrow 30 feet, vulnerability to wind.</li> <li>Green Dragon: 30-foot cone of wind, resist wind 30, vulnerability to ice.</li> <li>Red Dragon: 30-foot cone of fire, resist fire 30, vulnerability to water.</li> <li>Silver Dragon: 30-foot cone of holy, resist holy 30, vulnerability to shadow.</li> <li>White Dragon: 30-foot cone of ice, resist ice 20, swim 60 feet, vulnerability to fire.</li> <li>Yellow Dragon: 60-foot line of lightning, resist lightning 30, vulnerability to earth.</li> </ul> <p>A dragoner can end his dragon form as a free action and is fatigued after assuming a dragon form for a number of rounds equal to 2 times the number of rounds spent in the dragon form. This fatigue cannot be reduced or mitigated in any way and applies even to normally fatigue-immune characters, but can be cured as normal. A dragoner cannot start a new dragon form while fatigued or exhausted but can otherwise assume a dragon form multiple times during a single encounter or combat. If a dragoner falls unconscious, his dragon form immediately ends, placing him in peril of death. In addition, rage powers or class features work with dragon form. Dragon form does not stack with any other rage effect (such as defensive stance).</p> <p>This ability replaces rage and rage forms.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Form"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "2+@abilities.con.mod+(2*[[@classes.berserker.level]])",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!0qemSK86eumN3Isr",
+  "flags": {}
+}

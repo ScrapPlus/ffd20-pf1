@@ -1,0 +1,35 @@
+{
+  "_id": "8GHG5TKhMVOtMJoK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Hardy Landing (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "skill.acr",
+        "text": "Dragoon takes damage as if the fall were [[10*floor((@classes.dragoon.level)/2)]] feet shorter than it actually is (this effect stacks with the Acrobatics skill check (DC 15) to ignore the first 10 feet of a fall). Additionally, the dragoon treats all damage from falling as nonlethal. At 20th level he can fall any distance without harm."
+      }
+    ],
+    "description": {
+      "value": "<h3>Hardy Landing (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Starting at 2nd level, a dragoon becomes skilled at mitigating falling damage. When first gaining this ability, the dragoon takes damage as if the fall were 10 feet shorter than it actually is (this effect stacks with the Acrobatics skill check (DC 15) to ignore the first 10 feet of a fall). Additionally, the dragoon treats all damage from falling as nonlethal. The dragoon's ability to absorb his fall improves with his dragoon level, allowing him another 10 feet every two levels after 2nd, until at 20th level he can fall any distance without harm.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!8GHG5TKhMVOtMJoK",
+  "flags": {}
+}

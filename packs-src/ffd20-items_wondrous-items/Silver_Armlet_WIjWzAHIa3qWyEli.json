@@ -1,0 +1,46 @@
+{
+  "_id": "WIjWzAHIa3qWyEli",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/finger/ring-band-engraved-scrolls-silver.webp",
+  "name": "Silver Armlet",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "wvzebica",
+        "formula": "10",
+        "target": "mmp",
+        "type": "untyped"
+      }
+    ],
+    "cl": 12,
+    "description": {
+      "unidentified": "<p>A silver engraved armlet.</p>",
+      "value": "<p>This armlet grants a +10 MP to the wearer's maximum MP pool.</p>\n<p>Aura strong enhancing</p>\n<p>CL: 12</p>\n<p>Spell needed: Restora</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 50000,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!WIjWzAHIa3qWyEli",
+  "flags": {}
+}

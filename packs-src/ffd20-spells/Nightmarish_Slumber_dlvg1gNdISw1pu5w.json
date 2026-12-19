@@ -1,0 +1,58 @@
+{
+  "_id": "dlvg1gNdISw1pu5w",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "AZbG8xzdXweuBESU",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+  "name": "Nightmarish Slumber",
+  "system": {
+    "actions": [
+      {
+        "_id": "XoQhorxn11EqmLx1",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "Creatures within a 20-ft.-radius spread centered on you",
+        "duration": {
+          "units": "spec",
+          "value": "[[1d6]] rounds(1d6 rounds)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-blue.svg",
+        "measureTemplate": {
+          "size": "20",
+          "type": "circle"
+        },
+        "name": "Use",
+        "save": {
+          "description": "Will negates, failure inflicted with Sleep status effect and lowers their attack rolls by [[1d6]]",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates Diabolos's ability to put all creatures in a 20-ft.-radius area into a nightmarish slumber. Creatures within the area of effect must make a Will save or be inflicted with Sleep status effect and lowers their attack rolls by 1d6 for 1d6 rounds.</p><hr /><p><strong>Learned From</strong> Diabolos and Kaiser Dragon.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/n/nightmarish-slumber/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 4
+      }
+    },
+    "level": 4,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!dlvg1gNdISw1pu5w",
+  "flags": {}
+}

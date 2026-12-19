@@ -1,0 +1,33 @@
+{
+  "_id": "e6q8gUGoSeaGyft0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Perfect Aurora",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>At 17th level, if the gunbreaker's hit points is ever dropped below 0, as an immediate action, he can expend 4 uses of of aurora to keep himself at 0 HP even if the attack would kill him.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Recovery"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!e6q8gUGoSeaGyft0",
+  "flags": {}
+}

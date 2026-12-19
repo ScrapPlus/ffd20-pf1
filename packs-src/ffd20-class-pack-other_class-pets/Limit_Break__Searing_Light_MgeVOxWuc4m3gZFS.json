@@ -1,0 +1,79 @@
+{
+  "_id": "MgeVOxWuc4m3gZFS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Searing Light",
+  "system": {
+    "actions": [
+      {
+        "_id": "clrvE7rZOlGBlRPD",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(@classes.avatarAbilities.level)d6",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+        "measureTemplate": {
+          "size": "60",
+          "type": "ray"
+        },
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal",
+          "value": "60"
+        },
+        "save": {
+          "dc": "10 + (@classes.avatarAbilities.level/2) + @abilities.cha.mod",
+          "description": "Reflex Half",
+          "type": "ref"
+        },
+        "tag": "Limit Break"
+      }
+    ],
+    "description": {
+      "value": "<p>Carbuncle summons a blast of searing light, destroying foes in a 60-ft.-line. Enemies within area of effect take 1d6 points of holy damage per summoner level, with a Reflex save (DC 10 + half of the summoner's level + Carbuncle's Charisma modifier) for half damage.</p>"
+    },
+    "proficient": true,
+    "subType": "ability",
+    "tag": "Limit Break",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor((@attributes.hd.total +3)/4))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "attack",
+  "effects": [],
+  "_key": "!items!MgeVOxWuc4m3gZFS",
+  "flags": {}
+}

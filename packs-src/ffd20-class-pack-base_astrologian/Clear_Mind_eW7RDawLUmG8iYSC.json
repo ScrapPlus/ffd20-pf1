@@ -1,0 +1,33 @@
+{
+  "_id": "eW7RDawLUmG8iYSC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Clear Mind",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 5th level, a caster can regain his MP quicker. The caster must be relaxed and must be free from overt distractions, such as combat raging nearby or other loud noises. For example, he could be riding in the back of a carriage and benefit from this ability. The caster does not gain this recovery if he is asleep or unconscious. The caster regains 1 MP per hour. This increases by 1 for every five caster levels after 5th</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Recovery"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!eW7RDawLUmG8iYSC",
+  "flags": {}
+}

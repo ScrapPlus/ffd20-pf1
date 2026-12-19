@@ -1,0 +1,30 @@
+{
+  "_id": "BtYQrlt1GQRWxatY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Intimidating Transformation",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>When entering into a rage, a berserker may roar or brandish his weapons. As a free action as part of entering the rage, he may make an Intimidate check to demoralize all foes within 30 feet who can see or hear his display.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!BtYQrlt1GQRWxatY",
+  "flags": {}
+}

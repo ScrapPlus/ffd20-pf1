@@ -1,0 +1,69 @@
+{
+  "_id": "4Lao1I0rTm0gLk6c",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "icons/svg/blood.svg",
+  "name": "Hydrotwister",
+  "system": {
+    "actions": [
+      {
+        "_id": "v7Dat8rSlyQyo2kg",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "6d6",
+              "types": [
+                "water"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous/1d4+1 rounds"
+        },
+        "img": "icons/svg/blood.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates a killer shark by releasing a water drill towards his opponent within 30 feet. The target takes 6d6 points of water damage and is inflicted with both Deprotect and Deshell status effect by -2 unless the target succeeds a Fortitude save to negate the status effects.</p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "descriptors": [
+      "water"
+    ],
+    "learnedAt": null,
+    "level": 4,
+    "school": "multi"
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!4Lao1I0rTm0gLk6c",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

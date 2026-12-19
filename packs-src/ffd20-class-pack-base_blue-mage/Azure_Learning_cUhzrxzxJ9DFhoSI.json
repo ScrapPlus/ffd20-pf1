@@ -1,0 +1,98 @@
+{
+  "_id": "cUhzrxzxJ9DFhoSI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Azure Learning",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "y9n2q9kj",
+        "formula": "min(4,floor((@classes.blueMage.level)/5))",
+        "target": "skill.kar",
+        "type": "untyped"
+      },
+      {
+        "_id": "36jdm0w2",
+        "formula": "min(4,floor((@classes.blueMage.level)/5))",
+        "target": "skill.kdu",
+        "type": "untyped"
+      },
+      {
+        "_id": "jcpzsb1s",
+        "formula": "min(4,floor((@classes.blueMage.level)/5))",
+        "target": "skill.ken",
+        "type": "untyped"
+      },
+      {
+        "_id": "kqxnc5pq",
+        "formula": "min(4,floor((@classes.blueMage.level)/5))",
+        "target": "skill.kge",
+        "type": "untyped"
+      },
+      {
+        "_id": "jidmn3re",
+        "formula": "min(4,floor((@classes.blueMage.level)/5))",
+        "target": "skill.khi",
+        "type": "untyped"
+      },
+      {
+        "_id": "qry492kf",
+        "formula": "min(4,floor((@classes.blueMage.level)/5))",
+        "target": "skill.klo",
+        "type": "untyped"
+      },
+      {
+        "_id": "ruzds6u6",
+        "formula": "min(4,floor((@classes.blueMage.level)/5))",
+        "target": "skill.kna",
+        "type": "untyped"
+      },
+      {
+        "_id": "kozo6fze",
+        "formula": "min(4,floor((@classes.blueMage.level)/5))",
+        "target": "skill.kno",
+        "type": "untyped"
+      },
+      {
+        "_id": "kjp3qgtz",
+        "formula": "min(4,floor((@classes.blueMage.level)/5))",
+        "target": "skill.kpl",
+        "type": "untyped"
+      },
+      {
+        "_id": "501yc1u7",
+        "formula": "min(4,floor((@classes.blueMage.level)/5))",
+        "target": "skill.kre",
+        "type": "untyped"
+      },
+      {
+        "_id": "wo6krmpf",
+        "formula": "min(4,floor((@classes.blueMage.level)/5))",
+        "target": "skill.knowledge.technology",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>At 5th level, the blue mage receives a +1 bonus on all Knowledge checks. This bonus increases by +1 every five levels thereafter, to a maximum of a +4 bonus at 20th level.</p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#armored-mage\">Link to Armored Mage on FFd20</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!cUhzrxzxJ9DFhoSI",
+  "flags": {}
+}

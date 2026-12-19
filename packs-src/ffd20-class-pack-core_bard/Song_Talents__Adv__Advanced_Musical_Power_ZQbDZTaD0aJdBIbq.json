@@ -1,0 +1,52 @@
+{
+  "_id": "ZQbDZTaD0aJdBIbq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Song Talents, Adv: Advanced Musical Power",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "RmPBahWDmFSwZJS2",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "advancedMusicalPower"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisites:</strong> Musical Power class feature and Improved Musical Power song talent<br />The bard is able to produce a third musical power attack at a -10 penalty as part of a full-attack.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Song Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ZQbDZTaD0aJdBIbq",
+  "flags": {}
+}

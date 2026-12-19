@@ -1,0 +1,69 @@
+{
+  "_id": "h9VXHhAxIlGA88Pt",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Mvjv0oTjfdr2v2ap",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Reverse",
+  "system": {
+    "actions": [
+      {
+        "_id": "dcUGhWXCVd8YIsqt",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You twist your enemy's ability to be healed with your shadow elemental powers. For the duration of the spell, if the target is healed by any healing spell or effect, it is reversed (takes damage from healing spells and effects) until cured.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/r/reverse/\">Reverse</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 7,
+        "Necromancer": 7,
+        "Time Mage": 7
+      },
+      "elementalSchool": {}
+    },
+    "level": 7,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!h9VXHhAxIlGA88Pt",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

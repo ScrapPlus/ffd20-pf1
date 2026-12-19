@@ -1,0 +1,76 @@
+{
+  "_id": "uSsIdXoXa79Scfn0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/potions/minor-red.jpg",
+  "name": "Giant's Tonic",
+  "system": {
+    "actions": [
+      {
+        "_id": "9QvZuA0JpRIeCXyd",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/items/potions/minor-red.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Grants the user a +4 enhancement bonus to Constitution for 3 minutes."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "personal",
+          "value": "10"
+        },
+        "tag": "giantsTonic",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "description": {
+      "unidentified": "<p>A red potion that has a strong smell.</p>",
+      "value": "<p>Grants the user a +4 enhancement bonus to Constitution for 3 minutes.</p> <p>Usage: Ingested</p> <p>Aura: faint enhancing</p> <p>CL: 3rd </p> <p>Spell Needed: Dwarf's Endurance, Lesser</p> <p> </p> <p> </p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 300,
+    "subType": "alchIngested",
+    "unidentified": {
+      "name": "Unknown potion"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!uSsIdXoXa79Scfn0",
+  "flags": {}
+}

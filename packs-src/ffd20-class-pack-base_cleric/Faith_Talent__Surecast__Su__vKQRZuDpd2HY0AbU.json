@@ -1,0 +1,50 @@
+{
+  "_id": "vKQRZuDpd2HY0AbU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith Talent: Surecast (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "qYZMAKKZxiLIRDRZ",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p><hr><p>Surecast (Su)</p><p>Combat Casting feat</p><p>The cleric exercises caution when in danger, casting his spells with more care. While in a threatened square, he may choose to spend a full-round action to cast a spell, with a casting time of standard action or less. Doing so allows him to cast the spell without needing to cast defensively.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!vKQRZuDpd2HY0AbU",
+  "flags": {}
+}

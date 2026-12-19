@@ -1,0 +1,65 @@
+{
+  "_id": "Y8awWkMtibznRBYb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "39IHOKWUgQnaqp9l",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Knight's Ballad II",
+  "system": {
+    "actions": [
+      {
+        "_id": "olpM0GHREx4y2bI0",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30 ft radius",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "allies within 30 ft"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This song functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/k/knights-ballad/\">Knight's Ballad</a>, except it provides a +4 deflection bonus to Armor Class.</p> <p> </p> <p>You play the song of the knight, enhancing your allies' Armor Class to deflect attacks better. Each round this song is in effect, allies within 30 feet of the bard gain a +2 deflection bonus to Armor Class.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/k/knights-ballad-ii/\">Knight's Ballad II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/k/knights-ballad/\">Knight's Ballad</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard - Archived": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Y8awWkMtibznRBYb",
+  "flags": {}
+}

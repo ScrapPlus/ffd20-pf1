@@ -1,0 +1,83 @@
+{
+  "_id": "ZEPsYfmaRol762QM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Burning Blood",
+  "system": {
+    "actions": [
+      {
+        "_id": "60JY6OYyea798FM4",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d8",
+              "types": [
+                "fire"
+              ]
+            },
+            {
+              "formula": "1d8",
+              "types": [
+                "earth"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude partial — see description",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one living creature; see text"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The taste of copper fills your mouth and bloody spatters punctuate the last few words that unlock the spell. You gag slightly as the blood in your mouth congeals, but disappears even as you release the spell. You taint a living creature's blood with a hot, corrosive infusion, dealing 1d8 points of earth damage and 1d8 points of fire damage per round. The subject can attempt a Fortitude save each round to negate the damage, but a successful save does not prevent damage in future rounds. Searing pain limits the subject to a single move action in any round when it fails its Fortitude save. Burning blood does not affect creatures of the construct, elemental, ooze, plant, or undead types.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/burning-blood/\">Burning Blood</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 4
+      }
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ZEPsYfmaRol762QM",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "nec",
+        "ele"
+      ]
+    }
+  }
+}

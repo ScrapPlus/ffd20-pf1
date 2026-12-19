@@ -1,0 +1,60 @@
+{
+  "_id": "xic1Fmxr3AxM0FQs",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Aevum: Personal Time",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "kKHG0arwDnzvTXPm",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "aevumPersonalTime"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>The time mage can take risky actions and, if things go badly, simply reverse his personal timeline to before he made the effort. At the beginning of his turn, the time mage spends an aevum as a free action. He then takes one normal round of actions, with all results noted temporarily. After his round of activity, before the next creature's turn begins, the time mage must decide if he is going to keep the round of activity he just took, or rewind himself. If he keeps the round of activity, any changes made to any character during his turn become permanent. If he decides to reverse his timeline, he goes back to the moment he spent the aevum, and all changes that occurred during his round are erased from all creatures and items. The time mage is left with a standard action, but is considered to have spent an aevum and made use of his move action already. No one but the time mage remembers actions that took place during a round of time he reverses. If a time mage is killed or knocked unconscious during a round of personal time, he automatically reverses back to the beginning of his turn.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor([[@classes.timeMage.level]]-1/4)",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!xic1Fmxr3AxM0FQs",
+  "flags": {}
+}

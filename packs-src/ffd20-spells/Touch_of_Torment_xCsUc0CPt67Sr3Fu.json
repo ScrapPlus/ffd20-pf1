@@ -1,0 +1,70 @@
+{
+  "_id": "xCsUc0CPt67Sr3Fu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "FEUdJVUlpYLV6jC5",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Touch of Torment",
+  "system": {
+    "actions": [
+      {
+        "_id": "LsHQaQC6VU0OzSfp",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "msak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "living creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>@Compendium[ffd20-pf1.buffs-and-effects.MaI8CjYvV1ecTHY3]{Touch of Torment}</p> <p>With a touch, you cause the subject to suffer sharp pains that impose a -1 circumstance penalty on attack rolls, skill checks, and ability checks.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/touch-of-torment\">Touch of Torment</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 0
+      }
+    },
+    "level": 0,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!xCsUc0CPt67Sr3Fu",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

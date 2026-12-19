@@ -1,0 +1,33 @@
+{
+  "_id": "CyGeZaWBPOKvMclD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gunbreaker Talents: Threat Control",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>The gunbreaker gains the Antagonize feat as a bonus feat. Additionally, for every 5 the gunbreaker beats the DC, he antagonizes the target for 1 additional round. The antagonize condition does not end after 1 attack, only ends when the duration ends.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunbreaker Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!CyGeZaWBPOKvMclD",
+  "flags": {}
+}

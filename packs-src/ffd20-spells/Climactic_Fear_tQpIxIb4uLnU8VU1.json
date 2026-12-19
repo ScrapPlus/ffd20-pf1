@@ -1,0 +1,79 @@
+{
+  "_id": "tQpIxIb4uLnU8VU1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Climactic Fear",
+  "system": {
+    "actions": [
+      {
+        "_id": "8FfGjshgEbD7wrTs",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "area": "cone-shaped burst",
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds or 1 round; see text"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "15",
+          "type": "cone"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "15"
+        },
+        "save": {
+          "description": "Will partial"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Cyclops, a one-eyed, horned, purple giant who causes fear in your enemies. An invisible cone of terror causes each living enemy in the area to become panicked unless it succeeds on a Will save. If cornered, a panicked enemy begins cowering. If the Will save succeeds, the creature is shaken for 1 round.</p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/climactic-fear/\" target=\"_blank\">Climactic Fear</a></p>"
+    },
+    "descriptors": [
+      "emotion",
+      "fear",
+      "mindAffecting"
+    ],
+    "learnedAt": {
+      "class": {
+        "Summoner": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!tQpIxIb4uLnU8VU1",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "drk",
+        "enf",
+        "sum"
+      ]
+    }
+  }
+}

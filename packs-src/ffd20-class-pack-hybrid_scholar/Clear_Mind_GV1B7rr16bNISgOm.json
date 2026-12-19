@@ -1,0 +1,62 @@
+{
+  "_id": "GV1B7rr16bNISgOm",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "ESpqdWEkW4HH9cSb",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/HealerRollAction/lucid_dreaming.png",
+  "name": "Clear Mind",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "opkF6nP3G6jtsTOb",
+        "actionType": "heal",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "floor(@classes.scholar.level/5)",
+              "types": [
+                "manapoint"
+              ]
+            }
+          ]
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/aetherflow.png",
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Scholar"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"clear-mind\">Clear Mind (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p class=\"western\">At 5th level, a scholar can regain her MP quicker. The scholar must be relaxed and must be free from overt distractions, such as combat raging nearby or other loud noises. For example, she could be riding in the back of a carriage and benefit from this ability. The scholar does not gain this recovery if she is asleep or unconscious. The scholar regains 1 MP per hour. This increases by 1 for every five scholar levels after 5th.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "0",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!GV1B7rr16bNISgOm",
+  "flags": {}
+}

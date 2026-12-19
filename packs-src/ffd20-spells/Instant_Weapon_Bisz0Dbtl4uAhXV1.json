@@ -1,0 +1,64 @@
+{
+  "_id": "Bisz0Dbtl4uAhXV1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fhzn37nr08JeKq1c",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Instant Weapon",
+  "system": {
+    "actions": [
+      {
+        "_id": "ve0ouQrCXYmg9ACo",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes"
+        },
+        "effect": "melee weapon of opaque force",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "0"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You summon a melee weapon sized appropriately for you from opaque force. You are considered proficient with this weapon, which acts in all ways as a masterwork weapon typical of its type. The instant weapon has hardness 20 and the same number of hit points as a typical weapon of its type. As a non-elemental effect, it can strike and damage incorporeal creatures. If the instant weapon leaves your hand at any time, the spell ends at the beginning of your next turn.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/i/instant-weapon/\">Instant Weapon</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!Bisz0Dbtl4uAhXV1",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sumnel"
+      ]
+    }
+  }
+}

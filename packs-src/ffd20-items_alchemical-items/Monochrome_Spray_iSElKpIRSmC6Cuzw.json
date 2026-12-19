@@ -1,0 +1,80 @@
+{
+  "_id": "iSElKpIRSmC6Cuzw",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/potions/minor-empty.jpg",
+  "name": "Monochrome Spray",
+  "system": {
+    "actions": [
+      {
+        "_id": "csTamC4fM6zgZ3Fv",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/items/potions/minor-empty.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Cures Stunned status"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 7,
+    "description": {
+      "unidentified": "<p>A small spray bottle that seems to have grey fluid inside.</p>",
+      "value": "<p>Cures Stunned status</p>\n<p>Usage:contact</p>\n<p>Aura: moderate healing</p>\n<p>CL: 7th</p>\n<p>Spell Need Esuna</p>\n<p>'a small spray bottle that when applied stop you seeing stars'</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 700,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Small spray bottle"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!iSElKpIRSmC6Cuzw",
+  "flags": {}
+}

@@ -1,0 +1,51 @@
+{
+  "_id": "o7msiZDy8PdMAhSo",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "OnjSNS9JSXu5ghly",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-JobIcons/03_DPS/Class/Archer.png",
+  "name": "Hawkeye (Ex)",
+  "system": {
+    "associations": {
+      "classes": [
+        "Archer"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "tqbUnOpl",
+        "formula": "(ceil((@classes.archer.level-1)/3))",
+        "target": "skill.per",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "rangedWeapon",
+        "text": "the range increment for any bow or crossbow he uses increases by [[(ceil((@classes.archer.level-1)/3)*5)]] feet."
+      }
+    ],
+    "description": {
+      "value": "<h3 id=\"hawkeye\">Hawkeye (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 2nd level, an archer gains a +1 bonus on Perception checks, and the range increment for any bow or crossbow he uses increases by 5 feet. These bonuses increase by +1 and 5 additional feet for every 3 levels beyond 2nd.</p><p>Perception bonus: +[[(ceil((@classes.archer.level-1)/3))]]</p><p>Range bonus: +[[(ceil((@classes.archer.level-1)/3)*5)]]</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-09",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/archer/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!o7msiZDy8PdMAhSo",
+  "flags": {}
+}

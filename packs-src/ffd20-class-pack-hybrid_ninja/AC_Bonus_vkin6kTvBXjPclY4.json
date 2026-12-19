@@ -1,0 +1,53 @@
+{
+  "_id": "vkin6kTvBXjPclY4",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NeslaF9QYbYUbkeY",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/shade_shift.png",
+  "name": "AC Bonus",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "e7qtjlr3",
+        "formula": "floor((@classes.ninja.level+3)/4)+@abilities.wis.mod",
+        "target": "ac",
+        "type": "dodge"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "She loses these bonuses when she is immobilized or helpless, when she wears any armor, when she carries a shield, or when she carries a medium or heavy load."
+      }
+    ],
+    "description": {
+      "instructions": "<p>Mod the wis bonus <span style=\"font-family: Candara, Candara2, Arial, sans-serif\">if she has a level in another non-prestige class and this is not her favored class</span></p>",
+      "value": "<h3 id=\"ac-bonus\">AC Bonus (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>A ninja is highly trained at dodging blows, and she has a sixth sense that lets her avoid even unanticipated attacks. When unarmored and unencumbered, a ninja adds her Wisdom bonus (if any) (this bonus is halved if she has a level in another non-prestige class and this is not her favored class) to her AC and her CMD. In addition, a ninja gains a +1 bonus to AC and CMD at 1st level. This ability does not stack with the monk’s AC bonus ability (a ninja with levels of monk does not add the bonus twice). This bonus increases by 1 for every four levels thereafter (+2 at 5th, +3 at 9th, +4 at 13th, and +5 at 17th level). These bonuses to AC apply even against touch attacks or when the ninja is flat-footed. She loses these bonuses when she is immobilized or helpless, when she wears any armor, when she carries a shield, or when she carries a medium or heavy load.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-12",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/#ac-bonus"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!vkin6kTvBXjPclY4",
+  "flags": {}
+}

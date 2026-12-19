@@ -1,0 +1,36 @@
+{
+  "_id": "yZTwyNyFyMxgX6CR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Devotion",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Avatar"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "will",
+        "text": "An avatar gains a +4 morale bonus on Will saves against charm spells and effects."
+      }
+    ],
+    "description": {
+      "value": "<p>The chocobo gains a +4 morale bonus on Will saves against enfeebling spells and effects.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!yZTwyNyFyMxgX6CR",
+  "flags": {}
+}

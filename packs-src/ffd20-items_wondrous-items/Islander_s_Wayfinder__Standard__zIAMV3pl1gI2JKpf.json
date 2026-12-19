@@ -1,0 +1,47 @@
+{
+  "_id": "zIAMV3pl1gI2JKpf",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/neck/amulet-round-star-gold.webp",
+  "name": "Islander's Wayfinder (Standard)",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 5,
+    "contextNotes": [
+      {
+        "target": "skill.sur",
+        "text": "circumstance bonus on Survival checks to avoid becoming lost"
+      }
+    ],
+    "description": {
+      "unidentified": "<p>A star-shaped charm, can be made of either seashells, flowers, glass or metal, this charm can be rather colourfully designed.</p>",
+      "value": "<p>Price 500 gil; Slot neck; CL 5th; Weight 1 lb; Aura faint enhancing</p> <p> </p> <p>DESCRIPTION</p> <p>This star-shaped lucky charm provides both good luck to travellers as well as aids them in returning home. Made of either seashells, flowers, glass or metal, this charm is rather colourfully designed.</p> <p> </p> <p>EFFECTS</p> <p>When clutched it can radiate light as per the torchlight cantrip. The Islander's wayfinder also acts as a magical compass, granting you a +2 circumstance bonus on Survival checks to avoid becoming lost. All wayfinders include a small indentation designed to hold a single Materia, counting as a piece of masterwork armor. A Materia slotted in this manner grants only half the normal bonus of a level 1 Materia.</p> <p> </p> <p>CONSTRUCTION REQUIREMENTS</p> <p>Cost 250 gil; Feats Craft Wondrous Item; Spells Torchlight</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 500,
+    "proficient": true,
+    "slot": "neck",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Star pendant"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!zIAMV3pl1gI2JKpf",
+  "flags": {}
+}

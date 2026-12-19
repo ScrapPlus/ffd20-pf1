@@ -1,0 +1,52 @@
+{
+  "_id": "joUdwrlxlwtpdgty",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Song Talents: Song Performance",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "Wl1h6wE4jXtXNr9i",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "songPerformance"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite:</strong> Additional Song class feature<br />The bard can perform additional songs better, reducing the Perform DC by 2 per additional song.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Song Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!joUdwrlxlwtpdgty",
+  "flags": {}
+}

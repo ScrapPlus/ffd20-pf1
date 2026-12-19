@@ -1,0 +1,40 @@
+{
+  "_id": "0fViO9fvTob3nhdS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/gems/materia-green.PNG",
+  "name": "Ice Materia",
+  "system": {
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 5,
+    "description": {
+      "value": "<p>Type spell; Rarity common<br />Price (Materia Level) 1,500 gil (L1); 3,000 gil (L2); 6,000 gil (L3)<br />Attachable Slot weapon or armor<br />Aura faint elemental (ice); Caster Level 5th<br />Activation &mdash;</p> <p>This materia provides the user the ability to deal ice damage with a weapon or gain an elemental resistance to the ice element. Once attuned with the Use Magic Device skill, the user can cast Blizzard spells.</p> <h5>ARMOR BONUSES</h5> <ul> <li>Level 1: This grants the user a ice elemental resistance of 2.</li> <li>Level 2: This grants the user a ice elemental resistance of 5.</li> <li>Level 3: This grants the user a ice elemental resistance of 10.</li> </ul> <h5>WEAPON BONUSES</h5> <ul> <li>Level 1: This adds an extra 1 point of ice damage to the weapon's damage.</li> <li>Level 2: This adds an extra 1d6 points of ice damage to the weapon's damage.</li> <li>Level 3: This adds an extra 2d6 points of ice damage to the weapon's damage.</li> </ul> <h5>SPELLS</h5> <ul> <li>Level 1: <a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard/\">Blizzard</a></li> <li>Level 2: <a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard-ii/\">Blizzard II</a></li> <li>Level 3: <a href=\"https://www.finalfantasyd20.com/magic/spells/b/blizzard-iii/\">Blizzard III</a></li> </ul>"
+    },
+    "equipmentSubtype": "",
+    "hp": {
+      "base": 10
+    },
+    "price": 1500,
+    "proficient": true,
+    "slot": "weaponarmor",
+    "subType": "materia",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!0fViO9fvTob3nhdS",
+  "flags": {
+    "ffd20-pf1": {
+      "materia": true,
+      "materiaSlot": "weaponarmor"
+    }
+  }
+}

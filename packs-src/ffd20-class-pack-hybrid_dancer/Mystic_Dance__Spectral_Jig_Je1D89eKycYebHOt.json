@@ -1,0 +1,63 @@
+{
+  "_id": "Je1D89eKycYebHOt",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mystic Dance: Spectral Jig",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "pqRKRmozz49dYu0T",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "floor(@classes.dancer.level/2)"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "30"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite(s):</strong> Dancer 8<br /><br />A dancer can perform a dance that makes an ally within 30 feet, invisible. For a duration of 1 round + 1 round per two dancer levels after 2nd, ally within range is granted <a href=\"https://www.finalfantasyd20.com/magic/spells/v/vanish\">Vanish</a> as per spell.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Mystic Dance",
+      "Buff"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@resources.kiPool.value",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Je1D89eKycYebHOt",
+  "flags": {}
+}

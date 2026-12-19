@@ -1,0 +1,86 @@
+{
+  "_id": "oudvkfDx0CP2KHkc",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Bangaa",
+  "system": {
+    "changes": [
+      {
+        "_id": "mdxcq8me",
+        "formula": "2",
+        "target": "dex",
+        "type": "racial"
+      },
+      {
+        "_id": "5yzpvkxi",
+        "formula": "2",
+        "target": "wis",
+        "type": "racial"
+      },
+      {
+        "_id": "o7aimwnf",
+        "formula": "-2",
+        "target": "int",
+        "type": "racial"
+      },
+      {
+        "_id": "m831yjgm",
+        "formula": "1",
+        "target": "nac",
+        "type": "racial"
+      },
+      {
+        "_id": "fzgtecnf",
+        "formula": "2",
+        "target": "skill.per",
+        "type": "racial"
+      },
+      {
+        "_id": "3odomz3q",
+        "formula": "2",
+        "target": "skill.acr",
+        "type": "racial"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "conChecks",
+        "text": "Desert Delver: Bangaa have adapted to the extremes of cold and heat that can suddenly occur in both the harsh deserts and the mountain tunnels around their caravan routes. Bangaa gain a +4 racial bonus on Constitution checks and Fortitude saves to avoid fatigue, exhaustion, and other ill effects from running, forced marches, starvation, thirst, and hot or cold environments, and treat the temperature as 20 degrees cooler or warmer when determining the effects of extreme heat or extreme cold environments. This counts as the Endurance feat for qualifying for feats, but will otherwise stack with the feat."
+      },
+      {
+        "target": "fort",
+        "text": "Desert Delver: Bangaa have adapted to the extremes of cold and heat that can suddenly occur in both the harsh deserts and the mountain tunnels around their caravan routes. Bangaa gain a +4 racial bonus on Constitution checks and Fortitude saves to avoid fatigue, exhaustion, and other ill effects from running, forced marches, starvation, thirst, and hot or cold environments, and treat the temperature as 20 degrees cooler or warmer when determining the effects of extreme heat or extreme cold environments. This counts as the Endurance feat for qualifying for feats, but will otherwise stack with the feat."
+      },
+      {
+        "target": "cmd",
+        "text": "Stability: Bangaa receive a +4 racial bonus to their Combat Maneuver Defense when resisting a bull rush or trip attempt while standing on the ground."
+      },
+      {
+        "target": "effect",
+        "text": "Deft Pugilist: Bangaa learn from an early age their agility is their greatest asset, train their bodies to capitalize. Bangaa are always considered armed and do not provoke an attack of opportunity for making an unarmed attack."
+      }
+    ],
+    "creatureSubtypes": [
+      "reptilian",
+      "Base Race"
+    ],
+    "creatureTypes": [
+      "humanoid"
+    ],
+    "description": {
+      "value": "<p>The bangaa are a lizard-<wbr />like race, and the second most common race found in Ivalice, behind the humes. They have long faces, scaly skin, drooping ears and tough limbs. Due to their brute force, the bangaa are generally considered to be the most physically prominent of all the Ivalice races. Voices aside, their reptilian appearance make it difficult to distinguish the sexes from each other. However, it is considered a racial slur, and the worst insult, to call a bangaa a lizard.</p> <p><a href=\"https://www.finalfantasyd20.com/races/base-races/bangaa/\">View Bangaa on the FFd20 site</a></p> <h2>Starting Age</h2> <table> <thead> <tr> <td>Adulthood</td> <td>Intuitive</td> <td>Self-Taught</td> <td>Trained</td> </tr> </thead> <tbody> <tr> <td>12 years</td> <td>+1d4 years<br />(13 - 16 years)</td> <td>+1d6 years<br />(13 - 18 years)</td> <td>+2d6 years<br />(14 - 24 years)</td> </tr> </tbody> </table> <ul> <li>Intuitive includes Astrologians, Beastmasters, Gamblers, Geomancers, Illusionists, and Thieves.</li> <li>Self-Taught includes Archers, Bards, Black Mages, Dragoons, Fighters, Gunners, Necromancers, Summoners, and White Mages.</li> <li>Trained includes Blue Mages, Chemists, Clerics, Dark Knights, Engineers, Holy Knights, Knights, Medics, Monks, Red Mages, and Time Mages.</li> </ul> <h2>Aging</h2> <table> <thead> <tr> <td>Middle Age</td> <td>Old</td> <td>Venerable</td> <td>Maximum Age</td> </tr> </thead> <tbody> <tr> <td>30 years</td> <td>35</td> <td>60</td> <td>+2d10<br />(62 - 80 years)</td> </tr> </tbody> </table> <ul> <li>At middle age, -1 to Str, Dex, and Con scores and +1 to Int, Wis and Cha scores.</li> <li>At old age, -2 to Str, Dex and, Con scores and +1 to Int, Wis and Cha scores.</li> <li>At venerable age, -3 to Str, Dex, and Con scores and +1 to Int, Wis and Cha scores.</li> </ul> <h2>Height and Weight</h2> <table> <thead> <tr> <td>Gender</td> <td>Base Height</td> <td>Height Modifier</td> <td>Base Weight</td> <td>Weight Modifier</td> </tr> </thead> <tbody> <tr> <td>Male</td> <td>6 ft. 3 in.</td> <td>+1d6 in.<br />(6 ft. 4 in. - 6 ft. 9 in.)</td> <td>185 lbs.</td> <td>+(1d6x8 lbs.)<br />(193 - 233 lbs.)</td> </tr> <tr> <td>Female</td> <td>4 ft. 9 in.</td> <td>+1d8 in.<br />(4 ft. 10 in. - 5 ft. 5 in.)</td> <td>115 lbs.</td> <td>+(1d8x4 lbs.)<br />(119 - 147 lbs.)</td> </tr> </tbody> </table> <h2>Standard Racial Traits</h2> <ul> <li>Ability Score Racial Traits: Bangaa possesses formidable agility and a natural insight, but are not too bright. They gain +2 Dexterity, +2 Wisdom, and -<wbr />2 Intelligence.</li> <li>Size: Bangaa are Medium creatures, and have no bonuses or penalties due to their size.</li> <li>Type: Bangaa are Humanoid creatures with the reptilian subtype.</li> <li>Base Speed: Bangaa have a base speed of 30 feet on land.</li> <li>Languages: Bangaa begin play speaking Common and Banganese. Bangaa with high Intelligence can choose bonus languages from the following: Draconic, Giant, Ignan, Numish, Seeq, Terran.</li> </ul> <h3>Defense Racial Traits</h3> <ul> <li>Desert Delver: Bangaa have adapted to the extremes of cold and heat that can suddenly occur in both the harsh deserts and the mountain tunnels around their caravan routes. Bangaa gain a +4 racial bonus on Constitution checks and Fortitude saves to avoid fatigue, exhaustion, and other ill effects from running, forced marches, starvation, thirst, and hot or cold environments, and treat the temperature as 20 degrees cooler or warmer when determining the effects of extreme heat or extreme cold environments. This counts as the Endurance feat for qualifying for feats, but will otherwise stack with the feat.</li> <li>Elemental Resistance: Due to their life in the sands and scaly exteriors, the bangaa have a higher resilience to the elements. Bangaa gain resistance 5 against fire and ice.</li> <li>Stability: Bangaa receive a +4 racial bonus to their Combat Maneuver Defense when resisting a bull rush or trip attempt while standing on the ground.</li> <li>Thick-<wbr />skinned: A bangaa's tough and scaly hide grants a +1 bonus to natural armor.</li> </ul> <h3>Feat and Skill Racial Traits</h3> <ul> <li>Keen Senses: Bangaa receive a +2 racial bonus on Perception checks.</li> <li>Well-<wbr />Balanced: Bangaa receive a +2 racial bonus on Acrobatics checks.</li> </ul> <h3>Offense Racial Traits</h3> <ul> <li>Bite: Bangaa gain a natural bite attack, dealing 1d4 points of damage. The bite is a primary attack, or a secondary attack if the bangaa is wielding manufactured weapons.</li> <li>Deft Pugilist: Bangaa learn from an early age their agility is their greatest asset, train their bodies to capitalize. Bangaa are always considered armed and do not provoke an attack of opportunity for making an unarmed attack.</li> </ul> <h3>Senses Racial Traits</h3> <ul> <li>Low-<wbr />Light Vision: Bangaa have low-<wbr />light vision allowing them to see twice as far as humes in dim light.</li> </ul> <h2>Alternate Racial Traits</h2> <p>The following alternate racial traits may be selected in place of one or more of the standard racial traits above. Consult your GM before selecting any of these new options.</p> <ul> <li>Blinded: Normal bangaa have poor eyesight, made up for by exceptional smell. Some bangaa purposefully wear blindfolds or other eye coverings beginning at an early age to better develop their olfactory sense. Bangaa with this racial trait are blind but receive the <a href=\"https://www.d20pfsrd.com/bestiary/rules-for-monsters/universal-monster-rules/#Scent_Ex\">scent</a> special ability. Furthermore, bangaa with this racial trait receive no penalties for being blind as long as the bangaa is able to use scent instead. This racial trait replaces low-<wbr />light vision.</li> <li>Claws: Some bangaa have stronger and more developed claws than other members of their race, and can use them to make attacks. Bangaa with this racial trait have a pair of claws they can use as natural weapons. These claws are secondary attacks that deal 1d3 points of damage. This racial trait replaces thick-<wbr />skinned.</li> <li>Prehensile Tail: Some bangaa have a long, flexible tail that can be used to carry objects. They cannot wield weapons with their tails, but they can retrieve small, stowed objects carried on their persons as a swift action. This racial trait replaces stability.</li> <li>Questioning: Certain bangaa ponder their race's history and place in the world. Bangaa with this racial trait treat all Knowledge skills as class skills, and gain a +2 racial bonus to the Knowledge skill of their choice. This racial trait replaces well-<wbr />balanced.</li> <li>Weapon Familiarity: All bangaa train for combat while young. Those bangaa who show aptitude for a particular weapon pursue study of that weapon feverishly. Bangaa with this racial trait gain proficiency with any one weapon. This racial trait replaces deft pugilist.</li> </ul> <h3>Variant Bangaa Heritages</h3> <p>Although many bangaa follow the general model of the bangaa, many more do not. Those of different lineages may evince dramatically different manifestations of their heritage, both in appearance and in ability. Here are 4 different potential heritages for bangaa PCs. If you choose to use a specific bloodline instead of the general rules for creating a bangaa, you should work with your GM to ensure that your character's appearance reflects that bloodline.</p> <ul> <li>Alternate Skill Modifier: While most bangaa gain a +2 racial bonus on Perception checks, those of the variant heritages listed below gain a modifier to different skill.</li> </ul> <h2>Table: Variant Bangaa Heritages</h2> <table> <thead> <tr> <td>Heritages</td> <td>Ability Modifiers</td> <td>Alternate Skill Modifier</td> <td>Description</td> </tr> </thead> <tbody> <tr> <td>Bista</td> <td>+2 CON, +2 CHA, -2 STR</td> <td>Intimidate</td> <td>Copper-colored skin Bangaa who are more laid-back.</td> </tr> <tr> <td>Faas</td> <td>+2 STR, +2 WIS, -2 INT</td> <td>Swim</td> <td>The athletic Bangaa Faas with bronze skin are soldiers with a strong sense of justice.</td> </tr> <tr> <td>Ruga</td> <td>+2 DEX, +2 CHA, -2 STR</td> <td>Diplomacy</td> <td>With yellow-brown skin and shorter ears, Bangaa Ruga are more gentle than most and are more likely to be instructors or monks.</td> </tr> <tr> <td>Sanga</td> <td>+2 CON, +2 WIS, -2 DEX</td> <td>Sense Motive</td> <td>The ash-colored skin Bangaa who make life easier and interact more with Humes.</td> </tr> </tbody> </table> <h2>Racial Feats</h2> <p>The following feats are available to a bangaa character who meets the prerequisites.</p> <ul> <li><a href=\"https://www.finalfantasyd20.com/feats/racial-feats/improved-deft-pugilist-bangaa\">Improved Deft Pugilist</a></li> <li><a href=\"https://www.finalfantasyd20.com/feats/racial-feats/ironhide-bangaa-dwarf-galka\">Ironhide</a></li> <li><a href=\"https://www.finalfantasyd20.com/feats/racial-feats/rending-claws/\">Rending Claws</a></li> <li><a href=\"https://www.finalfantasyd20.com/feats/racial-feats/tail-terror\">Tail Terror</a></li> </ul> <h2>Racial Archetypes</h2> <p>The following racial archetypes are available to bangaas:</p> <ul> <li><a href=\"https://www.finalfantasyd20.com/classes/hybrid-classes/black-belt/archetypes/pugilist/\">Pugilist</a> (Black Belt; Bangaa)</li> </ul> <h2>Favored Class Options</h2> <p>The following favored class options are available to all characters of this race who have the listed favored class, and unless otherwise stated, the bonus applies each time you select the favored class reward.</p> <ul> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/beastmaster/\">Beastmaster</a>: Add +1/2 on critical hit confirmation rolls for attacks made with unarmed strikes or natural weapons (maximum bonus of +4). This bonus does not stack with Critical Focus.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/\">Berserker</a>: Add +1/2 on critical hit confirmation rolls for attacks made with unarmed strikes or natural weapons (maximum bonus of +4). This bonus does not stack with Critical Focus.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/hybrid-classes/black-belt/\">Black Belt</a>: Add +1/6 to gain a new martial art talent.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/\">Cleric</a>: Add a +1/2 bonus on Intimidate checks and Knowledge checks to identify creatures.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/\">Dragoon</a>: The dragoon gains +1/6 of an additional 1d6 points of deadly lancer damage.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/fighter/\">Fighter</a>: Add +1/2 to damage rolls the fighter makes with weapon attacks against an opponent she is flanking or an opponent that is denied its dexterity bonus to AC.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/\">Gambler</a>: Add +1/4 to the gambler's luck pool.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/knight/\">Knight</a>: Add +1 to the knight's total number of defensive stance rounds per day.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/monk/\">Monk</a>: Add +1/3 to the monk's AC bonus class ability.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/thief/\">Thief</a>: Add a +1 bonus on the thief's sneak attack damage rolls during the surprise round or before the target has acted in combat.</li> </ul>"
+    },
+    "languages": [
+      "common",
+      "banganese"
+    ]
+  },
+  "type": "race",
+  "effects": [],
+  "_key": "!items!oudvkfDx0CP2KHkc",
+  "flags": {}
+}

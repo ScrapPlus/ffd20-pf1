@@ -1,0 +1,79 @@
+{
+  "_id": "ea4NDhbO9wxwv8n0",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "VZ1cUspPMdlqQLgG",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/chi.png",
+  "name": "Ki Power: Blood Debt ( Su )",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "fDg0bfkf5dcCFZCx",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use",
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      {
+        "_id": "AgdJOk76QX0j1FG5",
+        "activation": {
+          "type": "immediate",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Release Blood Debt",
+        "uses": {
+          "autoDeductChargesCost": "0"
+        }
+      }
+    ],
+    "changes": [
+      {
+        "_id": "0glZGZsn",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "instructions": "<p>All ki powers need to be linked under <strong>Ki Pool</strong> Links &gt; Charges</p><p>There is no way to reduce the ki pool by 1 while this is active, so will need to be tracked by the player or gm.</p>",
+      "value": "<p>As a ninja continues her training, she learns ki powers that allow her to confuse her foes and grant her supernatural abilities. Starting at 3rd level and every other level thereafter, a ninja learns a new ki power from the list below. Some ki powers have prerequisites. Unless otherwise noted, a ninja cannot select an individual ki power more than once.</p><hr /><h3>Blood Debt ( <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su </a>)</h3><p>Bodyguard feat</p><p>A ninja with this ability gains <a href=\"http://www.d20pfsrd.com/feats/combat-feats/in-harm-s-way-combat/\">In Harm’s Way </a>as a bonus feat, even if she doesn’t meet the prerequisites. When the ninja intercepts an attack using this feat, she can spend 1 ki point to impose a blood debt on the aided ally. The ninja’s ki pool is reduced by 1 until she ends this effect, which she may do as an immediate action. If the ninja ends the blood debt in response to a successful attack against her by a creature the indebted ally threatens, the ally (who must be willing) takes full damage from that attack and any associated effects instead of the ninja.</p>"
+    },
+    "links": {
+      "supplements": [
+        {
+          "uuid": "Compendium.pf1.feats.Item.nW2GUYlGhZ2bmgdz"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "date": "2025-06-26",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/ki-powers/"
+      }
+    ],
+    "subType": "misc",
+    "tags": [
+      "Ninja Ki Power"
+    ],
+    "uses": {
+      "per": "day"
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ea4NDhbO9wxwv8n0",
+  "flags": {}
+}

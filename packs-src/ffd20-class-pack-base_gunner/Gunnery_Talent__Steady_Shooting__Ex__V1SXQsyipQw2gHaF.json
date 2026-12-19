@@ -1,0 +1,40 @@
+{
+  "_id": "V1SXQsyipQw2gHaF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Gunnery Talent: Steady Shooting (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "rangedWeapon",
+        "text": "The gunner has mastered techniques for making firearms more reliable and accurate at the expense of power. When firing a firearm, she may ignore its misfire chance, but the weapon targets normal AC instead of touch AC. When firing a firearm in this manner, treat its range increment as 10 ft. longer than it actually is, plus an additional 10 ft. for every four gunner levels she possesses."
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gunner/gunnery-talents/\">Link to Ability on FFd20 </a>This version updated on 02/11/2024</p><hr><p>Steady Shooting (Ex)</p><p>—</p><p>The gunner has mastered techniques for making firearms more reliable and accurate at the expense of power. When firing a firearm, she may ignore its misfire chance, but the weapon targets normal AC instead of touch AC. When firing a firearm in this manner, treat its range increment as 10 ft. longer than it actually is, plus an additional 10 ft. for every four gunner levels she possesses.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Gunnery Talent",
+      "Range Increase"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!V1SXQsyipQw2gHaF",
+  "flags": {}
+}

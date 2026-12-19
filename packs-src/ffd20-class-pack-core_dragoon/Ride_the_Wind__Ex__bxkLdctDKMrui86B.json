@@ -1,0 +1,29 @@
+{
+  "_id": "bxkLdctDKMrui86B",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Ride the Wind (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "description": {
+      "value": "<h3>Ride the Wind (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 10th level, a dragoon learns to manipulate the very air around him to maximize his diving power and maneuverability. The dragoon treats all dive attacks as if he dove from 10 feet higher, with this amount increasing by an additional 10 feet for every 3rd level after 10th.</p><p>Additionally, a dragoon may spend a daily usage of his Super Jump ability mid-jump to change direction once. This may occur at the apex of his high jump to allow the dragoon to move horizontally from that position before performing a dive attack. The distance traveled as a result of this ability counts towards the dragoon's maximum jumping distance.</p><p>Height boost: [[floor((@classes.dragoon.level-7)/3)*10]]</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!bxkLdctDKMrui86B",
+  "flags": {}
+}

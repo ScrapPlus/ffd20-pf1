@@ -1,0 +1,53 @@
+{
+  "_id": "SuH81g5VmiNf2HjM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Foretell (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "9YfxqQj4Z5BIvaIq",
+        "activation": {
+          "type": "nonaction"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p>At 13th level, the astrologian can utter a prediction of the immediate future. While her foretelling is in effect, she emits a 30-<wbr />foot aura of fortune that aids her allies or hinders her enemies, as chosen by the astrologian at the time of prediction. If she chooses to aid, she and her allies gain a +2 luck bonus on ability checks, attack rolls, caster level checks, saving throws, and skill checks. If she chooses to hinder, her enemies take a -2 penalty on those rolls instead. She can use this ability for a number of rounds per day equal to her Wisdom modifier. These rounds do not need to be consecutive.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@abilities.wis.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!SuH81g5VmiNf2HjM",
+  "flags": {}
+}

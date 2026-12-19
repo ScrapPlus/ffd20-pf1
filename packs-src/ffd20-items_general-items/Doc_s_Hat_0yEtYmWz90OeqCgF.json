@@ -1,0 +1,41 @@
+{
+  "_id": "0yEtYmWz90OeqCgF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/head/mask-plague-grey.webp",
+  "name": "Doc's Hat",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 10,
+    "description": {
+      "unidentified": "<p>A clean hat.</p>",
+      "value": "<p>This hat grants Auto-Potion ability. The wearer can take an immediate action upon getting hit by melee or spells to quaff a potion. He must have a free hand to do so. He can only use this ability once a round. Dispel will only turn this ability off for 1 round.</p> <p>Aura Moderate enhancing</p> <p>CL 10th</p> <p>Spell Needed: Mithra's Grace </p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 40000,
+    "proficient": true,
+    "slot": "head",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "A clean hat"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!0yEtYmWz90OeqCgF",
+  "flags": {}
+}

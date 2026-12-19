@@ -1,0 +1,77 @@
+{
+  "_id": "XBF1dzTp3gQYUSAJ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fhzn37nr08JeKq1c",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Impact",
+  "system": {
+    "actions": [
+      {
+        "_id": "GiPwdabi76Cywquh",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "full"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 20))d6",
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Fortitude partial",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>An orb of pure darkness explodes from within the target creature, dealing 1d6 points of shadow damage per caster level (maximum 20d6). In addition, the target takes 2 Strength damage, 2 Dexterity damage, 2 Constitution damage, 2 Wisdom damage, 2 Intelligence damage, and 2 Charisma damage. Attribute damage wears off after 1 week on its own or may be cured by appropriate magicks. A successful Fortitude save negates attribute damage.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/i/impact/\">Impact</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 9,
+        "Necromancer": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!XBF1dzTp3gQYUSAJ",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

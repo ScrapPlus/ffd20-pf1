@@ -1,0 +1,56 @@
+{
+  "_id": "pAndmrAJ889InFWo",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "kKZdAIjgwBgc1T7T",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/doton.png",
+  "name": "Nightshade Art: Fall of Night (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "g24vqhYHEagd4kuy",
+        "actionType": "save",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "name": "Use",
+        "save": {
+          "dc": "10+@abilities.wis.mod+floor(@classes.ninja.level/2)",
+          "description": "Fort negates",
+          "type": "fort"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Ninja - Archetype"
+      ]
+    },
+    "description": {
+      "instructions": "<p>Link to Shadow Surge charges</p>",
+      "value": "<h3 id=\"nightshade-art\">Nightshade Art</h3><p>As a nightshade gains experience, she learns a number of techniques and powers that enhance her combat skill. Starting at 3rd level, a nightshade gains one nightshade art. She gains an additional nightshade art for every three levels of ninja attained after 3rd level. A nightshade cannot select a particular art more than once. If a nightshade art calls for a saving throw, the DC is equal to 10 + half of the ninja’s level + her Wisdom modifier. A nightshade can choose from any of the following nightshade arts:</p><hr /><p><em>Fall of Night (</em><a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\"><em>Su</em></a><em>):</em> The nightshade can spend a shadow surge as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a> when she confirms a critical hit to flood her target with shadowy energy. The nightshade can choose one of the following effects to inflict: blinded for 2d4 rounds, staggered for 1 round, or exhausted. A successful Fortitude save negates the effect. <strong>Prerequisite:</strong> Nightshade 15</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-17",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/archetypes/nightshade/"
+      }
+    ],
+    "subType": "misc"
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!pAndmrAJ889InFWo",
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "Rm587UJQRrU4acPx",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Commander's Aura",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, a chocobo knight can project a commander's aura as a move action, this aura extends 60 feet from the chocobo knight and can be ended as a free action. A chocobo knight can maintain his commander's aura for a number of rounds each day equal to 4 + the chocobo knight's Charisma modifier; this duration may be divided in whichever fashion the chocobo knight pleases. At each level after 1st, he can maintain his commander's aura for an additional 2 round per day. Whenever a chocobo knight projects his commander's aura, he can select one of the following aura abilities, providing bonuses to all allies inside the aura. A chocobo knight can spend a swift action to switch the bonus provided by this ability. At 7th level, he can instead use an immediate action to switch the bonus provided by this ability.</p> <ul> <li><strong>Armored Adage</strong>: All allies gain DR 2/-. At 5th level and every four chocobo knight levels afterwards, this damage reduction increases by 2.</li> <li><strong>Buffering Encouragement:</strong> All allies gain temporary hit points equal to the chocobo knight's level + his Charisma modifier which last until the aura ends. These temporary hit points refresh at the beginning of each of the ally's turns as long as this aura is maintained.</li> <li><strong>Defensive Strategum:</strong> All allies gain a +1 morale bonus to their armor class. At 5th level and every four chocobo knight levels afterwards, this morale bonus to their armor class increases by +1.</li> <li><strong>Destructive Counsel:</strong> All allies gain a +2 morale bonus to their weapon damage rolls. At 5th level and every four chocobo knight levels afterwards, this morale bonus to weapon damage rolls increases by +2.</li> <li><strong>Healing Lesson:</strong> All allies gain fast healing 2. At 4th level and every three chocobo knight levels afterwards, this fast healing increases by 2.</li> <li><strong>Resilient Recommendation:</strong> All allies gain 3 points of elemental resistance against one element type (earth, fire, ice, lightning, water, or wind) chosen when the commander's aura is projected. At 4th level and every three chocobo knight levels afterwards, this elemental resistance is increased by 3.</li> <li><strong>Tactical Advice:</strong> All allies gain a +1 morale bonus to all combat maneuver checks they make. At 5th level and every four chocobo knight levels afterwards, this morale bonus to combat maneuver checks increases by +1.</li> <li><strong>Valiant March:</strong> All allies gain a +10 foot morale bonus to all movement speeds they possess. At 4th level and every three chocobo knight levels afterwards, this morale bonus to movement speed increases by +10 feet.</li> <li><strong>Warding Warning:</strong> All allies gain a +1 morale bonus to all saving throws. At 5th level and every four chocobo knight levels thereafter, this morale bonus to saving throws increases by +1.</li> </ul> <p>A commander's aura is a verbal, visual, and mind-affecting morale effect; creatures which cannot see or hear the chocobo knight cannot benefit from it. At 5th level and every four chocobo knight levels afterwards, the area of the commander's aura extends by 10 feet, to a maximum of 100 feet at 17th level.</p> <p>At 11th level, whenever a chocobo knight projects a commander's aura, he can choose to provide two abilities with his aura without expending additional rounds, rather than just one.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Aura"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Rm587UJQRrU4acPx",
+  "flags": {}
+}

@@ -1,0 +1,56 @@
+{
+  "_id": "UecHPPL820wHJK2O",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Reflect Prism",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "m6kpNiOYx7WshMTL",
+        "activation": {
+          "type": "passive",
+          "unchained": {
+            "type": "passive"
+          }
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "reflectPrism"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Avatar"
+      ]
+    },
+    "description": {
+      "value": "<p>At 20th level, Carbuncle is affected constantly by a Reflect status effect. Each turn, one element is unaffected by this ability. At the start of the turn, roll a d6. 1= Fire, 2 = Ice, 3 = Lightning, 4 = Wind, 5 = Earth, 6 = Water. That element of damage is unaffected by Reflect Prism for this turn. Reflect Prism overrides any other Reflect status effect. Once this effect has been used (as in reflecting an attack) it takes 1d4+1 rounds to reactivate.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Defencive",
+      "Avatar"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!UecHPPL820wHJK2O",
+  "flags": {}
+}

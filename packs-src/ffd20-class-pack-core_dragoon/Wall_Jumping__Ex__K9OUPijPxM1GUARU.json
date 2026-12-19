@@ -1,0 +1,47 @@
+{
+  "_id": "K9OUPijPxM1GUARU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Wall Jumping (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "jik1EFCFUJ2AOjOt",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "description": {
+      "value": "<h3>Wall Jumping (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 9th level, a dragoon may select a square with a wall as his target for a long jump as part of a charge or <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a>(see Jump class feature). If he arrives at the targeted square he may pivot and make another Acrobatics check with a +10 bonus to long jump and continue that charge or <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a> and travel in a line that is non-parallel to that wall. A dragoon can utilize this class feature multiple times in the same turn, with the bonus to Acrobatics degrading by 5 for every wall jump after the first (this can turn into a penalty), but still cannot exceed his maximum allowable jump distance.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!K9OUPijPxM1GUARU",
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "3rlQFjDbvzdpuW9F",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Song Talents: Creative Destruction*",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>The bard has learned how to use destructive energy to empower himself. When he performs a song that deals damage, he gains a number of temporary hit points equal to the total number of dice used to determine the damage caused by the song. Temporary hit points gained from this talent do not stack and disappear after 1 hour.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Song Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!3rlQFjDbvzdpuW9F",
+  "flags": {}
+}

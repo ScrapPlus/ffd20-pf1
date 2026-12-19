@@ -1,0 +1,30 @@
+{
+  "_id": "nHphv0XqtgrGl5As",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Protect Vitals",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 8, Guarded Stance rage power</p> <p> </p> <p>While in the guarded stance, the berserker gains an additional +4 dodge bonus to AC against attack rolls made to confirm critical hits.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!nHphv0XqtgrGl5As",
+  "flags": {}
+}

@@ -1,0 +1,79 @@
+{
+  "_id": "QBLE6RdHtsiCjY8Z",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Sacrament",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "APsQhyC143MXIu2J",
+        "actionType": "rwak",
+        "activation": {
+          "type": "swift"
+        },
+        "attackName": "Ray 1 vs touch",
+        "damage": {
+          "parts": [
+            {
+              "formula": "4d6",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "extraAttacks": {
+          "manual": [
+            {
+              "formula": "0",
+              "name": "Ray 2 vs touch"
+            },
+            {
+              "formula": "0",
+              "name": "Ray 3 vs touch"
+            },
+            {
+              "formula": "0",
+              "name": "Ray 4 vs touch"
+            }
+          ],
+          "type": "custom"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "target": {
+          "value": "Up to 4 targets within 30 feet of eachother"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>At 14th level, as a swift action, Alexander fires 4 beams of holy energy at his foes, up to 30 feet away. Each ray requires a ranged touch attack to hit and deals 4d6 points of holy damage. The rays may be fired at the same or different targets, but all rays must be aimed at targets within 30 feet of each other and fired simultaneously. This consumes 7 MP from the summoner. Blue mages may learn this ability as a 7th level spell (Knowledge: Planes DC 29).</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!QBLE6RdHtsiCjY8Z",
+  "flags": {}
+}

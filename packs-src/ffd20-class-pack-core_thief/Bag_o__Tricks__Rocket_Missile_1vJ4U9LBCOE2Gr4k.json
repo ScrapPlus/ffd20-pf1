@@ -1,0 +1,75 @@
+{
+  "_id": "1vJ4U9LBCOE2Gr4k",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/tech/diode-copper.webp",
+  "name": "Bag o’ Tricks: Rocket Missile",
+  "system": {
+    "actions": [
+      {
+        "_id": "MlX0WCzh8PNlhe31",
+        "actionType": "save",
+        "activation": {
+          "type": "attack",
+          "unchained": {
+            "type": "attack"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(@classes.thief.level)d6",
+              "types": [
+                "fire"
+              ]
+            }
+          ]
+        },
+        "img": "icons/commodities/tech/diode-copper.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "100"
+        },
+        "save": {
+          "dc": "10+(floor(@classes.thief.level/2))+@abilities.dex.mod",
+          "description": "Reflex Half",
+          "type": "ref"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Thief",
+        "Solid Snake"
+      ]
+    },
+    "description": {
+      "value": "<p>This explosive item can only be used once per day, with a range of 100 feet, but it deals 1d6 fire damage plus an additional 1d6 per thief level after 1st in a 20-ft.-radius, with a Reflex save (DC 10 + half of the thief's level + his Dexterity modifier) for half damage.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Equipment"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "day",
+      "value": 1
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!1vJ4U9LBCOE2Gr4k",
+  "flags": {}
+}

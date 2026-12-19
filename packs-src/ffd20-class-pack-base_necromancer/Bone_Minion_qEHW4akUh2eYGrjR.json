@@ -1,0 +1,33 @@
+{
+  "_id": "qEHW4akUh2eYGrjR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Bone Minion",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Bonedancer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 3rd level and every five levels thereafter, the necromancer can create a bone minion under the command of his bone commander. There are four types of bone minions that the necromancer can create. It takes a full-<wbr />round action to summon a bone minion. They last until they are destroyed or until the bone commander is destroyed.</p> <p>This ability replaces harm touch and lifetap.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Summons"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!qEHW4akUh2eYGrjR",
+  "flags": {}
+}

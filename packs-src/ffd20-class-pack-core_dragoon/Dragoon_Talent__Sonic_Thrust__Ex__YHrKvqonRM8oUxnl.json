@@ -1,0 +1,42 @@
+{
+  "_id": "YHrKvqonRM8oUxnl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Dragoon Talent: Sonic Thrust (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "8hV6FnejbyHE0H66",
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/dragoon-talents/\">Dragoon Talents on FFd20</a> This version updated on 09/27/2023</p><h2>Sonic Thrust (Ex)</h2><h3>Deadly Lancer class feature</h3><h4>A dragoon with this talent may choose to divert the force of his long jump attack to instead assault the creatures behind his target. After traveling at least 10 feet as part of a long jump attack, the dragoon may divert the Deadly Lancer bonus damage that would be inflicted as a 15 foot cone originating from that target, being oriented in the same direction as his attack. Targets within the area of effect take Deadly Lancer damage as slashing damage, with a Reflex save (DC: 10 + half of the dragoon's level + his Strength modifier) halving the damage.</h4>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Dragoon Talent"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!YHrKvqonRM8oUxnl",
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "KNkyFeCxJFy7X3B8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gunbreaker Talents: Flurry of Swings",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>During a full-round attack, the gunbreaker can expend 3 magicked ammo to be granted one additional attack at his highest base attack bonus when wielding a two-handed gun arm. This additional attack cannot be used to make trigger attacks. At 11th level, he can expend additional 3 magicked ammo for a second additional attack at a -5. This ability does not stack with haste or similar effects that add extra attacks to a full attack.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunbreaker Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!KNkyFeCxJFy7X3B8",
+  "flags": {}
+}

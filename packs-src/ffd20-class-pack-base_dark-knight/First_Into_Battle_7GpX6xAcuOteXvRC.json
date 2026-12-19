@@ -1,0 +1,61 @@
+{
+  "_id": "7GpX6xAcuOteXvRC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/TankRollAction/awareness.png",
+  "name": "First Into Battle",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "ybeVgbz1k5TMzwZn",
+        "activation": {
+          "type": "special"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/03_DRK/TankRollAction/awareness.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "0",
+          "self": {
+            "per": "day"
+          }
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dark Knight"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "TKNXrrLV",
+        "formula": "@abilities.cha.mod",
+        "target": "init",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>At 2nd level, a dark knight can spend 1 use of harm touch to act in the surprise round, even if he is surprised.</p><p>When the dark knight makes an Initiative check, he gains a bonus to the check equal to his Charisma bonus.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/\">Link to Ability on FFd20</a> This version updated on 03/23/2023</p><p>Add this to Harm Touch Class Feature under Links&gt;Charges</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!7GpX6xAcuOteXvRC",
+  "flags": {}
+}

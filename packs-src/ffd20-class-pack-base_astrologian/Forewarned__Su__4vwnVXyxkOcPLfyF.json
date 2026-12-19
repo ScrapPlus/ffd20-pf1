@@ -1,0 +1,65 @@
+{
+  "_id": "4vwnVXyxkOcPLfyF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Forewarned (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "tEhldvHgtg0Wi0ud",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "f0bub6ev",
+        "formula": "@abilities.wis.mod",
+        "target": "init",
+        "type": "untyped"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "init",
+        "text": "If the character is level 20, their initiative is [[@attributes.init.total + 20]] and the roll is considered a natural 20."
+      }
+    ],
+    "description": {
+      "value": "<p>At 2nd level, the astrologian can always act in the surprise round even if she fails to make a Perception roll to notice a foe, but she is still considered flat-<wbr />footed until she takes an action. In addition, she receives a bonus on initiative checks equal to her Wisdom modifier. At 20th level, anytime she rolls initiative, assume the roll resulted in a natural 20.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Combat"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!4vwnVXyxkOcPLfyF",
+  "flags": {}
+}

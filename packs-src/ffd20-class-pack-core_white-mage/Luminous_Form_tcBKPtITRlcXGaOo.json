@@ -1,0 +1,67 @@
+{
+  "_id": "tcBKPtITRlcXGaOo",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "JeLaotehyYMV4xZS",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Luminous Form",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "jd6u8qOPupnDWCgx",
+        "activation": {
+          "type": "free",
+          "unchained": {
+            "type": "free"
+          }
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor([[@classes.whiteMage.level]]/2)+@abilities.wis.mod",
+          "description": "Will resists",
+          "type": "will"
+        },
+        "tag": "luminousForm"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>The holy warden can transform his body into churning light, granting him the effects of <a href=\"https://www.finalfantasyd20.com/magic/spells/b/blur\"><em>blur</em></a> and causing his body to shed light as a sunrod. At 6th level, creatures that end their turn adjacent to the holy warden's luminous form become blinded for 1 round unless they make a Will save (DC 10 + half of the white mage's level + his Wisdom modifier). At 12th level, creatures that end their turn adjacent to the holy warden's luminous form are blinded for 1d4 rounds (successful Will save reduces to 1 round). At 18th level, the holy warden's luminescence is as bright as natural sunlight, and creatures affected by natural sunlight are so affected if they end their turn adjacent to his luminous form. The holy warden can maintain his luminous form for up to 1 minute per day per white mage level; this duration need not be continuous, but it must be used in 1-minute increments. The holy warden can forgo the <a href=\"https://www.finalfantasyd20.com/magic/spells/b/blur\"><em>blur</em></a> and blinding aspects of this ability to instead simply shed light as a torch, though this still counts against the ability's duration for the day.</p> <p>This ability replaces innate spell.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Form Change"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "([[@classes.whiteMage.level]])",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!tcBKPtITRlcXGaOo",
+  "flags": {}
+}

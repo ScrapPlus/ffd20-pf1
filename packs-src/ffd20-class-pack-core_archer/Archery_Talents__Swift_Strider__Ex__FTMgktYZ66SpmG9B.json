@@ -1,0 +1,99 @@
+{
+  "_id": "FTMgktYZ66SpmG9B",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "aRkG5IzZh9Id8RHf",
+  "img": "icons/svg/card-hand.svg",
+  "name": "Archery Talents: Swift Strider (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "blMjMBvnqSskbje8",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "description": "<p><span style=\"font-family: Signika, sans-serif\">As a move action, the archer moves up to his movement speed, and gains a +2 bonus to his Reflex save until the end of the encounter.</span></p>",
+        "duration": {
+          "units": "seeText"
+        },
+        "name": "Blurring Burst",
+        "uses": {
+          "self": {
+            "maxFormula": "1",
+            "per": "hour"
+          }
+        }
+      },
+      {
+        "_id": "nNJ1H59FniwZjtVD",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Sudden Assault",
+        "uses": {
+          "self": {
+            "maxFormula": "1",
+            "per": "hour"
+          }
+        }
+      },
+      {
+        "_id": "RUmYbsCUl6QQ92k0",
+        "activation": {
+          "type": "move",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "duration": {
+          "units": "turn"
+        },
+        "name": "Weaving Stride",
+        "uses": {
+          "self": {
+            "maxFormula": "1",
+            "per": "hour"
+          }
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Archer"
+      ]
+    },
+    "description": {
+      "value": "<h3 id=\"archery-talents\">Archery Talents (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>As an archer gains experience, he learns a number of talents that aid him against his foes. Starting at 2nd level, an archer gains one archery talent. He gains an additional archery talent for every 2 levels of archer attained after 2nd level. Unless otherwise stated, an archer cannot select an individual talent more than once. Talents marked with an asterisk(*) cannot be combined with other asterisked talents, and each of these talents can only be used once per round each.</p><ul><li>A complete list of archery talents can be found here: <a href=\"http://finalfantasyd20.com/classes/core-classes/archer/archery-talents/\">Archery Talents</a></li></ul><h3>Swift Strider (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Long Strides and Surge archery talents</p><p>The archer is skilled at maneuvering on the battlefield thanks to his experience surviving in dangerous places. He can use each of the following actions once per encounter:<br />• Blurring Burst: As a move action, the archer moves up to his movement speed, and gains a +2 bonus to his Reflex save until the end of the encounter.<br />• Sudden Assault: The archer makes a Charge attack against an enemy within range as a standard action. He takes no penalty to his AC for this attack.<br />• Weaving Stride: The archer moves up to his movement speed as a move action. He gains a cumulative +2 dodge bonus to his AC for each Attack of Opportunity made against him during this movement. This bonus lasts until the beginning of his next turn.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-09",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/archer/"
+      }
+    ],
+    "subType": "classFeat",
+    "tags": [
+      "Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!FTMgktYZ66SpmG9B",
+  "flags": {}
+}

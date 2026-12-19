@@ -1,0 +1,68 @@
+{
+  "_id": "gx6sv6H9WuyUcWEh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/spells/Lv0_AlterObject.png",
+  "name": "Alter Object",
+  "system": {
+    "actions": [
+      {
+        "_id": "iOOKw0deIHv6KHrN",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "dismiss": true,
+          "units": "hour",
+          "value": "1"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/spells/Lv0_AlterObject.png",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "1 lb of nonliving material"
+        },
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You point at an object, altering its physical makeup for up to 1 hour. At the choice of the caster, this cantrip can lift up to 1lb of material, alter its color, chill or warm it 10 degrees, and make slight changes to its shape. The caster may also decide to instead create a crude small object, the object is not overly sophisticated and can be usually examined as artificial., but can be used as a party trick or to impress people.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 0,
+        "Geomancer": 0,
+        "Red Mage": 0,
+        "Summoner": 0,
+        "White Mage": 0
+      },
+      "elementalSchool": {}
+    },
+    "level": 0,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "20205-03-18",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/alter-object/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!gx6sv6H9WuyUcWEh",
+  "flags": {}
+}

@@ -1,0 +1,57 @@
+{
+  "_id": "RFWbgcCMSqoxo3i1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fhzn37nr08JeKq1c",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Intercept Attack",
+  "system": {
+    "actions": [
+      {
+        "_id": "M86U6qNhcESaWVap",
+        "activation": {
+          "type": "immediate",
+          "unchained": {
+            "type": "reaction"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>If there is an ally adjacent to you, this spell wards the ally and creates a mystic connection so that all of its wounds transfer to you. The ally takes no damage from a singular attack (including those dealt by special abilities) that deal hit point damage, ability damage, ability drain, level drain or death effects. The amount of damage not taken by the warded creature is taken by you. Forms of harm that do not deal the types listed above such as blown away, charm, compulsion, and knocked down conditions and effects, are not affected.</p><p><a href=\"https://www.finalfantasyd20.com/magic/spells/i/intercept-attack/\">Link to Spell on FFd20</a> This version updated on 03/24/2023</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Paladin": 2
+      }
+    },
+    "level": 2,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!RFWbgcCMSqoxo3i1",
+  "flags": {}
+}

@@ -1,0 +1,77 @@
+{
+  "_id": "p2ltre2TqwVwbGbR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Dark IV",
+  "system": {
+    "actions": [
+      {
+        "_id": "u7WFfoGHSf1UoL69",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "types": [
+                "dark"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; 1d4 rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude partial (object) — see text",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/d/dark/\">Dark</a>, except it deals 7d6 points of shadow damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +20) and inflicts the Dimmed status effect for 1d10 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p>You direct a blast of shadow energy at your opponent. Requires a ranged touch attack roll to hit that deals 1d6 points of shadow damage + your casting modifier (Intelligence or Charisma) + 1 point per caster level (maximum +5) and inflicts the Dimmed status effect for 1d4 rounds. A successful Fortitude save prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dark-iv/\">Dark IV</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dark/\">Dark</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 4,
+        "Necromancer": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "drk",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!p2ltre2TqwVwbGbR",
+  "flags": {}
+}

@@ -1,0 +1,37 @@
+{
+  "_id": "xijCTXt8nzt9L59D",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/LimitBreak.png",
+  "name": "Limit Break: Critical Strikes Buff",
+  "system": {
+    "changes": [
+      {
+        "_id": "QHXXCmnT",
+        "formula": "4",
+        "target": "critConfirm",
+        "type": "competence"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "attack",
+        "text": "the warrior counts his first successful attack with his chosen weapon as a confirmed critical hit"
+      }
+    ],
+    "description": {
+      "value": "<p>This Limit Break causes the warrior to focus on the weak spots and deadly parts of an enemy to deal the most damage. For a duration of 1 round + 1 round per four warrior levels after 1st, the warrior counts his first successful attack with his chosen weapon as a confirmed critical hit, every attack thereafter gains a +4 competence bonus on confirmation checks. </p><p>This limit break requires only a swift action.</p>"
+    },
+    "level": null,
+    "tags": [
+      "Warrior"
+    ]
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!xijCTXt8nzt9L59D",
+  "flags": {}
+}

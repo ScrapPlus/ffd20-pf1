@@ -1,0 +1,35 @@
+{
+  "_id": "vt6S33M4I9bpKREN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Warrior Talent, Adv: Greater Penetrating Attack (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "changes": [
+      {
+        "_id": "vHqdNVLN",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/warrior-talents/\">Warrior Talents on FFd20</a> This version updated on 09/23/2023</p><hr><h2>Greater Penetrating Attack (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h2><h3>Warrior 16, Penetrating Attack warrior talent</h3><p>The warrior gains the Greater Penetrating Strike feat as a bonus feat.</p><p>@UUID[Compendium.pf1.feats.Item.FSDatwC1s6GoV1Sf]{Greater Penetrating Strike}</p><hr><p>Programming note</p><p>This talent is programmed to give a free feat so the math is still covered.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Warrior Talent, Adv"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!vt6S33M4I9bpKREN",
+  "flags": {}
+}

@@ -1,0 +1,56 @@
+{
+  "_id": "LZaHbhVPnOwgEgEI",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "OnjSNS9JSXu5ghly",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-JobIcons/03_DPS/Class/Archer.png",
+  "name": "Ranged Defense (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "sDsr7WZJJIPosCqx",
+        "activation": {
+          "type": "immediate",
+          "unchained": {
+            "type": "nonaction"
+          }
+        },
+        "name": "Use"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Archer"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "An archer gains DR 5/- against ranged attacks"
+      }
+    ],
+    "description": {
+      "value": "<h3 id=\"ranged-defense\">Ranged Defense (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 19th level, an archer gains DR 5/- against ranged attacks. In addition, as an <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#immediate\">immediate action</a>, he can catch an arrow or bolt fired at him and shoot it at any target he chooses.</p>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-09",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/core-classes/archer/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!LZaHbhVPnOwgEgEI",
+  "flags": {}
+}

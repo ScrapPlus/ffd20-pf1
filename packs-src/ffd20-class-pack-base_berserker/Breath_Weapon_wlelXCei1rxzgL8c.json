@@ -1,0 +1,65 @@
+{
+  "_id": "wlelXCei1rxzgL8c",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/races/creature-types/dragon.png",
+  "name": "Breath Weapon",
+  "system": {
+    "actions": [
+      {
+        "_id": "Y4oaVcZobQN1muUV",
+        "actionType": "save",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(@classes.berserker.level)d6",
+              "types": [
+                "Dragon Type"
+              ]
+            }
+          ]
+        },
+        "img": "systems/pf1/icons/races/creature-types/dragon.png",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+(floor([[@classes.berserker.level]] /2))+@abilities.con.mod",
+          "description": "Reflex Half",
+          "type": "ref"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 9th level, the dragoner gains a breath weapon. This breath weapon deals 1d6 points of damage of his elemental type per berserker level. Those caught in the area of the breath receive a Reflex save for half damage. The DC of this save is equal to 10 + half his berserker level + his Constitution modifier. The shape of the breath weapon depends on his dragon type. At 9th level, the dragoner can use this ability once per day. At 14th level, he can use this ability twice per day. At 19th level, he can use this ability three times per day.</p> <p>This ability replaces silent threat.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor(([[@classes.berserker.level]]-4) / 5))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wlelXCei1rxzgL8c",
+  "flags": {}
+}

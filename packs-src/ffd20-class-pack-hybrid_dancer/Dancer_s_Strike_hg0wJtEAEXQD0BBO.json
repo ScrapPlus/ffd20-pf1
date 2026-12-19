@@ -1,0 +1,47 @@
+{
+  "_id": "hg0wJtEAEXQD0BBO",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Dancer's Strike",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "melee",
+        "text": "The attacks performed by this Dancer is Magic Damage."
+      },
+      {
+        "target": "melee",
+        "text": "Level 12: The attacks performed by this Dancer is aligned with either axis of the dancer for the purposes of bypassing Damage Reduction"
+      },
+      {
+        "target": "melee",
+        "text": "Level 18: The dancer can choose what material type their melee attacks are."
+      }
+    ],
+    "description": {
+      "value": "<p>At 6th level, the magic of the dancer's arcane maneuvers allows her to manifest auras of energy around her feet and hands. These auras can defeat an opponent's damage reduction. The dancer can generate this aura as a standard action at will. It persists for a number of rounds equal to 5 + the dancer's Charisma modifier before it fades.</p> <p>At 6th level, the dancer's aura makes her unarmed strikes count as magic damage.</p> <p>At 12th level, the dancer chooses one aspect of her alignment, such as good or chaotic. Her aura allows her strikes to count as that alignment (as well as magic). She must choose one aspect of her alignment, and once she has made a choice she cannot alter it.</p> <p> </p> <p>At 18th level, the dancer can choose any one special material or alignment that overcomes damage reduction (such as adamantine, cold iron, holy, or even lawful). Her aura now includes that material or alignment. Once she has made this choice, she cannot change it.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Offense"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!hg0wJtEAEXQD0BBO",
+  "flags": {}
+}

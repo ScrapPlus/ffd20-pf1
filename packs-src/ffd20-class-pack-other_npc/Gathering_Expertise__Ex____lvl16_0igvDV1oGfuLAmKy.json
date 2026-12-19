@@ -1,0 +1,39 @@
+{
+  "_id": "0igvDV1oGfuLAmKy",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fPCyDvZI1CYRysvq",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Gathering Expertise (Ex) - lvl16",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Disciple of the Land"
+      ]
+    },
+    "description": {
+      "instructions": "<p>suggested to change the name of this ability to reflect ability chosen, and either change other abilities, add the giving land activation, or add a context note to the profession to reflect the increase to drops.</p>",
+      "value": "<h3 id=\"gathering-expertise\">Gathering Expertise (Ex)</h3><p>At 10th level, a disciple of the land gains an expertise with his chosen profession. At 13th level and every three disciple of the land levels thereafter, he gets to choose another expertise.</p><ul><li><strong>Bountiful Yield (Ex):</strong> This ability increases the number of items a disciple of the land gains by harvesting by 1 (only items from harvesting, does not work with the giving land ability). This can be selected more than once.</li><li><strong>Sharp Vision (Ex):</strong> This ability increases the disciple of the land's material sight by 30 feet. This can be selected more than once.</li><li><strong>The Giving Land (Ex):</strong> This ability allows the disciple of the land to gain an <a href=\"https://www.finalfantasyd20.com/magical-items/wondrous-items/elemental-shards/\">elemental shard</a> (of his choice) when harvesting. This can be only selected once.</li></ul>"
+    },
+    "sources": [
+      {
+        "date": "2026-03-20",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/npc-classes/disciple-of-the-land/"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!0igvDV1oGfuLAmKy",
+  "flags": {}
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "iPbGSo0h9jNeg3pQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Battlecry",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>By spending one round of rage, the berserker can unleash an inspiring battlecry as a swift action. Allies within 60 feet of the berserker gain a +1 morale bonus on melee damage rolls for a number of rounds equal to the berserker's Constitution modifier. This bonus increases by +1 for every six levels the berserker has attained.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!iPbGSo0h9jNeg3pQ",
+  "flags": {}
+}

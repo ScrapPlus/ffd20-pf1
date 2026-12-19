@@ -1,0 +1,54 @@
+{
+  "_id": "YxXjY3pobQU1j66S",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/skills/ice_17.jpg",
+  "name": "Unlife Healer (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "bBACJpBNJin4Lq9c",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "special"
+          }
+        },
+        "img": "systems/pf1/icons/skills/ice_17.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<h3>Unlife Healer (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 8th level, the necromancer's spells, spell-like abilities, and supernatural abilities used to heal undead gain the benefit of the <a href=\"https://www.finalfantasyd20.com/feats/metamagic-feats/empower-spell/\">Empower Spell </a>feat. At 16th level, these effects also gain the benefit of the <a href=\"https://www.finalfantasyd20.com/feats/metamagic-feats/maximize-spell/\">Maximize Spell </a>feat.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/necromancer/#unlife-healer\">Link to Ability on FFd20 </a>This version updated on 02/18/2024</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Spells"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!YxXjY3pobQU1j66S",
+  "flags": {}
+}

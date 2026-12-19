@@ -1,0 +1,33 @@
+{
+  "_id": "QFQ4tU4jZbpGcKJB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Temporal Talents, Adv: Improved Evasion",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Time Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisite(s): Evasion class feature or temporal talent<br />This works like evasion, except that while the time mage still takes no damage on a successful Reflex saving throw against attacks, he henceforth takes only half damage on a failed save. A helpless time mage does not gain the benefit of improved evasion.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Temporal Talents, Advanced"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!QFQ4tU4jZbpGcKJB",
+  "flags": {}
+}

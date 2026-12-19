@@ -1,0 +1,30 @@
+{
+  "_id": "U73jRV2WHuMXQjyE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Spell Proficiency",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Blue mages are considered to have the <a href=\"https://www.d20pfsrd.com/feats/combat-feats/precise-shot-combat/\">Precise Shot</a> feat while casting spells, using class features that require ranged touch or using any magical items that require ranged touch.</p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#spell-proficiency\">Link to Spell Proficiency on FFd20</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!U73jRV2WHuMXQjyE",
+  "flags": {}
+}

@@ -1,0 +1,58 @@
+{
+  "_id": "3ro5P8plOu7X4m25",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Enlarge, Mass",
+  "system": {
+    "actions": [
+      {
+        "_id": "Dak57QUUmFQV6lHI",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "[[1*@cl]] creatures, within 30 ft. of each other"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/e/enlarge/\"><em>Enlarge</em></a>, except that it affects multiple creatures.</p> <p><a title=\"Enlarge, Mass\" href=\"https://www.finalfantasyd20.com/magic/spells/e/enlarge-mass/\" target=\"_blank\">Enlarge, Mass</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Red Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!3ro5P8plOu7X4m25",
+  "flags": {}
+}

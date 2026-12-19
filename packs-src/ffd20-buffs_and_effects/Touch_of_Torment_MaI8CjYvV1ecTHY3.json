@@ -1,0 +1,40 @@
+{
+  "_id": "MaI8CjYvV1ecTHY3",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Touch of Torment",
+  "system": {
+    "changes": [
+      {
+        "_id": "re4za2sn",
+        "formula": "-1",
+        "target": "attack",
+        "type": "circumstance"
+      },
+      {
+        "_id": "20jikqu4",
+        "formula": "-1",
+        "target": "skills",
+        "type": "circumstance"
+      },
+      {
+        "_id": "m72zpr3f",
+        "formula": "-1",
+        "target": "allChecks",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>With a touch, you cause the subject to suffer sharp pains that impose a -1 circumstance penalty on attack rolls, skill checks, and ability checks.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/t/touch-of-torment\">Touch of Torment</a></p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!MaI8CjYvV1ecTHY3",
+  "flags": {}
+}

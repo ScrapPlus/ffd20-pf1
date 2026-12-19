@@ -1,0 +1,55 @@
+{
+  "_id": "NoinGnRdZxHdHQG0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent: Surecast",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "NrL4UN9jJpSYCRf1",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite:</strong> The necromancer must have the Combat Casting feat to select this talent.</p> <hr /> <p>The necromancer exercises caution when in danger, casting his spells with more care. While in a threatened square, he may choose to spend a full-round action to cast a spell, with a casting time of standard action or less. Doing so allows him to cast the spell without needing to cast defensively. </p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!NoinGnRdZxHdHQG0",
+  "flags": {}
+}

@@ -1,0 +1,71 @@
+{
+  "_id": "OKUNExpkMCa9laPA",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "wyj6osq73CzmDKro",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Life Guard",
+  "system": {
+    "actions": [
+      {
+        "_id": "NA1RMIl2mSdd6dLC",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "effect": "Fast Healing 2",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will Negates"
+        },
+        "target": {
+          "value": "one creature/2 levels (maximum of 5)"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You call forth Kirin, the powerful unicorn king who blesses you and your allies in a soft green glow that pulses, providing them with healing over time. The targets receive Fast Healing 2 (heals 2 hit points a round).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/l/life-guard/\">Life Guard</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Summoner": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!OKUNExpkMCa9laPA",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "sum",
+        "heal",
+        "enc"
+      ]
+    }
+  }
+}

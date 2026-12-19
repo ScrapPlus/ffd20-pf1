@@ -1,0 +1,48 @@
+{
+  "_id": "7GDjKUQWJ8eaIwsp",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "j0oxehmxFHWLPkVr",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/05_SCH/dissolve_union.png",
+  "name": "Call It Out",
+  "system": {
+    "changes": [
+      {
+        "_id": "GNWSoknS",
+        "formula": "1+@item.level",
+        "target": "attack",
+        "type": "untyped"
+      },
+      {
+        "_id": "dTjEYvik",
+        "formula": "1+@item.level",
+        "target": "dc",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "instructions": "<p>Set Level to 1 if Knowledge is 10 or higher</p>",
+      "value": "<h3 id=\"call-it-out\">Call It Out (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 9th level, once per day as a standard action, a scholar can identify the weaknesses of one creature she can perceive. She must succeed at a Knowledge check to identify the creature. If successful, she and all allies within 30 feet who can hear her gain a knowledge of any special vulnerabilities and weaknesses a creature may have, including what forms of attack defeat its DR and regeneration, and gain a +1 bonus to attack rolls and the DCs of their spells and abilities against that opponent for one minute. Is she has 10 or more ranks in the relevant Knowledge skill for that creature's type, the bonus is doubled to +2.</p>"
+    },
+    "duration": {
+      "end": "turnEnd",
+      "units": "minute",
+      "value": "1"
+    },
+    "sources": [
+      {
+        "date": "2026-04-07",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/scholar/"
+      }
+    ],
+    "subType": "feat"
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!7GDjKUQWJ8eaIwsp",
+  "flags": {}
+}

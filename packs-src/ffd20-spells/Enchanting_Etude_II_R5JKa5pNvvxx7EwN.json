@@ -1,0 +1,61 @@
+{
+  "_id": "R5JKa5pNvvxx7EwN",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Enchanting Etude II",
+  "system": {
+    "actions": [
+      {
+        "_id": "fard3OYYDcvOPXrv",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one ally"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This song functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/e/enchanting-etude/\">Enchanting Etude</a>, except it provides a +4 morale bonus to Charisma.</p> <p> </p> <p>You play a song of wit and charm, enhancing one ally's Charisma to great effect. Each round this song is in effect, the target gains a +2 morale bonus to Charisma.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/enchanting-etude-ii/\">Enchanting Etude II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/enchanting-etude/\">Enchanting Etude</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!R5JKa5pNvvxx7EwN",
+  "flags": {}
+}

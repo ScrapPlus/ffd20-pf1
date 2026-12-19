@@ -1,0 +1,30 @@
+{
+  "_id": "kewWYlIgb9ZBkzS1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Fueled by Vengeance",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 6</p> <p> </p> <p>While raging, whenever the berserker deals melee damage to a creature that dealt damage to him since the end of his last turn, he adds 1 round to his remaining number of rounds of rage for the current day. The berserker can gain no more than 1 extra round of rage each round.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!kewWYlIgb9ZBkzS1",
+  "flags": {}
+}

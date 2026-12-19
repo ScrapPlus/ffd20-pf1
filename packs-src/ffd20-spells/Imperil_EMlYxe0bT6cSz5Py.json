@@ -1,0 +1,78 @@
+{
+  "_id": "EMlYxe0bT6cSz5Py",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "fhzn37nr08JeKq1c",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Imperil",
+  "system": {
+    "actions": [
+      {
+        "_id": "1loaTxnwemfIyFUN",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "3",
+              "types": [
+                "see description"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous/1d8 rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will partial",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>A swirl of color envelopes your target, dealing minor elemental damage and inflicting the Imperil status. They take 3 points of damage from 1d6 elements chosen randomly by rolling 1d6 (1 = fire, 2 = ice, 3 = wind, 4 = earth, 5 = lightning, 6 = water), and are afflicted with the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#imperil\">Imperil</a> status, corresponding to the elements determined. A successful Will save negates the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#imperil\">Imperil</a> status.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/i/imperil\">Imperil</a></p>"
+    },
+    "descriptors": [
+      "All"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 2,
+        "Red Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!EMlYxe0bT6cSz5Py",
+  "flags": {}
+}

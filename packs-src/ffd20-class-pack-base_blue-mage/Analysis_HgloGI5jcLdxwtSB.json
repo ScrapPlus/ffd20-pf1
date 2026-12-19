@@ -1,0 +1,49 @@
+{
+  "_id": "HgloGI5jcLdxwtSB",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Analysis",
+  "system": {
+    "actions": [
+      {
+        "_id": "z3RIyQIvpzwC6OBy",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Blue Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Also at 3rd level, usable per day equal to 3 + the blue mage's Intelligence modifier, a blue mage can draw upon her intuitive ability to read a creature's essence, granting her and her allies benefits against the creatures they face. Using <em>analysis</em> abilities require a standard action which doesn't provoke attacks of opportunity. A blue mage unlocks new <em>analysis</em> abilities as her level increases. The blue mage's analysis can affect a single creature or all creatures of the same race, depending on the effect used. A target creature must be within 60 feet, and the blue mage must be aware of the creature's presence, although she need not have a line of sight to it. The effects of analysis last for 1 round per blue mage level, unless stated otherwise. To affect her allies, they must be within 30 feet of the blue mage. Using <em>analysis</em> requires an appropriate Knowledge skill check DC 10 + the CR of the creature. <em>Analysis</em> can only be used once against any given creature per encounter.</p> <p><em>Lucubrate (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>):</em> The blue mage learns the general combat behaviors of creatures of that race, granting her allies a +1 competence bonus on attack rolls made against them. If the blue mage succeeds on her Knowledge check by 5 or more, then this bonus increases to +2. If the blue mage succeeds on her Knowledge check by 10 or more, then this bonus increases to +3. If the blue mage succeeds on her Knowledge check by 20 or more, then this bonus increases to +4.</p> <p><em>Mettle (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>):</em> Starting at 7th level, the blue mage can use her analysis to help her allies fight off the dangerous abilities of other creatures. Allies within 30 feet of the blue mage gain a +1 competence bonus on saving throws against the affected creature's abilities. If the blue mage succeeds on her Knowledge check by 5 or more, then this bonus increases to +2. If the blue mage succeeds on her Knowledge check by 10 or more, then this bonus increases to +3. If the blue mage succeeds on her Knowledge check by 20 or more, then this bonus increases to +4.</p> <p><em>Foreknowledge (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>):</em> Starting at 11th level, a blue mage can teach her allies how to avoid attacks from the target creature. Unlike other analysis abilities, this ability can be used only against a single creature. On a successful Knowledge check, she grants them a +1 dodge bonus to AC against that creature. If the blue mage succeeds on her Knowledge check by 5 or more, then this bonus increases to +2 AC. If the blue mage succeeds on her Knowledge check by 10 or more, then this bonus increases to +3 AC. If the blue mage succeeds on her Knowledge check by 20 or more, then this bonus increases to +4 AC.</p> <p><em>Flummox (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>):</em> By raking the essence of the target creature, a blue mage of 15th level or higher can dazzle a target creature for 1 round. Like the <em>Foreknowledge</em> ability, flummox can be used only against a single creature. On a successful Knowledge check, the creature must make a Will save (DC 10 + half of the blue mage's level + her Intelligence modifier) or be dazed for 1 round. If the blue mage succeeds on her Knowledge check by 5 or more, the creature must make a Will save (DC 10 + half of the blue mage's level + her Intelligence modifier) or be affected by the Immobilize status for 1 round. If the blue mage succeeds on her Knowledge check by 10 or more, the creature must make a Will save (DC 10 + half of the blue mage's level + her Intelligence modifier) or be affected by the Disable status for 1 round. If the blue mage succeeds on her Knowledge check by 20 or more, the creature must make a Will save (DC 10 + half of the blue mage's level + her Intelligence modifier) or be stunned for 1 round.</p> <p><em>Puissance (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>):</em> Starting at 19th level, a blue mage can direct her allies to attack vital spots of her enemies. On a successful Knowledge check, she grants them a bonus to damage rolls made against the target creatures equal to 1d6 points of damage. If the blue mage succeeds on her Knowledge check by 5 or more, then this bonus increases to 2d6. If the blue mage succeeds on her Knowledge check by 10 or more, then this bonus increases to 3d6. If the blue mage succeeds on her Knowledge check by 20 or more, then this bonus increases to 4d6. Creatures that are immune to critical hits, are also immune to this ability.</p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/blue-mage/#armored-mage\">Link to Armored Mage on FFd20</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3 + @abilities.int.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!HgloGI5jcLdxwtSB",
+  "flags": {}
+}

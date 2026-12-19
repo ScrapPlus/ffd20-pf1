@@ -1,0 +1,33 @@
+{
+  "_id": "Lwm4NxUcU1BKUa0i",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Detonator, Radio",
+  "system": {
+    "description": {
+      "value": "<p>A detonator activates an explosive, causing it to explode. The device consists of an electrically activated blasting cap and some sort of device that delivers the electrical charge to set off the blasting cap. Connecting a detonator to an explosive requires a Craft (explosives) check (DC 15). Failure means that the explosive fails to go off as planned. Failure by 10 or more means the explosive goes off as the detonator is being installed.</p><ul><li>Radio Control: This device consists of two parts: the detonator itself and the activation device. The activation device is an electronic item about the size of a deck of cards, with an antenna, a safety and an activation switch. When the switch is toggled, the activation device sends a signal to the detonator by radio, setting it off. It has a range of 500 feet.</li></ul>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 40,
+    "proficient": true,
+    "size": "tiny",
+    "slot": "other",
+    "subType": "other",
+    "uses": {
+      "value": 0
+    },
+    "weight": {
+      "value": 0.5
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!Lwm4NxUcU1BKUa0i",
+  "flags": {}
+}

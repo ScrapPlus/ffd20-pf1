@@ -1,0 +1,80 @@
+{
+  "_id": "KYP321DXFgCX0JrT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/fist/claw-hooked-grey.webp",
+  "name": "Feral Claw Gauntlets",
+  "system": {
+    "actions": [
+      {
+        "_id": "k6hGnQKryU23Z2Bv",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 4, @size)",
+              "types": [
+                "bludgeoning",
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/fist/claw-hooked-grey.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This set of metallic gauntlets can easily be equipped on races that lack natural weapons. Whilst worn, they change the creatures unarmed attacks into claw natural attacks, gaining all benefits and penalties of such. This attack counts as a primary, dealing 1x STR damage on attacks and allows 1 attack per hand. Creatures with more limbs must buy another pair, enchanting them separately. The user can still use manufactured weapons while wearing these gauntlets, but take a -2 penalty to attack rolls, -4 if the weapon is ranged. While wearing these gauntlets you are unable to make unarmed strikes or make use of flurry of blows, including any similar ability. A character can't benefit from Feral Claw Gauntlets and other items that provide enhancement bonuses or weapon special abilities (such as an <a href=\"https://www.d20pfsrd.com/magic-items/wondrous-items/wondrous-items/a-b/amulet-of-mighty-fists\">amulet of mighty fists</a>) on the same attack. Any items/feats that note Natural Weapons apply for the gauntlets.</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 50,
+    "proficient": true,
+    "showInQuickbar": false,
+    "subType": "martial",
+    "uses": {
+      "value": 0
+    },
+    "weight": {
+      "value": 2
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!KYP321DXFgCX0JrT",
+  "flags": {}
+}

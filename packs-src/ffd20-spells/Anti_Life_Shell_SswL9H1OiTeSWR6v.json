@@ -1,0 +1,58 @@
+{
+  "_id": "SswL9H1OiTeSWR6v",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Anti-Life Shell",
+  "system": {
+    "actions": [
+      {
+        "_id": "LZ3ylmvyEbRipfyo",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "area": "10-ft.-radius emanation, centered on you",
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] minutes (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "10",
+          "type": "cone"
+        },
+        "name": "Use"
+      }
+    ],
+    "description": {
+      "value": "<p>You bring into being a mobile, hemispherical energy field that prevents the entrance of most types of living creatures. The effect hedges out animals, aberrations, dragons, fey, giants, humanoids, magical beasts, monstrous humanoids, oozes, plants, and vermin, but not constructs, elementals, outsiders, or undead. This spell may be used only defensively, not aggressively. Forcing the barrier against creatures that the spell keeps at bay collapses the barrier.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Druid": 6,
+        "Necromancer": 6
+      }
+    },
+    "level": 6,
+    "school": "drk",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/anti-life-shell/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!SswL9H1OiTeSWR6v",
+  "flags": {}
+}

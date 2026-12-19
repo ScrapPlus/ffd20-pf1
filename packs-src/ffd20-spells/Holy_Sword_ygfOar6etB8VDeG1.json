@@ -1,0 +1,55 @@
+{
+  "_id": "ygfOar6etB8VDeG1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Holy Sword",
+  "system": {
+    "actions": [
+      {
+        "_id": "raQEv9PoybvYiTsR",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds(1 round/level)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "melee weapon touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell allows you to channel holy power into your sword, or any other melee weapon you choose. The weapon acts as a +5 holy weapon (+5 enhancement bonus on attack and damage rolls, extra 2d6 damage against evil opponents). The spell is automatically canceled 1 round after the weapon leaves your hand. You cannot have more than one holy sword at a time.</p><p>If this spell is cast on a magic weapon, the powers of the spell supersede any that the weapon normally has, rendering the normal enhancement bonus and powers of the weapon inoperative for the duration of the spell. This spell is not cumulative with <strong>bless weapon</strong> or any other spell that might modify the weapon in any way. This spell does not work on artifacts. A masterwork weapon's bonus to attack does not stack with an enhancement bonus to attack.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/holy-sword/\">Link to Spell on FFd20</a> This version updated on 03/24/2023</p><hr /><p>Suggestion to make a copy of the attack for the weapon you cast this on and add the correct damage to it.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Paladin": 4
+      }
+    },
+    "level": 4,
+    "school": "multi",
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!ygfOar6etB8VDeG1",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "lit"
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "_id": "mfr0vvOfnhBKqizi",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Powerful Stance",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>The berserker can focus his ferocity. He gains a +1 bonus on melee damage rolls and thrown weapon damage rolls. This bonus increases by 1 for every four levels the berserker has. This is a stance rage power.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!mfr0vvOfnhBKqizi",
+  "flags": {}
+}

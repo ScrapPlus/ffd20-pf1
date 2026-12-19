@@ -1,0 +1,65 @@
+{
+  "_id": "i7sqApR78LcRMTr7",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Dance of Death's Embrace",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "oS3fPM1LPAKVqz5W",
+        "activation": {
+          "type": "full"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "User must make a DC 35 Acrobatics check for this ability to work."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "melee",
+          "units": "ft",
+          "value": "30"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 19th level, a dancer can perform a vicious, deadly dance to defeat her opponent. Before using this dance, the dancer selects a single target within 30 feet. As a full-round action, the dancer performs an elaborate dance that requires a DC 35 Acrobatics check to complete. If she succeeds, any time she makes a successful attack against her designated target she deals +2d6 points of damage. In addition, any critical threat the dancer makes against her designated target is automatically confirmed as a critical hit. This ability lasts until the end of the dancer's next turn.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Damage"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!i7sqApR78LcRMTr7",
+  "flags": {}
+}

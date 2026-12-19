@@ -1,0 +1,61 @@
+{
+  "_id": "mYqLzQSS0nW4Gx8V",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Disable, Mass",
+  "system": {
+    "actions": [
+      {
+        "_id": "DtxCxhWCGj6wOqUg",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one or more creatures, no two of which can be more than 30 ft. apart"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/d/disable/\">Disable</a>, except as noted above.</p> <p> </p> <p>The target of this spell receives the Disable status effect. The victim is unable to act normally. A disabled creature can only take move actions for the duration of the spell or until cured.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/disable-mass/\">Disable, Mass</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/disable/\">Disable</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 6,
+        "White Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!mYqLzQSS0nW4Gx8V",
+  "flags": {}
+}

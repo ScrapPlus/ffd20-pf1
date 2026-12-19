@@ -1,0 +1,35 @@
+{
+  "_id": "4AjAQfK6Aw4whWho",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Weapon Mastery",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Warrior"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "attack",
+        "text": "Any attacks made with his chosen weapon group automatically confirm all critical threats"
+      }
+    ],
+    "description": {
+      "value": "<h3>Weapon Mastery (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 20th level, the warrior has mastered his chosen weapon group. Any attacks made with his chosen weapon group automatically confirm all critical threats and have his critical hit threat range increased by 2. This stacks with Improved Critical and similar abilities, but is calculated after all other modifiers. In addition, he cannot be disarmed while wielding a weapon from his chosen weapon group.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/warrior/#weapon-mastery\">Link to Ability on FFd20</a> This version updated on 09/23/2023</p><hr><p>Programming note</p><p>Each weapon will need to be edited to have the correct threat range manually.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!4AjAQfK6Aw4whWho",
+  "flags": {}
+}

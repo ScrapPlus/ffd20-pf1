@@ -1,0 +1,33 @@
+{
+  "_id": "4ceGKytCRIqZm5Pn",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Technique: Heavy Hauler",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>Accustomed to carrying heavy machinery and tools, the engineer treats his Strength as 4 higher for the purposes of determining carrying capacity.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!4ceGKytCRIqZm5Pn",
+  "flags": {}
+}

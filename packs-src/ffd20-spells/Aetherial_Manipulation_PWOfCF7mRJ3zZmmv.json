@@ -1,0 +1,59 @@
+{
+  "_id": "PWOfCF7mRJ3zZmmv",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Aetherial Manipulation",
+  "system": {
+    "actions": [
+      {
+        "_id": "WijCkKyaHhGkYffb",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "one allied creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You manipulate the space between you and a willing ally, pulling yourself adjacent to them. This spell targets one ally within close range of you and moves you to a free space adjacent to them. You do not provoke attacks of opportunity from this movement. This spell cannot be cast while grappled.</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 3,
+        "Dark Knight": 3,
+        "Red Mage": 3,
+        "Time Mage": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/aetherial-manipulation/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!PWOfCF7mRJ3zZmmv",
+  "flags": {}
+}

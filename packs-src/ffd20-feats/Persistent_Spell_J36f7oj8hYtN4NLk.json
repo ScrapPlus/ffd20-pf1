@@ -1,0 +1,26 @@
+{
+  "_id": "J36f7oj8hYtN4NLk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Persistent Spell",
+  "system": {
+    "description": {
+      "value": "<p>You can modify a spell to become more tenacious when its targets resist its effect.</p> <h5>BENEFIT</h5> <p>Whenever a creature targeted by a persistent spell or within its area succeeds on its saving throw against the spell, it must make another saving throw against the effect. If a creature fails this second saving throw, it suffers the full effects of the spell, as if it had failed its first saving throw. Spells that do not require a saving throw to resist or lessen the spell's effect do not benefit from this feat.</p> <p>MP Increase: +2 (a persistent spell costs 2 additional MP more than the actual MP cost of the spell.)</p> <p><a href=\"https://www.finalfantasyd20.com/feats/metamagic-feats/persistent-spell/\">Persistent Spell</a></p>"
+    },
+    "tags": [
+      "Metamagic"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!J36f7oj8hYtN4NLk",
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "vD3VgoCKf7xbQR9U",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Red Magery",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Red Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level and every four red mage levels thereafter, a red mage increases his power with his spells. At each such opportunity, he can choose from the list of the following (with a maximum of 2 per):</p> <ul> <li>Extra Quick Casts: This grants the red mage an additional use of Quick Cast per day.</li> <li>Quick Mind: This grants the red mage an additional swift or immediate action per round that can be used with red mage class features or spells. This does not increase the normal limit of one swift cast spell per turn.</li> <li>Ruby Knowledge Mastery: This increases the Intelligence/Wisdom score for Ruby Knowledge as if it were two points higher.</li> <li>Spell Combat Expertise: This lowers the attack penalty by 1.</li> </ul>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!vD3VgoCKf7xbQR9U",
+  "flags": {}
+}

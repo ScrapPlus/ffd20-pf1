@@ -1,0 +1,65 @@
+{
+  "_id": "5tuJLqRgZfJq6fh1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "icons/svg/angel.svg",
+  "name": "Shining Ruby",
+  "system": {
+    "actions": [
+      {
+        "_id": "M9AnAHSUcy3qzlAq",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "2d4",
+              "types": [
+                "rounds"
+              ]
+            }
+          ]
+        },
+        "effect": "Allies within the area of effect receive a +3 deflection bonus to Armor Class and a +3 resistance bonus to Saving throws for 2d4 rounds.",
+        "img": "icons/svg/angel.svg",
+        "measureTemplate": {
+          "color": "#8fd4ff",
+          "size": "30 ft",
+          "type": "circle"
+        },
+        "name": "Use",
+        "uses": {
+          "autoDeductChargesCost": "@sl"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates the protective ruby ability of Carbuncle. Allies within the area of effect receive a +3 deflection bonus to Armor Class and a +3 resistance bonus to Saving throws for 2d4 rounds.</p><p> </p><hr /><p><strong>Learned From</strong> Garuda and Valefor</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/a/aerial-armor/\">Aerial Armor</a></p>"
+    },
+    "descriptors": [
+      "mindAffecting"
+    ],
+    "learnedAt": null,
+    "level": 3,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "charm"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!5tuJLqRgZfJq6fh1",
+  "flags": {}
+}

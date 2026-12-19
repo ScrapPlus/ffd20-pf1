@@ -1,0 +1,64 @@
+{
+  "_id": "3M3SyR0Cm2Bqbjbb",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Elemental Body I",
+  "system": {
+    "actions": [
+      {
+        "_id": "SgwjUUaYCzEgUEz0",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] minutes (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>When you cast this spell, you can assume the form of a <a href=\"https://www.finalfantasyd20.com/bestiary/outsiders/elemental-family/air-elemental/minor-air-elemental/\">Minor air elemental</a>, <a href=\"https://www.finalfantasyd20.com/bestiary/outsiders/elemental-family/earth-elemental/minor-earth-elemental/\">Minor earth elemental</a>, <a href=\"https://www.finalfantasyd20.com/bestiary/outsiders/elemental-family/fire-elemental/minor-fire-elemental/\">Minor fire elemental</a>, <a href=\"https://www.finalfantasyd20.com/bestiary/outsiders/elemental-family/ice-elemental/minor-ice-elemental/\">Minor ice elemental</a>, <a href=\"https://www.finalfantasyd20.com/bestiary/outsiders/elemental-family/lightning-elemental/minor-lightning-elemental/\">Minor lightning elemental</a>, or <a href=\"https://www.finalfantasyd20.com/bestiary/outsiders/elemental-family/water-elemental/minor-water-elemental/\">Minor water elemental</a>. The abilities you gain depend upon the type of elemental into which you change. Elemental abilities based on size, such as burn, vortex, and whirlwind, use the size of the elemental you transform into to determine their effect.</p> <ul> <li>Air elemental: If the form you take is that of a Minor air elemental, you gain a +2 size bonus to your Dexterity and a +2 natural armor bonus. You also gain fly 60 feet (perfect), darkvision 60 feet, resist wind 20, vulnerability to ice, and the ability to create a whirlwind.</li> <li>Earth elemental: If the form you take is that of a Minor earth elemental, you gain a +2 size bonus to your Strength and a +4 natural armor bonus. You also gain burrow 20 feet, darkvision 60 feet, resist earth 20, vulnerability to wind, and the ability to earth glide.</li> <li>Fire elemental: If the form you take is that of a Minor fire elemental, you gain a +2 size bonus to your Dexterity and a +2 natural armor bonus. You also gain darkvision 60 feet, resist fire 20, vulnerability to water, and the burn ability.</li> <li>Ice elemental: If the form you take is that of a Minor ice elemental, you gain a +2 size bonus to your Constitution and a +4 natural armor bonus. You also gain swim 60 feet, darkvision 60 feet, resist ice 20, vulnerability to fire, and the numbing cold ability.</li> <li>Lightning elemental: If the form you take is that of a Minor lightning elemental, you gain a +2 size bonus to your Dexterity and a +2 natural armor bonus. You also gain fly 60 feet (perfect) darkvision 60 feet, resist lightning 20, vulnerability to earth, and the metal mastery ability.</li> <li>Water elemental: If the form you take is that of a Minor water elemental, you gain a +2 size bonus to your Strength and a +4 natural armor bonus. You also gain swim 60 feet, darkvision 60 feet, resist water 20, vulnerability to lightning, the ability to create a vortex, and the ability to breathe water.</li> </ul> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/elemental-body-i/\">Elemental Body I</a></p>"
+    },
+    "descriptors": [
+      "All"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 4,
+        "Geomancer": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!3M3SyR0Cm2Bqbjbb",
+  "flags": {}
+}

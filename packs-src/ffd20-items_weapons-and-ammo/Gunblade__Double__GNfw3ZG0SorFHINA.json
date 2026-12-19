@@ -1,0 +1,88 @@
+{
+  "_id": "GNfw3ZG0SorFHINA",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/swords/swords-sharp-worn.webp",
+  "name": "Gunblade (Double)",
+  "system": {
+    "actions": [
+      {
+        "_id": "d9KzlPNRsUbmawb2",
+        "ability": {
+          "attack": "str",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "mwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 8, @size) + 1d8",
+              "types": [
+                "slashing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/swords/swords-sharp-worn.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "melee"
+        },
+        "tag": "gunbladeStandard"
+      }
+    ],
+    "description": {
+      "unidentified": "<p>A strange chunk of metal with engravings.</p>",
+      "value": "<p>This special gun arm is a double blade weapon with a small barrel and trigger attached to the long hilt that connects the two curved blades forming a bow. This weapon can be used normally in melee as a double weapon and utilize the firearm to fire from range. Those proficient with double blades can use this weapon in melee as if proficient with it but is not proficient with the firearm. This weapon is a combination of double-bladed sword and pistol, requiring a swift action to reload.</p>"
+    },
+    "hardness": 8,
+    "hp": {
+      "base": 10
+    },
+    "price": 760,
+    "proficient": true,
+    "properties": {
+      "dbl": true
+    },
+    "showInQuickbar": false,
+    "unidentified": {
+      "name": "Technological device"
+    },
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "",
+    "weight": {
+      "value": 11
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!GNfw3ZG0SorFHINA",
+  "flags": {}
+}

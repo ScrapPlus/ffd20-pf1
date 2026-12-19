@@ -1,0 +1,73 @@
+{
+  "_id": "3Dls3IoB040YdrTu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "iomigmYWVwja7zes",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Holy III",
+  "system": {
+    "actions": [
+      {
+        "_id": "mSpMsygabLbfsRor",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "60-ft.-line",
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 20))d8",
+              "types": [
+                "light"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; 1d8 rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "60",
+          "type": "ray"
+        },
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "60"
+        },
+        "save": {
+          "description": "Fortitude half — see description",
+          "type": "fort"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/h/holy/\">Holy</a>, except it deals 1d8 points of holy damage per caster level (maximum 20d8) and inflicts the Dazzled status effect for 1d8 rounds. A successful Fortitude save reduces this damage by half and prevents the status effect from taking effect.</p> <p> </p> <p>A beam of holy energy blasts your opponents. Creatures within the area of effect take 1d4 points of holy damage per caster level (maximum 10d4) and are inflicted with the Dazzled status effect for 1d6 rounds. A successful Reflex save reduces this damage by half and prevents the status effect from taking effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/holy-iii/\">Holy III</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/h/holy/\">Holy</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "White Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "lit",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!3Dls3IoB040YdrTu",
+  "flags": {}
+}

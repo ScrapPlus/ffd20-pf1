@@ -1,0 +1,49 @@
+{
+  "_id": "1yZ8WX8SUrPRDSHj",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/hand/glove-simple-leather-brown-blue.webp",
+  "name": "Sneak Gloves",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "03y7txmb",
+        "formula": "10",
+        "target": "skill.slt",
+        "type": "circumstance"
+      }
+    ],
+    "cl": 12,
+    "description": {
+      "unidentified": "<p>A pair of supple black leather gloves.</p>",
+      "value": "<p>These gloves grant a +10 circumstance bonus to Sleight of Hand skill checks.</p> <p>Aura: moderate enhancing</p> <p>CL: 12</p> <p>Spell Needed: Guidance, Creator Must Have 2+ Ranks In Sleight Of Hand</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 10000,
+    "proficient": true,
+    "slot": "hands",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Black Leather Gloves"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!1yZ8WX8SUrPRDSHj",
+  "flags": {}
+}

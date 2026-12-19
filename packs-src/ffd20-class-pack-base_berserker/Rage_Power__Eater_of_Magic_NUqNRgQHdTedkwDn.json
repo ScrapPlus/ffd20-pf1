@@ -1,0 +1,30 @@
+{
+  "_id": "NUqNRgQHdTedkwDn",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Eater of Magic",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 10, Superstition Rage rage power</p> <p> </p> <p>When the berserker succeeds at a saving throw to resist a spell, supernatural ability, or spell-like ability, he gains temporary hit points equal to the spell's level (in the case of spells or spell-like abilities) or 1/2 the CR of the effect's creator (in the case of supernatural abilities). These temporary hit points disappear when the berserker's rage ends, and they stack with his temporary hit points from rage but not with other temporary hit points gained from this rage power.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!NUqNRgQHdTedkwDn",
+  "flags": {}
+}

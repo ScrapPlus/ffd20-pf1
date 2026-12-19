@@ -1,0 +1,70 @@
+{
+  "_id": "XnO7ouexDVBnWgjL",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "WORyR1H3LhXUM6Qn",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-musical.svg",
+  "name": "Valor Minuet",
+  "system": {
+    "actions": [
+      {
+        "_id": "P2L7HvlTSzhY91Pg",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30 ft radius",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds(1 + Cha mod)"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/actions/spell-musical.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "allies within 30ft"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You play the song of valor, granting allies a bonus to weapon damage rolls. Each round this song is in effect, allies within 30 feet of the bard gain a +2 morale bonus to weapon damage rolls.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/v/valor-minuet-iii/\">Link to Spell on FFd20</a> This version updated on 03/31/2023</p><hr /><p>@UUID[Compendium.ffd20-pf1.ffd20-buffs_and_effects.Qk2fDwiDFTtGQ6hb]{Valor Minuet}</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!XnO7ouexDVBnWgjL",
+  "flags": {
+    "ffd20-pf1": {
+      "srInfo": "harmless"
+    }
+  }
+}

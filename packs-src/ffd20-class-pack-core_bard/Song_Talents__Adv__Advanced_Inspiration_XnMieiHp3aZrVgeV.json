@@ -1,0 +1,52 @@
+{
+  "_id": "XnMieiHp3aZrVgeV",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Song Talents, Adv: Advanced Inspiration",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "G1e9AMClqNbRULl7",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "advancedInspiration"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisites:</strong> Inspiration class feature and Improved Inspiration song talent<br />The bard also adds his bard level to the number of temporary hit points granted by the inspiration ability.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Song Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!XnMieiHp3aZrVgeV",
+  "flags": {}
+}

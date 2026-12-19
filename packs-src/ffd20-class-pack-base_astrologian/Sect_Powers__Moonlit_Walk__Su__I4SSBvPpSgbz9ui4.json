@@ -1,0 +1,65 @@
+{
+  "_id": "I4SSBvPpSgbz9ui4",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Sect Powers: Moonlit Walk (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "EobtlkvXrjGrY3at",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "ft",
+          "minValue": "1",
+          "units": "ft",
+          "value": "400+@classes.astrologian.level*40"
+        },
+        "target": {
+          "value": "Self and objects in contact with self."
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/sect-powers/\">Sect Powers</a></p> <p>Moonlit Walk (Su) </p> <p>At 17th level, while under the Nocturnal Sect, the astrologian can travel between areas of natural moonlight as if by means of a dimension door spell. This ability does not function in areas with moonless nights and cloudy skies.</p> <p> </p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Sect Power",
+      "Nocturnal",
+      "Teleport"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!I4SSBvPpSgbz9ui4",
+  "flags": {}
+}

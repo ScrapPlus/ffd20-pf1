@@ -1,0 +1,46 @@
+{
+  "_id": "nBCNnnDq7c88Rnrn",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/03_MainCommands/07/character_configuration.png",
+  "name": "Mithra Heritage - Panthro Alternate Skill",
+  "system": {
+    "changes": [
+      {
+        "_id": "vHkNGKit",
+        "formula": "2",
+        "target": "skill.dev",
+        "type": "racial"
+      },
+      {
+        "_id": "MreZ03H6",
+        "formula": "2",
+        "target": "skill.drive",
+        "type": "racial"
+      },
+      {
+        "_id": "Tlz2zHca",
+        "formula": "2",
+        "target": "skill.knowledge.technology",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<p>Replacing the Natural Hunter trait from the base heritage, please remember that any trait that replace Natural Hunter would replace this, or is unable to be swapped.</p><h2>Panthro Alternate Skill Modifiers:</h2><p>+2 racial bonus on Disable Device, Drive, Knowledge (Technology)</p>"
+    },
+    "subType": "racial",
+    "tags": [
+      "Mithra"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!nBCNnnDq7c88Rnrn",
+  "flags": {}
+}

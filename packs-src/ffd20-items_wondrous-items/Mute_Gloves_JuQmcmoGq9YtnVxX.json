@@ -1,0 +1,41 @@
+{
+  "_id": "JuQmcmoGq9YtnVxX",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/hand/glove-belted-leather-blue.webp",
+  "name": "Mute Gloves",
+  "system": {
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 4,
+    "description": {
+      "unidentified": "<p>these soft gloves dont make a sound as they move</p>",
+      "value": "<p>These gloves grant your melee/ranged attacks a chance to inflict Silence status (Will DC 14) for 1d4 rounds. Firearms, gunblades, bows, crossbows, and slings bestow the enfeebling energy upon their ammunition.</p> <p>Aura: faint enfeebling</p> <p>CL: 4th</p> <p>Spell Needed: Silence</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 8,
+    "proficient": true,
+    "slot": "hands",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Soft Gloves"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!JuQmcmoGq9YtnVxX",
+  "flags": {}
+}

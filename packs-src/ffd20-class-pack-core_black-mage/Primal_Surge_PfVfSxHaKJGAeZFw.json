@@ -1,0 +1,51 @@
+{
+  "_id": "PfVfSxHaKJGAeZFw",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Primal Surge",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "PvYVrSpmBZReB5eg",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Black Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>At 11th level, whenever an arcanist triggers a primal magic event, she rolls the percentile dice twice to determine the event that occurs and chooses which one of the two possible events occurs. She becomes resistant to the effects of primal magic events. Anytime an event would affect her, the GM rolls 1d20 + the event's CR against a DC of 11 + her black mage level. If this roll fails, the event does not affect her, similar to a creature with spell resistance ignoring magical effects with an SR check. If the primal magic event is duplicating the effects of a spell that does not allow spell resistance, this resistance does not apply.</p> <p>This ability replaces loremaster.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/black-mage/archetypes/arcanist/\">Primal Surge on FFD20</a></p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Wild Magic"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!PfVfSxHaKJGAeZFw",
+  "flags": {}
+}

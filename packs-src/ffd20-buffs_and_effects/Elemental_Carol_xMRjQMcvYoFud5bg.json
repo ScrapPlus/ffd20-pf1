@@ -1,0 +1,33 @@
+{
+  "_id": "xMRjQMcvYoFud5bg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Bard-Song-Buff.png",
+  "name": "Elemental Carol",
+  "system": {
+    "contextNotes": [
+      {
+        "target": "allSavingThrows",
+        "text": "+[[min(6,max(2,(2 * @item.level)))]] vs chosen element"
+      },
+      {
+        "target": "sr",
+        "text": "+[[min(15,max(5,(5 * @item.level)))]] resistance vs chosen element"
+      }
+    ],
+    "description": {
+      "value": "<p>Set level to level of the song used (1-3)</p> <p>Enhances saving throws against element type by +2/4/6 and provides +5/10/15 Elemental Resistance.</p>"
+    },
+    "level": 1,
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!xMRjQMcvYoFud5bg",
+  "flags": {}
+}

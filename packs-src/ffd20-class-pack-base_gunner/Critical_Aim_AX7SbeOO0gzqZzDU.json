@@ -1,0 +1,39 @@
+{
+  "_id": "AX7SbeOO0gzqZzDU",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Critical Aim",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "rangedWeapon",
+        "text": "Critical range is increased by 1.  \nAt 18th level, it's increased by 1 more."
+      }
+    ],
+    "description": {
+      "value": "<p>At 14th level, the gunner's aim becomes a precise deadliness. The critical threat range of all firearms in the hands of the gunner are increased by 1. At 18th level, this increases by 1 again. This stacks with Improved Critical and similar abilities, but is calculated after all other modifiers.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Damage"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!AX7SbeOO0gzqZzDU",
+  "flags": {}
+}

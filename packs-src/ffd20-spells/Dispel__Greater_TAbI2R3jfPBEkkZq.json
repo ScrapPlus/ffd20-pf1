@@ -1,0 +1,60 @@
+{
+  "_id": "TAbI2R3jfPBEkkZq",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Dispel, Greater",
+  "system": {
+    "actions": [
+      {
+        "_id": "1TgIE4uLf3y1jOp4",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "one spellcaster, creature, or object; or a 20-ft.-radius burst",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/d/dispel/\">dispel</a>, except that it can end more than one spell on a target and it can be used to target multiple creatures.</p> <p>You choose to use greater dispel in one of three ways: a targeted dispel, area dispel, or a counterspell:</p> <p>Targeted Dispel: This functions as a targeted dispel, but it can dispel one spell for every four caster levels you possess, starting with the highest level spells and proceeding to lower level spells.</p> <p>Area Dispel: When greater dispel is used in this way, the spell affects everything within a 20-foot-radius burst. Roll one dispel check and apply that check to each creature in the area, as if targeted by dispel. For each object within the area that is the target of one or more spells, apply the dispel check as with creatures. Magic items are not affected by an area dispel.</p> <p>For each ongoing area or effect spell whose point of origin is within the area of the greater dispel spell, apply the dispel check to dispel the spell. For each ongoing spell whose area overlaps that of the greater dispel spell, apply the dispel check to end the effect, but only within the overlapping area.</p> <p>If an object or creature that is the effect of an ongoing spell (such as a monster summoned by summon monster) is in the area, apply the dispel check to end the spell that conjured that object or creature (returning it whence it came) in addition to attempting to dispel one spell targeting the creature or object.</p> <p>You may choose to automatically succeed on dispel checks against any spell that you have cast.</p> <p>Counterspell: This functions as dispel, but you receive a +4 bonus on your dispel check to counter the other spellcaster's spell.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/dispel-greater/\">Dispel, Greater</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 6,
+        "Black Mage": 6,
+        "Geomancer": 6,
+        "Illusionist": 6,
+        "Necromancer": 6,
+        "Red Mage": 6,
+        "Time Mage": 6,
+        "White Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "sr": false
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!TAbI2R3jfPBEkkZq",
+  "flags": {}
+}

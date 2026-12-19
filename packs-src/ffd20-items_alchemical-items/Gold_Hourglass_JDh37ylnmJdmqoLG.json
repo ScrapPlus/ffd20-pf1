@@ -1,0 +1,80 @@
+{
+  "_id": "JDh37ylnmJdmqoLG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/materials/metal-liquid.webp",
+  "name": "Gold Hourglass",
+  "system": {
+    "actions": [
+      {
+        "_id": "QuTR18Th35Mnj19R",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "minute",
+          "value": "1"
+        },
+        "img": "icons/commodities/materials/metal-liquid.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "save": {
+          "dc": "23",
+          "type": "will"
+        },
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 17,
+    "description": {
+      "unidentified": "<p>A strange hourglass.</p>",
+      "value": "<p>Inflicts Stop status for 1 minute (DC 23 Will save).</p>\n<p>Usage: contact</p>\n<p>Aura: strong enfeebling</p>\n<p>CL: 17th</p>\n<p>Spell Needed: Stop</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 7650,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "A hourglass"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!JDh37ylnmJdmqoLG",
+  "flags": {}
+}

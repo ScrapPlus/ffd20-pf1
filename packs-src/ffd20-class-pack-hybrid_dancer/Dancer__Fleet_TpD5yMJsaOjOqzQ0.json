@@ -1,0 +1,28 @@
+{
+  "_id": "TpD5yMJsaOjOqzQ0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/upgrade.svg",
+  "name": "Dancer: Fleet",
+  "system": {
+    "changes": [
+      {
+        "_id": "3e7ukb2p",
+        "formula": "min(floor((@classes.dancer.level+3)/4) * 5 + 5, 30)",
+        "target": "landSpeed",
+        "type": "enh"
+      }
+    ],
+    "description": {
+      "value": "<p>While performing a battle dance, a dancer gains a +10 enhancement bonus to her land speed. This bonus increases by 5 feet for every four dancer levels gained after 1st level, to a maximum of +30 feet at 17th level.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!TpD5yMJsaOjOqzQ0",
+  "flags": {}
+}

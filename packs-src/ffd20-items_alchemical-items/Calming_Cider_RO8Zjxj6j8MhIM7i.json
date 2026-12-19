@@ -1,0 +1,79 @@
+{
+  "_id": "RO8Zjxj6j8MhIM7i",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/items/inventory/tankard-full.jpg",
+  "name": "Calming Cider",
+  "system": {
+    "actions": [
+      {
+        "_id": "koxYbWIUXGn3D7B5",
+        "actionType": "heal",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/items/inventory/tankard-full.jpg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Cures Antagonized status and provides a +5 bonus against the effect as if it had saved against normal demoralize, this bonus stacks if it continues to remove antagonized from the same target."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "touch",
+          "units": "personal"
+        },
+        "tag": "calmingCider",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "heal"
+    },
+    "cl": 5,
+    "description": {
+      "unidentified": "<p>A drink.</p>",
+      "value": "<p>Cures Antagonized status and provides a +5 bonus against the effect as if it had saved against normal demoralize, this bonus stacks if it continues to remove antagonized from the same target.</p> <p>Usage: ingested </p> <p>Aura: faint healing</p> <p>CL: 5th</p> <p>Spell Needed: Dispel</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 700,
+    "subType": "alchIngested",
+    "unidentified": {
+      "name": "A drink"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!RO8Zjxj6j8MhIM7i",
+  "flags": {}
+}

@@ -1,0 +1,82 @@
+{
+  "_id": "RHDmcYSJCpPa02nK",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Roegadyn",
+  "system": {
+    "changes": [
+      {
+        "_id": "nuv2isma",
+        "formula": "2",
+        "target": "str",
+        "type": "racial"
+      },
+      {
+        "_id": "t0xcmcyz",
+        "formula": "2",
+        "target": "cha",
+        "type": "racial"
+      },
+      {
+        "_id": "i53mqj40",
+        "formula": "-2",
+        "target": "dex",
+        "type": "racial"
+      },
+      {
+        "_id": "39yb03gi",
+        "formula": "2",
+        "target": "skill.int",
+        "type": "racial"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "allSavingThrows",
+        "text": "Hardy: Roegadyns receive a +2 racial bonus on saving throws against poison, spells, and spell-like abilities."
+      },
+      {
+        "target": "cmb",
+        "text": "Powerful Build: The physical stature of roegadyns lets them function in many ways as if they were one size category larger. Whenever a roegadyn is subject to a size modifier or special size modifier for a Combat Maneuver Bonus or Combat Maneuver Defense (such as during grapple checks, bull rush attempts, and trip attempts), the roegadyn is treated as one size larger if doing so is advantageous to him. A roegadyn is also considered to be one size larger when determining whether a creature's special attacks based on size (such as grab or swallow whole) can affect him. The benefits of this racial trait don't stack with the effects of powers, abilities, and spells that change the subject's size category (including Giant Weapon Wielder)."
+      },
+      {
+        "target": "cmd",
+        "text": "Powerful Build: The physical stature of roegadyns lets them function in many ways as if they were one size category larger. Whenever a roegadyn is subject to a size modifier or special size modifier for a Combat Maneuver Bonus or Combat Maneuver Defense (such as during grapple checks, bull rush attempts, and trip attempts), the roegadyn is treated as one size larger if doing so is advantageous to him. A roegadyn is also considered to be one size larger when determining whether a creature's special attacks based on size (such as grab or swallow whole) can affect him. The benefits of this racial trait don't stack with the effects of powers, abilities, and spells that change the subject's size category (including Giant Weapon Wielder)."
+      },
+      {
+        "target": "cmd",
+        "text": "Stability: Roegadyns receive a +4 bonus to their Combat Maneuver Defense when resisting a bull rush or trip attempt while standing on the ground."
+      },
+      {
+        "target": "melee",
+        "text": "Cornered Fury: Roegadyns that are reduced to half their hit points or fewer and have no conscious ally within 30 feet, they gain a +2 racial bonus on melee attack rolls and to Armor Class."
+      },
+      {
+        "target": "ac",
+        "text": "Cornered Fury: Roegadyns that are reduced to half their hit points or fewer and have no conscious ally within 30 feet, they gain a +2 racial bonus on melee attack rolls and to Armor Class."
+      }
+    ],
+    "creatureSubtypes": [
+      "roegadyn",
+      "Base Race"
+    ],
+    "creatureTypes": [
+      "humanoid"
+    ],
+    "description": {
+      "value": "<p>Distant cousins of the galka, the roegadyns are a maritime people whose largest concentrations are found in the northern seas, by way of which they came to Eorzea.</p> <p>They have enormous, muscular builds and are known for the cultural emphasis they place on competition and unflinching courage, although tender, introspective individuals can also be found. Roegadyns in and around the Limsa Lominsa area are typically seamen putting in at port, but many have settled permanently, becoming mercenaries, bodyguards, or even pirates by trade. Far away, deep in the mountains of Ul'dah, live mountain clans of reclusive roegadyns known as the Hellsguard, said to have mastered the magical arts.</p> <p>Female roegadyns have fierce faces and large muscular builds, not unlike their male kin, but they are sleeker. They are not as massive as male roegadyns, and are a little shorter than their male counterparts (7'3 ft at max height for females and 7'5 ft for the males). Female sea wolf roegadyns have fair skin (even more so than males) and are slim compared to Hellsguard women, while the latter have more robust physiques and brownish skin compared to male Hellsguard.</p> <p><a href=\"https://www.finalfantasyd20.com/races/base-races/roegadyn/\">View Roegadyn on the FFd20 site</a></p> <h2>Starting Age</h2> <table> <thead> <tr> <td>Adulthood</td> <td>Intuitive</td> <td>Self-Taught</td> <td>Trained</td> </tr> </thead> <tbody> <tr> <td>15 years</td> <td>+1d4 years<br />(16 - 19 years)</td> <td>+1d6 years<br />(16 - 21 years)</td> <td>+2d6 years<br />(17 - 27 years)</td> </tr> </tbody> </table> <ul> <li>Intuitive includes Astrologians, Beastmasters, Gamblers, Geomancers, Illusionists, and Thieves.</li> <li>Self-Taught includes Archers, Bards, Black Mages, Dragoons, Fighters, Gunners, Necromancers, Summoners, and White Mages.</li> <li>Trained includes Blue Mages, Chemists, Clerics, Dark Knights, Engineers, Holy Knights, Knights, Medics, Monks, Red Mages, and Time Mages.</li> </ul> <h2>Aging</h2> <table> <thead> <tr> <td>Middle Age</td> <td>Old</td> <td>Venerable</td> <td>Maximum Age</td> </tr> </thead> <tbody> <tr> <td>35 years</td> <td>65</td> <td>90</td> <td>+2d20<br />(92 - 130 years)</td> </tr> </tbody> </table> <ul> <li>At middle age, -1 to Str, Dex, and Con scores and +1 to Int, Wis and Cha scores.</li> <li>At old age, -2 to Str, Dex and, Con scores and +1 to Int, Wis and Cha scores.</li> <li>At venerable age, -3 to Str, Dex, and Con scores and +1 to Int, Wis and Cha scores.</li> </ul> <h2>Height and Weight</h2> <table> <thead> <tr> <td>Gender</td> <td>Base Height</td> <td>Height Modifier</td> <td>Base Weight</td> <td>Weight Modifier</td> </tr> </thead> <tbody> <tr> <td>Male</td> <td>6 ft. 1 in.</td> <td>+2d8 in.<br />(6 ft. 3 in. - 7 ft. 7 in.)</td> <td>250 lbs.</td> <td>+(2d8x10 lbs.)<br />(270 - 410 lbs.)</td> </tr> <tr> <td>Female</td> <td>5 ft. 11 in.</td> <td>+2d8 in.<br />(6 ft. 1 in. - 7 ft. 5 in.)</td> <td>175 lbs.</td> <td>+(2d8x8 lbs.)<br />(196 - 303 lbs.)</td> </tr> </tbody> </table> <h2>Standard Racial Traits</h2> <ul> <li>Ability Score Racial Traits: Roegadyns are strong, boastful, but not too nimble. They gain +2 Strength, +2 Charisma, and -2 Dexterity.</li> <li>Size: Roegadyns are Medium creatures and thus receive no bonuses or penalties due to their size.</li> <li>Type: Roegadyns are humanoids with the roegadyn subtype.</li> <li>Base Speed: Roegadyns have a base speed of 30 feet.</li> <li>Languages: Roegadyns begin play speaking Common and Roegadyn. Roegadyns with high Intelligence scores can choose from the following: Dwarven, Elvaan, Giant, Goblin, Lalafellan, and Orc. See the Linguistics skill page for more information about these languages.</li> </ul> <h3>Defense Racial Traits</h3> <ul> <li>Hardy: Roegadyns receive a +2 racial bonus on saving throws against poison, spells, and spell-<wbr />like abilities.</li> <li>Powerful Build: The physical stature of roegadyns lets them function in many ways as if they were one size category larger. Whenever a roegadyn is subject to a size modifier or special size modifier for a Combat Maneuver Bonus or Combat Maneuver Defense (such as during grapple checks, bull rush attempts, and trip attempts), the roegadyn is treated as one size larger if doing so is advantageous to him. A roegadyn is also considered to be one size larger when determining whether a creature's special attacks based on size (such as grab or swallow whole) can affect him. The benefits of this racial trait don't stack with the effects of powers, abilities, and spells that change the subject's size category (including Giant Weapon Wielder).</li> <li>Stability: Roegadyns receive a +4 bonus to their Combat Maneuver Defense when resisting a bull rush or trip attempt while standing on the ground.</li> </ul> <h3>Feat and Skill Racial Traits</h3> <ul> <li>Imposing Figure: Roegadyns are intimidating without trying. They gain a +2 racial bonus to Intimidate checks.</li> </ul> <h3>Offense Racial Traits</h3> <ul> <li>Cornered Fury: Roegadyns that are reduced to half their hit points or fewer and have no conscious ally within 30 feet, they gain a +2 racial bonus on melee attack rolls and to Armor Class.</li> </ul> <h3>Senses Racial Traits</h3> <ul> <li>Low-Light Vision: Roegadyns have low-light vision allowing them to see twice as far as humes in dim light.</li> </ul> <h2>Alternate Racial Traits</h2> <p>The following alternate racial traits may be selected in place of one or more of the standard racial traits above. Consult your GM before selecting any of these new options.</p> <ul> <li>Battle-Hardened: Incessant drills make defense second nature to some roegadyns. Roegadyns with this racial trait gain a +1 bonus to CMD. This racial trait replaces stability.</li> <li>Ferocity: Once per day, when a roegadyn is brought below 0 hit points but not killed, he can fight on for 1 more round as if disabled. At the end of his next turn, unless brought to above 0 hit points, he immediately falls unconscious and begins dying. This racial trait replaces cornered fury.</li> <li>Sea Legs: Many roegadyns find their way onto the water early in their youth, whether they live with trader families, work as smugglers, or plunder alongside pirates. These roegadyns receive a +2 racial bonus on Swim checks, as well as a +4 racial bonus on Acrobatics checks to move on narrow or slippery surfaces, and on Climb checks on docks and ships. This racial trait replaces imposing figure.</li> <li>Stoic: Some roegadyns learn to suppress their strong emotions. They don't usually gain morale bonuses, but instead gain a +2 racial bonus on saving throws against emotion and fear effects, and the DC to intimidate them increases by 2. They can choose to gain morale bonuses when they would normally be able to do so, but if they do, they lose the benefits from this racial trait for 24 hours. This racial trait replaces imposing figure.</li> </ul> <h3>Variant Roegadyn Heritages</h3> <p>Although many roegadyns follow the general model of the standard roegadyn, many more do not. Those of different lineages may evince dramatically different manifestations of their heritage, both in appearance and in ability. Here are 3 different potential heritages for roegadyn PCs. If you choose to use a specific bloodline instead of the general rules for creating a roegadyn, you should work with your GM to ensure that your character's appearance reflects that bloodline.</p> <ul> <li>Alternate Skill Modifiers: While most roegadyns gain a +2 racial bonus on Intimidate checks, those of the variant heritages listed below gain a modifier to different skill.</li> </ul> <h2>Table: Variant Roegadyn Heritages</h2> <table> <thead> <tr> <td>Heritage</td> <td>Ability Modifiers</td> <td>Alternate Skill Modifier</td> <th>Description</th> </tr> </thead> <tbody> <tr> <td>Lohengarde</td> <td>+2 STR, +2 INT, -2 DEX</td> <td>Spellcraft</td> <td>Also known as the Hellsguard, Lohengarde live near a volcano believed to be the gate to hell, and freely use magic.</td> </tr> <tr> <td>Othardian</td> <td>+2 STR, +2 WIS, -2 CHA</td> <td>Knowledge (Nature)</td> <td>Native to the continent of Othard, Othardian Roegadyn have skin tones similar to a Hume, and lack the flattened nose of other Roegadyn.</td> </tr> <tr> <td>Sea Wolf</td> <td>+2 STR, +2 CHA, -2 INT</td> <td>Swim</td> <td>The Sea Wolves hail from the islands of the far north seas, where they subsist as fishermen and -women.</td> </tr> </tbody> </table> <h2>Racial Feats</h2> <p>The following feats are available to a roegadyn character who meets the prerequisites.</p> <ul> <li><a href=\"https://www.finalfantasyd20.com/feats/racial-feats/beast-rider-galka\">Beast Rider</a></li> <li><a href=\"https://www.finalfantasyd20.com/feats/racial-feats/bullying-blow\">Bullying Blow</a></li> <li><a href=\"https://www.finalfantasyd20.com/feats/racial-feats/ferocious-action-galka\">Ferocious Action</a></li> <li><a href=\"https://www.finalfantasyd20.com/feats/racial-feats/ferocious-resolve-galka\">Ferocious Resolve</a></li> <li><a href=\"https://www.finalfantasyd20.com/feats/racial-feats/ferocious-tenacity-galka\">Ferocious Tenacity</a></li> </ul> <h2>Racial Archetypes</h2> <p>The following racial archetypes are available to roegadyns:</p> <ul> <li><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/archetypes/hells-guard/\">Hell's Guard</a> (Dark Knight; Roegadyn)</li> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/fighter/archetypes/sea-wolf/\">Sea Wolf</a> (Fighter; Roegadyn)</li> </ul> <h2>Favored Class Options</h2> <p>The following favored class options are available to all characters of this race who have the listed favored class, and unless otherwise stated, the bonus applies each time you select the favored class reward.</p> <ul> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/beastmaster/\">Beastmaster</a>: Add +1/2 to the damage dealt by the beastmaster's animal companion's natural attacks.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/base-classes/berserker/\">Berserker</a>: Add +1 to the berserker's total number of rage rounds per day.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/hybrid-classes/black-belt/\">Black Belt</a>: Add 1/4 to the black belt's effective level to determine unarmed strike damage.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/base-classes/dark-knight/\">Dark Knight</a>: Add +1/6 on attack and damage rolls for Darkside.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/fighter/\">Fighter</a>: Add +1 to CMD against bull rush or overrun maneuvers.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/hybrid-classes/gunbreaker/\">Gunbreaker</a>: Add +1/6 of a new gun arm technique.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/core-classes/knight/\">Knight</a>: Add +1 to the knight's total number of defensive stance rounds per day.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/hybrid-classes/samurai/\">Samurai</a>: Add +1/3 to the samurai's critical confirmation rolls.</li> <li><a href=\"https://www.finalfantasyd20.com/classes/hybrid-classes/sword-saint/\">Sword Saint</a>: Add a +2 bonus on rolls to stabilize when dying.</li> </ul>"
+    },
+    "languages": [
+      "common",
+      "roegadyn"
+    ]
+  },
+  "type": "race",
+  "effects": [],
+  "_key": "!items!RHDmcYSJCpPa02nK",
+  "flags": {}
+}

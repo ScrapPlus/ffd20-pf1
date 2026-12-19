@@ -1,0 +1,74 @@
+{
+  "_id": "8j87Z0m6PVwlFAjj",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Elemental Aura",
+  "system": {
+    "actions": [
+      {
+        "_id": "VUuiUtg43UhWOiQj",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Reflex half — see description",
+          "type": "ref"
+        },
+        "target": {
+          "value": "you"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell forms an aura of elements around you, damaging all those that come near you. Choose an elemental type: earth, fire, ice, lightning, water, or wind. Creatures adjacent to you when this spell is cast and at the start of your turn take 2d6 points of elemental damage of the selected type. This aura has an additional effect, depending upon the type of element chosen.</p> <p>Earth: Creatures affected by your aura are inflicted with the Weighted status effect.<br />Fire: Creatures affected by your aura are inflicted with the Burning status effect.<br />Ice: Creatures affected by your aura are inflicted with the Frozen status effect.<br />Lightning: Creatures affected by your aura are inflicted with the Static status effect.<br />Water: Creatures affected by your aura are inflicted with the Drenched status effect.<br />Wind: Creatures affected by your aura are inflicted with the Squalled status effect.</p> <p>Creatures adjacent to you are allowed a Reflex save to halve the damage and negate the additional effect. The aura's additional effects do not stack if a creature takes damage from your aura multiple times. You may only have one elemental aura in effect at one time. When you cast this spell to deal earth, fire, ice, lightning, water, or wind damage, it is a spell of that type.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/elemental-aura/\">Elemental Aura</a></p>"
+    },
+    "descriptors": [
+      "All"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 3,
+        "Geomancer": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!8j87Z0m6PVwlFAjj",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enh",
+        "ele"
+      ]
+    }
+  }
+}

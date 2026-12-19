@@ -1,0 +1,55 @@
+{
+  "_id": "YLx98kxrGftsZM00",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Sect Powers: Eye of the Moon (Su)",
+  "system": {
+    "actions": [
+      {
+        "_id": "LNxOQczImf6YQzBn",
+        "activation": {
+          "type": "standard"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "measureTemplate": {
+          "size": "10",
+          "type": "rect"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/sect-powers/\">Sect Powers</a></p> <p>Eye of the Moon (Su)</p> <p>At 11th level, while under the Nocturnal Sect, the astrologian's connection to the moon makes her supernaturally perceptive. She gains darkvision to a range of 60 feet (or 120 feet if she already has darkvision). At 14th level, as a standard action, she can focus on a specific object or area (the size of which can be no greater than a 10-foot-by-10-foot square) and see it as though with true seeing as long as the moon is shining on it. Moonless nights, cloudy skies, and shadows interfere with this ability.</p> <p> </p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Sect Power",
+      "Nocturnal"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!YLx98kxrGftsZM00",
+  "flags": {}
+}

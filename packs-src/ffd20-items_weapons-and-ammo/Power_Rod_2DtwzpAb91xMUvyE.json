@@ -1,0 +1,90 @@
+{
+  "_id": "2DtwzpAb91xMUvyE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/wands/wand-gem-blue.webp",
+  "name": "Power Rod",
+  "system": {
+    "actions": [
+      {
+        "_id": "Nq3CFpuS25nUAbFt",
+        "ability": {
+          "attack": "dex",
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "rwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 4, @size)",
+              "types": [
+                "change me to a element"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/wands/wand-gem-blue.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "tag": "powerRod"
+      }
+    ],
+    "aura": {
+      "school": "ele"
+    },
+    "cl": 1,
+    "description": {
+      "value": "<p>This 1-handed mid-ranked rod allows the wielder to shoot elemental energy at a target. When created or bought, they only deal one elemental type of damage (Earth, Fire, Holy, Ice, Lightning, Shadow, Water, or Wind) and are named as such (Fire Rod, Ice Rod, etc). They have 5 Hardness and HP 5.</p>"
+    },
+    "hardness": 5,
+    "hp": {
+      "base": 5
+    },
+    "price": 50,
+    "proficient": true,
+    "showInQuickbar": false,
+    "subType": "power",
+    "unidentified": {
+      "name": "Crystal topped shaft"
+    },
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "ranged",
+    "weight": {
+      "value": 3
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!2DtwzpAb91xMUvyE",
+  "flags": {}
+}

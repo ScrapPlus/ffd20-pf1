@@ -1,0 +1,86 @@
+{
+  "_id": "0Lw7UrUf4zwqh23y",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/commodities/materials/bowl-powder-grey.webp",
+  "name": "Purifying Salt",
+  "system": {
+    "actions": [
+      {
+        "_id": "nUji7KQPX9RcKoLa",
+        "ability": {
+          "attack": "dex",
+          "critMult": null,
+          "critRange": null
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "attackName": "Ranged Touch attack",
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/commodities/materials/bowl-powder-grey.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Inflicts Dispel."
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "ft",
+          "value": "10"
+        },
+        "tag": "whiteRibbon",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 5,
+    "description": {
+      "unidentified": "<p>A handful of salt</p>",
+      "value": "<p>Inflicts Dispel.</p>\n<p>Aura: moderate enfeebling</p>\n<p>CL: 5th</p>\n<p>Spell Needed: Dispel</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 750,
+    "subType": "alchContact",
+    "unidentified": {
+      "name": "Salt"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!0Lw7UrUf4zwqh23y",
+  "flags": {}
+}

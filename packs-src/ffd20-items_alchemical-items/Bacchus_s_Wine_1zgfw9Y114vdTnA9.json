@@ -1,0 +1,80 @@
+{
+  "_id": "1zgfw9Y114vdTnA9",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/containers/kitchenware/goblet-clay-engraved-spirals.webp",
+  "name": "Bacchus's Wine",
+  "system": {
+    "actions": [
+      {
+        "_id": "8ECDlxTslzQ53DYB",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/containers/kitchenware/goblet-clay-engraved-spirals.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "notes": {
+          "effect": [
+            "Inflicts Berserk status for 1d6 rounds"
+          ]
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "maxIncrements": 5,
+          "minUnits": "touch",
+          "units": "personal",
+          "value": "10"
+        },
+        "save": {
+          "dc": "16",
+          "type": "will"
+        },
+        "tag": "antidote",
+        "target": {
+          "value": "Single Target"
+        }
+      }
+    ],
+    "aura": {
+      "school": "enf"
+    },
+    "cl": 11,
+    "description": {
+      "unidentified": "<p>A wine goblet with some kind of wine inside.</p>",
+      "value": "<p>Inflicts Berserk status for 1d6 rounds (DC 16 Will save).</p>\n<p>Aura: strong enfeebling</p>\n<p>CL: 11th</p>\n<p>Spell Needed: Berserk</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 1650,
+    "subType": "alchIngested",
+    "unidentified": {
+      "name": "Wine"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "per": "single",
+      "value": 0
+    },
+    "weight": {
+      "value": 0.1
+    }
+  },
+  "type": "consumable",
+  "effects": [],
+  "_key": "!items!1zgfw9Y114vdTnA9",
+  "flags": {}
+}

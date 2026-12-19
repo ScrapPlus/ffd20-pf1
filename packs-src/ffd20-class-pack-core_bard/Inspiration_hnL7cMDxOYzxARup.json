@@ -1,0 +1,64 @@
+{
+  "_id": "hnL7cMDxOYzxARup",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Inspiration",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "32tUKBrVHISRHbJc",
+        "activation": {
+          "type": "move"
+        },
+        "duration": {
+          "units": "seeText"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "personal"
+        },
+        "tag": "inspiration",
+        "target": {
+          "value": "all allies within a 30-foot radius centered on the bard"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Bard"
+      ]
+    },
+    "description": {
+      "value": "<p>During battle, the bard exhorts his comrades with words of courage and determination. This inspiration affects all allies within a 30-<wbr />foot radius centered on the bard, and bestows 1d6 temporary hit points, plus 1d6 additional points for every two bard levels beyond 2nd (2d6 at 4th, 3d6 at 6th, and so on) These temporary hit points last until the battle ends, or until they are removed through damage. A bard may inspire a number of times per day equal to 3 + his Charisma modifier. This is a move action and does not provoke an attack of opportunity. The bard can choose whether or not to include himself in this effect. This is a <a href=\"https://www.finalfantasyd20.com/magic/#language-dependent\">language-dependent</a> ability.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "3+@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!hnL7cMDxOYzxARup",
+  "flags": {}
+}

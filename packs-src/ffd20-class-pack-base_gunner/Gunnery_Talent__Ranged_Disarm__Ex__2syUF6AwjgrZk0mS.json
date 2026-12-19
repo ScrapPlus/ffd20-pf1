@@ -1,0 +1,57 @@
+{
+  "_id": "2syUF6AwjgrZk0mS",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Gunnery Talent: Ranged Disarm (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "axWltgcsD9XWDi7q",
+        "activation": {
+          "type": "full"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "init",
+        "text": "Can make a basic non-crit attack without precision modifiers."
+      }
+    ],
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20 </a>This version updated on 02/04/2024</p><hr><p>Ranged Disarm (Ex)</p><p>Gunner 4</p><p>The gunner gains Ranged Disarm as a bonus feat, except it only functions with firearms, even if she doesn't meet the prerequisites.</p><hr><p>As a <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Full-Round-Actions\">full-round action </a>, you can attempt to perform a <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Disarm\">disarm </a><a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Combat-Maneuvers\">combat maneuver </a>with any ranged weapon at a -2 penalty. Add your <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Dexterity-Dex-\">Dexterity </a>modifier to your <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Combat-Maneuver-Bonus\">CMB </a>in place of your <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Strength-Str-\">Strength </a>modifier and apply range penalties to your <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Combat-Maneuvers\">combat maneuver </a>check, doubling the penalties from range increments. If your target is more than 30 feet away, you take an additional -2 penalty. If the <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Disarm\">disarm </a>attempt is successful, the target also takes damage as if you had made a successful attack with that weapon. You cannot be disarmed by failing this <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Disarm\">disarm </a>attempt.</p><hr><p>Programming note</p><p>Do not take ranged disarm unless you are actually spending a feat slot on it</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Gunnery Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!2syUF6AwjgrZk0mS",
+  "flags": {}
+}

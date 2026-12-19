@@ -1,0 +1,60 @@
+{
+  "_id": "mdtqYKs6R1Xweg91",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "CCzpzH1HmoO3I08o",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Berserk",
+  "system": {
+    "actions": [
+      {
+        "_id": "uGYPMs8i5Y4cTMXS",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "msak",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target of this spell will receive the Berserk status effect. The target will attack all enemies until there are no more, and then turn onto friends until he makes the Will save or is cured of his condition. While also berserking, the subject cannot use any Charisma-, Dexterity-, or Intelligence-based skills (except for Acrobatics, Escape Artist, Intimidate, and Ride), the Concentration skill, or any abilities that require patience or concentration, nor can he cast spells or activate magic items that require a command word, a spell trigger (such as a materia), or spell completion to function. He can use any feat he has except Combat Expertise, item creation feats, and metamagic feats. The subject can make an additional Will save check when there are no enemies to attack.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/b/berserk/\">Berserk</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!mdtqYKs6R1Xweg91",
+  "flags": {}
+}

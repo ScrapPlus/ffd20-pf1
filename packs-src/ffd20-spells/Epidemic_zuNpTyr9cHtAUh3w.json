@@ -1,0 +1,59 @@
+{
+  "_id": "zuNpTyr9cHtAUh3w",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/conditions/diseased.png",
+  "name": "Epidemic",
+  "system": {
+    "actions": [
+      {
+        "_id": "vvZQQkxYsV02ALeb",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "modules/ffd20-pf1/assets/ffd20-system/icons/conditions/diseased.png",
+        "name": "Use",
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "living creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target contracts one of the following diseases: blinding sickness, bubonic plague, cackle fever, filth fever, leprosy, mindfire, red ache, shakes, or slimy doom, as the spell <a href=\"https://www.finalfantasyd20.com/magic/spells/c/contagion/\">contagion</a>. However, the disease is highly contagious, and any creature that touches the infected target, is touched by the target, or spends more than an hour in a confined space with the target must make a save against the disease's normal DC (not the spell DC) or contract the disease. If the initial target overcomes the disease by making the required number of saving throws, it remains a carrier of the disease for a length of time equal to the disease's frequency, and can continue to infect others during this time.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/epidemic/\">Epidemic</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Necromancer": 7
+      }
+    },
+    "level": 7,
+    "school": "nec",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!zuNpTyr9cHtAUh3w",
+  "flags": {}
+}

@@ -1,0 +1,33 @@
+{
+  "_id": "gwA5jmLlzLIJMhe0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Relentless Steed",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Chocobo Knight"
+      ]
+    },
+    "description": {
+      "value": "<p>At 8th level, a chocobo knight's mount does not reduce its speed when wearing medium or heavy barding or carrying a heavy load. The chocobo knight may also reroll a Ride skill check or a saving throw made by the mount once per day, but must use the second roll even if it is worse.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Mount"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!gwA5jmLlzLIJMhe0",
+  "flags": {}
+}

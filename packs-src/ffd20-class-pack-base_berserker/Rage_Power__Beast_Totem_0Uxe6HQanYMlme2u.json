@@ -1,0 +1,30 @@
+{
+  "_id": "0Uxe6HQanYMlme2u",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Beast Totem",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 6, Lesser Beast Totem rage power</p> <p> </p> <p>While raging, the berserker gains a +1 natural armor bonus. This bonus increases by +1 for every four levels the berserker has attained.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!0Uxe6HQanYMlme2u",
+  "flags": {}
+}

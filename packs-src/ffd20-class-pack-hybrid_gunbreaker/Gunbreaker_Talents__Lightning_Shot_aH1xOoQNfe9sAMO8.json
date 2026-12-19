@@ -1,0 +1,33 @@
+{
+  "_id": "aH1xOoQNfe9sAMO8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gunbreaker Talents: Lightning Shot",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites: Beat Fang gunbreaker talent</p> <p>When using a gun arm that has a trigger attack, the gunbreaker can make a ranged touch attack on an enemy within 30 feet instead of a regular attack. This deals the gun arm's firearm damage on a successful hit</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunbreaker Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!aH1xOoQNfe9sAMO8",
+  "flags": {}
+}

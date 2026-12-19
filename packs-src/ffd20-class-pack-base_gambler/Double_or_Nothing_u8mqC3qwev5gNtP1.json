@@ -1,0 +1,48 @@
+{
+  "_id": "u8mqC3qwev5gNtP1",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Double or Nothing",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "5jImxiUkSoTkQ1lo",
+        "activation": {
+          "type": "free"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>At 7th level, after the gambler hits with a weapon attack, he may use this ability as a free action to choose odds or evens. If the total number on his damage dice matches his choice, he can apply double the damage rolled. However, on an incorrect result, his damage is halved (rounded down).</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/#double-or-nothing\">Double or Nothing</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!u8mqC3qwev5gNtP1",
+  "flags": {}
+}

@@ -1,0 +1,60 @@
+{
+  "_id": "UTdmAFfnXcETO2Rf",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/explosion.svg",
+  "name": "Valefor attack: Sonic Wings",
+  "system": {
+    "actions": [
+      {
+        "_id": "MazxBbEdiTFmHD9b",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rwak",
+        "activation": {
+          "type": "standard"
+        },
+        "attackName": "Sonic Wings 1",
+        "damage": {
+          "parts": [
+            {
+              "formula": "5d6",
+              "types": [
+                "wind"
+              ]
+            }
+          ]
+        },
+        "extraAttacks": {
+          "formula": {
+            "count": "1",
+            "label": "Sonic Wings 2"
+          },
+          "type": "custom"
+        },
+        "img": "icons/svg/explosion.svg",
+        "name": "Attack",
+        "touch": true
+      }
+    ],
+    "attackNotes": [
+      "Useable again in [[1d4+1]] rounds"
+    ],
+    "description": {
+      "value": "<h3>Sonic Wings (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#supernatural\">Su</a>)</h3><p>At 10th level, every 1d4+1 rounds as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, Valefor sends a shock wave at an enemy, making two ranged touch attack rolls against a target within 60 feet. If the attack is successful, the target takes 5d6 points of wind damage per wave.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/summoner/avatars/valefor/\">Link to this summon on FFd20</a> This version updated on 09/24/2023</p>"
+    },
+    "proficient": true,
+    "subType": "natural",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "attack",
+  "effects": [],
+  "_key": "!items!UTdmAFfnXcETO2Rf",
+  "flags": {}
+}

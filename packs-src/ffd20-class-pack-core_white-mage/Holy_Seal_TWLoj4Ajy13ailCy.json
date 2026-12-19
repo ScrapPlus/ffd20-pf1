@@ -1,0 +1,65 @@
+{
+  "_id": "TWLoj4Ajy13ailCy",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "JeLaotehyYMV4xZS",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Holy Seal",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "FK7IJ4pR3dz8ymWY",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/mystery-man.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "none",
+          "units": "personal"
+        },
+        "tag": "holySeal"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Beginning at 4th level, a holy warden can increase the potency of his next holy damage spell as a swift action, so long as the casting time of the spell is 1 standard action or less. The next light spell the holy warden casts deals half again as much damage as normal and any holy resistance the target(s) of this spell has is lessen by half as well. He can use this ability once per day and every four white mage levels thereafter, he gains an additional use.</p> <p>This ability replaces divine seal.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Casting"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "floor(([[@classes.whiteMage.level]]) / 4)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!TWLoj4Ajy13ailCy",
+  "flags": {}
+}

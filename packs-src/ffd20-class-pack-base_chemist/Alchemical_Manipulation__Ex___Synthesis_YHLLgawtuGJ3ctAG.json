@@ -1,0 +1,46 @@
+{
+  "_id": "YHLLgawtuGJ3ctAG",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Alchemical Manipulation (Ex): Synthesis",
+  "system": {
+    "actions": [
+      {
+        "_id": "oSc19f63VSK4Eszl",
+        "activation": {
+          "type": "hour"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Chemist"
+      ]
+    },
+    "description": {
+      "value": "<h3>Alchemical Manipulation (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Starting at 5th level, a chemist learns new abilities to manipulate alchemical essence, allowing the creation of new alchemical items from existing ones.</p><ul><li><em>Synthesis:</em> At 9th level, a chemist can synthesize a new <a href=\"https://www.finalfantasyd20.com/magical-items/alchemical-items/\">alchemical item</a> from already existing ones, so long as the total gil cost of these items is equal to or higher than the alchemical item being synthesized. This process takes 1 hour without interruption, and requires a Craft (alchemy) skill check for the tier they are synthesizing to (DC 20 for <a href=\"https://www.finalfantasyd20.com/magical-items/alchemical-items/#tablepress-337-name\">Tier 1</a> , +5 for each additional tier) or the items are ruined. Tier 4 and 5 alchemical items are not eligible for Synthesis. The alchemical items used for Synthesis are destroyed in the process, even if the chemist fails his Craft (alchemy) skill check.</li></ul><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#alchemical-manipulation\">Link to Ability on FFd20 </a>This version updated on 02/15/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!YHLLgawtuGJ3ctAG",
+  "flags": {}
+}

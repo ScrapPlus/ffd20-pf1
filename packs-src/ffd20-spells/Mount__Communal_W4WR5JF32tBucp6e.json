@@ -1,0 +1,60 @@
+{
+  "_id": "W4WR5JF32tBucp6e",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Mount, Communal",
+  "system": {
+    "actions": [
+      {
+        "_id": "I10aqH1tSZSMG4mm",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[2*@cl]] hours (D)"
+        },
+        "effect": "up to six mounts",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/m/mount\">mount</a>, except you can summon up to six yellow chocobo, and you divide the duration in 2-hour increments among the chocobos summoned.</p> <p>You summon a yellow chocobo to serve you as a mount. The chocobo serves willingly and well but does not possess Choco Cure. The chocobo comes with a bit and bridle and a riding saddle. The chocobo is not combat-trained, so it will run away if attacked.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/mount-communal/\">Mount, Communal</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 2,
+        "Black Mage": 2,
+        "Red Mage": 2,
+        "White Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "sum",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!W4WR5JF32tBucp6e",
+  "flags": {}
+}

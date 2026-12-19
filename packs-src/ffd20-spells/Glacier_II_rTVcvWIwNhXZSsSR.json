@@ -1,0 +1,79 @@
+{
+  "_id": "rTVcvWIwNhXZSsSR",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "u1qsPS0wVl7epIHn",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Glacier II",
+  "system": {
+    "actions": [
+      {
+        "_id": "bLuSRCWjgP4FYFih",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 20))d8",
+              "types": [
+                "ice"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "long"
+        },
+        "save": {
+          "description": "Fortitude half — see description",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/g/glacier/\">Glacier</a>, except it deals 1d8 points of ice damage per caster level (maximum 20d8) and inflicts the Frozen status effect for 2d4 rounds.</p> <p> </p> <p>A cloud of mist coalesces around the targeted creature, before instantly freezing dealing 1d6 points of ice damage per caster level (maximum 15d6) and inflicting the Frozen status effect for 1d6 rounds. A successful Fortitude save reduces the damage by half and negates the status effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/glacier-ii/\">Glacier II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/g/glacier/\">Glacier</a></p>"
+    },
+    "descriptors": [
+      "Ice"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 8
+      },
+      "elementalSchool": {}
+    },
+    "level": 8,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!rTVcvWIwNhXZSsSR",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

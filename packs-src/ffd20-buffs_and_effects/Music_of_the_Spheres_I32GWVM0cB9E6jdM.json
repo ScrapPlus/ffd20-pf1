@@ -1,0 +1,29 @@
+{
+  "_id": "I32GWVM0cB9E6jdM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Bard-Song-Buff.png",
+  "name": "Music of the Spheres",
+  "system": {
+    "contextNotes": [
+      {
+        "target": "allSavingThrows",
+        "text": "+3 sacred bonus against poison & disease"
+      },
+      {
+        "target": "sr",
+        "text": "+10 resistance to all elemental types"
+      }
+    ],
+    "description": {
+      "value": "<p>Gain fast healing 5, resistance 10 to all elemental types, and a +3 sacred bonus on all saving throws against poison and disease.</p>"
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!I32GWVM0cB9E6jdM",
+  "flags": {}
+}

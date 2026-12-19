@@ -1,0 +1,66 @@
+{
+  "_id": "tfYQyQLhgr8Fo7yD",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/races/dna.png",
+  "name": "Bone Minion - Race",
+  "system": {
+    "changes": [
+      {
+        "_id": "4j9kkiv7",
+        "formula": "5",
+        "target": "str",
+        "type": "racial"
+      },
+      {
+        "_id": "pc63xhoy",
+        "formula": "4",
+        "target": "dex",
+        "type": "racial"
+      },
+      {
+        "_id": "mjlf6bnt",
+        "formula": "-10",
+        "target": "con",
+        "type": "racial"
+      },
+      {
+        "_id": "iyqt2u6q",
+        "formula": "-10",
+        "target": "int",
+        "type": "racial"
+      },
+      {
+        "_id": "ze3a99ux",
+        "formula": "30",
+        "target": "landSpeed",
+        "type": "racial"
+      },
+      {
+        "_id": "1qpqk8ks",
+        "formula": "1",
+        "target": "nac",
+        "type": "racial"
+      }
+    ],
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "DR 5/bludgeoning"
+      }
+    ],
+    "creatureTypes": [
+      "undead"
+    ],
+    "description": {
+      "value": "<h5>STARTING STATISTICS</h5> <p>Size: Medium; Speed: 30 ft.; AC: +1 natural armor; Attack: 2 claws (1d4); Ability Scores: Str 15, Dex 14, Con &mdash;, Int &mdash;, Wis 10, Cha 10; Special Qualities: darkvision (60'), DR 5/bludgeoning.</p>"
+    }
+  },
+  "type": "race",
+  "effects": [],
+  "_key": "!items!tfYQyQLhgr8Fo7yD",
+  "flags": {}
+}

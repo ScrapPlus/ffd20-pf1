@@ -1,0 +1,86 @@
+{
+  "_id": "knW8uPyv9Hf1CvBg",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NUfIn4LDYA5Nya0d",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Water Gun",
+  "system": {
+    "actions": [
+      {
+        "_id": "j4b0tfwiCo174sVD",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "1d6+2",
+              "types": [
+                "water"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "instantaneous; [[1d4]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "ft",
+          "value": "30"
+        },
+        "save": {
+          "description": "Fortitude partial (see description)",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The caster emulates a sahuagin spitting a water projectile out of it mouth towards a target within 30 feet. The caster must make a ranged touch attack, and if it hits, the target takes 1d6+2 points of water damage and must make a Fortitude save or be inflicted with Drenched status effect for 1d4 rounds.</p> <p>Learned From Blood Sucker, Sahagin Family, Blue Dragon Hatchling, Blue Dragon Wyrmling, Minor Water Elemental, and Water Elemental.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/w/water-gun/\">Water Gun</a></p>"
+    },
+    "descriptors": [
+      "water"
+    ],
+    "learnedAt": {
+      "class": {
+        "Blue Mage": 1
+      }
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!knW8uPyv9Hf1CvBg",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "ele"
+      ]
+    }
+  }
+}

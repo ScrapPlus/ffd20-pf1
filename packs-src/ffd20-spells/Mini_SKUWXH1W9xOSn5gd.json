@@ -1,0 +1,64 @@
+{
+  "_id": "SKUWXH1W9xOSn5gd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Mini",
+  "system": {
+    "actions": [
+      {
+        "_id": "4CqfY1tZRZuTK8pU",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>The target of this spell receives the Mini status effect. The target is shrunk to 10% of its total size, effectively becoming Fine size, gaining all the size bonuses and penalties but a miniaturize creature's physical damage only does 10% of its total damage it can dish out. Spells are unaffected.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/mini/\">Mini</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 4
+      },
+      "elementalSchool": {}
+    },
+    "level": 4,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!SKUWXH1W9xOSn5gd",
+  "flags": {}
+}

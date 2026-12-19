@@ -1,0 +1,56 @@
+{
+  "_id": "mpnZ0vM9Q1Xrrewn",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "1plFW7JjudmFdwyO",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Scrying",
+  "system": {
+    "actions": [
+      {
+        "_id": "5R2WdR2xe4z1gDB2",
+        "activation": {
+          "type": "hour"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1 * @cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "seeText"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You can observe a creature at any distance. If the subject succeeds on a Will save, the spell fails. The difficulty of the save depends on how well your knowledge of the subject and what sort of physical connection (if any) you have to that creature. Furthermore, if the subject is on another plane, it gets a +5 bonus on its Will save.</p> <p>Knowledge Will Save Modifier<br />None* +10<br />Secondhand (you have heard of the subject) +5<br />Firsthand (you have met the subject) +0<br />Familiar (you know the subject well) -5<br />Connection Will Save Modifier<br />Likeness or picture -2<br />Possession or garment -4<br />Body part, lock of hair, bit of nail, etc. -10</p> <p>*You must have some sort of connection (see below) to a creature of which you have no knowledge.</p> <p>If the save fails, you can see and hear the subject and its surroundings (approximately 10 feet in all directions of the subject). If the subject moves, the sensor follows at a speed of up to 150 feet.</p> <p>As with all scrying spells, the sensor has your full visual acuity, including any magical effects. In addition, the following spells have a 5% chance per caster level of operating through the sensor: <a href=\"https://www.finalfantasyd20.com/magic/spells/d/detect-snares-and-pits/\">detect snares and pits</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/d/detect-secret-doors/\">detect secret doors</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/d/detect-magic/\">detect magic</a>, and <a href=\"https://www.finalfantasyd20.com/magic/spells/m/message/\">message</a>.</p> <p>If the save succeeds, you can't attempt to scry on that subject again for at least 24 hour.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/s/scrying/\">Scrying</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 3
+      },
+      "elementalSchool": {}
+    },
+    "level": 3,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!mpnZ0vM9Q1Xrrewn",
+  "flags": {}
+}

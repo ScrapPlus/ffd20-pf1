@@ -1,0 +1,33 @@
+{
+  "_id": "gDbZzAxlTDejatYF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Engineer Trick, Technique: Superior Quality",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "description": {
+      "value": "<p>The engineer can convert a non-masterwork item into its masterwork equivalent. A normal firearm becomes a masterwork firearm, a suit of armor becomes a masterwork suit of armor, a set of tools becomes masterwork tools, etc. The engineer must spend 1 hour working with the item to upgrade it, the money to upgrade it, and a skill check of the appropriate amount.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Engineer"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!gDbZzAxlTDejatYF",
+  "flags": {}
+}

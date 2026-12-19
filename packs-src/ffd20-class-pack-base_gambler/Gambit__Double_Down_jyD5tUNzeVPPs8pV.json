@@ -1,0 +1,50 @@
+{
+  "_id": "jyD5tUNzeVPPs8pV",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gambit: Double Down",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "eFlWPZJBIF7lk5qQ",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "tag": "Gambit"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>After the gambler makes a confirmed critical hit, the gambler can spend a luck point, as a swift action, to make another confirmation roll to increase the critical multiplier by two (to a maximum of x4). Failure means the critical hit is no longer confirmed.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/gambler-gambits/\">All Gambits</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Gambit",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!jyD5tUNzeVPPs8pV",
+  "flags": {}
+}

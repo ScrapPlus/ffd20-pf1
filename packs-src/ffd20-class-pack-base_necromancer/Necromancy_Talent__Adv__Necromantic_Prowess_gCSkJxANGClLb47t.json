@@ -1,0 +1,54 @@
+{
+  "_id": "gCSkJxANGClLb47t",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent, Adv: Necromantic Prowess",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "8ciDXBRAy52r3nM8",
+        "activation": {
+          "type": "passive",
+          "unchained": {
+            "type": "passive"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p>A necromancer gains unsurpassed power over death. When he controls undead, casts a necromancy spell, or uses a spell-like ability that mimics a necromancy spell, his effective caster level increases. The bonus is +1 at 12th level, +2 at 16th level, and +3 at 20th level.</p> <p>CL modifier: [[(@classes.necromancer.level-8)/4]]</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Advanced Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!gCSkJxANGClLb47t",
+  "flags": {}
+}

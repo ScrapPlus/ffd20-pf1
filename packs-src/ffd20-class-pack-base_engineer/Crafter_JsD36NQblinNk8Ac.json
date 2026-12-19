@@ -1,0 +1,42 @@
+{
+  "_id": "JsD36NQblinNk8Ac",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Crafter",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Engineer"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "ix01e1at",
+        "formula": "max(1,floor([[@classes.engineer.level]]/2))",
+        "target": "skill.crf",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>Few can match the engineer's artifice when creating objects. At 1st level, an engineer gains a bonus equal to half his engineer level (minimum 1) to all Craft skill checks.</p>"
+    },
+    "showInQuickbar": true,
+    "subType": "classFeat",
+    "tags": [
+      "Skill"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!JsD36NQblinNk8Ac",
+  "flags": {}
+}

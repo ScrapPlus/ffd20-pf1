@@ -1,0 +1,38 @@
+{
+  "_id": "XuC4YX713ircFMDF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Hairtrigger",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "lrsl48uk",
+        "formula": "4",
+        "target": "init",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>Starting at 7th level, a gunner holding a drawn and loaded firearm at the ready receives a +4 circumstance bonus to Initiative.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!XuC4YX713ircFMDF",
+  "flags": {}
+}

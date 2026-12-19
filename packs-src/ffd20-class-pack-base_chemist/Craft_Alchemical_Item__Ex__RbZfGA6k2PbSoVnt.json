@@ -1,0 +1,36 @@
+{
+  "_id": "RbZfGA6k2PbSoVnt",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Craft Alchemical Item (Ex)",
+  "system": {
+    "associations": {
+      "classes": [
+        "Chemist"
+      ]
+    },
+    "changes": [
+      {
+        "_id": "pmpLMoCO",
+        "formula": "1",
+        "target": "bonusFeats",
+        "type": "trait"
+      }
+    ],
+    "description": {
+      "value": "<h3>Craft Alchemical Item (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>At 1st level, chemists receive <a href=\"https://www.finalfantasyd20.com/feats/item-creation-feats/craft-alchemical-item/\">Craft Alchemical Item</a> as a bonus feat. The chemist does not need to meet the prerequisites for this feat. The chemist uses their own chemist levels for the purpose of qualifying for caster level requirements when crafting alchemical items.</p><p>Starting at 1st level, the chemist may also ignore 1st level spell requirements when crafting alchemical items. At 3rd level and every two chemist levels thereafter, the chemist ignores additional spell level requirements (2nd at 3rd chemist level, 3rd at 5th chemist level, etc.).</p><p>Additionally, the saving throw DCs of alchemical items made by the chemist are always 10 + spell level of item's required spell + the chemist's Intelligence modifier.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/chemist/#craft-alchemical-item\">Link to Ability on FFd20 </a>This version updated on 02/15/2024</p><hr><p>@UUID[Compendium.ffd20-pf1.ffd20-feats.lfa9mszsEAAdJeev]{Craft Alchemical Item}</p><p>Add the correct feat as this ability just grants the bonus feat slot</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!RbZfGA6k2PbSoVnt",
+  "flags": {}
+}

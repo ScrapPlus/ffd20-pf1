@@ -1,0 +1,60 @@
+{
+  "_id": "OuiEocUWpIGGV0tk",
+  "_stats": {
+    "coreVersion": "12.343",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "NeslaF9QYbYUbkeY",
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/09_NIN/fleet_of_foot.png",
+  "name": "Uncanny Dodge",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Ninja"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "ac",
+        "text": "Cannot be caught flat-footed."
+      },
+      {
+        "target": "cmd",
+        "text": "Cannot be caught flat-footed."
+      },
+      {
+        "target": "ac",
+        "text": "Does not lose Dex bonus to AC if the attacker is invisible."
+      },
+      {
+        "target": "cmd",
+        "text": "Does not lose Dex bonus to AC if the attacker is invisible."
+      },
+      {
+        "target": "ac",
+        "text": "At 8th level Cannot be flanked"
+      }
+    ],
+    "description": {
+      "value": "<h3 id=\"uncanny-dodge\">Uncanny Dodge (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>Starting at 4th level, a ninja can react to danger before her senses would normally allow her to do so. She cannot be caught flat-footed, nor does she lose her Dexterity bonus to AC if the attacker is invisible. She still loses her Dexterity bonus to AC if immobilized. A ninja with this ability can still lose her Dexterity bonus to AC if an opponent successfully uses the feint action against her. If a ninja already has uncanny dodge from a different class, she automatically gains improved uncanny dodge (see below) instead.</p><h3 id=\"improved-uncanny-dodge\">Improved Uncanny Dodge (<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#extraordinary\">Ex</a>)</h3><p>A ninja of 8th level can no longer be flanked; she can react to opponents on opposite sides of her as easily as she can react to a single attacker. This defense denies creatures the flanking bonus by flanking her, unless the attacker has at least four more ninja levels than the target does.</p>"
+    },
+    "sources": [
+      {
+        "date": "2025-06-13",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/classes/hybrid-classes/ninja/#uncanny-dodge"
+      }
+    ],
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!OuiEocUWpIGGV0tk",
+  "flags": {}
+}

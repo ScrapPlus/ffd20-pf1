@@ -1,0 +1,45 @@
+{
+  "_id": "a8qzqSdsyKqEkSs8",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/finger/ring-band-engraved-scrolls-silver.webp",
+  "name": "Iron Bangle",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "changes": [
+      {
+        "_id": "gozxozt9",
+        "formula": "20",
+        "target": "mhp",
+        "type": "untyped"
+      }
+    ],
+    "cl": 4,
+    "description": {
+      "value": "<p>This bangle grants the wearer +20 additional hit points.</p>\n<p>Aura: moderate enhancing</p>\n<p>CL: 8th</p>\n<p>Spell Needed: Aid</p>\n<p> </p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 32000,
+    "proficient": true,
+    "slot": "wrists",
+    "subType": "wondrous",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!a8qzqSdsyKqEkSs8",
+  "flags": {}
+}

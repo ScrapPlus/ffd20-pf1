@@ -1,0 +1,50 @@
+{
+  "_id": "VGutR8JZVcuZXzPC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Mount - Chocobo - 08th lvl adv",
+  "system": {
+    "changes": [
+      {
+        "_id": "m80niksd",
+        "formula": "2",
+        "target": "str",
+        "type": "racial"
+      },
+      {
+        "_id": "7std68fq",
+        "formula": "2",
+        "target": "dex",
+        "type": "racial"
+      },
+      {
+        "_id": "hn2e1nuo",
+        "formula": "2",
+        "target": "con",
+        "type": "racial"
+      },
+      {
+        "_id": "9al70rrw",
+        "formula": "2",
+        "target": "nac",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<p>AC +2 natural armor; Ability Scores Str +2, Dex +2, Con +2. Special Attacks: <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-guard\">Choco Guard</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-dark\">Choco Dark</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-flame\">Choco Flame</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-ice\">Choco Ice</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-light\">Choco Light</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-stone\">Choco Stone</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-thunder\">Choco Thunder</a>, <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-water\">Choco Water</a>, or <a href=\"https://www.finalfantasyd20.com/magic/spells/c/choco-wind\">Choco Wind</a>. (2/day), chosen when the chocobo knight gains 8th level. If ability picked is the same at the 4th level, it instead increases the number of usages by 2.</p>"
+    },
+    "subType": "racial",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!VGutR8JZVcuZXzPC",
+  "flags": {}
+}

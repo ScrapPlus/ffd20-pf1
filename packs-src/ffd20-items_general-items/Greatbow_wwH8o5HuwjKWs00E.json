@@ -1,0 +1,82 @@
+{
+  "_id": "wwH8o5HuwjKWs00E",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/weapons/bows/bow-ornamental-carved-brown.webp",
+  "name": "Greatbow",
+  "system": {
+    "actions": [
+      {
+        "_id": "uxwinJqdjVVs5xOX",
+        "ability": {
+          "attack": "dex",
+          "critMult": 3,
+          "damage": "str",
+          "damageMult": 1
+        },
+        "actionType": "rwak",
+        "activation": {
+          "type": "attack"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "sizeRoll(1, 10, @size)",
+              "types": [
+                "piercing"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "extraAttacks": {
+          "formula": {
+            "bonus": "@formulaicAttack * -5",
+            "count": "ceil(@attributes.bab.total / 5) - 1"
+          },
+          "type": "custom"
+        },
+        "img": "icons/weapons/bows/bow-ornamental-carved-brown.webp",
+        "name": "Attack",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "120"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You need at least two hands to use a greatbow, regardless of its size. A greatbow is too unwieldy to use while mounted. A greatbow sized for a Medium character is 6 feet or more in length when strung. Greatbows follow all of the normal rules for composite bows, including strength ratings. Each point of Strength bonus granted by the bow adds 200 gil to the cost.</p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 200,
+    "proficient": true,
+    "showInQuickbar": false,
+    "subType": "exotic",
+    "uses": {
+      "value": 0
+    },
+    "weaponSubtype": "ranged",
+    "weight": {
+      "value": 6
+    }
+  },
+  "type": "weapon",
+  "effects": [],
+  "_key": "!items!wwH8o5HuwjKWs00E",
+  "flags": {}
+}

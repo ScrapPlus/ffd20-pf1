@@ -1,0 +1,33 @@
+{
+  "_id": "7kY3CtbQsrYUxgbI",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Ward Protection",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, the sorceress knight begins the day choosing a ward to protect, this ward must have at least one caster level and be able to cast spells. Connecting their magical aether and chemistry, the sorceress knight's abilities can help aid his ward. As long as the ward is within 30 feet of the sorceress knight, the ward will benefit from various abilities (see below). If the sorceress knight is unconscious, helpless or otherwise unable to act, any abilities that affect the ward ends. He can only have 1 ward at any given time. At the beginning of each day he can select a new ward if they meet the requirements.</p> <hr /> <p>Whenever the sorceress knight uses his aurora ability, his ward gains the benefits instead of the sorceress knight as long as they are within 30 feet of the sorceress knight. This ability and its improved versions otherwise functions as normal.</p> <p>This ability modifies aurora.</p> <hr /> <p>When adjacent to his ward, he can choose to apply his keen edge bonuses to his ward instead.</p> <p>This ability modifies keen edge.</p> <hr /> <p>At 11th level, the sorceress knight grants his ward his Heart of Stone and Heart of Light ability effects as long as the ward is within 30 feet.</p> <p>This ability modifies royal guard.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Support"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!7kY3CtbQsrYUxgbI",
+  "flags": {}
+}

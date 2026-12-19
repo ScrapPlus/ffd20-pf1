@@ -1,0 +1,50 @@
+{
+  "_id": "fOzC6apIyU3pd0ur",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Faith Talent: Spell Restraint (Ex)*",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "hwaqiBPGXG52nmfW",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/faith-talents/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p><hr><p>Spell Restraint (Ex)*</p><p>—</p><p>Whenever the cleric cast a spell with an area described as a radius, he may decide to make the radius smaller. He may reduce the radius down by any number of 5-foot increments, to a minimum of a 5-foot-radius.</p>"
+    },
+    "subType": "misc",
+    "tags": [
+      "Talent"
+    ],
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!fOzC6apIyU3pd0ur",
+  "flags": {}
+}

@@ -1,0 +1,58 @@
+{
+  "_id": "Bz9QMXvnVo5iMwVl",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Blessing of the Faithful (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "ZsSo6uTDCq28HpBx",
+        "activation": {
+          "type": "swift"
+        },
+        "description": "<p>Spend Channel Energy charge manually</p>",
+        "duration": {
+          "units": "seeText"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "units": "ft",
+          "value": "25+(floor(@classes.cleric.level/2)*5)"
+        },
+        "target": {
+          "value": "one ally within close range (25 ft. + 5 ft./2 levels)"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Cleric"
+      ]
+    },
+    "description": {
+      "value": "<p>At 4th level, as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, the cleric can bless one ally within close range (25 ft. + 5 ft./2 levels). A blessed ally gains a +2 sacred or profane bonus (depending on whether the cleric channels positive or negative energy) on either attack rolls, skill checks, ability checks, saving throws, or to AC until the cleric's next turn. The cleric can expend 1 use of channel energy when activating this ability to increase the duration to a number of rounds equal to the number of dice of his channel energy.</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_cleric.UJFq9Bksq4FNFT0M]{Blessing of the Faithful(attack)}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_cleric.PP4Bly5op7msuYQf]{Blessing of the Faithful(skill)}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_cleric.3uLKc9mk4HB6RnBJ]{Blessing of the Faithful(ability)}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_cleric.bij6M2jhKn5iVn7Z]{Blessing of the Faithful(saving throws)}</p><p>@UUID[Compendium.ffd20-pf1.ffd20-class-pack-base_cleric.0enFpWqOMcEebyGx]{Blessing of the Faithful(AC)}</p><hr><p>Change buff to profane if needed</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/cleric/\">Link to Ability on FFd20</a> This version updated on 02/04/2024</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Bz9QMXvnVo5iMwVl",
+  "flags": {}
+}

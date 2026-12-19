@@ -1,0 +1,76 @@
+{
+  "_id": "OReabTrOQ5EiaA4O",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "hWiaby7h4Q55GnZY",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Entomb II",
+  "system": {
+    "actions": [
+      {
+        "_id": "bvJPehrfvprSSbfP",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "swift",
+          "unchained": {
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(3 * @ablMod) + min(10, @cl)",
+              "types": [
+                "earth"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[1*@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Fortitude negates",
+          "type": "fort"
+        },
+        "target": {
+          "value": "one creature afflicted with Weighted status effect"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/e/entomb/\">entomb</a>, but deals earth damage equal to your caster level (maximum 10) plus triple your Intelligence modifier per round and requires a DC 15 Strength check or a DC 20 Escape Artist check to break free.</p> <p> </p> <p>The target for this spell requires the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#weighted\">Weighted</a> status effect to be in effect. Once you cast this spell, the Weighted status effect is removed and the creature is pulled into the ground, taking earth damage equal to your caster level (maximum 5) plus your Intelligence modifier per round until freed. The target can break free by spending 1 round and making a DC 10 Strength check or a DC 15 Escape Artist check.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/entomb-ii/\">Entomb II</a></p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/e/entomb/\">Entomb</a></p>"
+    },
+    "descriptors": [
+      "earth"
+    ],
+    "learnedAt": {
+      "class": {
+        "Black Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "ele",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!OReabTrOQ5EiaA4O",
+  "flags": {}
+}

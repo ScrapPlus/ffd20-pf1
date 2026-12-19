@@ -1,0 +1,58 @@
+{
+  "_id": "R0ilN7NPCHZmoXRA",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Full-Life",
+  "system": {
+    "actions": [
+      {
+        "_id": "CQUDCNvvdxqzzIvx",
+        "actionType": "heal",
+        "activation": {
+          "cost": 3,
+          "type": "round"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "touch"
+        },
+        "target": {
+          "value": "dead creature touched"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/r/raise/\">raise</a>, except that you can raise a creature that has been dead for as long as 10 minutes per caster level. This spell can even bring back creatures whose bodies have been destroyed, provided that you unambiguously identify the deceased in some fashion (reciting the deceased's time and place of birth or death is the most common method).</p> <p>Upon completion of the spell, the creature is immediately restored to full hit points, vigor, and health, with no negative levels (or loss of Constitution points) and all of the MP possessed by the creature when it died.</p> <p>You can revive someone killed by a death effect or someone who has been turned into an undead creature and then destroyed. This spell can also raise elementals or outsiders, but it can't raise constructs or undead creatures.</p> <p>Even Full-Life can't restore to life a creature who has died of old age.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/full-life/\">Full-Life</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 9,
+        "Necromancer": 9,
+        "White Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "heal",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!R0ilN7NPCHZmoXRA",
+  "flags": {}
+}

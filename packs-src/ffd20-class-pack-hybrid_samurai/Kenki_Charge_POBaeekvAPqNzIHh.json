@@ -1,0 +1,51 @@
+{
+  "_id": "POBaeekvAPqNzIHh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Kenki Charge",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "WkeLz1TJUKaH6SPh",
+        "activation": {
+          "type": "special"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "-1"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Samurai"
+      ]
+    },
+    "description": {
+      "value": "<p>At 7th level, a samurai can spend a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a> before making a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>. If he does, whenever the samurai would make a weaponskill attack, he gains 1 kenki.</p> <h3>At 15th level, a samurai can use his kenki charge ability as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a> instead of a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#move\">move action</a>, although he can only use his kenki charge once per round.</h3> <p> </p> <p>Link to Kenki Pool</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "-1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!POBaeekvAPqNzIHh",
+  "flags": {}
+}

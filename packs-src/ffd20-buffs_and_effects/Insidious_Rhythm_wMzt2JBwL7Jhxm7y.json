@@ -1,0 +1,31 @@
+{
+  "_id": "wMzt2JBwL7Jhxm7y",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/Status-Icons/Bard-Song-Debuff.png",
+  "name": "Insidious Rhythm",
+  "system": {
+    "changes": [
+      {
+        "_id": "30v6yx7f",
+        "formula": "-4",
+        "target": "intChecks",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>Subject has -4 penalty on Intelligence-based skill checks and Concentration checks, and must make Concentration check to cast spells.</p>"
+    },
+    "level": null,
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!wMzt2JBwL7Jhxm7y",
+  "flags": {}
+}

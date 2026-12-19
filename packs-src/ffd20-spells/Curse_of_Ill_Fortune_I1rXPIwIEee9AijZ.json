@@ -1,0 +1,67 @@
+{
+  "_id": "I1rXPIwIEee9AijZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "S0PEjC8O8KkvGkh1",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Curse of Ill Fortune",
+  "system": {
+    "actions": [
+      {
+        "_id": "PaxyQBhvw0PFOk37",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] minutes"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "medium"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one living creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You place a temporary curse upon the subject, giving it a -3 penalty on attack rolls, ability checks, saving throws, and skill checks.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/c/curse-of-ill-fortune/\">Curse of Ill Fortune</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!I1rXPIwIEee9AijZ",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "enf",
+        "drk"
+      ]
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "_id": "eFsmSJpGE6MuUyZY",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/consumables/food/cheese-round-glowing-yellow.webp",
+  "name": "Bag o’ Tricks: Ration",
+  "system": {
+    "actions": [
+      {
+        "_id": "vY8JNgh8nhvQLFjj",
+        "actionType": "heal",
+        "activation": {
+          "type": "full",
+          "unchained": {
+            "cost": 3,
+            "type": "action"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(floor(@classes.thief.level/2))d6",
+              "types": [
+                "Healing"
+              ]
+            }
+          ]
+        },
+        "img": "icons/consumables/food/cheese-round-glowing-yellow.webp",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Thief",
+        "Solid Snake"
+      ]
+    },
+    "description": {
+      "value": "<p>The item is a specialized food item, usable a number of times per day equal to half of the thief's level (minimum 1). Eating the ration takes a full-round action, but heals the solid snake for 1d6 points of damage per two thief levels.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Equipment"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "max(1,(floor(@classes.thief.level/2)))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!eFsmSJpGE6MuUyZY",
+  "flags": {}
+}

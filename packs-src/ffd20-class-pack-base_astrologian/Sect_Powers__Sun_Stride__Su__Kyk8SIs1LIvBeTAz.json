@@ -1,0 +1,65 @@
+{
+  "_id": "Kyk8SIs1LIvBeTAz",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Sect Powers: Sun Stride (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "LNXUK5WWok0TCReD",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "range": {
+          "minUnits": "ft",
+          "minValue": "1",
+          "units": "ft",
+          "value": "400+@classes.astrologian.level*40"
+        },
+        "target": {
+          "value": "Self and objects in contact with self."
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Astrologian"
+      ]
+    },
+    "description": {
+      "value": "<p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/astrologian/sect-powers/\">Sect Powers</a></p> <p>Sun Stride (Su) </p> <p>At 17th level, while under the Diurnal Sect, the astrologian can travel between areas of natural sunlight as if by means of a dimension door spell. This ability does not function in areas of less than bright light, though it does work within the area of a daylight spell.</p> <p> </p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Sect Power",
+      "Diurnal",
+      "Teleport"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Kyk8SIs1LIvBeTAz",
+  "flags": {}
+}

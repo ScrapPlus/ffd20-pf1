@@ -1,0 +1,52 @@
+{
+  "_id": "CitnkO5vMtcQECn5",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Blood of the Dragon (Ex) - Lancet (Ex)",
+  "system": {
+    "abilityType": "ex",
+    "actions": [
+      {
+        "_id": "6dFelRWzhlqKno1v",
+        "activation": {
+          "type": "swift"
+        },
+        "img": "icons/svg/book.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "description": {
+      "value": "<h2><em>Lancet (Ex)</em>: </h2><p>At 3rd level, by spending 1 point of dragon blood as a<a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#swift\">swift action</a>, the dragoon can empower his next melee attack with a polearm or spear that inflicts piercing damage to drain the life force from a living foe. The dragoon receives a +2 circumstance bonus to this attack and heals himself of 2d6 damage, with the attack bonus and amount of healing dice increasing by 1 for every two levels after 3rd. This effect lasts until the end of the dragoon's turn or until expended by a successful attack.</p><p>Attack Boost: [[floor((@classes.dragoon.level-1)/2)]]</p><p>Healing: [[floor((@classes.dragoon.level-1)/2)]]d6</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p><hr><p>Programming note</p><p>Link this to Blood of the Dragon (Ex) under Links&gt;charges to ensure proper Blood of the Dragon daily use.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "maxFormula": "@abilities.con.mod+floor(@classes.dragoon.level/2)",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!CitnkO5vMtcQECn5",
+  "flags": {}
+}

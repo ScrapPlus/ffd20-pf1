@@ -1,0 +1,110 @@
+{
+  "_id": "RSnPPLmLxvpX5Kum",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/book.svg",
+  "name": "Blood of the Dragon (Ex) - Dragon's Breath (Su)",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "4Fu4xAMZRRJNa2Fo",
+        "actionType": "save",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(@classes.dragoon.level)d6",
+              "types": [
+                "Pick a element"
+              ]
+            }
+          ]
+        },
+        "img": "icons/svg/book.svg",
+        "measureTemplate": {
+          "size": "15",
+          "type": "cone"
+        },
+        "name": "Cone",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor(@classes.dragoon.level/2)+@abilities.con.mod",
+          "description": "Reflex save for half damage",
+          "type": "ref"
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      },
+      {
+        "_id": "lpaYKKPPpXiW2uJN",
+        "actionType": "save",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(@classes.dragoon.level)d6",
+              "types": [
+                "Pick a element"
+              ]
+            }
+          ]
+        },
+        "img": "icons/svg/book.svg",
+        "measureTemplate": {
+          "size": "15",
+          "type": "ray"
+        },
+        "name": "Line",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor(@classes.dragoon.level/2)+@abilities.con.mod",
+          "description": "Reflex save for half damage",
+          "type": "ref"
+        },
+        "uses": {
+          "autoDeductChargesCost": "1"
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoon"
+      ]
+    },
+    "description": {
+      "value": "<h2><em>Dragon's Breath (Su)</em>: </h2><p>At 5th level, the dragoon picks an element - he may select earth, fire, ice, lightning, water, or wind. Once the dragoon makes this choice, he cannot change it later. By spending 1 point of dragon blood as a <a href=\"https://www.finalfantasyd20.com/system-rules/pathfinder-basics/#standard\">standard action</a>, the dragoon may breath either a 15 foot cone or line that deals 1d6 points of the chosen element in damage per dragoon level. A successful Reflex save (DC 10 + half of the dragoon's level + his Constitution modifier) halves the damage.</p><hr><p><a href=\"https://www.finalfantasyd20.com/classes/core-classes/dragoon/#limit-breaks\">Link to Ability on FFd20</a> This version updated on 09/26/2023</p><hr><p>Programming note</p><p>Link this to Blood of the Dragon (Ex) under Links&gt;charges to ensure proper Blood of the Dragon daily use.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!RSnPPLmLxvpX5Kum",
+  "flags": {}
+}

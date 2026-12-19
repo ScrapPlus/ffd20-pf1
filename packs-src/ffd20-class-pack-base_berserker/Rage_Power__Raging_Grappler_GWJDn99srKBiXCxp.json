@@ -1,0 +1,30 @@
+{
+  "_id": "GWJDn99srKBiXCxp",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Raging Grappler",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>&mdash;</p> <p> </p> <p>As long as the berserker is raging, whenever he succeeds at a check to start a grapple, he can choose to deal damage as if he had also succeeded at a check to maintain the grapple. In addition, while raging, whenever the berserker succeeds at a combat maneuver check to maintain a grapple, he can choose to give himself, the target of his grapple, or both the prone condition as a free action while continuing to maintain the grapple.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!GWJDn99srKBiXCxp",
+  "flags": {}
+}

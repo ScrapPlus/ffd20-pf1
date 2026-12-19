@@ -1,0 +1,60 @@
+{
+  "_id": "RaF7BpZLKvwsJYaF",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Misfortune: Taboo",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "92kxy08UGBNjvax6",
+        "actionType": "save",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "max(1,[[@abilites.cha.mod]])"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor(@classes.gambler.level/2)+@abilities.cha.mod",
+          "description": "Resists and immune for 24 hours",
+          "type": "will"
+        },
+        "tag": "Misfortune"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending 3 luck points, with an imperious warning, a lady luck can decree a single creature within the range of this misfortune to be taboo. Creatures that attempt to make a melee attack against, touch, or pass through the square occupied by a taboo creature must make a Will save or become stunned for one round. A lady luck can also make a large or smaller unattended object taboo (lady lucks frequently use this misfortune to cut off escape routes). Once a creature successfully saves against the taboo misfortune, he cannot be affected by it again for 24 hours. The lady luck can only have one taboo active at a given time. This is a sonic, mind affecting effect.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/archetypes/lady-luck/\">Lady Luck features</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Misfortune",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!RaF7BpZLKvwsJYaF",
+  "flags": {}
+}

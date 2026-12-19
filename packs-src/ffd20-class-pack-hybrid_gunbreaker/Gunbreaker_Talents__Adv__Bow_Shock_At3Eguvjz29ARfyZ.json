@@ -1,0 +1,33 @@
+{
+  "_id": "At3Eguvjz29ARfyZ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gunbreaker Talents, Adv: Bow Shock",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites: Ready to Rip, Ready to Gouge, Ready to Tear, and Sonic Break gunbreaker talents</p> <p>Critical hits now apply all effects at once from Ready to Tear, Ready to Gouge, and Sonic Break.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunbreaker Talents, Advanced"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!At3Eguvjz29ARfyZ",
+  "flags": {}
+}

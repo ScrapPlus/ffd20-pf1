@@ -1,0 +1,60 @@
+{
+  "_id": "PK2uV0S8WhpKNgXC",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Misfortune: Lightning Rod",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "ljOBadcNIVnjU1Y0",
+        "actionType": "save",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "max(1,[[@abilites.cha.mod]])"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        },
+        "save": {
+          "dc": "10+floor(@classes.gambler.level/2)+@abilities.cha.mod",
+          "description": "Resists",
+          "type": "will"
+        },
+        "tag": "Misfortune"
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>By spending 2 luck points and invoking this misfortune, the lady luck becomes supernaturally attractive to spells and effects that deal lightning damage. For the duration of the effect, any creature that attempts to use a lightning attack that takes the form of a line (including lightning bolt, call lightning, the breath weapon of a lightning dragon, and other, similar effects) must make a Will save, or place the lady luck within the area of effect, if possible. The lady luck is treated as having evasion versus lightning effects for the duration of this misfortune, and if she makes a successful Reflex save, the line of effect terminates at the lady luck's square, regardless of its normal range.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/archetypes/lady-luck/\">Lady Luck features</a></p>"
+    },
+    "subType": "classFeat",
+    "tag": "Misfortune",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!PK2uV0S8WhpKNgXC",
+  "flags": {}
+}

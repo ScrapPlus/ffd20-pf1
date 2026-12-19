@@ -1,0 +1,30 @@
+{
+  "_id": "LzdtEMp0QeOkwVBM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Rage Power: Ferocious Mount, Greater",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Berserker"
+      ]
+    },
+    "description": {
+      "value": "<p>Prerequisites</p> <p>Berserker 8, Ferocious Mount rage power</p> <p> </p> <p>While raging and mounted, the berserker's mount gains the benefits of any rage powers that are constant in effect when the berserker is raging. It does not gain the benefit of any rage powers that require actions to activate, even if they are free actions.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!LzdtEMp0QeOkwVBM",
+  "flags": {}
+}

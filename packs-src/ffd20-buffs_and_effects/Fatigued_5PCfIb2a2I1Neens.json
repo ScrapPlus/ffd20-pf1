@@ -1,0 +1,34 @@
+{
+  "_id": "5PCfIb2a2I1Neens",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "systems/pf1/icons/conditions/fatigued.png",
+  "name": "Fatigued",
+  "system": {
+    "changes": [
+      {
+        "_id": "EUSuEIJq",
+        "formula": "-2",
+        "target": "strPen",
+        "type": "untyped"
+      },
+      {
+        "_id": "kL7ol4NU",
+        "formula": "-2",
+        "target": "dexPen",
+        "type": "untyped"
+      }
+    ],
+    "description": {
+      "value": "<p>A fatigued character can neither run nor charge and takes a -2 penalty to Strength and Dexterity. Doing anything that would normally cause fatigue causes the fatigued character to become exhausted. After 8 hours of complete rest, fatigued characters are no longer fatigued.</p>"
+    },
+    "level": null
+  },
+  "type": "buff",
+  "effects": [],
+  "_key": "!items!5PCfIb2a2I1Neens",
+  "flags": {}
+}

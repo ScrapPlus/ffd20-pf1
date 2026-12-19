@@ -1,0 +1,43 @@
+{
+  "_id": "349ojNbMDaGWFdyu",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Dwarf Heritage: Firstborn",
+  "system": {
+    "changes": [
+      {
+        "_id": "IrInM8gH",
+        "formula": "2",
+        "target": "con",
+        "type": "racial"
+      },
+      {
+        "_id": "f0cYtV3O",
+        "formula": "2",
+        "target": "int",
+        "type": "racial"
+      },
+      {
+        "_id": "qi3HwQ3h",
+        "formula": "-2",
+        "target": "chaMod",
+        "type": "racial"
+      }
+    ],
+    "description": {
+      "value": "<h2>Table: Variant Dwarf Heritages</h2><table><thead><tr><th><strong>Heritage</strong></th><th><strong>Ability Modifiers</strong></th><th><strong>Alternate Ability</strong></th><th><strong>Description</strong></th></tr></thead><tbody><tr><td>Conde Petie</td><td>+2 CON, +2 WIS, -2 STR</td><td>The dwarf selects one ally, whenever that ally gets attacked by a creature, gain a +1 racial bonus on attack rolls against that specific creature until it is unconscious.</td><td>Unlike most of their kin, those from Conde Petie hold forests and sunlight sacred, and tend to live above the ground.</td></tr><tr><td>Firstborn</td><td>+2 CON, +2 INT, -2 CHA</td><td>Dwarves gain a +1 racial bonus on attack rolls against humanoid creatures of the construct and machina subtypes</td><td>This insular tribe dwells upon great mountains, wearing large metal helms with scarves attached that take upon the appearance of a great beard. When removed, they can easily be mistaken as tarutaru.</td></tr><tr><td>Lilty</td><td>+2 STR, +2 INT, -2 DEX</td><td>Dwarves gain a +1 racial bonus on attack rolls against creatures of the swarm and troop subtypes.</td><td>The Lilty are proud, stout warriors and the absolute strongest tribe, with plant-like features on their heads.</td></tr><tr><td>Tomran</td><td>+2 CON, +2 WIS, -2 DEX</td><td>Dwarves gain a +1 racial bonus on attack rolls made against humanoid creatures of an evil alignment or evil subtype.</td><td>Protectors of one of the Dark Crystals, these highly intellectual dwarves create magnificent machines, some unbelievable to the age they live.</td></tr></tbody></table>"
+    },
+    "subType": "racial",
+    "uses": {
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!349ojNbMDaGWFdyu",
+  "flags": {}
+}

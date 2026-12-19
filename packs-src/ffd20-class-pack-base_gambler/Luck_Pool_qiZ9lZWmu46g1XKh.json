@@ -1,0 +1,50 @@
+{
+  "_id": "qiZ9lZWmu46g1XKh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Luck Pool",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "sn4l9KKml0JBaGFZ",
+        "activation": {
+          "type": "immediate"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, the gambler gains a reservoir of luck points that he can draw upon to fuel his powers. This luck pool has a number of points equal to his gambler level + his Charisma modifier. The pool refreshes once per day when the gambler rests for a full 8 hours. With these luck points, he can spend them to either grant himself the <a href=\"https://www.finalfantasyd20.com/magic/status-effects/#lucky\">lucky</a> status effect for any single roll for himself with 1 luck point as an immediate action or take a swift action that does not count against the gambler's normal limit of one swift action per round that can be used with gambler class features. If used on an ability or skill, the ability/skill check cannot take more than 1 round. This does not increase the normal limit of one swift cast spell per turn. These luck points are also used in other class features he receives as he levels. </p> <p><a title=\"Luck pool on the Gambler page in FFD20\" href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/#luck-pool\">Luck Pool</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "[[@classes.gambler.level+@abilities.cha.mod]]",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!qiZ9lZWmu46g1XKh",
+  "flags": {}
+}

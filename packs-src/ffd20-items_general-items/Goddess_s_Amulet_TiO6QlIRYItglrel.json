@@ -1,0 +1,41 @@
+{
+  "_id": "TiO6QlIRYItglrel",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/equipment/neck/amulet-round-engraved-spiral-gold.webp",
+  "name": "Goddess's Amulet",
+  "system": {
+    "aura": {
+      "school": "enc"
+    },
+    "cl": 20,
+    "description": {
+      "unidentified": "<p>A carefully carved golden amulet</p>",
+      "value": "<p>This amulet grants the wearer immunity to all magic, harmful and beneficial. Once worn, it cannot be taken off unless destroyed.</p> <p>Aura: strong enhancing</p> <p>CL: 20th</p> <p>Spell Needed: Magic Barrier</p> <p> </p>"
+    },
+    "hp": {
+      "base": 10
+    },
+    "price": 200000,
+    "proficient": true,
+    "slot": "neck",
+    "subType": "wondrous",
+    "unidentified": {
+      "name": "Gold Amulet"
+    },
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    },
+    "weight": {
+      "value": 1
+    }
+  },
+  "type": "equipment",
+  "effects": [],
+  "_key": "!items!TiO6QlIRYItglrel",
+  "flags": {}
+}

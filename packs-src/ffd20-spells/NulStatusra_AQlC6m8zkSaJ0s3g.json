@@ -1,0 +1,66 @@
+{
+  "_id": "AQlC6m8zkSaJ0s3g",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "AZbG8xzdXweuBESU",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "NulStatusra",
+  "system": {
+    "actions": [
+      {
+        "_id": "Td5FaLjBNQgghqwe",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds (D) or until discharge(1 round/level)"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "harmless": true,
+          "type": "will"
+        },
+        "target": {
+          "value": "One or more creatures, no two of which can be more than 30 ft. apart"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>This spell functions like <a href=\"https://www.finalfantasyd20.com/magic/spells/n/nulstatus-i\">NulStatus I</a>, but affects one or more creatures, no two of which can be more than 30 ft. apart.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/n/nulstatusra/\">Link to Spell on FFd20</a> This version updated on 03/29/2023</p><hr /><p>The subject of this spell is protected by floating silver orbs with random symbols on it. The caster can choose one from a list of ailments to block: bleed, blind, burning, charm, cursed, daze, dazzled, deafened, deprotect, deshell, dimmed, disease, drenched, entangled, fear, frozen, illuminated, immobilize, imperil, nauseated, paralysis, poison, sapped, silence, slow, static, squalled, and weighted. The subject, when hit with that status effect, is nullified and discharges the effect.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/n/nulstatus-i/\">Link to Spell on FFd20</a></p><hr />"
+    },
+    "learnedAt": {
+      "class": {
+        "Astrologian": 6,
+        "White Mage": 6
+      },
+      "elementalSchool": {}
+    },
+    "level": 6,
+    "school": "enh",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!AQlC6m8zkSaJ0s3g",
+  "flags": {
+    "ffd20-pf1": {
+      "srInfo": "harmless"
+    }
+  }
+}

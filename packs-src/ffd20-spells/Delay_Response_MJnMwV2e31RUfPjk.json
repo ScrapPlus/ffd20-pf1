@@ -1,0 +1,57 @@
+{
+  "_id": "MJnMwV2e31RUfPjk",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "0ucch8g5MaA3lE2x",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Delay Response",
+  "system": {
+    "actions": [
+      {
+        "_id": "rTtPqxtpVMG1c6Bq",
+        "activation": {
+          "type": "immediate",
+          "unchained": {
+            "type": "reaction"
+          }
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You force the target to delay their action until after the next creature in the initiative order takes their action unless the target makes a successful Will save. You must cast this spell before the results of the creature's actions are determined. This may result in the creature's action being invalid, such as attacking a target that has moved, in which case the action is wasted. If the target was casting a spell, they do not need to make a concentration check.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/d/delay-response/\">Delay Response</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Time Mage": 2
+      },
+      "elementalSchool": {}
+    },
+    "level": 2,
+    "school": "crn",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!MJnMwV2e31RUfPjk",
+  "flags": {}
+}

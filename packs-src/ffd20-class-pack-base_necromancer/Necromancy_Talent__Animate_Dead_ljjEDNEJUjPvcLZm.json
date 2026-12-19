@@ -1,0 +1,57 @@
+{
+  "_id": "ljjEDNEJUjPvcLZm",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent: Animate Dead",
+  "system": {
+    "abilityType": "sp",
+    "actions": [
+      {
+        "_id": "050Zd2KXnL1tLt7V",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite:</strong> Necromancer 6</p> <hr /> <p>With this talent, the necromancer can cause skeletons and zombies of humes, demihumes, or humanoids to arise with but a mere touch. These mindless undead can serve the necromancer during the same round in which they were animated. This talent functions exactly like the animate dead spell. The necromancer can use this ability a number of times per day equal to his Charisma modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "@abilities.cha.mod",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ljjEDNEJUjPvcLZm",
+  "flags": {}
+}

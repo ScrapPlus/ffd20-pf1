@@ -1,0 +1,31 @@
+{
+  "_id": "2S5txi09b48pKIW6",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Dire Wolf Shape",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "Berserker",
+        "Werewolf"
+      ]
+    },
+    "description": {
+      "value": "<p>At 9th level, when transforming into the wolf transformation the werewolf can choose a dire wolf form instead. The werewolf must choose which wolf form she is becoming when starting a transformation. The dire wolf form causes the werewolf to increase her size by one size category. This size increase grants the werewolf a +2 size bonus to Strength, a -2 size penalty to Dexterity (to a minimum of 1), and a -1 penalty on attack rolls and AC due to her increased size. The werewolf's bite attack also increases by one size category.</p> <p>This ability replaces silent threat.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!2S5txi09b48pKIW6",
+  "flags": {}
+}

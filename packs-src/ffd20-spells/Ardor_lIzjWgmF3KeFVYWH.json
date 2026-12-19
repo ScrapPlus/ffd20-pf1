@@ -1,0 +1,63 @@
+{
+  "_id": "lIzjWgmF3KeFVYWH",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "YV5im1eFkrhwbDHh",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Ardor",
+  "system": {
+    "actions": [
+      {
+        "_id": "1XmzEGu31ZqjaNhE",
+        "ability": {
+          "attack": "dex"
+        },
+        "actionType": "rsak",
+        "activation": {
+          "type": "standard"
+        },
+        "damage": {
+          "parts": [
+            {
+              "formula": "(min(@cl, 20))d8",
+              "types": [
+                "nonelemental"
+              ]
+            }
+          ]
+        },
+        "duration": {
+          "units": "inst"
+        },
+        "effect": "ray",
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use"
+      }
+    ],
+    "description": {
+      "value": "<p>A blast of pure magical energy shoots out from the caster's fingertip. You must make a ranged touch attack to hit, and if the ray hits, it deals 1d8 points of non-elemental damage per caster level (maximum 20d8).</p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Black Mage": 9
+      },
+      "elementalSchool": {}
+    },
+    "level": 9,
+    "school": "nel",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/a/ardor/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!lIzjWgmF3KeFVYWH",
+  "flags": {}
+}

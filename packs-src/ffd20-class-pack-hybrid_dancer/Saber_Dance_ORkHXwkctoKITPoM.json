@@ -1,0 +1,54 @@
+{
+  "_id": "ORkHXwkctoKITPoM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Saber Dance",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "tilsenJaQX2rZuNT",
+        "activation": {
+          "type": "full"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "measureTemplate": {
+          "size": "15",
+          "type": "circle"
+        },
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dancer"
+      ]
+    },
+    "description": {
+      "value": "<p>At 15th level, once per day, as a full-round action, a dancer can perform the saber dance which allows all allies within 30 ft. to double their number of attacks when using a full-attack action for 1 round.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "1",
+      "per": "charges",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ORkHXwkctoKITPoM",
+  "flags": {}
+}

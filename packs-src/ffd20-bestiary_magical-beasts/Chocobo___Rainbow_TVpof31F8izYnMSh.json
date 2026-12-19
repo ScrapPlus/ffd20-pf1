@@ -1,0 +1,1365 @@
+{
+  "_id": "TVpof31F8izYnMSh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/chocobo/Company_Chocobo_Mount_Rainbow.png",
+  "items": [
+    {
+      "_id": "JArbX3PUwdsyNIDk",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/green_13.jpg",
+      "name": "Magical Beast",
+      "system": {
+        "bab": "high",
+        "classSkills": {
+          "acr": true,
+          "clm": true,
+          "fly": true,
+          "per": true,
+          "ste": true,
+          "swm": true
+        },
+        "description": {
+          "value": "<p>Magical beasts are similar to animals but can have <a href=\"https://www.d20pfsrd.com/basics-ability-scores/ability-scores#TOC-Intelligence-Int-\">Intelligence</a> scores higher than 2 (in which case the magical beast knows at least one language, but can't necessarily speak). Magical beasts usually have supernatural or extraordinary abilities, but are sometimes merely bizarre in appearance or habits.</p> <h2>Features</h2> <p>A magical beast has the following features.</p> <ul> <li>d10 Hit Die.</li> <li>Base attack bonus equal to total Hit Dice (fast progression).</li> <li>Good <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Fortitude\">Fortitude</a> and <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Reflex\">Reflex</a> saves.</li> <li>Skill points equal to 2 + Int modifier (minimum 1) per Hit Die. The following are class skills for magical beasts: <a href=\"https://www.d20pfsrd.com/skills/acrobatics\">Acrobatics</a>, <a href=\"https://www.d20pfsrd.com/skills/climb\">Climb</a>, <a href=\"https://www.d20pfsrd.com/skills/fly\">Fly</a>, <a href=\"https://www.d20pfsrd.com/skills/perception\">Perception</a>, <a href=\"https://www.d20pfsrd.com/skills/stealth\">Stealth</a>, <a href=\"https://www.d20pfsrd.com/skills/swim\">Swim</a>.</li> </ul> <h2>Traits</h2> <p>A magical beast possesses the following traits (unless otherwise noted in a creature's entry).</p> <ul> <li><a href=\"https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Darkvision\">Darkvision</a> 60 feet.</li> <li><a href=\"https://www.d20pfsrd.com/gamemastering/special-abilities#TOC-Low-Light-Vision\">Low-light vision</a>.</li> <li>Proficient with its natural weapons only.</li> <li>Proficient with no armor.</li> <li>Magical beasts breathe, eat, and sleep.</li> </ul>"
+        },
+        "hd": 10,
+        "hp": 0,
+        "level": 17,
+        "savingThrows": {
+          "fort": {
+            "value": "high"
+          },
+          "ref": {
+            "value": "high"
+          }
+        },
+        "skillsPerLevel": 2,
+        "subType": "racial"
+      },
+      "type": "class",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.JArbX3PUwdsyNIDk",
+      "flags": {
+        "ffd20-pf1": {
+          "mp": {
+            "auto": "no"
+          }
+        }
+      }
+    },
+    {
+      "_id": "SKTapneByYum30sx",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/01_Orders/01/free_stance.png",
+      "name": "Chocobo Bite",
+      "system": {
+        "actions": [
+          {
+            "_id": "paaCtTQBUiLlOirR",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 1
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "attackBonus": "1",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "2d6",
+                  "types": [
+                    "piercing"
+                  ]
+                }
+              ]
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/01_Orders/01/free_stance.png",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "tag": "chocoboBite"
+          }
+        ],
+        "description": {
+          "value": "<p>The peck of a chocobo</p>"
+        },
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.SKTapneByYum30sx",
+      "flags": {}
+    },
+    {
+      "_id": "ao4cc6DVzTmPhdH5",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/endurance.png",
+      "name": "Endurance",
+      "system": {
+        "description": {
+          "value": "<em>Harsh conditions or long exertions do not easily tire you.</em><br/><br/><b>Benefits</b><br/>You gain a +4 bonus on the following checks and saves: Swim checks made to resist nonlethal damage from exhaustion; Constitution checks made to continue running; Constitution checks made to avoid nonlethal damage from a forced march; Constitution checks made to hold your breath; Constitution checks made to avoid nonlethal damage from starvation or thirst; Fortitude saves made to avoid nonlethal damage from hot or cold environments; and Fortitude saves made to resist damage from suffocation.<br/><br/>You may sleep in light or medium armor without becoming fatigued.<br/><br/><b>Normal</b><br/>A character without this feat who sleeps in medium or heavier armor is fatigued the next day."
+        },
+        "tags": [
+          "PFS",
+          "General"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.ao4cc6DVzTmPhdH5",
+      "flags": {}
+    },
+    {
+      "_id": "WzwMRWqQTBWn7Fpr",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/run.jpg",
+      "name": "Run",
+      "system": {
+        "description": {
+          "value": "                <i>You are swift of foot.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> When running, you move five times your normal speed (if wearing medium, light, or no armor and carrying no more than a medium load) or four times your speed (if wearing heavy armor or carrying a heavy load). If you make a jump after a running start (see the Acrobatics skill description), you gain a +4 bonus on your Acrobatics check. While running, you retain your Dexterity bonus to your Armor Class.</p></p>\n            <br />\n                <p><b>Normal</b></p>\n                <p><p> You move four times your speed while running (if wearing medium, light, or no armor and carrying no more than a medium load) or three times your speed (if wearing heavy armor or carrying a heavy load), and you lose your Dexterity bonus to AC.</p></p>"
+        },
+        "tags": [
+          "General",
+          "Movement"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.WzwMRWqQTBWn7Fpr",
+      "flags": {}
+    },
+    {
+      "_id": "C3kzNVw6U6MpLa6m",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/01_Orders/01/free_stance.png",
+      "name": "Chocobo Talons",
+      "system": {
+        "actions": [
+          {
+            "_id": "YXctnTooF5r1rdsg",
+            "ability": {
+              "attack": "str",
+              "damage": "str",
+              "damageMult": 0.5
+            },
+            "actionType": "mwak",
+            "activation": {
+              "type": "attack"
+            },
+            "attackBonus": "1",
+            "attackName": "Left Talon",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "1d6",
+                  "types": [
+                    "slashing"
+                  ]
+                }
+              ]
+            },
+            "extraAttacks": {
+              "manual": [
+                {
+                  "name": "Right Talon"
+                }
+              ],
+              "type": "custom"
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/01_Orders/01/free_stance.png",
+            "name": "Attack",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "units": "melee"
+            },
+            "tag": "chocoboTalons"
+          }
+        ],
+        "description": {
+          "value": "<p>The claw of a chocobo</p>"
+        },
+        "proficient": true,
+        "subType": "natural",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "attack",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.C3kzNVw6U6MpLa6m",
+      "flags": {}
+    },
+    {
+      "_id": "PvPrtbUU7uNv6Hj9",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/dodge.jpg",
+      "name": "Dodge",
+      "system": {
+        "changes": [
+          {
+            "_id": "9onhsept",
+            "formula": "1",
+            "target": "ac",
+            "type": "dodge"
+          }
+        ],
+        "description": {
+          "value": "                <i>Your training and reflexes allow you to react swiftly to avoid an opponents' attacks.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Dex 13.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain a +1 dodge bonus to your AC. A condition that makes you lose your Dex bonus to AC also makes you lose the benefits of this feat.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Defensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.PvPrtbUU7uNv6Hj9",
+      "flags": {}
+    },
+    {
+      "_id": "eyxnF3AC62yGJWin",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/01_Orders/01/healer_stance.png",
+      "name": "Choco Cure",
+      "system": {
+        "abilityType": "su",
+        "actions": [
+          {
+            "_id": "etvzKxX5RMGJBuz8",
+            "actionType": "heal",
+            "activation": {
+              "type": "standard"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "3d6+4",
+                  "types": [
+                    "Healing"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-MainCommand%20-%20Others/01_Orders/01/healer_stance.png",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "personal",
+              "units": "ft",
+              "value": "30"
+            },
+            "tag": "chocoCure",
+            "target": {
+              "value": "itself or an ally"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Bestows healing on itself or an ally within 30 feet for 3d6+4 points of damage. Blue mages may learn this ability as a 2nd level spell (Knowledge: Arcana DC 19).</p>"
+        },
+        "showInQuickbar": true,
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "per": "day",
+          "value": 10
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.eyxnF3AC62yGJWin",
+      "flags": {}
+    },
+    {
+      "_id": "0q91Ng8OZaSyuhXr",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/chocobo/Company_Chocobo_Mount_Rainbow.png",
+      "name": "Mount - Race - Rainbow Chocobo",
+      "system": {
+        "changes": [
+          {
+            "_id": "di7titwh",
+            "formula": "16",
+            "target": "str",
+            "type": "racial"
+          },
+          {
+            "_id": "eddmmljh",
+            "formula": "12",
+            "target": "dex",
+            "type": "racial"
+          },
+          {
+            "_id": "pyouzuvo",
+            "formula": "14",
+            "target": "con",
+            "type": "racial"
+          },
+          {
+            "_id": "th1th0z0",
+            "formula": "0",
+            "target": "int",
+            "type": "racial"
+          },
+          {
+            "_id": "9pzkxyod",
+            "formula": "10",
+            "target": "wis",
+            "type": "racial"
+          },
+          {
+            "_id": "gd04rx0v",
+            "formula": "2",
+            "target": "cha",
+            "type": "racial"
+          },
+          {
+            "_id": "4ec2vqci",
+            "formula": "11",
+            "target": "nac",
+            "type": "racial"
+          },
+          {
+            "_id": "kfb5pcgy",
+            "formula": "60",
+            "target": "landSpeed",
+            "type": "racial"
+          },
+          {
+            "_id": "c8wcu268",
+            "formula": "20",
+            "target": "climbSpeed",
+            "type": "racial"
+          },
+          {
+            "_id": "7a41dbm0",
+            "formula": "160",
+            "target": "flySpeed",
+            "type": "racial"
+          },
+          {
+            "_id": "wzwtsjj5",
+            "formula": "40",
+            "target": "swimSpeed",
+            "type": "racial"
+          },
+          {
+            "_id": "3k4e1wx7",
+            "formula": "11",
+            "target": "skill.acr",
+            "type": "racial"
+          },
+          {
+            "_id": "0nloh5ds",
+            "formula": "8",
+            "target": "skill.ste",
+            "type": "racial"
+          },
+          {
+            "_id": "r6dlauq2",
+            "formula": "3",
+            "target": "skill.per",
+            "type": "racial"
+          }
+        ],
+        "creatureSubtypes": [
+          "avian"
+        ],
+        "creatureTypes": [
+          "magicalBeast"
+        ],
+        "description": {
+          "value": "<p>The rainbow-plumed chocobo is considered the legendary chocobo. Some believe they're a myth but who really knows.</p> <p>STARTING STATISTICS</p> <p>Size: Large; Speed: 90 ft., Climb 20 ft., Fly 160 ft. (average), Swim 40 ft.; AC: +11 natural armor; Attack: bite (1d8), claw (1d6); Ability Scores: Str 26, Dex 22, Con 24, Int 10, Wis 20, Cha 12; Special Qualities: darkvision 60 ft, scent, Low-light vision</p> <h5>SPECIAL ABILITIES</h5> <h3>Choco Cure (Ex)</h3> <p>10/day, a rainbow chocobo can bestow healing on itself or an ally within 30 feet for 3d6+4 points of damage. Blue mages may learn this ability as a 2nd level spell (Knowledge: Arcana DC 19).</p> <h3>Choco Halo (Su)</h3> <p>1/day, a rainbow chocobo casts a halo on its ally. This halo grants Reraise, Float, and Haste status for 1 minute. Blue mage may learn this ability as an 8th level spell (DC 31).</p> <h3>Choco Meteor (Su)</h3> <p>5/day, a rainbow chocobo can fire one meteor off towards its target. The rainbow chocobo summons a molten meteor into the sky to rain your enemies those within the area of effect take 10d6 points of damage (half fire, half earth) and must make a Reflex save (DC 18) for half. Blue mages may learn this ability as a 5th level spell (Knowledge: Arcana DC 25).</p> <h3>Choco Omnishot (Su)</h3> <p>1/day, a rainbow chocobo can blast an opponent with prismatic energies all at once within 30 ft. The rainbow chocobo must make a ranged touch attack (+21), if it hits, the attack deals 16d6+40 points of prismatic damage (2d6+5 damage per element). Blue mages may learn this ability as a 9th level spell (DC 33).</p> <h3>Acrobatics (Ex)</h3> <p>Rainbow chocobos are natural at acrobatics. It gains a +8 bonus on Acrobatics checks. It can also take 10 on Acrobatics checks, even if stress or distractions would otherwise prevent it from doing so.</p> <h3>Camouflage (Ex)</h3> <p>Rainbow chocobos can use Stealth to hide in any sort of natural terrain, even if the terrain does not grant cover or concealment.</p> <h3>Climbing (Ex)</h3> <p>Rainbow chocobos are natural climbers. It has a climb speed of 20 feet and gains a +8 bonus on Climb checks. It can also take 10 on Climb checks, even if stress or distractions would otherwise prevent it from doing so. Also, it is never flat-footed while climbing.</p> <h3>Sandwalking (Ex)</h3> <p>Rainbow chocobos travels at full speed across sand, rocky ground, or dust, and leaves no trail behind unless it chooses to.</p> <h3>Snow Move (Ex)</h3> <p>Because of its large, fur-covered claws, rainbow chocobos suffer no penalties for moving through snow-covered terrain.</p> <h3>Stealth (Ex)</h3> <p>Rainbow chocobos are natural hiders. It gains a +8 bonus on Stealth checks. It can also take 10 on Stealth checks, even if stress or distractions would otherwise prevent it from doing so. Also, it is never flat-footed while hiding.</p> <h3>Swimming (Ex)</h3> <p>Rainbow chocobos are natural swimmers. It has a swim speed of 40 feet and gains a +8 bonus on Swim checks. It can also take 10 on Swim checks, even if stress or distractions would otherwise prevent it from doing so.</p> <h3>Water Walking (Ex)</h3> <p>Rainbow chocobos have the ability to walk on water while running. A rainbow chocobo that is running, can walk on water as if it was a solid surface. If it ever stops running, it loses its ability, although it can resume this ability anytime.</p>"
+        },
+        "flags": {
+          "dictionary": {
+            "Size": "Large"
+          }
+        }
+      },
+      "type": "race",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.0q91Ng8OZaSyuhXr",
+      "flags": {}
+    },
+    {
+      "_id": "W27i4iy72D8DuXaE",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/improved-initiative.jpg",
+      "name": "Improved Initiative",
+      "system": {
+        "changes": [
+          {
+            "_id": "ign7okhi",
+            "formula": "4",
+            "target": "init",
+            "type": "untyped"
+          }
+        ],
+        "description": {
+          "value": "                <i>Your quick reflexes allow you to react rapidly to danger.</i>\n                <br />\n                <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +4 bonus on initiative checks.</p></p>"
+        },
+        "tags": [
+          "Combat"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.W27i4iy72D8DuXaE",
+      "flags": {}
+    },
+    {
+      "_id": "Nwr8z6aZz0Fn08sN",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/weapon-focus.jpg",
+      "name": "Weapon Focus Bite",
+      "system": {
+        "description": {
+          "value": "                <i>Choose one type of weapon. You can also choose unarmed strike or grapple (or ray, if you are a spellcaster) as your weapon for the purposes of this feat.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Proficiency with selected weapon, base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain a +1 bonus on all attack rolls you make using the selected weapon.</p></p>\n            <br />\n                <p><b>Special</b></p>\n                <p><p> You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new type of weapon.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Weapon",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.Nwr8z6aZz0Fn08sN",
+      "flags": {}
+    },
+    {
+      "_id": "slTszeRTOZCogPZH",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Acrobatics",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<p>Naturals at acrobatics. It gains a +8 bonus on Acrobatics checks. It can also take 10 on Acrobatics checks, even if stress or distractions would otherwise prevent it from doing so.</p>"
+        },
+        "subType": "trait",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.slTszeRTOZCogPZH",
+      "flags": {}
+    },
+    {
+      "_id": "3snDtRnbg5NJa8vx",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Climbing",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<p>Naturals at climbing. It has a climb speed of 20 feet and gains a +8 bonus on Climb checks. It can also take 10 on Climb checks, even if stress or distractions would otherwise prevent it from doing so. Also, it is never flat-footed while climbing.</p>"
+        },
+        "subType": "trait",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.3snDtRnbg5NJa8vx",
+      "flags": {}
+    },
+    {
+      "_id": "Gd1Ms7kgmMKM62ac",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Swimming",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<p>Natural born swimmer. You have a swim speed of 40 feet and gains a +8 bonus on Swim checks. It can also take 10 on Swim checks, even if stress or distractions would otherwise prevent you from doing so.</p>"
+        },
+        "subType": "trait",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.Gd1Ms7kgmMKM62ac",
+      "flags": {}
+    },
+    {
+      "_id": "7SRvMcHrpE4BXwCZ",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Water Walking",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<p>Ability to walk on water while running. While running you can walk on water as if it was a solid surface. If you ever stops running, you loses your ability, although you can resume this ability anytime.</p>"
+        },
+        "subType": "trait",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.7SRvMcHrpE4BXwCZ",
+      "flags": {}
+    },
+    {
+      "_id": "37RpxHiHtI8TLmHY",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/diehard.jpg",
+      "name": "Diehard",
+      "system": {
+        "description": {
+          "value": "                <i>You are especially hard to kill. Not only do your wounds automatically stabilize when grievously injured, but you can remain conscious and continue to act even at death's door.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Endurance.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> When your hit point total is below 0, but you are not dead, you automatically stabilize. You do not need to make a Constitution check each round to avoid losing additional hit points. You may choose to act as if you were disabled, rather than dying. You must make this decision as soon as you are reduced to negative hit points (even if it isn't your turn). If you do not choose to act as if you were disabled, you immediately fall unconscious.</p><p>When using this feat, you are staggered. You can take a move action without further injuring yourself, but if you perform any standard action (or any other action deemed as strenuous, including some swift actions, such as casting a quickened spell) you take 1 point of damage after completing the act. If your negative hit points are equal to or greater than your Constitution score, you immediately die.</p></p>\n            <br />\n                <p><b>Normal</b></p>\n                <p><p> A character without this feat who is reduced to negative hit points is unconscious and dying.</p></p>"
+        },
+        "tags": [
+          "General"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.37RpxHiHtI8TLmHY",
+      "flags": {}
+    },
+    {
+      "_id": "iaM92zD2EzVXSjjH",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/weapon-focus.jpg",
+      "name": "Weapon Focus Talon",
+      "system": {
+        "description": {
+          "value": "                <i>Choose one type of weapon. You can also choose unarmed strike or grapple (or ray, if you are a spellcaster) as your weapon for the purposes of this feat.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Proficiency with selected weapon, base attack bonus +1.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You gain a +1 bonus on all attack rolls you make using the selected weapon.</p></p>\n            <br />\n                <p><b>Special</b></p>\n                <p><p> You can gain this feat multiple times. Its effects do not stack. Each time you take the feat, it applies to a new type of weapon.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Weapon",
+          "Offensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.iaM92zD2EzVXSjjH",
+      "flags": {}
+    },
+    {
+      "_id": "BQPtCbm2NiJ2l3V9",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Camouflage",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<p>Can use Stealth to hide in any sort of natural terrain, even if the terrain does not grant cover or concealment.</p>"
+        },
+        "subType": "trait",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.BQPtCbm2NiJ2l3V9",
+      "flags": {}
+    },
+    {
+      "_id": "BnpibdiiyF07oaQL",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Stealth",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<p>Natural born hider. You gains a +8 bonus on Stealth checks. You can also take 10 on Stealth checks, even if stress or distractions would otherwise prevent you from doing so. Also, you are never flat-footed while hiding.</p>"
+        },
+        "subType": "trait",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.BnpibdiiyF07oaQL",
+      "flags": {}
+    },
+    {
+      "_id": "C65J9w0824ND3H6Y",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/13_BLM/foul.png",
+      "name": "Choco Meteor",
+      "system": {
+        "abilityType": "su",
+        "actions": [
+          {
+            "_id": "lJUQl2Fmo4NdaFuQ",
+            "actionType": "spellsave",
+            "activation": {
+              "type": "standard"
+            },
+            "damage": {
+              "parts": [
+                {
+                  "formula": "10d6",
+                  "types": [
+                    "fire"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvP/13_BLM/foul.png",
+            "measureTemplate": {
+              "size": "20",
+              "type": "circle"
+            },
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "footer": [
+                "Dimmed status effect for [1d4] rounds if fort failed"
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "melee",
+              "units": "ft",
+              "value": "800"
+            },
+            "save": {
+              "dc": "18",
+              "description": "Reflex for half",
+              "type": "ref"
+            },
+            "tag": "chocoMeteor",
+            "target": {
+              "value": "One Foe"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Fire one meteor off towards its targeted location within 800 ft. from him. Summoning a molten meteor into the sky to rain your enemies those within the area of effect take 10d6 points of damage (half fire, half earth) and must make a Reflex save (DC 18) for half. Blue mages may learn this ability as a 5th level spell (Knowledge: Arcana DC 25).</p>"
+        },
+        "showInQuickbar": true,
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "per": "day",
+          "value": 5
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.C65J9w0824ND3H6Y",
+      "flags": {}
+    },
+    {
+      "_id": "e8jiZLYIaitiD8eM",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/01_PLD/TankRollAction/ultimatum.png",
+      "name": "Choco Halo",
+      "system": {
+        "abilityType": "su",
+        "actions": [
+          {
+            "_id": "GsVcKmwFUhrS4cVD",
+            "activation": {
+              "type": "standard"
+            },
+            "duration": {
+              "units": "minute",
+              "value": "1"
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/01_PLD/TankRollAction/ultimatum.png",
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "notes": {
+              "effect": [
+                "his halo grants Reraise, Float, and Haste status for 1 minute"
+              ]
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "personal",
+              "units": "ft",
+              "value": "30"
+            },
+            "tag": "chocoHalo",
+            "target": {
+              "value": "Ally"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Cast a halo on its ally. This halo grants Reraise, Float, and Haste status for 1 minute. Blue mage may learn this ability as an 8th level spell (DC 31).</p>"
+        },
+        "showInQuickbar": true,
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "per": "day",
+          "value": 1
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.e8jiZLYIaitiD8eM",
+      "flags": {}
+    },
+    {
+      "_id": "fFaw0fyIKGA64XLs",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/skills/yellow_23.jpg",
+      "name": "Improved Natural Attack Bite",
+      "system": {
+        "description": {
+          "value": "<em>Attacks made by one of this creature's natural attacks leave vicious wounds.</em><br/><br/><b>Prerequisites</b><br/>Natural weapon, base attack bonus +4.<br/><br/><b>Benefits</b><br/>Choose one of the creature's natural attack forms (not an unarmed strike). The damage for this natural attack increases by one step on the following list, as if the creature's size had increased by one category. Damage dice increase as follows: 1d2, 1d3, 1d4, 1d6, 1d8, 2d6, 3d6, 4d6, 6d6, 8d6, 12d6.<br/><br/> A weapon or attack that deals 1d10 points of damage increases as follows: 1d10, 2d8, 3d8, 4d8, 6d8, 8d8, 12d8."
+        },
+        "tags": [
+          "Monster"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.fFaw0fyIKGA64XLs",
+      "flags": {}
+    },
+    {
+      "_id": "7OUohX8tFXqCHJ04",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "systems/pf1/icons/feats/mobility.jpg",
+      "name": "Mobility",
+      "system": {
+        "description": {
+          "value": "                <i>You can easily move through a dangerous melee.</i>\n                <br />\n                <br />\n                <p><b>Prerequisites</b></p>\n                <p> Dex 13, Dodge.</p>\n            <br />\n                <p><b>Benefits</b></p>\n                <p><p> You get a +4 dodge bonus to Armor Class against attacks of opportunity caused when you move out of or within a threatened area. A condition that makes you lose your Dexterity bonus to Armor Class (if any) also makes you lose dodge bonuses.</p><p>Dodge bonuses stack with each other, unlike most types of bonuses.</p></p>"
+        },
+        "tags": [
+          "Combat",
+          "Movement",
+          "Defensive"
+        ],
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.7OUohX8tFXqCHJ04",
+      "flags": {}
+    },
+    {
+      "_id": "RluCmSxrqYVdOc2S",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Sandwalking",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<p>Ability to travel at full speed across sand, rocky ground, or dust, and leaves no trail behind unless it chooses to.</p>"
+        },
+        "subType": "trait",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.RluCmSxrqYVdOc2S",
+      "flags": {}
+    },
+    {
+      "_id": "tYIlzFj40c2YtbjW",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "icons/svg/mystery-man.svg",
+      "name": "Snow Move",
+      "system": {
+        "abilityType": "ex",
+        "description": {
+          "value": "<p>Because of its large, fur-covered claws, purple chocobos suffer no penalties for moving through snow-covered terrain.</p>"
+        },
+        "subType": "trait",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "value": 0
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.tYIlzFj40c2YtbjW",
+      "flags": {}
+    },
+    {
+      "_id": "AT9jgQna2jWloVhM",
+      "_stats": {
+        "coreVersion": "12.331"
+      },
+      "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/13_BLM/transpose.png",
+      "name": "Choco Omnishot",
+      "system": {
+        "abilityType": "su",
+        "actions": [
+          {
+            "_id": "ohqYIFTfod49OMks",
+            "ability": {
+              "attack": "dex"
+            },
+            "actionType": "rsak",
+            "activation": {
+              "type": "standard"
+            },
+            "attackName": "Vs Touch",
+            "damage": {
+              "parts": [
+                {
+                  "formula": "2d6+5",
+                  "types": [
+                    "fire"
+                  ]
+                },
+                {
+                  "formula": "2d6+5",
+                  "types": [
+                    "ice"
+                  ]
+                },
+                {
+                  "formula": "2d6+5",
+                  "types": [
+                    "lightning"
+                  ]
+                },
+                {
+                  "formula": "2d6+5",
+                  "types": [
+                    "water"
+                  ]
+                },
+                {
+                  "formula": "2d6+5",
+                  "types": [
+                    "earth"
+                  ]
+                },
+                {
+                  "formula": "2d6+5",
+                  "types": [
+                    "wind"
+                  ]
+                },
+                {
+                  "formula": "2d6+5",
+                  "types": [
+                    "dark"
+                  ]
+                },
+                {
+                  "formula": "2d6+5",
+                  "types": [
+                    "light"
+                  ]
+                }
+              ]
+            },
+            "duration": {
+              "units": "inst"
+            },
+            "img": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/FFXIVIcons-Battle-PvE/13_BLM/transpose.png",
+            "measureTemplate": {
+              "size": "20",
+              "type": "circle"
+            },
+            "name": "Use",
+            "naturalAttack": {
+              "secondary": {
+                "attackBonus": "-5"
+              }
+            },
+            "powerAttack": {
+              "multiplier": 0
+            },
+            "range": {
+              "minUnits": "melee",
+              "units": "ft",
+              "value": "30"
+            },
+            "save": {
+              "dc": "13",
+              "description": "Reflex Negates",
+              "type": "ref"
+            },
+            "tag": "chocoOmnishot",
+            "target": {
+              "value": "One Foe"
+            }
+          }
+        ],
+        "description": {
+          "value": "<p>Blast an opponent with prismatic energies all at once within 30 ft. Make a ranged touch attack (+21), if it hits, the attack deals 16d6+40 points of prismatic damage (2d6+5 damage per element). Blue mages may learn this ability as a 9th level spell (DC 33).</p>"
+        },
+        "showInQuickbar": true,
+        "subType": "racial",
+        "uses": {
+          "autoDeductChargesCost": "1",
+          "per": "day",
+          "value": 1
+        }
+      },
+      "type": "feat",
+      "effects": [],
+      "_key": "!actors.items!TVpof31F8izYnMSh.AT9jgQna2jWloVhM",
+      "flags": {}
+    }
+  ],
+  "name": "Chocobo - Rainbow",
+  "prototypeToken": {
+    "disposition": 0,
+    "height": 2,
+    "sight": {
+      "enabled": true
+    },
+    "texture": {
+      "src": "modules/ffd20-pf1/assets/ffd20-system/icons/ffxiv_icons/chocobo/Company_Chocobo_Mount_Rainbow.png"
+    },
+    "width": 2
+  },
+  "system": {
+    "attributes": {
+      "quadruped": false,
+      "spells": {
+        "spellbooks": {
+          "primary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Primary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "secondary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Secondary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          },
+          "spelllike": {
+            "autoSpellLevelCalculation": false,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Spell-likes",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            },
+            "spellPreparationMode": "prepared"
+          },
+          "tertiary": {
+            "autoSpellLevels": true,
+            "cl": {
+              "base": 0,
+              "total": 0,
+              "value": 0
+            },
+            "name": "Tertiary",
+            "spellPoints": {
+              "max": 0,
+              "value": 0
+            }
+          }
+        }
+      }
+    },
+    "details": {
+      "biography": {
+        "value": "<p>A bird-like creature with a pleasant temperament. Its choco cure can mend the wounds of its allies. The yellow chocobo can be found almost anywhere and are the most common bred type.</p>"
+      },
+      "cr": {
+        "base": 10
+      }
+    },
+    "skills": {
+      "acr": {
+        "background": false,
+        "mod": 0,
+        "rank": 12,
+        "value": 0
+      },
+      "apr": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "blf": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "clm": {
+        "background": false,
+        "mod": 0,
+        "rank": 13,
+        "value": 0
+      },
+      "crf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "dev": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dip": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "dis": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "esc": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "fly": {
+        "background": false,
+        "mod": 0,
+        "rank": 19,
+        "value": 0
+      },
+      "han": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "hea": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "int": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kar": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kdu": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ken": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kge": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "khi": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "klo": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kna": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kno": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "kpl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "kre": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "lin": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "per": {
+        "background": false,
+        "mod": 0,
+        "rank": 11,
+        "value": 0
+      },
+      "prf": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "pro": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "rid": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "sen": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "slt": {
+        "background": true,
+        "mod": 0,
+        "value": 0
+      },
+      "spl": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "ste": {
+        "background": false,
+        "mod": 0,
+        "rank": 19,
+        "value": 0
+      },
+      "sur": {
+        "background": false,
+        "mod": 0,
+        "rank": 14,
+        "value": 0
+      },
+      "swm": {
+        "background": false,
+        "mod": 0,
+        "rank": 13,
+        "value": 0
+      },
+      "umd": {
+        "background": false,
+        "mod": 0,
+        "value": 0
+      },
+      "drive": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "technology": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "navigate": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "pilot": {
+        "background": true,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      },
+      "repair": {
+        "background": false,
+        "mod": 0,
+        "value": 0,
+        "custom": true
+      }
+    },
+    "traits": {
+      "senses": {
+        "custom": "Darkvision 60 ft., low-light vision scent",
+        "ll": {
+          "enabled": true
+        }
+      },
+      "size": "lg"
+    }
+  },
+  "type": "npc",
+  "effects": [],
+  "_key": "!actors!TVpof31F8izYnMSh",
+  "flags": {}
+}

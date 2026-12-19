@@ -1,0 +1,53 @@
+{
+  "_id": "mms2nF0kkbAIxXsd",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Scaled Toughness",
+  "system": {
+    "actions": [
+      {
+        "_id": "dYNyFcNgFPTJHHYK",
+        "activation": {
+          "type": "swift"
+        },
+        "duration": {
+          "units": "turn",
+          "value": "2*@classes.berserker.level"
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Dragoner"
+      ]
+    },
+    "description": {
+      "value": "<p>At 7th level, the dragoner can manifest the scaly toughness of dragonkind. Once per day as a swift action, he can harden his skin, giving it a scaly appearance and granting him DR 10/magic. During this time, he is also immune to paralysis and sleep effects. This effect lasts for a number of rounds equal to his berserker level. At 13th level, he can use this ability twice per day. At 19th level, he can use this ability three times per day.</p> <p>This ability replaces damage reduction.</p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "maxFormula": "(floor(([[@classes.berserker.level]]-1) / 6))",
+      "per": "day",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!mms2nF0kkbAIxXsd",
+  "flags": {}
+}

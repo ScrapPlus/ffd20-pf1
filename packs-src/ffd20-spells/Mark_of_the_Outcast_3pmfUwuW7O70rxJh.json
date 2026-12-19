@@ -1,0 +1,60 @@
+{
+  "_id": "3pmfUwuW7O70rxJh",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "88GTI3kNINFELZnc",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Mark of the Outcast",
+  "system": {
+    "actions": [
+      {
+        "_id": "5MiZzjGd1m2sajLM",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard",
+          "unchained": {
+            "cost": 2,
+            "type": "action"
+          }
+        },
+        "duration": {
+          "units": "spec",
+          "value": "[[@cl]] rounds (D)"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "name": "Use",
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<hr /> <p>This spell creates an indelible mark on the subject's face (or other upper body part, if the subject doesn't have a head). The mark is visible to normal vision, low-light vision, and darkvision. The wearer of such a mark takes a -5 circumstance penalty on Bluff and Diplomacy checks and a -2 penalty to Armor Class.</p> <hr /> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/m/mark-of-the-outcast/\">Mark of the Outcast</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Dark Knight": 1
+      },
+      "elementalSchool": {}
+    },
+    "school": "nec",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!3pmfUwuW7O70rxJh",
+  "flags": {}
+}

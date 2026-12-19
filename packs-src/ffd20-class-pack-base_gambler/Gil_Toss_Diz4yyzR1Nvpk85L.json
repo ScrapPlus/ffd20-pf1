@@ -1,0 +1,49 @@
+{
+  "_id": "Diz4yyzR1Nvpk85L",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Gil Toss",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "hxIV2ElQu0HbXGKm",
+        "activation": {
+          "type": "special"
+        },
+        "attackName": "Coin 1 vs touch in first range",
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Gambler"
+      ]
+    },
+    "description": {
+      "value": "<p>At 1st level, a gambler places his material fortunes on the line to make an attack. The gambler can turn up to three coins into deadly projectiles that gain the velocity of a bullet when thrown. The coins retain their normal appearance but can be used as simple thrown weapons with a range increment of 20 feet and a critical multiplier of &times;2. The transmuted coins are treated as ammunition for the purposes of drawing them. Like firearm bullets, the coins deal bludgeoning and piercing damage, and attacks with them are resolved as touch attacks within the first range increment. Regardless of whether a transmuted coin hits or misses the target, it is destroyed after the attack. Only the gambler can make attacks with the coins, though other creatures can safely handle them without discharging the ability.</p> <p>The gambler can make a single ranged attack with a coin as part of using this ability. Different types of coins create different bullet effects. 1-gil coins deal 2d4 points of damage. 10-gil coins deal 2d6 points of damage and count as silver for the purpose of overcoming damage reduction. 100-gil coins deal 2d8 points of damage, count as masterwork weapons, and are treated as adamantine weapons for the purposes of overcoming damage reduction and bypassing hardness. 1,000-gil coins deal 2d10 points of damage and count as +1 weapons (that improves by 1 for every four gambler levels after 1st). All coin bullets deal an additional 1 point of damage per two gambler levels (to a maximum of an extra 10 points of damage at 20th level).</p> <p> </p> <p>At 7th level. the gambler can throw an additional coin at a -5 penalty as part of a full-attack. At 14th level, he can throw a third coin at a -10 penalty.</p> <p>@Compendium[ffd20-pf1.ffd20-class-pack-base_gambler.pKC10IkTHpram7YB]{Gil Toss 1-gil coin}</p> <p>@Compendium[ffd20-pf1.ffd20-class-pack-base_gambler.5WBooiCkdVtuxCdJ]{Gil Toss 10-gil coin}</p> <p>@Compendium[ffd20-pf1.ffd20-class-pack-base_gambler.70zTk7PBQ4xFVA2D]{Gil Toss 100-gil coin}</p> <p>@Compendium[ffd20-pf1.ffd20-class-pack-base_gambler.IhxbIdnQ6ubB32is]{Gil Toss 1000-gil coin}</p> <p><a href=\"https://www.finalfantasyd20.com/classes/base-classes/gambler/#gil-toss\">Gill Toss</a></p>"
+    },
+    "subType": "classFeat",
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!Diz4yyzR1Nvpk85L",
+  "flags": {}
+}

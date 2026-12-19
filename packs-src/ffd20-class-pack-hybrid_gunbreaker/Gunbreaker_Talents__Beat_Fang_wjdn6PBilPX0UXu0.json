@@ -1,0 +1,33 @@
+{
+  "_id": "wjdn6PBilPX0UXu0",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Gunbreaker Talents: Beat Fang",
+  "system": {
+    "abilityType": "ex",
+    "associations": {
+      "classes": [
+        "Gunbreaker"
+      ]
+    },
+    "description": {
+      "value": "<p>When using a gun arm with a trigger attack, the gunbreaker can fire the gun arm's trigger attack as a melee touch attack in place of a regular melee attack, dealing its firearm damage.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunbreaker Talents"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wjdn6PBilPX0UXu0",
+  "flags": {}
+}

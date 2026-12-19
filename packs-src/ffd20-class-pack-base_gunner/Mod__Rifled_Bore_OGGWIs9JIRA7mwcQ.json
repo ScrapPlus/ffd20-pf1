@@ -1,0 +1,38 @@
+{
+  "_id": "OGGWIs9JIRA7mwcQ",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Mod: Rifled Bore",
+  "system": {
+    "associations": {
+      "classes": [
+        "Gunner"
+      ]
+    },
+    "contextNotes": [
+      {
+        "target": "rangedWeapon",
+        "text": "Weapon has an additional +10 range."
+      }
+    ],
+    "description": {
+      "value": "<p><strong>Cost:</strong> 1,000 gil</p> <p>Increase the range of his firearm by 10 feet. This modification can be selected more than once.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Gunsmith Modification"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!OGGWIs9JIRA7mwcQ",
+  "flags": {}
+}

@@ -1,0 +1,54 @@
+{
+  "_id": "ipAs93nxyRLa5EiM",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "img": "icons/svg/item-bag.svg",
+  "name": "Necromancy Talent: Mass Bolster",
+  "system": {
+    "abilityType": "su",
+    "actions": [
+      {
+        "_id": "Y02NhMUyWW4RTZCN",
+        "activation": {
+          "type": "special",
+          "unchained": {
+            "type": "special"
+          }
+        },
+        "img": "icons/svg/item-bag.svg",
+        "name": "Use",
+        "naturalAttack": {
+          "secondary": {
+            "attackBonus": "-5"
+          }
+        },
+        "powerAttack": {
+          "multiplier": 0
+        }
+      }
+    ],
+    "associations": {
+      "classes": [
+        "Necromancer"
+      ]
+    },
+    "description": {
+      "value": "<p><strong>Prerequisite:</strong> Bolster class feature</p> <hr /> <p>The necromancer can use his bolster ability to target multiple undead equal to his Charisma modifier.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "Necromancy Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!ipAs93nxyRLa5EiM",
+  "flags": {}
+}

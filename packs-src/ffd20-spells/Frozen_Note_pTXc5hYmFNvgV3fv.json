@@ -1,0 +1,65 @@
+{
+  "_id": "pTXc5hYmFNvgV3fv",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "95s7SHBhK2xOrbZ9",
+  "img": "systems/pf1/icons/actions/quill-ink.svg",
+  "name": "Frozen Note",
+  "system": {
+    "actions": [
+      {
+        "_id": "qdDparQP7gT5VLaF",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "area": "30-ft.-radius emanation centered on you",
+        "duration": {
+          "units": "spec",
+          "value": "[[1 + @ablMod]] rounds"
+        },
+        "img": "systems/pf1/icons/actions/quill-ink.svg",
+        "measureTemplate": {
+          "size": "30",
+          "type": "circle"
+        },
+        "name": "Use",
+        "range": {
+          "units": "personal"
+        },
+        "save": {
+          "description": "Will partial -- see description",
+          "type": "will"
+        },
+        "target": {
+          "value": "creatures within 30 ft"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>You produce and sustain a single perfect musical note that holds nearby creatures, friend as well as foe, utterly spellbound until you stop singing. Affected creatures are both paralyzed and oblivious to their surroundings so long as you maintain the note.</p> <p>Maintaining this note requires your absolute attention; if you take damage or take any other action, including moving from your current square, the song instantly ends. Creatures that succeed in their initial Saving Throw must make a new one for each round they spend within the area of the song until they fail and become captivated. Creatures with 4 or more Hit Dice greater than your caster level are not affected by this song. However, those with 4 or more Hit Dice less than your caster level do not receive a Saving Throw to resist it. The note is so clear and flawless that less than extraordinary attempts to avoid hearing it merely grant targets a bonus on their saving throws. Targets get a +2 circumstance bonus on their Saving Throw for each barrier between your voice and their ears. This includes such things as a creature stopping up its ears with wax, closing all windows and doors in a nearby building, or even crawling into a barrel and pulling down the top.</p> <p>If a target that had previously made its Saving Throw loses the benefit of one or more of its barriers it must immediately make a new Saving Throw. Similarly, any target that had previously failed its Saving Throw gets a new save each time it gains the protection of a barrier.</p> <p> </p> <p><a href=\"https://www.finalfantasyd20.com/magic/spells/f/frozen-note/\">Frozen Note</a></p>"
+    },
+    "learnedAt": {
+      "class": {
+        "Bard": 5
+      },
+      "elementalSchool": {}
+    },
+    "level": 5,
+    "school": "enf",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!pTXc5hYmFNvgV3fv",
+  "flags": {}
+}

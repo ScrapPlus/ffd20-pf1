@@ -1,0 +1,72 @@
+{
+  "_id": "jVp0ZVu0fWV8TsuE",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "Bwi8Z5hE1k3UOalu",
+  "img": "systems/pf1/icons/actions/spell-book.svg",
+  "name": "Unnatural Lust",
+  "system": {
+    "actions": [
+      {
+        "_id": "NU3459VCThzI3Ciq",
+        "actionType": "spellsave",
+        "activation": {
+          "type": "standard"
+        },
+        "duration": {
+          "units": "round",
+          "value": "1"
+        },
+        "img": "systems/pf1/icons/actions/spell-book.svg",
+        "name": "Use",
+        "range": {
+          "units": "close"
+        },
+        "save": {
+          "description": "Will negates",
+          "type": "will"
+        },
+        "target": {
+          "value": "one creature"
+        }
+      }
+    ],
+    "description": {
+      "value": "<p>Your target is filled with lust and desire for a single creature or object as designated by you at the time of casting. That creature or object must be within the spell's range and perceivable by the target of the spell. The target is filled with the compulsion to rush to the subject of its lust and passionately kiss or caress that subject on its next turn, taking no other actions. If the target would not normally have lustful feelings toward the designated creature or object, it receives a +4 bonus on its saving throw.</p><hr /><p><a href=\"https://www.finalfantasyd20.com/magic/spells/u/unnatural-lust/\">Link to Spell on FFd20</a> This version updated on 03/30/2023</p>"
+    },
+    "descriptors": [
+      "emotion",
+      "mindAffecting"
+    ],
+    "learnedAt": {
+      "class": {
+        "Illusionist": 1
+      }
+    },
+    "school": "multi",
+    "sources": [
+      {
+        "date": "2000-01-01",
+        "title": "FFd20 Site",
+        "url": "https://www.finalfantasyd20.com/magic/spells/"
+      }
+    ],
+    "subschool": [
+      "charm"
+    ]
+  },
+  "type": "spell",
+  "effects": [],
+  "_key": "!items!jVp0ZVu0fWV8TsuE",
+  "flags": {
+    "ffd20-pf1": {
+      "multischool": [
+        "ill",
+        "enf"
+      ]
+    }
+  }
+}

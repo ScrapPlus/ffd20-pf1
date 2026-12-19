@@ -1,0 +1,34 @@
+{
+  "_id": "wF2ReObAdIbUopZT",
+  "_stats": {
+    "coreVersion": "12.331",
+    "systemId": "pf1",
+    "systemVersion": "11.11"
+  },
+  "folder": "dCEfutyXA1V94wWQ",
+  "img": "icons/svg/mystery-man.svg",
+  "name": "Spell Restraint",
+  "system": {
+    "abilityType": "su",
+    "associations": {
+      "classes": [
+        "White Mage"
+      ]
+    },
+    "description": {
+      "value": "<p>Whenever the white mage cast a spell with an area described as a radius, she may decide to make the radius smaller. She may reduce the radius down by any number of 5-foot increments, to a minimum of a 5-foot-radius.</p>"
+    },
+    "subType": "classFeat",
+    "tags": [
+      "White Mage Talent"
+    ],
+    "uses": {
+      "autoDeductChargesCost": "1",
+      "value": 0
+    }
+  },
+  "type": "feat",
+  "effects": [],
+  "_key": "!items!wF2ReObAdIbUopZT",
+  "flags": {}
+}
