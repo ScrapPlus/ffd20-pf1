@@ -4,9 +4,9 @@ Final Fantasy d20 content running on the **Pathfinder 1e system (v12)** for **Fo
 
 Content comes from [FFd20 Content](https://github.com/Ritsuna/FFd20_content) (v12.4.3) by Ritsu Voices and contributors. Rules vocabulary comes from the [FFd20 system](https://github.com/Ritsuna/Foundry_FFD20) (v12.11.11.0). Both are GPL-3.0; this module is too.
 
-## Requires
+## Optional: FFd20 Rules
 
-[FFd20 Rules for Pathfinder 1e](https://github.com/ScrapPlus/ffd20-pf1-rules) (`ffd20-pf1-rules`). It adds FFd20's spell schools, elements, conditions, skills (Drive, Knowledge (technology), Navigate, Pilot, Repair), item sub-types and MP change targets to PF1. This module is only the content.
+Recommended, not required: [FFd20 Rules for Pathfinder 1e](https://github.com/ScrapPlus/ffd20-pf1-rules) (`ffd20-pf1-rules`). It adds FFd20's spell schools, elements, conditions, skills (Drive, Knowledge (technology), Navigate, Pilot, Repair), item sub-types and MP change targets to PF1. This module is only the content. Without the rules module the content still loads; FFd20 schools and elements show as plain text, and the FFd20 skill set and conditions are missing.
 
 ## What's in it
 
