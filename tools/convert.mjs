@@ -281,6 +281,21 @@ function convertItem(item) {
       break;
   }
 
+  // PF1 v12 replaced class associations with supplements. Its data model only parks
+  // the old list until a full migration runs, so the sheet shows no links. Convert here.
+  if (Array.isArray(sys.links?.classAssociations) && sys.links.classAssociations.length) {
+    const supplements = sys.links.supplements ?? [];
+    for (const link of sys.links.classAssociations) {
+      const entry = { uuid: link.uuid ?? (link.id ? `Compendium.${link.id}` : undefined), level: link.level };
+      if (link.name) entry.name = link.name;
+      if (entry.uuid) supplements.push(entry);
+    }
+    supplements.sort((a, b) => (a.level ?? 0) - (b.level ?? 0));
+    sys.links.supplements = supplements;
+    delete sys.links.classAssociations;
+    bump(report.movedFields, "classAssociations->supplements");
+  }
+
   // Class skills (any item type; v11 stored them as { key: true })
   if (Array.isArray(sys.classSkills)) {
     sys.classSkills = sys.classSkills.map((k) => (SKILL_MAP[k] ? (report.skillRenames++, SKILL_MAP[k]) : k));
