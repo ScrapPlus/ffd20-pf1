@@ -235,7 +235,15 @@
       "power rod",
       "power staff",
       "quarterstaff"
-    ]
+    ],
+    "tag": "astrologian",
+    "casting": {
+      "type": "spontaneous",
+      "progression": "high",
+      "ability": "wis",
+      "spells": "divine",
+      "cantrips": true
+    }
   },
   "type": "class",
   "effects": [],

@@ -164,7 +164,14 @@
           "power staff",
           "animated dolls",
           "quarterstaff"
-        ]
+        ],
+        "casting": {
+          "type": "spontaneous",
+          "progression": "med",
+          "ability": "int",
+          "spells": "arcane",
+          "cantrips": true
+        }
       },
       "type": "class",
       "effects": [],

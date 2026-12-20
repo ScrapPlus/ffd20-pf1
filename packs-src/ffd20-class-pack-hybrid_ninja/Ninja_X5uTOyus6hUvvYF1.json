@@ -13,8 +13,11 @@
     ],
     "bab": "med",
     "casting": {
-      "cantrips": false,
-      "type": "spontaneous"
+      "type": "spontaneous",
+      "progression": "med",
+      "ability": "wis",
+      "spells": "arcane",
+      "cantrips": false
     },
     "classSkills": {
       "acr": true,
@@ -277,7 +280,8 @@
       "starknife",
       "wakizashi",
       "wushu dart"
-    ]
+    ],
+    "tag": "ninja"
   },
   "type": "class",
   "effects": [],

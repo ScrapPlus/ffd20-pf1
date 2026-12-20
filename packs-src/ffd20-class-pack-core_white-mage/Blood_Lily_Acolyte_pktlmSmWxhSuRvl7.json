@@ -151,7 +151,14 @@
       "power rod",
       "power staff",
       "quarterstaff"
-    ]
+    ],
+    "casting": {
+      "type": "spontaneous",
+      "progression": "high",
+      "ability": "wis",
+      "spells": "arcane",
+      "cantrips": true
+    }
   },
   "type": "class",
   "effects": [],

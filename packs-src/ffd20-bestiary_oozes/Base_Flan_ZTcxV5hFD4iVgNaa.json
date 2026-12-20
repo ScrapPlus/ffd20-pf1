@@ -23,7 +23,15 @@
         "hp": 9,
         "level": 2,
         "skillsPerLevel": 2,
-        "subType": "racial"
+        "subType": "racial",
+        "tag": "ooze",
+        "casting": {
+          "type": "spontaneous",
+          "progression": "high",
+          "ability": "cha",
+          "spells": "arcane",
+          "cantrips": true
+        }
       },
       "type": "class",
       "effects": [],

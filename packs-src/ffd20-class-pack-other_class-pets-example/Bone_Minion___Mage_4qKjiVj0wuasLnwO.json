@@ -172,7 +172,8 @@
             "value": "high"
           }
         },
-        "subType": "racial"
+        "subType": "racial",
+        "tag": "boneMinionHd"
       },
       "type": "class",
       "effects": [],
@@ -302,7 +303,8 @@
         "subType": "racial",
         "weaponProf": [
           "Power Staff"
-        ]
+        ],
+        "tag": "boneMinionAbilitiesMage"
       },
       "type": "class",
       "effects": [],
@@ -416,6 +418,9 @@
         "spellbook": "primary",
         "uses": {
           "autoDeductChargesCost": "1"
+        },
+        "spellPoints": {
+          "cost": "@sl"
         }
       },
       "type": "spell",
@@ -507,6 +512,9 @@
         "spellbook": "primary",
         "uses": {
           "autoDeductChargesCost": "1"
+        },
+        "spellPoints": {
+          "cost": "@sl"
         }
       },
       "type": "spell",
@@ -598,6 +606,9 @@
         "spellbook": "primary",
         "uses": {
           "autoDeductChargesCost": "1"
+        },
+        "spellPoints": {
+          "cost": "@sl"
         }
       },
       "type": "spell",

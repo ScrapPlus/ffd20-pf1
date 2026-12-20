@@ -247,6 +247,24 @@ function convertItem(item) {
         ["mp", "manual"],
       ]) moveField(sys, k, mp, fk);
       if (Object.keys(mp).length) ff.mp = mp;
+      // Class tag (PF1 derives it from the name when empty; set it so formulas can rely on it)
+      if (!sys.tag) {
+        const words = item.name.normalize("NFD").replace(/[^a-zA-Z0-9\s]/g, "").trim().split(/\s+/);
+        sys.tag = words.map((w, i) => (i === 0 ? w.toLowerCase() : w[0].toUpperCase() + w.slice(1).toLowerCase())).join("");
+      }
+      // FFd20 casters cast spontaneously from MP. Give PF1 a matching casting setup so adding
+      // the class creates a spellbook; the module script turns on MP (spell points) for it.
+      if (mp.progression && mp.progression !== "noncaster") {
+        const scale = { fullCaster: "high", advFullCaster: "high", dimFullCaster: "high", pacman: "med", dimPacman: "med", halfCaster: "low" }[mp.progression] ?? "high";
+        const ability = { int: "int", wis: "wis", cha: "cha", intAndWis: "int" }[mp.castingStat] ?? "int";
+        const divine = /white mage|cleric|astrologian|holy knight|scholar|medic/i.test(item.name);
+        sys.casting = { type: "spontaneous", progression: scale, ability, spells: divine ? "divine" : "arcane", cantrips: true, ...(sys.casting ?? {}) };
+        // Upstream sometimes set only the type; fill the rest from the FFd20 MP settings
+        sys.casting.progression ||= scale;
+        sys.casting.ability ||= ability;
+        sys.casting.spells ||= divine ? "divine" : "arcane";
+        bump(report.movedFields, "casting added");
+      }
       moveField(sys, "classSubType", ff, "classType");
       moveField(sys, "parentClass", ff, "parentClass");
       break;
@@ -278,6 +296,9 @@ function convertItem(item) {
         delete sys.shortDescription;
       }
       moveField(sys, "srinfo", ff, "srInfo");
+      // FFd20 spells cost MP equal to their spell level (PF1 defaults to 1 + level)
+      sys.spellPoints ??= {};
+      if (!sys.spellPoints.cost) sys.spellPoints.cost = "@sl";
       break;
   }
 
@@ -402,6 +423,66 @@ for (const pack of fs.readdirSync(srcDir)) {
     fs.writeFileSync(path.join(out, f), JSON.stringify(doc, null, 2) + "\n");
   }
 }
+
+// ---------- pass 2: fill missing class feature links from the class table ----------
+const norm = (t) => String(t ?? "").replace(/<[^>]+>/g, " ").replace(/&[a-z]+;/g, " ").replace(/\(.*?\)/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+function tableFeatures(html) {
+  // Returns [{level, names[]}] from the class progression table (first table with a "Special" column)
+  const tables = html.match(/<table[\s\S]*?<\/table>/gi) ?? [];
+  for (const table of tables) {
+    const rows = table.match(/<tr[\s\S]*?<\/tr>/gi) ?? [];
+    let specialIdx = -1;
+    const out = [];
+    for (const row of rows) {
+      const cells = (row.match(/<t[dh][^>]*>[\s\S]*?<\/t[dh]>/gi) ?? []).map((c) => c.replace(/<\/?t[dh][^>]*>/gi, ""));
+      if (specialIdx < 0) {
+        specialIdx = cells.findIndex((c) => /special/i.test(c.replace(/<[^>]+>/g, "")));
+        continue;
+      }
+      const level = parseInt(cells[0]?.replace(/<[^>]+>/g, ""), 10);
+      if (!level || !cells[specialIdx]) continue;
+      const names = cells[specialIdx].replace(/<[^>]+>/g, "").split(/,|;/).map((x) => x.trim()).filter(Boolean);
+      out.push({ level, names });
+    }
+    if (specialIdx >= 0 && out.length) return out;
+  }
+  return [];
+}
+const autoLinked = {};
+for (const pack of fs.readdirSync(path.join(outDir, "packs-src"))) {
+  if (!pack.includes("class-pack")) continue;
+  const dir = path.join(outDir, "packs-src", pack);
+  const docs = fs.readdirSync(dir).map((f) => ({ f, d: JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")) }));
+  const features = new Map();
+  for (const { d } of docs) {
+    if (d.type && d.type !== "class" && !d._key?.startsWith("!folders!")) features.set(norm(d.name), d);
+  }
+  for (const { f, d } of docs) {
+    if (d.type !== "class") continue;
+    const sys = d.system;
+    sys.links ??= {};
+    const supplements = (sys.links.supplements ??= []);
+    const linked = new Set(supplements.map((x) => x.uuid?.split(".").pop()));
+    const linkedNames = new Set(supplements.map((x) => norm(x.name)));
+    let added = 0;
+    for (const { level, names } of tableFeatures(sys.description?.value ?? "")) {
+      for (const name of names) {
+        const feat = features.get(norm(name));
+        if (!feat || linked.has(feat._id) || linkedNames.has(norm(feat.name))) continue;
+        supplements.push({ uuid: `Compendium.${MODULE_ID}.${pack}.Item.${feat._id}`, level, name: feat.name });
+        linked.add(feat._id);
+        linkedNames.add(norm(feat.name));
+        added++;
+      }
+    }
+    if (added) {
+      supplements.sort((a, b) => (a.level ?? 0) - (b.level ?? 0));
+      autoLinked[d.name] = added;
+      fs.writeFileSync(path.join(dir, f), JSON.stringify(d, null, 2) + "\n");
+    }
+  }
+}
+console.log("auto-linked class features:", JSON.stringify(autoLinked));
 
 // Copy FFd20 system icons that PF1 lacks
 for (const rel of report.iconsCopied) {

@@ -9,8 +9,11 @@
   "name": "Lil' Witch",
   "system": {
     "casting": {
-      "cantrips": true,
-      "type": "spontaneous"
+      "type": "spontaneous",
+      "progression": "low",
+      "ability": "int",
+      "spells": "arcane",
+      "cantrips": true
     },
     "classSkills": {
       "crf": true,
@@ -78,7 +81,8 @@
       "Dagger",
       "Power Rod",
       "Quarterstaff"
-    ]
+    ],
+    "tag": "lilWitch"
   },
   "type": "class",
   "effects": [],

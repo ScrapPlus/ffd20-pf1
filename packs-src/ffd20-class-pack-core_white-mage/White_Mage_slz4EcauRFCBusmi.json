@@ -159,7 +159,15 @@
       "power rod",
       "power staff",
       "quarterstaff"
-    ]
+    ],
+    "tag": "whiteMage",
+    "casting": {
+      "type": "spontaneous",
+      "progression": "high",
+      "ability": "wis",
+      "spells": "divine",
+      "cantrips": true
+    }
   },
   "type": "class",
   "effects": [],

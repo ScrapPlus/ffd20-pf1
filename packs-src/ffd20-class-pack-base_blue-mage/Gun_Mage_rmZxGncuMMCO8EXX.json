@@ -95,6 +95,16 @@
           "name": "Mage Bullets (Su)"
         },
         {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.8ZtqplIKkXioHARy",
+          "level": 1,
+          "name": "Blue Magery"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.7gDYQnedOa5FnoJ8",
+          "level": 1,
+          "name": "Cantrips"
+        },
+        {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.MUK2HW3Gv14u9gAk",
           "level": 2,
           "name": "Azure Talents"
@@ -123,6 +133,11 @@
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.QVTv6bA4ZpcXVqfg",
           "level": 4,
           "name": "Fiend Hunter (Su)"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.Gw8siYVSxRvq97nY",
+          "level": 4,
+          "name": "Azure Physical Training"
         },
         {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.xPKhIDtyGTx1Wubd",
@@ -253,6 +268,11 @@
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.KMAN9GRahipGGgNV",
           "level": 20,
           "name": "Fiend Slayer (Su)"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_blue-mage.Item.lOx6syDcCboWRdv5",
+          "level": 20,
+          "name": "Assimilation"
         }
       ]
     },
@@ -269,7 +289,14 @@
       "Longswords",
       "Sword Canes",
       "Scimitars"
-    ]
+    ],
+    "casting": {
+      "type": "spontaneous",
+      "progression": "high",
+      "ability": "int",
+      "spells": "arcane",
+      "cantrips": true
+    }
   },
   "type": "class",
   "effects": [],

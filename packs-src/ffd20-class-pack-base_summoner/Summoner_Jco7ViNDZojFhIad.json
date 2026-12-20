@@ -9,8 +9,11 @@
   "name": "Summoner",
   "system": {
     "casting": {
-      "cantrips": true,
-      "type": "spontaneous"
+      "type": "spontaneous",
+      "progression": "high",
+      "ability": "cha",
+      "spells": "arcane",
+      "cantrips": true
     },
     "classSkills": {
       "crf": true,
@@ -306,7 +309,8 @@
       "Scorpion Whips",
       "Power Rod",
       "Power Stave"
-    ]
+    ],
+    "tag": "summoner"
   },
   "type": "class",
   "effects": [],

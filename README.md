@@ -13,6 +13,15 @@ Recommended, not required: [FFd20 Rules for Pathfinder 1e](https://github.com/Sc
 - 68 compendiums: 37 classes with archetypes and features, races, 1,433 spells, feats, traits, buffs, gear, materia, alchemy, bestiary, roll tables, macros.
 - Class MP settings are kept on each class in `flags.ffd20-pf1.mp`, multi-school spells in `flags.ffd20-pf1.multischool`, materia rarity/slotting in `flags.ffd20-pf1`, for the rules module's MP automation.
 
+## Using single classes in plain PF1
+
+You don't need the rules module to use a few classes. Drag the class onto a character:
+
+- **Casters** (Red Mage, Summoner, Necromancer, Astrologian, Blue Mage, ...) get a PF1 spellbook that uses **spell points as MP**. Its max MP formula follows FFd20's class MP table plus bonus MP from the casting stat; rest restores caster level + casting modifier. Spells cost MP equal to their level. Each class has its own MP pool (FFd20 shares one pool across classes; the rules module does that).
+- For a spellbook created before this version, run `game.modules.get("ffd20-pf1").api.setupMP(actor)` once.
+- Class features are linked at their levels. Where upstream had only a few links, they're filled in from the class table (e.g. Samurai, Dominant, Dancer).
+- Mentions of FFd20-only rules (elements, Limit Breaks, FFd20 conditions) are text to rule by hand.
+
 ## How the conversion works
 
 `tools/convert.mjs` reads the unpacked FFd20 Content packs and writes PF1-shaped JSON to `packs-src/`:

@@ -227,7 +227,14 @@
       "short sword",
       "shortbow",
       "whip"
-    ]
+    ],
+    "casting": {
+      "type": "spontaneous",
+      "progression": "med",
+      "ability": "cha",
+      "spells": "arcane",
+      "cantrips": true
+    }
   },
   "type": "class",
   "effects": [],

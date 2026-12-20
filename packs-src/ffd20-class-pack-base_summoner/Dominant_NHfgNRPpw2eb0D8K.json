@@ -16,8 +16,11 @@
     ],
     "bab": "med",
     "casting": {
-      "cantrips": true,
-      "type": "spontaneous"
+      "type": "spontaneous",
+      "progression": "med",
+      "ability": "cha",
+      "spells": "arcane",
+      "cantrips": true
     },
     "classSkills": {
       "crf": true,
@@ -85,6 +88,16 @@
           "name": "Armored Mage"
         },
         {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.jEO0wjVe4lc4b2PF",
+          "level": 1,
+          "name": "Avatar"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.N1MJqOXAw2M3BWtk",
+          "level": 1,
+          "name": "Summon Gear"
+        },
+        {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.YkuSmQd5BbxF1d4Q",
           "level": 2,
           "name": "Augment Summoning (Dominant)"
@@ -100,6 +113,16 @@
           "name": "Summon Elemental"
         },
         {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.hXxhMo5d6tdV68xX",
+          "level": 2,
+          "name": "Life Link"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.m3CbIljxzO8cmiLt",
+          "level": 2,
+          "name": "Summon Monster I"
+        },
+        {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.nXde4MHFOyo4gH5g",
           "level": 3,
           "name": "Blessing of the Eikon"
@@ -108,6 +131,21 @@
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.24wYqGSIpXVpTt4f",
           "level": 3,
           "name": "Channeled Power"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.gFFJpAVXFO8G5jPl",
+          "level": 3,
+          "name": "Blood Pact"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.d3dUEqNAsD1tZwVW",
+          "level": 3,
+          "name": "Bond Senses"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.IR0KXQ5JL9UixLD3",
+          "level": 3,
+          "name": "Summoner Bonds"
         },
         {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.rOejXDIlVlEW4MaK",
@@ -125,6 +163,11 @@
           "name": "Detect Summons"
         },
         {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.UB3QlNxLugEQeMQA",
+          "level": 5,
+          "name": "Guarding Presence"
+        },
+        {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.FcmYCd08sLtaQaeV",
           "level": 6,
           "name": "Counter-Summon"
@@ -135,14 +178,44 @@
           "name": "Focused Fury"
         },
         {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.Ke4HzpgvRXSJrPpE",
+          "level": 7,
+          "name": "Maker's Call"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.wG9pOkzL4rCEWTVZ",
+          "level": 7,
+          "name": "Summon Tactics"
+        },
+        {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.A5XHwRi3SAf6G975",
           "level": 8,
           "name": "Superior Summoning (Dominant)"
         },
         {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.fQjaRZyHukLWCjOE",
+          "level": 8,
+          "name": "Superior Summons"
+        },
+        {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.zgTvWer8Jva5juEm",
           "level": 9,
           "name": "Eikon Flurry"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.AjDI0v752nGcrzsF",
+          "level": 9,
+          "name": "Transposition"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.iebMozGRrNSWdTKk",
+          "level": 9,
+          "name": "Balanced Summoning"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.cKF9bgPEAUDpCKhw",
+          "level": 10,
+          "name": "Stable Summoning"
         },
         {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.9ZXcVGHBNqgQEtet",
@@ -153,6 +226,16 @@
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.26KbC8e1NnVdZkkj",
           "level": 11,
           "name": "Greater Partial-Priming"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.EAcq2mmEpjUvGAJ4",
+          "level": 11,
+          "name": "Greater Blood Pact"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.Xfamxtm6gi21RA49",
+          "level": 11,
+          "name": "Greater Guarding Presence"
         },
         {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.56fpRwvD7G76YmGu",
@@ -170,14 +253,29 @@
           "name": "Transpositioning"
         },
         {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.cJ5rQscqbTUa4gvu",
+          "level": 13,
+          "name": "Life Bond"
+        },
+        {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.i93VF93HSNnhisxD",
           "level": 14,
           "name": "Elemental's Charm"
         },
         {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.YPxD5btqe2i7kqve",
+          "level": 14,
+          "name": "Summoner's Charm"
+        },
+        {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.sAadT8ASWD1Lgcyf",
           "level": 15,
           "name": "Paragon Summons (Dominant)"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.w95SQYxW3XxTRQ4S",
+          "level": 16,
+          "name": "Master of Matter"
         },
         {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.Wf3Z9w25RlmvdbhQ",
@@ -190,9 +288,29 @@
           "name": "Tireless Partial-Prime"
         },
         {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.fnlERINpakMJwnL6",
+          "level": 17,
+          "name": "Tireless Pact"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.cheDjxVgju4GNiGg",
+          "level": 17,
+          "name": "Superior Guarding Presence"
+        },
+        {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.3EXoDqhfvZFcqS5A",
           "level": 19,
           "name": "True Eikon"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.THWuBYNtIHevB6Er",
+          "level": 19,
+          "name": "Merge Forms"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.Y8ew1wG7h1kUtprf",
+          "level": 19,
+          "name": "Summoning Mastery"
         },
         {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.LaAZiGnqnO1bG52c",
@@ -203,6 +321,16 @@
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.8C1IkGk8dFgZgRwl",
           "level": 20,
           "name": "Mighty Partial-Prime"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.Yr6jaa8JMliNkSHq",
+          "level": 20,
+          "name": "Mighty Blood Pact"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_summoner.Item.Laxzkd4sz5XOlYdQ",
+          "level": 20,
+          "name": "Twin Avatar"
         }
       ]
     },
@@ -229,7 +357,8 @@
       "simple",
       "One martial weapon of choice",
       "Avatar's Weapons"
-    ]
+    ],
+    "tag": "dominant"
   },
   "type": "class",
   "effects": [],

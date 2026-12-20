@@ -12,7 +12,10 @@
     "description": {
       "value": "<h1 class=\"page-title\">Ballad of the Hero, Mass</h1><p><strong>School</strong> enhancing;</p><p><strong>Level</strong> bard 4</p><h5>CASTING</h5><p><strong>Casting Time</strong> 1 standard action</p><h5>EFFECT</h5><p><strong>Range</strong> close (25 ft. + 5 ft./2 levels)<br /><strong>Target</strong> one or more creatures, no two of which can be more than 30 ft. apart<br /><strong>Duration</strong> 1 round/level<br /><strong>Saving Throw</strong> <a href=\"https://www.d20pfsrd.com/gamemastering/combat#TOC-Will\">Will</a> negates (harmless); <strong>Spell Resistance</strong> no</p><h5>DESCRIPTION</h5><p><strong>Note</strong>: This song deals with hero points. See <a href=\"https://www.finalfantasyd20.com/system-rules/optional-systems/hero-points/\">Hero Points</a> for full details.</p><p>Playing a heroic ballad, your targets are infused with the luck and fortune of heroes of old.</p><p>This song grants 1 <a href=\"https://www.finalfantasyd20.com/system-rules/optional-systems/hero-points/\">hero point</a> to each of the targets. This <a href=\"https://www.finalfantasyd20.com/system-rules/optional-systems/hero-points/\">hero point</a> must be spent before the duration expires, or it is lost. The bonus <a href=\"https://www.finalfantasyd20.com/system-rules/optional-systems/hero-points/\">hero point</a> is spent before any other <a href=\"https://www.finalfantasyd20.com/system-rules/optional-systems/hero-points/\">hero points</a> the targets might possess. This does not stack with <a href=\"https://www.finalfantasyd20.com/magic/spells/b/ballad-of-the-hero/\">Ballad of the Hero</a>.</p>"
     },
-    "school": "crn"
+    "school": "crn",
+    "spellPoints": {
+      "cost": "@sl"
+    }
   },
   "type": "spell",
   "effects": [],

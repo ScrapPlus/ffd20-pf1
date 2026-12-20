@@ -134,6 +134,11 @@
           "name": "Bypass Spell Resistance"
         },
         {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_black-mage.Item.N3ZEkTlUSO0L3AUb",
+          "level": 17,
+          "name": "Black Magery"
+        },
+        {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-core_black-mage.Item.i6KehADsb0ynnfbO",
           "level": 18,
           "name": "1 MP Spell"
@@ -164,7 +169,14 @@
       "power staff",
       "animated dolls",
       "quarterstaff"
-    ]
+    ],
+    "casting": {
+      "type": "spontaneous",
+      "progression": "high",
+      "ability": "int",
+      "spells": "arcane",
+      "cantrips": true
+    }
   },
   "type": "class",
   "effects": [],

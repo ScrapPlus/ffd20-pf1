@@ -9,7 +9,11 @@
   "name": "Necromancer",
   "system": {
     "casting": {
-      "type": "spontaneous"
+      "type": "spontaneous",
+      "progression": "high",
+      "ability": "cha",
+      "spells": "arcane",
+      "cantrips": true
     },
     "classSkills": {
       "blf": true,
@@ -236,7 +240,8 @@
       "power rod",
       "power staff",
       "quarterstaff"
-    ]
+    ],
+    "tag": "necromancer"
   },
   "type": "class",
   "effects": [],

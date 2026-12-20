@@ -9,7 +9,11 @@
   "name": "Necromancer - Dollmaker",
   "system": {
     "casting": {
-      "type": "spontaneous"
+      "type": "spontaneous",
+      "progression": "high",
+      "ability": "cha",
+      "spells": "arcane",
+      "cantrips": true
     },
     "classSkills": {
       "blf": true,
@@ -86,6 +90,21 @@
           "name": "Marionette Controller (Su)"
         },
         {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.zB8d8DcYrlTZC34w",
+          "level": 1,
+          "name": "Bone Commander (Su)"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.zdZPC4vwP6ASvlkT",
+          "level": 1,
+          "name": "Spell Proficiency (Ex)"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.ceweSXq7iIzki3Dk",
+          "level": 1,
+          "name": "Bolster (Su)"
+        },
+        {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.PSzzikWkTlSf6FVz",
           "level": 2,
           "name": "Necromancy Talents (Ex or Su)"
@@ -111,6 +130,11 @@
           "name": "Necromancy Talent lvl 04"
         },
         {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.HAlMJ20tzJwsDf00",
+          "level": 4,
+          "name": "Unholy Fortitude (Ex)"
+        },
+        {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.cie5o6IQNyLcar7v",
           "level": 5,
           "name": "Guignol (Su)"
@@ -119,6 +143,11 @@
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.hn2Tj1Z1qIrcZTkm",
           "level": 5,
           "name": "Clear Mind (Ex)"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.OrBkmzDpBpTX7ZSb",
+          "level": 5,
+          "name": "Fear Aura (Su)"
         },
         {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.48aXWJq84wmKwPE0",
@@ -161,6 +190,11 @@
           "name": "Grand Guignol (Su)"
         },
         {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.wr3yT3KK7IMi5ni3",
+          "level": 9,
+          "name": "Miasma (Ex)"
+        },
+        {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.TLjWZq0yMcLNjqvC",
           "level": 10,
           "name": "Necromancy Talent lvl 10"
@@ -176,6 +210,11 @@
           "name": "Perfected Creations (Su)"
         },
         {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.5OoD42Hxid2r8627",
+          "level": 11,
+          "name": "Undead Mastery (Su)"
+        },
+        {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.fohSZoxUiQUKL26y",
           "level": 12,
           "name": "Necromancy Talent lvl 12"
@@ -189,6 +228,11 @@
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.bNwgZathqhAeiPpP",
           "level": 13,
           "name": "Summon Calcabrina (Su)"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.pkzXcofJNPGzUGpo",
+          "level": 13,
+          "name": "Death's Kiss (Su)"
         },
         {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.kCff2g6UbjRgkP6P",

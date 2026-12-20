@@ -12,7 +12,10 @@
     "description": {
       "value": "<h1 class=\"page-title\">Bacteria</h1><p><strong>School</strong> enfeebling;</p><p><strong>Level</strong> blue mage 3</p><h5>CASTING</h5><p><strong>Casting Time</strong> 1 standard action</p><h5>EFFECT</h5><p><strong>Range</strong> 30 ft.<br /><strong>Target</strong> one creature<br /><strong>Duration</strong> 1d8 rounds<br /><strong>Saving Throw</strong> Fortitude negates; <strong>Spell Resistance</strong> yes</p><h5>DESCRIPTION</h5><p>The caster emulates a lab rat by releasing a toxic bile towards his target within 30 feet. The target must make a Fortitude save or receive the Sap status effect.</p><p><strong>Learned From</strong> lab rat</p>"
     },
-    "school": "crn"
+    "school": "crn",
+    "spellPoints": {
+      "cost": "@sl"
+    }
   },
   "type": "spell",
   "effects": [],

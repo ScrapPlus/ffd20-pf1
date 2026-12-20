@@ -177,7 +177,14 @@
       "simple",
       "martial",
       "pow"
-    ]
+    ],
+    "casting": {
+      "type": "spontaneous",
+      "progression": "med",
+      "ability": "cha",
+      "spells": "arcane",
+      "cantrips": true
+    }
   },
   "type": "class",
   "effects": [],

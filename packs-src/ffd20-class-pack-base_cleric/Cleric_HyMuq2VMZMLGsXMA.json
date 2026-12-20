@@ -15,7 +15,11 @@
     ],
     "bab": "med",
     "casting": {
-      "type": "spontaneous"
+      "type": "spontaneous",
+      "progression": "med",
+      "ability": "wis",
+      "spells": "divine",
+      "cantrips": true
     },
     "classSkills": {
       "apr": true,
@@ -196,7 +200,8 @@
     "weaponProf": [
       "simple",
       "Deity's favored weapon"
-    ]
+    ],
+    "tag": "cleric"
   },
   "type": "class",
   "effects": [],

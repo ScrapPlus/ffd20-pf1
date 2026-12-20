@@ -203,7 +203,15 @@
       "Longswords",
       "Sword Canes",
       "Scimitars"
-    ]
+    ],
+    "tag": "blueMage",
+    "casting": {
+      "type": "spontaneous",
+      "progression": "high",
+      "ability": "int",
+      "spells": "arcane",
+      "cantrips": true
+    }
   },
   "type": "class",
   "effects": [],

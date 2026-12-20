@@ -68,6 +68,11 @@
           "name": "Limit Break: Second Wind"
         },
         {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.zB8d8DcYrlTZC34w",
+          "level": 1,
+          "name": "Bone Commander (Su)"
+        },
+        {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.zcaCFbnLdfMyHzzD",
           "level": 2,
           "name": "Undead Body"
@@ -81,6 +86,16 @@
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.qEHW4akUh2eYGrjR",
           "level": 3,
           "name": "Bone Minion"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.mNan3yDlP6yODnTh",
+          "level": 3,
+          "name": "Lifetap (Su)"
+        },
+        {
+          "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.bYP23X08SnV1O2YE",
+          "level": 3,
+          "name": "Harm Touch (Su)"
         },
         {
           "uuid": "Compendium.ffd20-pf1.ffd20-class-pack-base_necromancer.Item.HAlMJ20tzJwsDf00",
@@ -177,7 +192,14 @@
       "power rod",
       "power staff",
       "quarterstaff"
-    ]
+    ],
+    "casting": {
+      "type": "spontaneous",
+      "progression": "high",
+      "ability": "cha",
+      "spells": "arcane",
+      "cantrips": true
+    }
   },
   "type": "class",
   "effects": [],
