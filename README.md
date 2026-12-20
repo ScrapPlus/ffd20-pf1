@@ -4,20 +4,14 @@ Final Fantasy d20 content running on the **Pathfinder 1e system (v12)** for **Fo
 
 Content comes from [FFd20 Content](https://github.com/Ritsuna/FFd20_content) (v12.4.3) by Ritsu Voices and contributors. Rules vocabulary comes from the [FFd20 system](https://github.com/Ritsuna/Foundry_FFD20) (v12.11.11.0). Both are GPL-3.0; this module is too.
 
+## Requires
+
+[FFd20 Rules for Pathfinder 1e](https://github.com/ScrapPlus/ffd20-pf1-rules) (`ffd20-pf1-rules`). It adds FFd20's spell schools, elements, conditions, skills (Drive, Knowledge (technology), Navigate, Pilot, Repair), item sub-types and MP change targets to PF1. This module is only the content.
+
 ## What's in it
 
-- 69 compendiums: 37 classes with archetypes and features, races, 1,433 spells, feats, traits, buffs, gear, materia, alchemy, bestiary, roll tables, macros.
-- FFd20 spell schools (Chronomancy, Dark, Elemental, Enfeebling, Enhancing, Healing, Light, Non-Elemental, Summoning, multi-school) added next to PF1's.
-- FFd20 elements as damage types: Ice, Wind, Earth, Lightning, Water, Light/Holy, Dark/Shadow, Non-Elemental, MP. PF1's own types stay.
-- 26 FFd20 conditions (Berserk, Doom-likes, Frog, Mini, Stop, Zombie, Imperil, Static, ...) with their icons and mechanics.
-- Skills: a **FFd20** skill preset (PF1 core skills plus Drive, Knowledge (technology), Navigate, Pilot, Repair). Pick it in PF1's campaign setup.
-- Item sub-types: Materia equipment, Chef and Power weapons, alchemical consumables (contact/ingested/inhaled), oils; FFd20 race types, languages, creature subtypes.
-- Change targets `mmp` (max MP) and `mprec` (MP recovery) so FFd20 changes are kept.
-
-## Not yet done
-
-- **MP pool**: FFd20's shared MP (class MP tables, bonus MP from casting stat, MP recovery on rest, temp MP, MP damage) is not automated yet. Class MP settings are kept on each class in `flags.ffd20-pf1.mp` for that. `pf1.config.ffd20` has the MP tables.
-- FFd20's 4th spellbook, multi-school spell labels (kept in `flags.ffd20-pf1.multischool`), and materia slotting UI.
+- 68 compendiums: 37 classes with archetypes and features, races, 1,433 spells, feats, traits, buffs, gear, materia, alchemy, bestiary, roll tables, macros.
+- Class MP settings are kept on each class in `flags.ffd20-pf1.mp`, multi-school spells in `flags.ffd20-pf1.multischool`, materia rarity/slotting in `flags.ffd20-pf1`, for the rules module's MP automation.
 
 ## How the conversion works
 

@@ -1,8 +1,8 @@
 {
   "id": "ffd20-pf1",
   "title": "FFd20 for Pathfinder 1e",
-  "description": "Final Fantasy d20 content (classes, archetypes, races, spells, feats, traits, gear, materia, bestiary) converted from the FFd20 Content module to run on the Pathfinder 1e system, with FFd20 spell schools, elements, conditions and skills registered.",
-  "version": "0.1.0",
+  "description": "Final Fantasy d20 content (classes, archetypes, races, spells, feats, traits, gear, materia, bestiary) converted from the FFd20 Content module to run on the Pathfinder 1e system Needs the FFd20 Rules for Pathfinder 1e module (ffd20-pf1-rules).",
+  "version": "0.2.0",
   "compatibility": {
     "minimum": "14",
     "verified": "14"
@@ -14,6 +14,16 @@
         "type": "system",
         "compatibility": {
           "minimum": "12"
+        }
+      }
+    ],
+    "requires": [
+      {
+        "id": "ffd20-pf1-rules",
+        "type": "module",
+        "manifest": "https://raw.githubusercontent.com/ScrapPlus/ffd20-pf1-rules/main/module.json",
+        "compatibility": {
+          "minimum": "0.1.0"
         }
       }
     ]
@@ -39,14 +49,7 @@
     }
   ],
   "esmodules": [
-    "scripts/main.mjs"
-  ],
-  "languages": [
-    {
-      "lang": "en",
-      "name": "English",
-      "path": "lang/en.json"
-    }
+    "scripts/content.mjs"
   ],
   "packFolders": [
     {
@@ -129,8 +132,7 @@
       "packs": [
         "ffd20-feats",
         "ffd20-spells",
-        "ffd20-traits",
-        "ffd20-skills"
+        "ffd20-traits"
       ],
       "color": "#996300"
     },
@@ -926,17 +928,6 @@
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
-    },
-    {
-      "name": "ffd20-skills",
-      "label": "FFD20 Skills",
-      "system": "pf1",
-      "path": "packs/ffd20-skills",
-      "type": "Item",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
     }
   ],
   "license": "LICENSE.md",
@@ -946,5 +937,6 @@
       "contentVersion": "12.4.3",
       "system": "https://github.com/Ritsuna/Foundry_FFD20"
     }
-  }
+  },
+  "url": "https://github.com/ScrapPlus/ffd20-pf1"
 }
