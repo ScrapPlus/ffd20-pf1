@@ -1,7 +1,7 @@
 {
   "id": "ffd20-pf1",
   "title": "FFd20 for Pathfinder 1e",
-  "description": "Final Fantasy d20 content (classes, archetypes, races, spells, feats, traits, gear, materia, bestiary) converted from the FFd20 Content module to run on the Pathfinder 1e system Needs the FFd20 Rules for Pathfinder 1e module (ffd20-pf1-rules).",
+  "description": "Final Fantasy d20 content (classes, archetypes, races, spells, feats, traits, gear, materia, bestiary) converted from the FFd20 Content module to run on the Pathfinder 1e system. Needs the FFd20 Rules for Pathfinder 1e module (ffd20-pf1-rules).",
   "version": "0.2.0",
   "compatibility": {
     "minimum": "14",
@@ -21,7 +21,6 @@
       {
         "id": "ffd20-pf1-rules",
         "type": "module",
-        "manifest": "https://raw.githubusercontent.com/ScrapPlus/ffd20-pf1-rules/main/module.json",
         "compatibility": {
           "minimum": "0.1.0"
         }
