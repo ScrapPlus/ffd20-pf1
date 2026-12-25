@@ -124,10 +124,17 @@ Hooks.once("init", () => {
 });
 
 Hooks.once("ready", () => {
-  if (!game.modules.get("pf1-statblock-converter")?.active) return;
-  Hooks.on("sbc.loadCustomCompendiums", (packs) => {
-    for (const pack of game.packs) {
-      if (pack.metadata.packageName === MODULE_ID) packs.push(pack.collection);
-    }
-  });
+  if (!game.modules.get("pf1-statblock-converter")?.active || !game.user.can("ACTOR_CREATE")) return;
+
+  // Statblock Converter fires sbc.loadCustomCompendiums without arguments when it's ready for more compendiums,
+  // and clears its search data on sbc.reset. Register directly, so its world setting stays as the user left it.
+  const registerPacks = (packs) => {
+    if (packs) return; // Another module's list
+    const ids = game.packs
+      .filter((p) => p.metadata.packageName === MODULE_ID && p.documentName === "Item")
+      .map((p) => p.collection);
+    return globalThis.SBC?.compendiumSearch?.processCompendiums(ids, { bypassLock: true });
+  };
+  Hooks.on("sbc.loadCustomCompendiums", registerPacks);
+  Hooks.on("sbc.reset", () => registerPacks());
 });
